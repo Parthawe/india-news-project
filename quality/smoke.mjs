@@ -5,6 +5,7 @@ page.on('pageerror',error=>errors.push(error.message));
 await context.route('**/*',route=>{const u=new URL(route.request().url());return u.origin===target.origin?route.continue():route.abort();});
 const url=path=>new URL(path,target).href;
 try{
+ await page.goto(url('en/privacy/'));if(await page.locator('html[data-reader-static]').count()){await page.locator('[data-analytics-toggle]').click();assert.match(await page.locator('[data-analytics-status]').innerText(),/Analytics is off/);assert.equal(await page.evaluate(()=>localStorage.getItem('uin-analytics-opt-out-v1')),'off');await page.locator('[data-analytics-toggle]').click();assert.equal(await page.evaluate(()=>localStorage.getItem('uin-analytics-opt-out-v1')),null);}
  await page.goto(url('en/'));await page.locator('[data-feed-ready=true]').waitFor();assert.equal(await page.evaluate(()=>localStorage.getItem('india-news-reading-v1')),null);
  await page.locator('.pilot-tools [data-theme-select]').selectOption('dark');await page.waitForFunction(()=>document.documentElement.dataset.theme==='dark');await page.locator('.pilot-tools [data-theme-select]').selectOption('light');await page.waitForFunction(()=>document.documentElement.dataset.theme==='light');
  if(await page.locator('html[data-reader-static]').count()){const snapshot=await(await page.request.get(new URL('news/latest-reporting.json',target).href)).json();assert.equal(await page.locator('.newsroom-checked time').getAttribute('datetime'),snapshot.checkedAt,'homepage must use the exported reporting snapshot');}
