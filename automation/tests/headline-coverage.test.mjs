@@ -1,5 +1,5 @@
 import test from'node:test';import assert from'node:assert/strict';import{load}from'cheerio';
-import{newsCoverageInfo,renderNewsCoverage,renderNewsLabels,expireNewsLabels}from'../news-labels.mjs';import events from'../blindspot-events.json'with{type:'json'};import{comparisonSamples}from'../comparison-samples.mjs';import{eventDigest}from'../blindspot-core.mjs';import samples from'../coverage-samples.json'with{type:'json'};
+import{newsCoverageInfo,renderCoverageReports,renderNewsCoverage,renderNewsLabels,expireNewsLabels}from'../news-labels.mjs';import events from'../blindspot-events.json'with{type:'json'};import{comparisonSamples}from'../comparison-samples.mjs';import{eventDigest}from'../blindspot-core.mjs';import samples from'../coverage-samples.json'with{type:'json'};
 const now=Date.parse('2026-11-27T06:00:00Z');
 const item=(group,publisher=group)=>({url:'https://example.org/'+group,publisherGroup:group,publisher,kind:'reporting'});
 const rows=[item('a'),item('b'),item('b'),item('c')];
@@ -19,4 +19,21 @@ test('comparison projection requires a valid, current evidence-bound review',()=
  for(const sample of samples)assert.deepEqual(sample,comparisonSamples(events,Date.parse(sample.review.reviewedAt)+1000).find(e=>e.id===sample.id));
  const d=newsCoverageInfo(rows[0],now,catalogue,approved(event));assert.equal(d.expiresAt,'2026-12-01T00:00:00Z');
  assert.equal(newsCoverageInfo(rows[0],Date.parse('2026-12-02'),catalogue,approved(event)).scope,'single');
+});
+
+test('comparison exposes every cohort percentage and the original reports behind each cohort',()=>{
+ const comparison=rows.map((a,i)=>({...a,title:`Fixture headline ${i}`,framing:{en:`Fixture emphasis ${i}`,hi:`परीक्षण ${i}`}}));
+ const e={...event,comparison};e.review={...event.review,evidenceHash:eventDigest(e)};
+ const d=newsCoverageInfo(rows[0],now,catalogue,approved(e));
+ assert.equal(d.reportGroups.right.length,3);assert.equal(d.counts.right,2);
+ const $=load(renderCoverageReports(d));assert.equal($('[data-perspective=left] a').length,1);assert.equal($('[data-perspective=right] a').length,3);assert.match($('[data-perspective=centre]').text(),/Centre.*0%.*No report/);assert.match($.text(),/Fixture headline 0.*Fixture emphasis 0/);assert.match(load(renderNewsCoverage(d,'left')).text(),/Left 33.3% · Centre 0% · Right 66.7%/);
+ const sample=approved(e)[0];assert.equal(sample.comparison[0].title,'Fixture headline 0');
+});
+
+test('grouped reporting escapes titles and never invents missing comparisons',()=>{const d=newsCoverageInfo(rows[0],now,catalogue,[]);assert.equal(renderCoverageReports(d),'');const e={...event,comparison:rows.map(a=>({...a,title:'<script>alert(1)</script>'}))};e.review={...event.review,evidenceHash:eventDigest(e)};const $=load(renderCoverageReports(newsCoverageInfo(rows[0],now,catalogue,approved(e)),'hi'));assert.equal($('script').length,0);assert.match($.text(),/<script>/);assert.match($.text(),/मध्य/);});
+
+test('review completion is distinct from a broad political category in reader labels',()=>{
+ const html=renderNewsLabels({publisher:'Mongabay India'},'en','',now);
+ assert.match(load(html)('.news-coverage-copy').text(),/Reviewed · No broad political rating/);
+ assert.equal(load(html)('.is-active.centre').length,0);
 });
