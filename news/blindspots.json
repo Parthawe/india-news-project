@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-11-28T17:13:02.521Z",
+  "checkedAt": "2026-11-28T18:59:47.955Z",
   "collectionCheckedAt": "2026-11-28T16:51:12.156Z",
-  "windowStart": "2026-11-22",
-  "windowEnd": "2026-11-28",
+  "windowStart": "2026-11-23",
+  "windowEnd": "2026-11-29",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 960,
+  "capturedLinks": 909,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -40,16 +40,18 @@
         "as"
       ],
       "official": true,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
       "newestPublishedAt": "2026-11-28T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 684,
+      "capturedLinks": 645,
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "collection_stale",
+        "feed_unavailable",
         "official_communication",
         "editorial_approval_pending",
         "political_position_unassessed",
@@ -75,7 +77,7 @@
         "hi"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
@@ -85,6 +87,8 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "collection_stale",
+        "feed_unavailable",
         "political_position_unassessed"
       ]
     },
@@ -103,16 +107,18 @@
         "bn"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
       "newestPublishedAt": "2026-11-27T04:00:11.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 6,
+      "capturedLinks": 5,
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "collection_stale",
+        "feed_unavailable",
         "editorial_approval_pending",
         "political_position_unassessed",
         "assessment_rationale_unsupported",
@@ -137,7 +143,7 @@
         "hi"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": "2026-11-28T14:57:29.715Z",
@@ -147,6 +153,8 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "collection_stale",
+        "feed_unavailable",
         "political_position_unassessed"
       ]
     },
@@ -161,16 +169,18 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": "2026-11-26T00:30:56.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 2,
+      "capturedLinks": 1,
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "collection_stale",
+        "feed_unavailable",
         "editorial_approval_pending",
         "political_position_unassessed",
         "assessment_rationale_unsupported",
@@ -193,7 +203,7 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
@@ -203,6 +213,8 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "collection_stale",
+        "feed_unavailable",
         "editorial_approval_pending",
         "political_position_unassessed",
         "assessment_rationale_unsupported",
@@ -225,16 +237,19 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": "right",
       "continuousFrom": "2026-11-28T16:51:12.156Z",
       "newestPublishedAt": "2026-11-28T16:30:04.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 74,
-      "eligible": true,
-      "leaning": "right",
-      "reasons": []
+      "eligible": false,
+      "leaning": null,
+      "reasons": [
+        "collection_stale",
+        "feed_unavailable"
+      ]
     },
     {
       "publisherGroup": "tfipost",
@@ -247,16 +262,19 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": "right",
       "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": "2026-11-28T12:56:19.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 22,
-      "eligible": true,
-      "leaning": "right",
-      "reasons": []
+      "eligible": false,
+      "leaning": null,
+      "reasons": [
+        "collection_stale",
+        "feed_unavailable"
+      ]
     },
     {
       "publisherGroup": "opindia",
@@ -269,16 +287,19 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": "right",
       "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": "2026-11-28T14:09:55.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 17,
-      "eligible": true,
-      "leaning": "right",
-      "reasons": []
+      "eligible": false,
+      "leaning": null,
+      "reasons": [
+        "collection_stale",
+        "feed_unavailable"
+      ]
     },
     {
       "publisherGroup": "scroll",
@@ -291,16 +312,19 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": "left",
       "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": "2026-11-28T15:18:11.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 105,
-      "eligible": true,
-      "leaning": "left",
-      "reasons": []
+      "eligible": false,
+      "leaning": null,
+      "reasons": [
+        "collection_stale",
+        "feed_unavailable"
+      ]
     },
     {
       "publisherGroup": "peoples-democracy",
@@ -313,16 +337,20 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
-      "active": true,
+      "healthy": false,
+      "active": false,
       "assessmentLeaning": "left",
       "continuousFrom": null,
-      "newestPublishedAt": "2026-11-21T18:30:00.000Z",
+      "newestPublishedAt": null,
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 10,
-      "eligible": true,
-      "leaning": "left",
-      "reasons": []
+      "capturedLinks": 0,
+      "eligible": false,
+      "leaning": null,
+      "reasons": [
+        "collection_stale",
+        "feed_unavailable",
+        "no_recent_observations"
+      ]
     },
     {
       "publisherGroup": "sabrang-india",
@@ -335,16 +363,19 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": "left",
       "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": "2026-11-27T12:41:25.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 14,
-      "eligible": true,
-      "leaning": "left",
-      "reasons": []
+      "eligible": false,
+      "leaning": null,
+      "reasons": [
+        "collection_stale",
+        "feed_unavailable"
+      ]
     },
     {
       "publisherGroup": "janata-weekly",
@@ -357,7 +388,7 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": false,
       "assessmentLeaning": "left",
       "continuousFrom": "2026-11-28T14:57:29.715Z",
@@ -367,15 +398,17 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "collection_stale",
+        "feed_unavailable",
         "no_recent_observations"
       ]
     }
   ],
-  "classified": 6,
+  "classified": 0,
   "cohorts": {
-    "left": 3,
+    "left": 0,
     "centre": 0,
-    "right": 3
+    "right": 0
   },
   "evaluations": [
     {
@@ -511,17 +544,8 @@
         "sabrang-india",
         "janata-weekly"
       ],
-      "excludedForOpportunity": [
-        "peoples-democracy"
-      ],
-      "excludedForMonitoring": [
-        "organiser",
-        "tfipost",
-        "opindia",
-        "scroll",
-        "peoples-democracy",
-        "sabrang-india"
-      ],
+      "excludedForOpportunity": [],
+      "excludedForMonitoring": [],
       "observedMix": {
         "left": 1,
         "centre": 0,
@@ -595,7 +619,8 @@
         "https://organiser.org/2026/11/26/429071/bharat/tamil-nadu/thiruparankundram-deepathoon-row-fresh-contempt-plea-seeks-to-establish-vijay-government-role-in-defying-sc-order/"
       ],
       "reasons": [
-        "event_monitoring_incomplete",
+        "collection_stale",
+        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "unreviewed_event_matches",
         "covering_publishers_insufficient"
@@ -629,13 +654,13 @@
       "originNotes": null,
       "review": null,
       "observedPublisherGroups": [
-        "mongabay",
-        "isignal"
+        "mongabay"
       ],
       "unobservedPublisherGroups": [
         "pib",
         "globalvoices",
         "idr",
+        "isignal",
         "behanbox",
         "organiser",
         "tfipost",
@@ -645,34 +670,22 @@
         "sabrang-india",
         "janata-weekly"
       ],
-      "excludedForOpportunity": [
-        "organiser",
-        "tfipost",
-        "opindia",
-        "scroll",
-        "peoples-democracy",
-        "sabrang-india"
-      ],
-      "excludedForMonitoring": [
-        "organiser",
-        "tfipost",
-        "opindia",
-        "scroll",
-        "peoples-democracy",
-        "sabrang-india"
-      ],
+      "excludedForOpportunity": [],
+      "excludedForMonitoring": [],
       "observedMix": {
         "left": 0,
         "centre": 0,
         "right": 0,
-        "unassessed": 2
+        "unassessed": 1
       },
       "unreviewedMatches": [],
       "unmonitoredReferenceUrls": [
-        "https://www.downtoearth.org.in/climate-change/cop31-ends-with-no-major-deal-divisions-over-fossil-fuels-and-climate-finance-deepen"
+        "https://www.downtoearth.org.in/climate-change/cop31-ends-with-no-major-deal-divisions-over-fossil-fuels-and-climate-finance-deepen",
+        "https://www.isignal.in/climate-change/cop31-ends-without-consensus-even-as-2026-is-set-to-be-among-hottest-years-991871"
       ],
       "reasons": [
-        "event_monitoring_incomplete",
+        "collection_stale",
+        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "wire_origin_review_pending",
