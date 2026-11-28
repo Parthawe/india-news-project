@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-11-28T10:54:19.217Z",
-  "collectionCheckedAt": "2026-11-28T10:54:19.217Z",
+  "checkedAt": "2026-11-28T15:06:06.196Z",
+  "collectionCheckedAt": "2026-11-28T14:57:29.715Z",
   "windowStart": "2026-11-22",
   "windowEnd": "2026-11-28",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 859,
+  "capturedLinks": 942,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -46,7 +46,7 @@
       "continuousFrom": null,
       "newestPublishedAt": "2026-11-28T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 608,
+      "capturedLinks": 672,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -140,7 +140,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-11-28T10:54:19.217Z",
+      "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": "2026-11-27T06:30:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 11,
@@ -164,7 +164,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-11-28T10:54:19.217Z",
+      "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": "2026-11-26T00:30:56.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 2,
@@ -228,10 +228,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-11-28T10:54:19.217Z",
-      "newestPublishedAt": "2026-11-28T10:30:35.000Z",
+      "continuousFrom": null,
+      "newestPublishedAt": "2026-11-28T14:30:03.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 59,
+      "capturedLinks": 69,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -250,10 +250,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-11-28T10:54:19.217Z",
-      "newestPublishedAt": "2026-11-27T07:42:44.000Z",
+      "continuousFrom": "2026-11-28T14:57:29.715Z",
+      "newestPublishedAt": "2026-11-28T12:56:19.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 19,
+      "capturedLinks": 22,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -272,10 +272,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-11-28T10:54:19.217Z",
-      "newestPublishedAt": "2026-11-28T09:34:47.000Z",
+      "continuousFrom": "2026-11-28T14:57:29.715Z",
+      "newestPublishedAt": "2026-11-28T14:09:55.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 15,
+      "capturedLinks": 17,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -294,10 +294,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-11-28T10:54:19.217Z",
-      "newestPublishedAt": "2026-11-28T10:44:38.000Z",
+      "continuousFrom": "2026-11-28T14:57:29.715Z",
+      "newestPublishedAt": "2026-11-28T14:00:01.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 100,
+      "capturedLinks": 104,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -338,7 +338,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-11-28T10:54:19.217Z",
+      "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": "2026-11-27T12:41:25.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 14,
@@ -360,7 +360,7 @@
       "healthy": true,
       "active": false,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-11-28T10:54:19.217Z",
+      "continuousFrom": "2026-11-28T14:57:29.715Z",
       "newestPublishedAt": null,
       "newestDatePrecision": "timestamp",
       "capturedLinks": 0,
@@ -529,6 +529,31 @@
         "unassessed": 0
       },
       "unreviewedMatches": [
+        {
+          "url": "https://www.opindia.com/2026/11/sc-deepathoon-crpf-joseph-vijay-fans/",
+          "title": "SC orders Deepathoon lamp-lighting under CRPF protection: Locals welcome security forces with flower petals while Vijay fans glorify violence against them, challenge judiciary and Indian state",
+          "publisherGroup": "opindia"
+        },
+        {
+          "url": "https://tfipost.com/2026/11/deepathoon-row-vijay-government-faces-heat-over-hindu-religious-rights/",
+          "title": "Deepathoon Row: Vijay Government Faces Heat Over Hindu Religious Rights",
+          "publisherGroup": "tfipost"
+        },
+        {
+          "url": "https://organiser.org/2026/11/28/429486/bharat/thiruparankundram-karthigai-deepam-lit-devotees-turn-emotional-celebrate-historic-moment/",
+          "title": "Thiruparankundram: Karthigai deepam lit, devotees turn emotional & celebrate historic moment",
+          "publisherGroup": "organiser"
+        },
+        {
+          "url": "https://organiser.org/2026/11/28/429477/bharat/delhi/thiruparankundram-deepathoon-row-10-key-takeaways-from-26-page-order-of-supreme-court/",
+          "title": "Thiruparankundram Deepathoon Row: 10 key takeaways from 26-page order of Supreme Court",
+          "publisherGroup": "organiser"
+        },
+        {
+          "url": "https://organiser.org/2026/11/28/429116/bharat/tamil-nadu/thiruparankundram-deepam-row-tvk-government-review-petition-raises-questions-over-hindu-religious-rights/",
+          "title": "Thiruparankundram Deepathoon Row: TVK government review petition raises questions over Hindu religious rights",
+          "publisherGroup": "organiser"
+        },
         {
           "url": "https://organiser.org/2026/11/28/429454/bharat/thiruparankundram-women-perform-paal-kudam-ritual-as-madurai-gears-up-for-historic-kartigai-deepam-after-sc-order/",
           "title": "Thiruparankundram: Women perform ‘Paal Kudam’ ritual as Madurai gears up for historic Kartigai Deepam after SC order",
