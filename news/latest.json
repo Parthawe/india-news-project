@@ -1,92 +1,107 @@
 {
   "version": 1,
-  "date": "2026-11-28",
-  "collectedAt": "2026-11-28T10:54:03.435Z",
+  "date": "2026-11-29",
+  "collectedAt": "2026-11-29T10:59:48.508Z",
   "target": 5,
   "status": "complete",
   "items": [
     {
-      "id": "pib-2342924",
-      "title": "INSTITUTE OF AEROSPACE MEDICINE HOSTS 65TH ANNUAL CONFERENCE OF THE INDIAN SOCIETY OF AEROSPACE MEDICINE (ISAM)",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342924",
+      "id": "pib-2343460",
+      "title": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343460",
       "publisher": "Press Information Bureau",
       "language": "en",
-      "publishedDate": "2026-11-27",
-      "publishedDateText": "Posted On: 27 NOV 2026 10:50PM by PIB Delhi",
-      "collectedAt": "2026-11-28T02:32:54.966Z",
+      "publishedDate": "2026-11-29",
+      "publishedDateText": "Posted On: 29 NOV 2026 3:48PM by PIB Delhi",
+      "collectedAt": "2026-11-29T10:59:48.508Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Commerce & Industry"
+    },
+    {
+      "id": "pib-2343450",
+      "title": "Prime Minister reiterates commitment to women’s empowerment, says Nari Shakti Vandan amendment is the need of the hour",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343450",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-29",
+      "publishedDateText": "Posted On: 29 NOV 2026 3:26PM by PIB Delhi",
+      "collectedAt": "2026-11-29T10:59:48.508Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Prime Minister's Office"
+    },
+    {
+      "id": "pib-2343436",
+      "title": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343436",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-29",
+      "publishedDateText": "Posted On: 29 NOV 2026 2:46PM by PIB Delhi",
+      "collectedAt": "2026-11-29T10:59:48.508Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Power"
+    },
+    {
+      "id": "pib-2343433",
+      "title": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343433",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-29",
+      "publishedDateText": "Posted On: 29 NOV 2026 2:38PM by PIB Delhi",
+      "collectedAt": "2026-11-29T10:59:48.508Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Railways"
+    },
+    {
+      "id": "pib-2343412",
+      "title": "Raksha Mantri addresses 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343412",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-29",
+      "publishedDateText": "Posted On: 29 NOV 2026 1:21PM by PIB Delhi",
+      "collectedAt": "2026-11-29T10:59:48.508Z",
       "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
       "ministry": "Ministry of Defence"
-    },
-    {
-      "id": "pib-2342914",
-      "title": "India to Host ITU Plenipotentiary Conference 2030; Union Minister Shri Jyotiraditya M. Scindia Invites Global Telecommunications Community to India",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342914",
-      "publisher": "Press Information Bureau",
-      "language": "en",
-      "publishedDate": "2026-11-27",
-      "publishedDateText": "Posted On: 27 NOV 2026 10:30PM by PIB Delhi",
-      "collectedAt": "2026-11-28T02:32:54.966Z",
-      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
-      "ministry": "Ministry of Communications"
-    },
-    {
-      "id": "pib-2342851",
-      "title": "MWCD and MSDE to jointly launch NAVYA 2.0 in Haridwar on 28 November 2026",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342851",
-      "publisher": "Press Information Bureau",
-      "language": "en",
-      "publishedDate": "2026-11-27",
-      "publishedDateText": "Posted On: 27 NOV 2026 9:15PM by PIB Delhi",
-      "collectedAt": "2026-11-28T02:32:54.966Z",
-      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
-      "ministry": "Ministry of Skill Development and Entrepreneurship"
-    },
-    {
-      "id": "pib-2342830",
-      "title": "Secretary, DoLR Reviews Implementation of WDC-PMKSY 2.0 and World Bank-Assisted REWARD Programme in Odisha",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342830",
-      "publisher": "Press Information Bureau",
-      "language": "en",
-      "publishedDate": "2026-11-27",
-      "publishedDateText": "Posted On: 27 NOV 2026 8:58PM by PIB Delhi",
-      "collectedAt": "2026-11-28T02:32:54.966Z",
-      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
-      "ministry": "Ministry of Rural Development"
-    },
-    {
-      "id": "pib-2342795",
-      "title": "NHRC, India takes suo motu cognizance of the reported continuous rise in TB cases in Bhopal, Madhya Pradesh amidst Tuberculosis Free India campaign",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342795",
-      "publisher": "Press Information Bureau",
-      "language": "en",
-      "publishedDate": "2026-11-27",
-      "publishedDateText": "Posted On: 27 NOV 2026 8:06PM by PIB Delhi",
-      "collectedAt": "2026-11-28T02:32:54.966Z",
-      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
-      "ministry": "National Human Rights Commission"
     }
   ],
   "feeds": [
     {
       "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
       "status": "ok",
-      "accepted": 17,
+      "accepted": 14,
       "attempted": 20,
-      "excluded": 3,
+      "excluded": 6,
       "failures": [
         {
-          "id": "pib-2343017",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343017",
+          "id": "pib-2343251",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343251",
           "status": "publication_date_unavailable"
         },
         {
-          "id": "pib-2342995",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342995",
+          "id": "pib-2343308",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343308",
           "status": "publication_date_unavailable"
         },
         {
-          "id": "pib-2342996",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342996",
+          "id": "pib-2343237",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343237",
+          "status": "publication_date_unavailable"
+        },
+        {
+          "id": "pib-2343227",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343227",
+          "status": "publication_date_unavailable"
+        },
+        {
+          "id": "pib-2343244",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343244",
+          "status": "publication_date_unavailable"
+        },
+        {
+          "id": "pib-2343233",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343233",
           "status": "publication_date_unavailable"
         }
       ]
