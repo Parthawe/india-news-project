@@ -1,7 +1,7 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-11-29T02:20:33.322Z",
+  "checkedAt": "2026-11-29T02:35:28.862Z",
   "collectionCheckedAt": "2026-11-28T22:45:52.994Z",
   "windowStart": "2026-11-23",
   "windowEnd": "2026-11-29",
