@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "timeZone": "Asia/Kolkata",
+  "checkedAt": "2026-11-29T21:43:41.986Z",
+  "target": {
+    "links": 100,
+    "unit": "article_or_video_links",
+    "basis": "publication_day",
+    "ranking": "none"
+  },
+  "counts": {
+    "links": 1,
+    "shortfall": 99,
+    "publishers": 1,
+    "languages": [
+      "en"
+    ],
+    "fullTextAnalyses": 0,
+    "transcriptAnalyses": 0
+  },
+  "analysisStatus": "metadata_only",
+  "articles": [
+    {
+      "id": "report-9ae4e36cd1699a6476dacf25",
+      "url": "https://organiser.org/2026/11/30/429758/bharat/bharat-ratna-bhupen-hazarika-birth-centenary-celebration-pm-modi-honours-usha-mangeshkar-hails-growth-of-assam/",
+      "title": "Bharat Ratna Bhupen Hazarika birth centenary celebration: PM Modi honours Usha Mangeshkar, hails growth of Assam",
+      "author": "Dibya Bordoloi",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-11-29T18:50:40.000Z",
+      "firstSeenAt": "2026-11-29T21:43:41.986Z",
+      "lastSeenAt": "2026-11-29T21:43:41.986Z",
+      "headlineSha256": "80f87e9251e3af74949a9dc0849e096bcc731624e40e50d5e8770d03331fbd72",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    }
+  ],
+  "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
+}
