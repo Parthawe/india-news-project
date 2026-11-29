@@ -1,0 +1,542 @@
+{
+  "version": 1,
+  "builtAt": "2026-11-29T07:14:38.504Z",
+  "comparisons": [
+    {
+      "id": "thiruparankundram-compliance",
+      "language": "en",
+      "title": "Thiruparankundram: the lamp ceremony, compliance and competing frames",
+      "url": "https://parthawe.github.io/india-news-project/en/stories/thiruparankundram-compliance/",
+      "aliases": [
+        "thiruparankundram",
+        "thirupparankundram",
+        "deepathoon",
+        "तिरुपरनकुंद्रम"
+      ],
+      "summary": "Seven examined articles from four publishers discuss the 24 November ceremony and the subsequent compliance dispute. Their accounts describe a lamp lit at the traditional site rather than the disputed pillar. Whether officials committed contempt, and the underlying title and customary-rights questions, are not settled by this comparison. The court orders and affidavits have not been independently audited by INP.",
+      "notes": "Origin review completed for the examined text, with limits: Scroll expressly credits The Hindu, Bar and Bench, Live Law, PTI and other reporting; Organiser relies on RSS/Hindu Munnani statements and petition accounts; TFI and OpIndia combine commentary with attributed reporting and legal arguments. Shared statements and legal reporting can underlie several articles. Publisher counts measure coverage, not independent confirmations. No full wire-text licence or originality audit is claimed. OpIndia was examined through its RSS edition only.",
+      "review": {
+        "reviewedAt": "2026-11-26T23:26:54.726Z",
+        "expiresAt": "2026-12-03T23:26:54.726Z",
+        "type": "ai_editorial",
+        "humanReviewed": false,
+        "evidenceHash": "f1ec9ad56ee274f5c07a33bc41a4d3e31d629cdc6e868283d0b078b666d7b991"
+      },
+      "reports": [
+        {
+          "publisherGroup": "organiser",
+          "publisher": "Organiser",
+          "title": "RSS demands Tamil Nadu govt to respect people’s legitimate wishes recognised by SC in Thiruparankundram Deepam issue",
+          "url": "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
+          "publishedAt": "2026-11-26T17:10:55+00:00",
+          "framing": "Leads with the RSS demand that the state comply. The organisation’s allegations are attributed; the one-time court arrangement is acknowledged.",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/en/sources/organiser/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "The sampled constitutional commentary defends the RSS against Congress and the Left; cultural essays root public values in Hindu civilisational traditions; national-security and economic reporting use a national-strength frame. Attributed RSS quotations alone are not treated as endorsement. The judgment rests on the combination of authorial constitutional/cultural argument and repeated selection/framing, not ownership or a factuality score.",
+            "evidence": [
+              {
+                "title": "RSS demands Tamil Nadu govt to respect people’s legitimate wishes recognised by SC in Thiruparankundram Deepam issue",
+                "url": "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
+                "note": "RSS criticism dominates the sourcing; the court’s one-time arrangement is acknowledged. Quoted RSS views alone do not establish the outlet’s position."
+              },
+              {
+                "title": "Telangana BSF Jawan K Venu attains veergati while chasing cattle smugglers in Kushiyara River in Assam",
+                "url": "https://organiser.org/2026/11/26/429172/bharat/telangana-bsf-jawan-k-venu-attains-veergati-while-chasing-cattle-smugglers-in-kushiyara-river-in-assam/",
+                "note": "Heroic national-service wording accompanies an explicit unresolved-death caveat and a denial of the hostage rumour; this is a counterexample to uniformly unqualified framing."
+              },
+              {
+                "title": "Developed Bharat by 2047 will be the guiding force for World, collective efforts are essential: Dr Mohan Bhagwat",
+                "url": "https://organiser.org/2026/11/26/429169/international/intl-rss-news/developed-bharat-by-2047-will-be-the-guiding-force-for-world-collective-efforts-are-essential-dr-mohan-bhagwat/",
+                "note": "A largely favourable account of an RSS leader’s national-development speech; its claims remain attributed to the speaker."
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "organiser",
+          "publisher": "Organiser",
+          "title": "‘Apology cannot undo court contempt’: Hindu Munnani seeks action against Madurai Collector | Thiruparankundram Deepam",
+          "url": "https://organiser.org/2026/11/26/429062/bharat/tamil-nadu/apology-cannot-undo-court-contempt-hindu-munnani-seeks-action-against-madurai-collector-thiruparankundram-deepam/",
+          "publishedAt": "2026-11-26T09:30:57+00:00",
+          "framing": "Centres Hindu Munnani’s accusation of deliberate obstruction and its demand for punishment. A speaker’s allegation is not a court finding of contempt.",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/en/sources/organiser/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "The sampled constitutional commentary defends the RSS against Congress and the Left; cultural essays root public values in Hindu civilisational traditions; national-security and economic reporting use a national-strength frame. Attributed RSS quotations alone are not treated as endorsement. The judgment rests on the combination of authorial constitutional/cultural argument and repeated selection/framing, not ownership or a factuality score.",
+            "evidence": [
+              {
+                "title": "RSS demands Tamil Nadu govt to respect people’s legitimate wishes recognised by SC in Thiruparankundram Deepam issue",
+                "url": "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
+                "note": "RSS criticism dominates the sourcing; the court’s one-time arrangement is acknowledged. Quoted RSS views alone do not establish the outlet’s position."
+              },
+              {
+                "title": "Telangana BSF Jawan K Venu attains veergati while chasing cattle smugglers in Kushiyara River in Assam",
+                "url": "https://organiser.org/2026/11/26/429172/bharat/telangana-bsf-jawan-k-venu-attains-veergati-while-chasing-cattle-smugglers-in-kushiyara-river-in-assam/",
+                "note": "Heroic national-service wording accompanies an explicit unresolved-death caveat and a denial of the hostage rumour; this is a counterexample to uniformly unqualified framing."
+              },
+              {
+                "title": "Developed Bharat by 2047 will be the guiding force for World, collective efforts are essential: Dr Mohan Bhagwat",
+                "url": "https://organiser.org/2026/11/26/429169/international/intl-rss-news/developed-bharat-by-2047-will-be-the-guiding-force-for-world-collective-efforts-are-essential-dr-mohan-bhagwat/",
+                "note": "A largely favourable account of an RSS leader’s national-development speech; its claims remain attributed to the speaker."
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "organiser",
+          "publisher": "Organiser",
+          "title": "Thiruparankundram Deepathoon Row: Fresh contempt plea seeks to establish role of Vijay government in defying SC order",
+          "url": "https://organiser.org/2026/11/26/429071/bharat/tamil-nadu/thiruparankundram-deepathoon-row-fresh-contempt-plea-seeks-to-establish-vijay-government-role-in-defying-sc-order/",
+          "publishedAt": "2026-11-26T09:00:36+00:00",
+          "framing": "Examines a fresh contempt petition and requests for official records. A request to establish ministerial involvement does not establish that involvement.",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/en/sources/organiser/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "The sampled constitutional commentary defends the RSS against Congress and the Left; cultural essays root public values in Hindu civilisational traditions; national-security and economic reporting use a national-strength frame. Attributed RSS quotations alone are not treated as endorsement. The judgment rests on the combination of authorial constitutional/cultural argument and repeated selection/framing, not ownership or a factuality score.",
+            "evidence": [
+              {
+                "title": "RSS demands Tamil Nadu govt to respect people’s legitimate wishes recognised by SC in Thiruparankundram Deepam issue",
+                "url": "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
+                "note": "RSS criticism dominates the sourcing; the court’s one-time arrangement is acknowledged. Quoted RSS views alone do not establish the outlet’s position."
+              },
+              {
+                "title": "Telangana BSF Jawan K Venu attains veergati while chasing cattle smugglers in Kushiyara River in Assam",
+                "url": "https://organiser.org/2026/11/26/429172/bharat/telangana-bsf-jawan-k-venu-attains-veergati-while-chasing-cattle-smugglers-in-kushiyara-river-in-assam/",
+                "note": "Heroic national-service wording accompanies an explicit unresolved-death caveat and a denial of the hostage rumour; this is a counterexample to uniformly unqualified framing."
+              },
+              {
+                "title": "Developed Bharat by 2047 will be the guiding force for World, collective efforts are essential: Dr Mohan Bhagwat",
+                "url": "https://organiser.org/2026/11/26/429169/international/intl-rss-news/developed-bharat-by-2047-will-be-the-guiding-force-for-world-collective-efforts-are-essential-dr-mohan-bhagwat/",
+                "note": "A largely favourable account of an RSS leader’s national-development speech; its claims remain attributed to the speaker."
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "tfipost",
+          "publisher": "TFI",
+          "title": "Lamp, Hill and Government: Tamil Nadu’s Thiruparankundram Test",
+          "url": "https://tfipost.com/2026/11/lamp-hill-and-government-tamil-nadus-thiruparankundram-test/",
+          "publishedAt": "2026-11-25T07:18:32+00:00",
+          "framing": "Questions the state’s handling from a Hindu-worship-rights perspective, while setting out the government’s and dargah’s arguments and the interim order’s limits.",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/en/sources/tfipost/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "The recurring authorial position defends India against external criticism, prioritises Hindu worship claims in contested secularism debates and favours a national-capacity frame. The sampled opinion is culturally/nationally Right in this Indian reference frame. It does not establish a uniform economic doctrine, factual reliability or official BJP control.",
+            "evidence": [
+              {
+                "title": "Yash Maheshwari Faces FIR After Vulgar Chhath Puja Jokes",
+                "url": "https://tfipost.com/2026/11/yash-maheshwari-faces-fir-after-vulgar-chhath-puja-jokes/",
+                "note": "The report foregrounds offence to religious customs and demands for accountability, while reporting the comedian’s apology and denials of intent."
+              },
+              {
+                "title": "SC Denies Interim Bail to Umar Khalid, Sharjeel Imam",
+                "url": "https://tfipost.com/2026/11/sc-denies-interim-bail-to-umar-khalid-sharjeel-imam/",
+                "note": "Court chronology includes defence arguments, trial-delay concerns and the presumption of innocence; a clear counterexample to a blanket claim of prosecution-only framing."
+              },
+              {
+                "title": "Lamp, Hill and Government: Tamil Nadu’s Thiruparankundram Test",
+                "url": "https://tfipost.com/2026/11/lamp-hill-and-government-tamil-nadus-thiruparankundram-test/",
+                "note": "The lead questions the state’s treatment of Hindu worship claims, but later sets out the government and dargah arguments and the interim order’s limits."
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "opindia",
+          "publisher": "OpIndia English",
+          "title": "Prevented court-ordered lighting of Karthigai Deepam at Deepathoon, challenged Madras HC order to remove Periyar statue from temple land: How TVK has outperformed DMK in being anti-Hindu in just six months ",
+          "url": "https://www.opindia.com/2026/11/prevented-court-ordered-lighting-karthigai-deepam-deepathoon-challenged-madras-hc-order-remove-periyar-statue-temple-land-tvk-outperformed-dmk-anti-hindu/",
+          "publishedAt": "2026-11-25T15:06:04.000Z",
+          "framing": "Interprets the ceremony dispute as anti-Hindu policy and minority appeasement, extending it to separate statue and welfare issues. The state’s stated legal objections are reported; motives asserted by the author remain unverified.",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/en/sources/opindia/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "The authorial language repeatedly defends Hindu political/religious interests, endorses Modi-government narratives and describes secular, left-wing or opposition actors with hostile ideological labels. The judgment concerns the sampled English feed. It does not independently verify the articles’ allegations, funding connections or legal interpretations, and it does not imply that government support and Right are the same dimension.",
+            "evidence": [
+              {
+                "title": "From correcting historical wrongdoings to exposing the Opposition’s agenda: 10 takeaways from PM Narendra Modi’s op-ed on the Indian Constitution",
+                "url": "https://www.opindia.com/2026/11/pm-modi-oped-indian-constitution-ten-key-highlights-explained/",
+                "note": "The summary adopts approving terms for the prime minister’s constitutional argument and hostile terms for the opposition. Statements about welfare and history remain the article’s claims."
+              },
+              {
+                "title": "Did Facebook work with USAID to bring about ‘regime change’ in India during Covid-19: Here is what analysis of internal documents revealed",
+                "url": "https://www.opindia.com/2026/11/facebook-usaib-collaboration-regime-change-operation-india-internal-document-nalaysis/",
+                "note": "Relief funding and institutional relationships are interpreted as hostile influence. Those associations do not independently establish a regime-change operation; the interpretation is evidence of framing, not verified coordination."
+              },
+              {
+                "title": "From IISER Pune’s CARE programme to IPSMF and George Soros: Who is Rohit Upadhyay and what lies behind the Germany visit of ‘independent journalists’ before CJP protest",
+                "url": "https://www.opindia.com/2026/11/iiser-punes-care-ipsmf-george-soros-rohit-upadhyay-germany/",
+                "note": "The report groups journalists, universities and donors into an ideological network and repeatedly attacks Left/secular actors. Funding links alone do not prove common control or misconduct."
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "scroll",
+          "publisher": "Scroll English",
+          "title": "Tamil Nadu defies SC order on lighting lamp at disputed pillar atop Thiruparankundram hill",
+          "url": "https://scroll.in/latest/1097290/tamil-nadu-defies-sc-order-on-lighting-lamp-at-disputed-pillar-atop-thiruparankundram-hill",
+          "publishedAt": "2026-11-25T12:01:00+05:30",
+          "framing": "Leads with non-compliance, explains the temple administration’s refusal and collector’s apology, and states that the Supreme Court stayed ownership observations. Credits The Hindu, Bar and Bench, PTI and The New Indian Express.",
+          "assessment": {
+            "category": "left",
+            "profileUrl": "https://parthawe.github.io/india-news-project/en/sources/scroll/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "The original commentary favours affirmative-action equality, cooperative member/worker control and civil-society pressure against fossil-fuel power; the cultural analysis opposes unofficial cross-border censorship. Taken with the selected accountability reporting, these support a provisional Left/centre-left tendency in this Indian sample. Most straight news uses attributed procedural accounts, so the judgment must not be applied to every article.",
+            "evidence": [
+              {
+                "title": "Special session of Parliament from November 30 to December 3",
+                "url": "https://scroll.in/latest/1097351/special-session-of-parliament-from-november-30-to-december-3",
+                "note": "The report describes the parliamentary announcement and opposition concern about delimitation; both sides’ positions are attributed."
+              },
+              {
+                "title": "Netflix series ‘Jo Bachay Hain Sang Samait Lo’ is the latest flashpoint in India-Pak cultural ties",
+                "url": "https://scroll.in/article/1097328/netflix-series-jo-bachay-hain-sang-samait-lo-is-the-latest-flashpoint-in-india-pak-cultural-ties",
+                "note": "The author presents Pakistani drama audiences and cultural cooperation sympathetically, ending with a criticism of unofficial censorship. Official security-related restrictions are also described."
+              },
+              {
+                "title": "UP polls: SP promises Rs 5,000 unemployment allowance to graduates, 25 lakh government jobs",
+                "url": "https://scroll.in/latest/1097347/up-polls-sp-manifesto-promises-rs-5000-unemployment-allowance-to-graduates-caste-census",
+                "note": "Welfare and caste-policy promises are reported as a party manifesto, not endorsed as the outlet’s own programme. Quotation is not ideological agreement."
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "scroll",
+          "publisher": "Scroll English",
+          "title": "Madras HC restrains protests against SC order allowing lighting of lamp on Thiruparankundram hill",
+          "url": "https://scroll.in/latest/1097287/madras-hc-restrains-protests-against-sc-order-allowing-lighting-of-lamp-on-thiruparankundram-hill",
+          "publishedAt": "2026-11-24T20:28:00+05:30",
+          "framing": "Focuses on restrictions against calls to obstruct the order, the administration’s defence and the one-time limits. Credits legal newsrooms and The Hindu; this is not an additional independent court-record audit.",
+          "assessment": {
+            "category": "left",
+            "profileUrl": "https://parthawe.github.io/india-news-project/en/sources/scroll/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "The original commentary favours affirmative-action equality, cooperative member/worker control and civil-society pressure against fossil-fuel power; the cultural analysis opposes unofficial cross-border censorship. Taken with the selected accountability reporting, these support a provisional Left/centre-left tendency in this Indian sample. Most straight news uses attributed procedural accounts, so the judgment must not be applied to every article.",
+            "evidence": [
+              {
+                "title": "Special session of Parliament from November 30 to December 3",
+                "url": "https://scroll.in/latest/1097351/special-session-of-parliament-from-november-30-to-december-3",
+                "note": "The report describes the parliamentary announcement and opposition concern about delimitation; both sides’ positions are attributed."
+              },
+              {
+                "title": "Netflix series ‘Jo Bachay Hain Sang Samait Lo’ is the latest flashpoint in India-Pak cultural ties",
+                "url": "https://scroll.in/article/1097328/netflix-series-jo-bachay-hain-sang-samait-lo-is-the-latest-flashpoint-in-india-pak-cultural-ties",
+                "note": "The author presents Pakistani drama audiences and cultural cooperation sympathetically, ending with a criticism of unofficial censorship. Official security-related restrictions are also described."
+              },
+              {
+                "title": "UP polls: SP promises Rs 5,000 unemployment allowance to graduates, 25 lakh government jobs",
+                "url": "https://scroll.in/latest/1097347/up-polls-sp-manifesto-promises-rs-5000-unemployment-allowance-to-graduates-caste-census",
+                "note": "Welfare and caste-policy promises are reported as a party manifesto, not endorsed as the outlet’s own programme. Quotation is not ideological agreement."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "thiruparankundram-compliance",
+      "language": "hi",
+      "title": "तिरुपरनकुंद्रम: दीप समारोह, अनुपालन और अलग प्रस्तुतियाँ",
+      "url": "https://parthawe.github.io/india-news-project/hi/stories/thiruparankundram-compliance/",
+      "aliases": [
+        "thiruparankundram",
+        "thirupparankundram",
+        "deepathoon",
+        "तिरुपरनकुंद्रम"
+      ],
+      "summary": "चार प्रकाशकों के सात जाँचे लेख 24 नवंबर के समारोह और बाद के अनुपालन विवाद पर हैं। उनके अनुसार दीप विवादित स्तंभ के बजाय पारंपरिक स्थान पर जला। अवमानना, स्वामित्व और प्रथागत अधिकारों के प्रश्न इस तुलना से तय नहीं होते। INP ने अदालती आदेशों और शपथपत्रों का स्वतंत्र ऑडिट नहीं किया है।",
+      "notes": "जाँचे पाठ की स्रोत समीक्षा पूरी है, इन सीमाओं के साथ: Scroll ने The Hindu, Bar and Bench, Live Law, PTI व दूसरी रिपोर्टिंग को श्रेय दिया है; Organiser में RSS/हिंदू मुन्नानी के बयान और याचिका विवरण हैं; TFI और OpIndia टिप्पणी को स्रोत सहित रिपोर्टिंग व कानूनी तर्कों से जोड़ते हैं। कई लेख एक बयान या कानूनी रिपोर्ट पर आधारित हो सकते हैं। प्रकाशक गिनती कवरेज है, स्वतंत्र पुष्टि की गिनती नहीं। पूरे वायर पाठ का लाइसेंस या मौलिकता ऑडिट नहीं किया गया। OpIndia केवल RSS संस्करण से जाँचा गया।",
+      "review": {
+        "reviewedAt": "2026-11-26T23:26:54.726Z",
+        "expiresAt": "2026-12-03T23:26:54.726Z",
+        "type": "ai_editorial",
+        "humanReviewed": false,
+        "evidenceHash": "f1ec9ad56ee274f5c07a33bc41a4d3e31d629cdc6e868283d0b078b666d7b991"
+      },
+      "reports": [
+        {
+          "publisherGroup": "organiser",
+          "publisher": "Organiser",
+          "title": "RSS demands Tamil Nadu govt to respect people’s legitimate wishes recognised by SC in Thiruparankundram Deepam issue",
+          "url": "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
+          "publishedAt": "2026-11-26T17:10:55+00:00",
+          "framing": "RSS की सरकार से अनुपालन की माँग प्रमुख है। संगठन के आरोप उसी के हवाले से हैं; अदालत की एकबारगी व्यवस्था भी बताई गई है।",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/hi/sources/organiser/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "नमूने की संवैधानिक टिप्पणी कांग्रेस और वाम की आलोचना करते हुए RSS का बचाव करती है। सांस्कृतिक लेख सार्वजनिक मूल्यों को हिंदू सभ्यता से जोड़ते हैं। लेखक के अपने तर्क और बार-बार दिखने वाले चयन व प्रस्तुति से दक्षिण झुकाव का अस्थायी निष्कर्ष निकलता है। केवल RSS का उद्धरण, स्वामित्व या खबरों की सत्यता इसका आधार नहीं है।",
+            "evidence": [
+              {
+                "title": "RSS demands Tamil Nadu govt to respect people’s legitimate wishes recognised by SC in Thiruparankundram Deepam issue",
+                "url": "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
+                "note": "RSS का पक्ष प्रमुख है; अदालत की एकबारगी व्यवस्था का उल्लेख भी है। केवल उद्धरण से प्रकाशक का समर्थन सिद्ध नहीं होता।"
+              },
+              {
+                "title": "Telangana BSF Jawan K Venu attains veergati while chasing cattle smugglers in Kushiyara River in Assam",
+                "url": "https://organiser.org/2026/11/26/429172/bharat/telangana-bsf-jawan-k-venu-attains-veergati-while-chasing-cattle-smugglers-in-kushiyara-river-in-assam/",
+                "note": "राष्ट्रसेवा की वीरतापूर्ण भाषा है, लेकिन मृत्यु का कारण अनिश्चित और बंधक बनाए जाने का दावा अपुष्ट बताया गया है।"
+              },
+              {
+                "title": "Developed Bharat by 2047 will be the guiding force for World, collective efforts are essential: Dr Mohan Bhagwat",
+                "url": "https://organiser.org/2026/11/26/429169/international/intl-rss-news/developed-bharat-by-2047-will-be-the-guiding-force-for-world-collective-efforts-are-essential-dr-mohan-bhagwat/",
+                "note": "RSS प्रमुख के राष्ट्रीय विकास संबंधी भाषण का अनुकूल विवरण है; दावे वक्ता के हवाले से हैं।"
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "organiser",
+          "publisher": "Organiser",
+          "title": "‘Apology cannot undo court contempt’: Hindu Munnani seeks action against Madurai Collector | Thiruparankundram Deepam",
+          "url": "https://organiser.org/2026/11/26/429062/bharat/tamil-nadu/apology-cannot-undo-court-contempt-hindu-munnani-seeks-action-against-madurai-collector-thiruparankundram-deepam/",
+          "publishedAt": "2026-11-26T09:30:57+00:00",
+          "framing": "हिंदू मुन्नानी का जानबूझकर बाधा डालने का आरोप और सज़ा की माँग प्रमुख हैं। वक्ता का आरोप अदालत का अवमानना निष्कर्ष नहीं है।",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/hi/sources/organiser/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "नमूने की संवैधानिक टिप्पणी कांग्रेस और वाम की आलोचना करते हुए RSS का बचाव करती है। सांस्कृतिक लेख सार्वजनिक मूल्यों को हिंदू सभ्यता से जोड़ते हैं। लेखक के अपने तर्क और बार-बार दिखने वाले चयन व प्रस्तुति से दक्षिण झुकाव का अस्थायी निष्कर्ष निकलता है। केवल RSS का उद्धरण, स्वामित्व या खबरों की सत्यता इसका आधार नहीं है।",
+            "evidence": [
+              {
+                "title": "RSS demands Tamil Nadu govt to respect people’s legitimate wishes recognised by SC in Thiruparankundram Deepam issue",
+                "url": "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
+                "note": "RSS का पक्ष प्रमुख है; अदालत की एकबारगी व्यवस्था का उल्लेख भी है। केवल उद्धरण से प्रकाशक का समर्थन सिद्ध नहीं होता।"
+              },
+              {
+                "title": "Telangana BSF Jawan K Venu attains veergati while chasing cattle smugglers in Kushiyara River in Assam",
+                "url": "https://organiser.org/2026/11/26/429172/bharat/telangana-bsf-jawan-k-venu-attains-veergati-while-chasing-cattle-smugglers-in-kushiyara-river-in-assam/",
+                "note": "राष्ट्रसेवा की वीरतापूर्ण भाषा है, लेकिन मृत्यु का कारण अनिश्चित और बंधक बनाए जाने का दावा अपुष्ट बताया गया है।"
+              },
+              {
+                "title": "Developed Bharat by 2047 will be the guiding force for World, collective efforts are essential: Dr Mohan Bhagwat",
+                "url": "https://organiser.org/2026/11/26/429169/international/intl-rss-news/developed-bharat-by-2047-will-be-the-guiding-force-for-world-collective-efforts-are-essential-dr-mohan-bhagwat/",
+                "note": "RSS प्रमुख के राष्ट्रीय विकास संबंधी भाषण का अनुकूल विवरण है; दावे वक्ता के हवाले से हैं।"
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "organiser",
+          "publisher": "Organiser",
+          "title": "Thiruparankundram Deepathoon Row: Fresh contempt plea seeks to establish role of Vijay government in defying SC order",
+          "url": "https://organiser.org/2026/11/26/429071/bharat/tamil-nadu/thiruparankundram-deepathoon-row-fresh-contempt-plea-seeks-to-establish-vijay-government-role-in-defying-sc-order/",
+          "publishedAt": "2026-11-26T09:00:36+00:00",
+          "framing": "नई अवमानना याचिका और सरकारी रिकॉर्ड की माँग प्रमुख है। मंत्री की भूमिका जानने की माँग, भूमिका का सबूत नहीं है।",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/hi/sources/organiser/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "नमूने की संवैधानिक टिप्पणी कांग्रेस और वाम की आलोचना करते हुए RSS का बचाव करती है। सांस्कृतिक लेख सार्वजनिक मूल्यों को हिंदू सभ्यता से जोड़ते हैं। लेखक के अपने तर्क और बार-बार दिखने वाले चयन व प्रस्तुति से दक्षिण झुकाव का अस्थायी निष्कर्ष निकलता है। केवल RSS का उद्धरण, स्वामित्व या खबरों की सत्यता इसका आधार नहीं है।",
+            "evidence": [
+              {
+                "title": "RSS demands Tamil Nadu govt to respect people’s legitimate wishes recognised by SC in Thiruparankundram Deepam issue",
+                "url": "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
+                "note": "RSS का पक्ष प्रमुख है; अदालत की एकबारगी व्यवस्था का उल्लेख भी है। केवल उद्धरण से प्रकाशक का समर्थन सिद्ध नहीं होता।"
+              },
+              {
+                "title": "Telangana BSF Jawan K Venu attains veergati while chasing cattle smugglers in Kushiyara River in Assam",
+                "url": "https://organiser.org/2026/11/26/429172/bharat/telangana-bsf-jawan-k-venu-attains-veergati-while-chasing-cattle-smugglers-in-kushiyara-river-in-assam/",
+                "note": "राष्ट्रसेवा की वीरतापूर्ण भाषा है, लेकिन मृत्यु का कारण अनिश्चित और बंधक बनाए जाने का दावा अपुष्ट बताया गया है।"
+              },
+              {
+                "title": "Developed Bharat by 2047 will be the guiding force for World, collective efforts are essential: Dr Mohan Bhagwat",
+                "url": "https://organiser.org/2026/11/26/429169/international/intl-rss-news/developed-bharat-by-2047-will-be-the-guiding-force-for-world-collective-efforts-are-essential-dr-mohan-bhagwat/",
+                "note": "RSS प्रमुख के राष्ट्रीय विकास संबंधी भाषण का अनुकूल विवरण है; दावे वक्ता के हवाले से हैं।"
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "tfipost",
+          "publisher": "TFI",
+          "title": "Lamp, Hill and Government: Tamil Nadu’s Thiruparankundram Test",
+          "url": "https://tfipost.com/2026/11/lamp-hill-and-government-tamil-nadus-thiruparankundram-test/",
+          "publishedAt": "2026-11-25T07:18:32+00:00",
+          "framing": "हिंदू उपासना अधिकारों के पक्ष से सरकार पर सवाल हैं; सरकार व दरगाह के तर्क और अंतरिम आदेश की सीमाएँ भी दी गई हैं।",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/hi/sources/tfipost/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "नमूने के लेख बाहरी आलोचना के विरुद्ध भारत का बचाव करते हैं, विवादित धर्मनिरपेक्षता में हिंदू उपासना के दावों को प्राथमिकता देते हैं और राष्ट्रीय क्षमता पर ज़ोर देते हैं। भारतीय संदर्भ में यह सांस्कृतिक और राष्ट्रवादी दक्षिण झुकाव का अस्थायी संकेत है। इससे एक समान आर्थिक विचारधारा, तथ्यात्मक विश्वसनीयता या BJP का नियंत्रण सिद्ध नहीं होता।",
+            "evidence": [
+              {
+                "title": "Yash Maheshwari Faces FIR After Vulgar Chhath Puja Jokes",
+                "url": "https://tfipost.com/2026/11/yash-maheshwari-faces-fir-after-vulgar-chhath-puja-jokes/",
+                "note": "धार्मिक आस्था पर चोट और जवाबदेही प्रमुख हैं; हास्य कलाकार की माफ़ी और जानबूझकर अपमान न करने का दावा भी शामिल है।"
+              },
+              {
+                "title": "SC Denies Interim Bail to Umar Khalid, Sharjeel Imam",
+                "url": "https://tfipost.com/2026/11/sc-denies-interim-bail-to-umar-khalid-sharjeel-imam/",
+                "note": "बचाव पक्ष, मुकदमे की देरी और निर्दोष माने जाने का सिद्धांत शामिल हैं। यह केवल अभियोजन के पक्ष वाली प्रस्तुति नहीं है।"
+              },
+              {
+                "title": "Lamp, Hill and Government: Tamil Nadu’s Thiruparankundram Test",
+                "url": "https://tfipost.com/2026/11/lamp-hill-and-government-tamil-nadus-thiruparankundram-test/",
+                "note": "आरंभ राज्य के व्यवहार पर सवाल उठाता है; आगे सरकार और दरगाह के तर्क तथा अंतरिम आदेश की सीमाएँ भी हैं।"
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "opindia",
+          "publisher": "OpIndia English",
+          "title": "Prevented court-ordered lighting of Karthigai Deepam at Deepathoon, challenged Madras HC order to remove Periyar statue from temple land: How TVK has outperformed DMK in being anti-Hindu in just six months ",
+          "url": "https://www.opindia.com/2026/11/prevented-court-ordered-lighting-karthigai-deepam-deepathoon-challenged-madras-hc-order-remove-periyar-statue-temple-land-tvk-outperformed-dmk-anti-hindu/",
+          "publishedAt": "2026-11-25T15:06:04.000Z",
+          "framing": "लेख समारोह विवाद को हिंदू-विरोधी नीति और अल्पसंख्यक तुष्टिकरण मानकर अलग प्रतिमा व कल्याण विवादों से जोड़ता है। सरकार के कानूनी तर्क दिए गए हैं; लेखक के मंशा-संबंधी निष्कर्ष अपुष्ट हैं।",
+          "assessment": {
+            "category": "right",
+            "profileUrl": "https://parthawe.github.io/india-news-project/hi/sources/opindia/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "अंग्रेज़ी RSS नमूने में लेखक की भाषा हिंदू राजनीतिक और धार्मिक हितों तथा मोदी सरकार के पक्षों का समर्थन करती है और वाम, धर्मनिरपेक्ष व विपक्षी लोगों के लिए बार-बार विरोधी वैचारिक शब्द इस्तेमाल करती है। यह नमूने का दक्षिण झुकाव है; आरोपों, कानूनी व्याख्या या आर्थिक रिश्तों की स्वतंत्र पुष्टि नहीं। सरकार का समर्थन और दक्षिण विचारधारा अलग आयाम हैं।",
+            "evidence": [
+              {
+                "title": "From correcting historical wrongdoings to exposing the Opposition’s agenda: 10 takeaways from PM Narendra Modi’s op-ed on the Indian Constitution",
+                "url": "https://www.opindia.com/2026/11/pm-modi-oped-indian-constitution-ten-key-highlights-explained/",
+                "note": "प्रधानमंत्री के संवैधानिक तर्क के लिए अनुमोदक और विपक्ष के लिए विरोधी भाषा है। इतिहास तथा कल्याण संबंधी दावे लेख के हैं।"
+              },
+              {
+                "title": "Did Facebook work with USAID to bring about ‘regime change’ in India during Covid-19: Here is what analysis of internal documents revealed",
+                "url": "https://www.opindia.com/2026/11/facebook-usaib-collaboration-regime-change-operation-india-internal-document-nalaysis/",
+                "note": "राहत के वित्त और संस्थागत संबंधों को शत्रुतापूर्ण प्रभाव माना गया है। केवल संबंधों से सत्ता बदलने की साज़िश सिद्ध नहीं होती।"
+              },
+              {
+                "title": "From IISER Pune’s CARE programme to IPSMF and George Soros: Who is Rohit Upadhyay and what lies behind the Germany visit of ‘independent journalists’ before CJP protest",
+                "url": "https://www.opindia.com/2026/11/iiser-punes-care-ipsmf-george-soros-rohit-upadhyay-germany/",
+                "note": "पत्रकारों, संस्थानों और दानदाताओं को वैचारिक नेटवर्क में रखा गया है। वित्त संबंध अपने आप साझा नियंत्रण या गलत काम का सबूत नहीं हैं।"
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "scroll",
+          "publisher": "Scroll English",
+          "title": "Tamil Nadu defies SC order on lighting lamp at disputed pillar atop Thiruparankundram hill",
+          "url": "https://scroll.in/latest/1097290/tamil-nadu-defies-sc-order-on-lighting-lamp-at-disputed-pillar-atop-thiruparankundram-hill",
+          "publishedAt": "2026-11-25T12:01:00+05:30",
+          "framing": "अनुपालन न होना प्रमुख है; मंदिर प्रशासन का इनकार, कलेक्टर की माफ़ी और स्वामित्व संबंधी टिप्पणियों पर रोक बताई गई है। The Hindu, Bar and Bench, PTI और The New Indian Express को श्रेय है।",
+          "assessment": {
+            "category": "left",
+            "profileUrl": "https://parthawe.github.io/india-news-project/hi/sources/scroll/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "मूल टिप्पणियाँ आरक्षण की समानता, सहकारी संस्थाओं में सदस्यों व श्रमिकों का नियंत्रण और जीवाश्म ईंधन शक्ति के विरुद्ध नागरिक दबाव के पक्ष में हैं। सांस्कृतिक विश्लेषण अनौपचारिक सीमा-पार सेंसरशिप का विरोध करता है। इन लेखक-तर्कों से भारतीय संदर्भ में अस्थायी वाम/मध्य-वाम झुकाव निकलता है। साधारण अदालती खबरें प्रायः दावों को स्रोत सहित देती हैं; हर लेख पर वही लेबल लागू नहीं होता।",
+            "evidence": [
+              {
+                "title": "Special session of Parliament from November 30 to December 3",
+                "url": "https://scroll.in/latest/1097351/special-session-of-parliament-from-november-30-to-december-3",
+                "note": "संसदीय घोषणा और परिसीमन पर विपक्ष की चिंता दोनों हवाले से बताई गई हैं।"
+              },
+              {
+                "title": "Netflix series ‘Jo Bachay Hain Sang Samait Lo’ is the latest flashpoint in India-Pak cultural ties",
+                "url": "https://scroll.in/article/1097328/netflix-series-jo-bachay-hain-sang-samait-lo-is-the-latest-flashpoint-in-india-pak-cultural-ties",
+                "note": "लेखिका पाकिस्तानी कार्यक्रमों के दर्शकों और सांस्कृतिक सहयोग को सहानुभूति से देखती हैं तथा अनौपचारिक सेंसरशिप की आलोचना करती हैं।"
+              },
+              {
+                "title": "UP polls: SP promises Rs 5,000 unemployment allowance to graduates, 25 lakh government jobs",
+                "url": "https://scroll.in/latest/1097347/up-polls-sp-manifesto-promises-rs-5000-unemployment-allowance-to-graduates-caste-census",
+                "note": "कल्याण और जाति संबंधी वादे पार्टी के घोषणापत्र के रूप में हैं। उन्हें प्रकाशक का अपना कार्यक्रम नहीं माना गया है।"
+              }
+            ]
+          }
+        },
+        {
+          "publisherGroup": "scroll",
+          "publisher": "Scroll English",
+          "title": "Madras HC restrains protests against SC order allowing lighting of lamp on Thiruparankundram hill",
+          "url": "https://scroll.in/latest/1097287/madras-hc-restrains-protests-against-sc-order-allowing-lighting-of-lamp-on-thiruparankundram-hill",
+          "publishedAt": "2026-11-24T20:28:00+05:30",
+          "framing": "आदेश रोकने के आह्वान पर पाबंदी, प्रशासन का बचाव और एकबारगी सीमाएँ प्रमुख हैं। कानूनी न्यूज़रूम और The Hindu को श्रेय है; यह अदालत के रिकॉर्ड की एक और स्वतंत्र जाँच नहीं है।",
+          "assessment": {
+            "category": "left",
+            "profileUrl": "https://parthawe.github.io/india-news-project/hi/sources/scroll/#political-assessment",
+            "version": 1,
+            "reviewedAt": "2026-11-26T23:33:38.653Z",
+            "expiresAt": "2026-12-26T23:33:38.653Z",
+            "reviewType": "ai_editorial",
+            "humanReviewed": false,
+            "rationale": "मूल टिप्पणियाँ आरक्षण की समानता, सहकारी संस्थाओं में सदस्यों व श्रमिकों का नियंत्रण और जीवाश्म ईंधन शक्ति के विरुद्ध नागरिक दबाव के पक्ष में हैं। सांस्कृतिक विश्लेषण अनौपचारिक सीमा-पार सेंसरशिप का विरोध करता है। इन लेखक-तर्कों से भारतीय संदर्भ में अस्थायी वाम/मध्य-वाम झुकाव निकलता है। साधारण अदालती खबरें प्रायः दावों को स्रोत सहित देती हैं; हर लेख पर वही लेबल लागू नहीं होता।",
+            "evidence": [
+              {
+                "title": "Special session of Parliament from November 30 to December 3",
+                "url": "https://scroll.in/latest/1097351/special-session-of-parliament-from-november-30-to-december-3",
+                "note": "संसदीय घोषणा और परिसीमन पर विपक्ष की चिंता दोनों हवाले से बताई गई हैं।"
+              },
+              {
+                "title": "Netflix series ‘Jo Bachay Hain Sang Samait Lo’ is the latest flashpoint in India-Pak cultural ties",
+                "url": "https://scroll.in/article/1097328/netflix-series-jo-bachay-hain-sang-samait-lo-is-the-latest-flashpoint-in-india-pak-cultural-ties",
+                "note": "लेखिका पाकिस्तानी कार्यक्रमों के दर्शकों और सांस्कृतिक सहयोग को सहानुभूति से देखती हैं तथा अनौपचारिक सेंसरशिप की आलोचना करती हैं।"
+              },
+              {
+                "title": "UP polls: SP promises Rs 5,000 unemployment allowance to graduates, 25 lakh government jobs",
+                "url": "https://scroll.in/latest/1097347/up-polls-sp-manifesto-promises-rs-5000-unemployment-allowance-to-graduates-caste-census",
+                "note": "कल्याण और जाति संबंधी वादे पार्टी के घोषणापत्र के रूप में हैं। उन्हें प्रकाशक का अपना कार्यक्रम नहीं माना गया है।"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
