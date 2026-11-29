@@ -1,0 +1,4 @@
+import terms from './product-language.json' with{type:'json'};
+const aliases={'news, in perspective.':'opening','indian reporting. different perspectives. sources you can inspect.':'introduction','for you':'following','my reading':'readingRecord','source profiles':'sourceGuide','source profile':'sourceGuide','story comparisons':'across','coverage gaps':'uneven','blindspots':'uneven','review an article':'examine','review this article':'examine','review article':'examine','monthly magazine':'journal','the monthly magazine':'journal','saved articles & chapters':'readingList'};
+export function productTerm(key,lang='en'){if(!Object.hasOwn(terms,key))throw Error('Unknown product term');return terms[key][lang==='hi'?'hi':'en'];}
+export function productCopy(en,hi,lang='en'){const key=aliases[String(en).toLowerCase()];return key?productTerm(key,lang):lang==='hi'?hi:en;}

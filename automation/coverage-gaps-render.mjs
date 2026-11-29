@@ -1,7 +1,8 @@
+import{productCopy}from'./product-language.mjs';
 import{illustrationHTML}from'./illustrations.mjs';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function renderCoverageGaps(report,lang='en',base='',mode='feed'){
- const t=(en,hi)=>lang==='hi'?hi:en,root=/^\/[a-z0-9-]+$/.test(base)?base:'',language=lang==='hi'?'hi':'en';
+ const t=(en,hi)=>productCopy(en,hi,lang),root=/^\/[a-z0-9-]+$/.test(base)?base:'',language=lang==='hi'?'hi':'en';
  const href=path=>{const[p,hash]=path.replace(/^\/blindspots/,'/coverage-gaps').split('#');return root+'/'+language+p+(root?'/':'')+(hash?'#'+hash:'')};
  const cards=report.evaluations.filter(e=>e.finding||e.observedPublisherGroups.length||e.comparison?.length).sort((a,b)=>Number(!!b.finding)-Number(!!a.finding)).slice(0,2);
  const names={left:t('Left','वाम'),centre:t('Centre','मध्य'),right:t('Right','दक्षिण'),unassessed:t('Outside L/C/R','अन्य / अनाकलित')};

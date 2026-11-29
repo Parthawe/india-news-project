@@ -1,0 +1,46 @@
+{
+  "stories": {
+    "en": "Stories",
+    "hi": "खबरें"
+  },
+  "across": {
+    "en": "Across newsrooms",
+    "hi": "न्यूज़रूम के नज़रिए"
+  },
+  "sourceGuide": {
+    "en": "Source guide",
+    "hi": "स्रोत मार्गदर्शिका"
+  },
+  "journal": {
+    "en": "The UIN Journal",
+    "hi": "UIN पत्रिका"
+  },
+  "following": {
+    "en": "Following",
+    "hi": "आपकी पसंद"
+  },
+  "readingList": {
+    "en": "Reading list",
+    "hi": "पठन सूची"
+  },
+  "readingRecord": {
+    "en": "Reading record",
+    "hi": "पठन रिकॉर्ड"
+  },
+  "uneven": {
+    "en": "Uneven coverage",
+    "hi": "कवरेज में अंतर"
+  },
+  "examine": {
+    "en": "Examine a report",
+    "hi": "रिपोर्ट को समझें"
+  },
+  "opening": {
+    "en": "Read beyond the headline.",
+    "hi": "सुर्खियों से आगे पढ़ें।"
+  },
+  "introduction": {
+    "en": "Begin with the event. Then see how it was reported.",
+    "hi": "घटना समझें। फिर देखें कि उसे कैसे बताया गया।"
+  }
+}
