@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "collectedAt": "2026-11-30T12:20:26.086Z",
+  "target": 5,
+  "status": "complete",
+  "items": [
+    {
+      "id": "pib-2343836",
+      "title": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343836",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 5:03PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Communications"
+    },
+    {
+      "id": "pib-2343834",
+      "title": "Prime Minister hails 7.9% GDP growth in Q2 FY 2026-27 as a testament to India’s soaring development trajectory, assures continued reform momentum",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343834",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 5:00PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Prime Minister's Office"
+    },
+    {
+      "id": "pib-2343832",
+      "title": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343832",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 5:01PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Defence"
+    },
+    {
+      "id": "pib-2343804",
+      "title": "Monthly Review of Accounts of Government of India up to October 2026(FY 2026-27)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343804",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 4:40PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Finance"
+    },
+    {
+      "id": "pib-2343802",
+      "title": "NHAI Tightens Bid Evaluation Framework for Abnormally Low Bids to Strengthen Quality of National Highway Projects",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343802",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 4:37PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Road Transport & Highways"
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "status": "ok",
+      "accepted": 20,
+      "attempted": 20,
+      "excluded": 0,
+      "failures": []
+    }
+  ]
+}

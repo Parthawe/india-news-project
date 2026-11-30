@@ -1,110 +1,79 @@
 {
   "version": 1,
-  "date": "2026-11-29",
-  "collectedAt": "2026-11-29T10:59:48.508Z",
+  "date": "2026-11-30",
+  "collectedAt": "2026-11-30T12:20:26.086Z",
   "target": 5,
   "status": "complete",
   "items": [
     {
-      "id": "pib-2343460",
-      "title": "India Showcases Manufacturing Strength and Diverse Product Portfolio at 21st Lomé International Fair in Togo",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343460",
+      "id": "pib-2343836",
+      "title": "ITU Plenipotentiary Conference 2026 (PP-26) Concludes in Doha",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343836",
       "publisher": "Press Information Bureau",
       "language": "en",
-      "publishedDate": "2026-11-29",
-      "publishedDateText": "Posted On: 29 NOV 2026 3:48PM by PIB Delhi",
-      "collectedAt": "2026-11-29T10:59:48.508Z",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 5:03PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
       "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
-      "ministry": "Ministry of Commerce & Industry"
+      "ministry": "Ministry of Communications"
     },
     {
-      "id": "pib-2343450",
-      "title": "Prime Minister reiterates commitment to women’s empowerment, says Nari Shakti Vandan amendment is the need of the hour",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343450",
+      "id": "pib-2343834",
+      "title": "Prime Minister hails 7.9% GDP growth in Q2 FY 2026-27 as a testament to India’s soaring development trajectory, assures continued reform momentum",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343834",
       "publisher": "Press Information Bureau",
       "language": "en",
-      "publishedDate": "2026-11-29",
-      "publishedDateText": "Posted On: 29 NOV 2026 3:26PM by PIB Delhi",
-      "collectedAt": "2026-11-29T10:59:48.508Z",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 5:00PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
       "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
       "ministry": "Prime Minister's Office"
     },
     {
-      "id": "pib-2343436",
-      "title": "Power Ministers’ Conference concludes with State and UT deliberations on key Power Sector Reforms",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343436",
+      "id": "pib-2343832",
+      "title": "India and Philippines explore expanded avenues for joint research, co-development & co-production of defence equipment during 6th JDCC meeting",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343832",
       "publisher": "Press Information Bureau",
       "language": "en",
-      "publishedDate": "2026-11-29",
-      "publishedDateText": "Posted On: 29 NOV 2026 2:46PM by PIB Delhi",
-      "collectedAt": "2026-11-29T10:59:48.508Z",
-      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
-      "ministry": "Ministry of Power"
-    },
-    {
-      "id": "pib-2343433",
-      "title": "Indian Railways Approves Final Location Survey for Kakdwip-Gangasagar New Railway Line in West Bengal",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343433",
-      "publisher": "Press Information Bureau",
-      "language": "en",
-      "publishedDate": "2026-11-29",
-      "publishedDateText": "Posted On: 29 NOV 2026 2:38PM by PIB Delhi",
-      "collectedAt": "2026-11-29T10:59:48.508Z",
-      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
-      "ministry": "Ministry of Railways"
-    },
-    {
-      "id": "pib-2343412",
-      "title": "Raksha Mantri addresses 15th Convocation of Defence Institute of Advanced Technology (DIAT), Pune",
-      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343412",
-      "publisher": "Press Information Bureau",
-      "language": "en",
-      "publishedDate": "2026-11-29",
-      "publishedDateText": "Posted On: 29 NOV 2026 1:21PM by PIB Delhi",
-      "collectedAt": "2026-11-29T10:59:48.508Z",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 5:01PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
       "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
       "ministry": "Ministry of Defence"
+    },
+    {
+      "id": "pib-2343804",
+      "title": "Monthly Review of Accounts of Government of India up to October 2026(FY 2026-27)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343804",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 4:40PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Finance"
+    },
+    {
+      "id": "pib-2343802",
+      "title": "NHAI Tightens Bid Evaluation Framework for Abnormally Low Bids to Strengthen Quality of National Highway Projects",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343802",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-11-30",
+      "publishedDateText": "Posted On: 30 NOV 2026 4:37PM by PIB Delhi",
+      "collectedAt": "2026-11-30T12:20:26.086Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Road Transport & Highways"
     }
   ],
   "feeds": [
     {
       "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
       "status": "ok",
-      "accepted": 14,
+      "accepted": 20,
       "attempted": 20,
-      "excluded": 6,
-      "failures": [
-        {
-          "id": "pib-2343251",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343251",
-          "status": "publication_date_unavailable"
-        },
-        {
-          "id": "pib-2343308",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343308",
-          "status": "publication_date_unavailable"
-        },
-        {
-          "id": "pib-2343237",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343237",
-          "status": "publication_date_unavailable"
-        },
-        {
-          "id": "pib-2343227",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343227",
-          "status": "publication_date_unavailable"
-        },
-        {
-          "id": "pib-2343244",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343244",
-          "status": "publication_date_unavailable"
-        },
-        {
-          "id": "pib-2343233",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343233",
-          "status": "publication_date_unavailable"
-        }
-      ]
+      "excluded": 0,
+      "failures": []
     }
   ]
 }
