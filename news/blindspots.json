@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-11-30T15:18:56.082Z",
-  "collectionCheckedAt": "2026-11-30T15:18:56.082Z",
-  "windowStart": "2026-11-24",
-  "windowEnd": "2026-11-30",
+  "checkedAt": "2026-12-01T06:48:55.764Z",
+  "collectionCheckedAt": "2026-12-01T06:48:55.764Z",
+  "windowStart": "2026-11-25",
+  "windowEnd": "2026-12-01",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 1212,
+  "capturedLinks": 1213,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -44,9 +44,9 @@
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
-      "newestPublishedAt": "2026-11-30T00:00:00.000Z",
+      "newestPublishedAt": "2026-12-01T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 821,
+      "capturedLinks": 811,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -79,9 +79,9 @@
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
-      "newestPublishedAt": "2026-11-30T14:04:26.000Z",
+      "newestPublishedAt": "2026-11-30T17:23:19.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 12,
+      "capturedLinks": 10,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -140,10 +140,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-11-30T15:18:56.082Z",
-      "newestPublishedAt": "2026-11-30T06:00:00.000Z",
+      "continuousFrom": "2026-12-01T06:48:55.764Z",
+      "newestPublishedAt": "2026-12-01T06:00:00.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 10,
+      "capturedLinks": 11,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -164,7 +164,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-11-30T15:18:56.082Z",
+      "continuousFrom": "2026-12-01T06:48:55.764Z",
       "newestPublishedAt": "2026-11-26T00:30:56.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 1,
@@ -197,9 +197,9 @@
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
-      "newestPublishedAt": "2026-11-27T04:01:02.000Z",
+      "newestPublishedAt": "2026-12-01T00:37:41.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 1,
+      "capturedLinks": 2,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -229,9 +229,9 @@
       "active": true,
       "assessmentLeaning": "right",
       "continuousFrom": null,
-      "newestPublishedAt": "2026-11-30T15:15:01.000Z",
+      "newestPublishedAt": "2026-12-01T06:30:48.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 138,
+      "capturedLinks": 148,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -250,7 +250,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-11-30T15:18:56.082Z",
+      "continuousFrom": "2026-12-01T06:48:55.764Z",
       "newestPublishedAt": "2026-11-30T10:56:43.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 28,
@@ -272,10 +272,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-11-30T15:18:56.082Z",
+      "continuousFrom": "2026-12-01T06:48:55.764Z",
       "newestPublishedAt": "2026-11-30T14:17:07.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 28,
+      "capturedLinks": 26,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -294,10 +294,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-11-30T15:18:56.082Z",
-      "newestPublishedAt": "2026-11-30T14:18:01.000Z",
+      "continuousFrom": "2026-12-01T06:48:55.764Z",
+      "newestPublishedAt": "2026-12-01T06:00:03.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 146,
+      "capturedLinks": 150,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -316,7 +316,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-11-30T15:18:56.082Z",
+      "continuousFrom": "2026-12-01T06:48:55.764Z",
       "newestPublishedAt": "2026-11-28T18:30:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 10,
@@ -338,10 +338,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-11-30T15:18:56.082Z",
+      "continuousFrom": "2026-12-01T06:48:55.764Z",
       "newestPublishedAt": "2026-11-30T13:38:07.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 12,
+      "capturedLinks": 11,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -360,7 +360,7 @@
       "healthy": true,
       "active": false,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-11-30T15:18:56.082Z",
+      "continuousFrom": "2026-12-01T06:48:55.764Z",
       "newestPublishedAt": null,
       "newestDatePrecision": "timestamp",
       "capturedLinks": 0,
@@ -528,6 +528,11 @@
       },
       "unreviewedMatches": [
         {
+          "url": "https://organiser.org/2026/12/01/429991/bharat/uttarakhand/from-thiruparankundram-to-himalayas-uttarakhand-cm-dhami-announces-grand-kartik-mahadeepam-at-bhagwan-murugan-mandir/",
+          "title": "From Thiruparankundram to Himalayas: Uttarakhand CM Dhami announces grand Kartik Mahadeepam at Bhagwan Murugan Mandir",
+          "publisherGroup": "organiser"
+        },
+        {
           "url": "https://www.opindia.com/2026/11/p-rajagopalan-profile-hindu-activist-killed-by-muslim-mob-campaigned-to-light-karthigai-deepam-thiruparankundram-hill-details/",
           "title": "Who was P Rajagopalan, the Hindu activist killed by a Muslim mob 32 years ago for campaigning to light Karthigai Deepam at Deepathoon",
           "publisherGroup": "opindia"
@@ -600,7 +605,8 @@
       ],
       "unmonitoredReferenceUrls": [
         "https://organiser.org/2026/11/26/429062/bharat/tamil-nadu/apology-cannot-undo-court-contempt-hindu-munnani-seeks-action-against-madurai-collector-thiruparankundram-deepam/",
-        "https://organiser.org/2026/11/26/429071/bharat/tamil-nadu/thiruparankundram-deepathoon-row-fresh-contempt-plea-seeks-to-establish-vijay-government-role-in-defying-sc-order/"
+        "https://organiser.org/2026/11/26/429071/bharat/tamil-nadu/thiruparankundram-deepathoon-row-fresh-contempt-plea-seeks-to-establish-vijay-government-role-in-defying-sc-order/",
+        "https://scroll.in/latest/1097287/madras-hc-restrains-protests-against-sc-order-allowing-lighting-of-lamp-on-thiruparankundram-hill"
       ],
       "reasons": [
         "event_monitoring_incomplete",
