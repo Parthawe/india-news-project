@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "collectedAt": "2026-12-01T19:55:35.524Z",
+  "target": 5,
+  "status": "complete",
+  "items": [
+    {
+      "id": "pib-2344574",
+      "title": "Prime Minister hails passage of landmark Bills in Lok Sabha; calls it fulfillment of aspirations pending for 30-40 years",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344574",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-01",
+      "publishedDateText": "Posted On: 01 DEC 2026 11:02PM by PIB Delhi",
+      "collectedAt": "2026-12-01T19:55:35.524Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Prime Minister's Office"
+    },
+    {
+      "id": "pib-2344557",
+      "title": "PRESIDENT OF INDIA GRACES THE INAUGURAL CEREMONY OF 27TH HORNBILL FESTIVAL AT KISAMA, NAGALAND",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344557",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-01",
+      "publishedDateText": "Posted On: 01 DEC 2026 10:15PM by PIB Delhi",
+      "collectedAt": "2026-12-01T19:55:35.524Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "President's Secretariat"
+    },
+    {
+      "id": "pib-2344517",
+      "title": "National Conference on Rasaushadhies Begins at CARI Jhansi; CCRAS Abhyudaya Darshan 2026 Observed Alongside",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344517",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-01",
+      "publishedDateText": "Posted On: 01 DEC 2026 8:38PM by PIB Delhi",
+      "collectedAt": "2026-12-01T19:55:35.524Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "AYUSH"
+    },
+    {
+      "id": "pib-2344502",
+      "title": "CAQM's 144th Enforcement Task Force Meeting reviews Compliance Status and Enforcement Actions across NCR",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344502",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-01",
+      "publishedDateText": "Posted On: 01 DEC 2026 8:17PM by PIB Delhi",
+      "collectedAt": "2026-12-01T19:55:35.524Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Environment, Forest and Climate Change"
+    },
+    {
+      "id": "pib-2344500",
+      "title": "Around 300 students participate in creative and literary activities at Namo Ghat",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344500",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-01",
+      "publishedDateText": "Posted On: 01 DEC 2026 8:15PM by PIB Delhi",
+      "collectedAt": "2026-12-01T19:55:35.524Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Education"
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "status": "ok",
+      "accepted": 20,
+      "attempted": 20,
+      "excluded": 0,
+      "failures": []
+    }
+  ]
+}
