@@ -1,16 +1,37 @@
 {
-  "date": "2026-12-02",
-  "checkedAt": "2026-12-01T19:55:35.524Z",
+  "date": "2026-12-03",
+  "checkedAt": "2026-12-03T01:05:40.116Z",
   "status": "complete",
   "count": 5,
   "feeds": [
     {
       "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
       "status": "ok",
-      "accepted": 20,
+      "accepted": 16,
       "attempted": 20,
-      "excluded": 0,
-      "failures": []
+      "excluded": 4,
+      "failures": [
+        {
+          "id": "pib-2344945",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344945",
+          "status": "retrieval_failed"
+        },
+        {
+          "id": "pib-2344917",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344917",
+          "status": "retrieval_failed"
+        },
+        {
+          "id": "pib-2344907",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344907",
+          "status": "retrieval_failed"
+        },
+        {
+          "id": "pib-2344928",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344928",
+          "status": "retrieval_failed"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "timeZone": "Asia/Kolkata",
+  "checkedAt": "2026-12-03T01:06:13.615Z",
+  "target": {
+    "links": 100,
+    "unit": "article_or_video_links",
+    "basis": "publication_day",
+    "ranking": "none"
+  },
+  "counts": {
+    "links": 2,
+    "shortfall": 98,
+    "publishers": 1,
+    "languages": [
+      "en"
+    ],
+    "fullTextAnalyses": 0,
+    "transcriptAnalyses": 0
+  },
+  "analysisStatus": "metadata_only",
+  "articles": [
+    {
+      "id": "report-3b01519749b1dc03aedb7f7d",
+      "url": "https://organiser.org/2026/12/03/430344/bharat/manipur/manipur-intensifies-war-on-drugs-over-200-acres-of-illicit-poppy-destroyed-520g-wy-tablets-seized/",
+      "title": "Manipur intensifies ‘War on Drugs’: Over 200 acres of illicit poppy destroyed, 520g WY tablets seized",
+      "author": "W Rorrkychand Singh",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-03T00:50:27.000Z",
+      "firstSeenAt": "2026-12-03T01:06:13.615Z",
+      "lastSeenAt": "2026-12-03T01:06:13.615Z",
+      "headlineSha256": "a19256c9989757cb157bcc7f433fb7e760ed0cbe50cf719b176f8b5c9d790376",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    },
+    {
+      "id": "report-99793d0bde23cdc9a8b3342c",
+      "url": "https://organiser.org/2026/12/03/430390/international/forced-conversion-beef-coercion-row-in-bangladesh-bangladesh-unity-council-condemns-remarks-of-jamaat-mp-amir-hamza/",
+      "title": "Forced conversion & beef coercion row in Bangladesh: Bangladesh Unity Council condemns remarks of Jamaat MP Amir Hamza",
+      "author": "WEBDESK",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-03T00:30:42.000Z",
+      "firstSeenAt": "2026-12-03T01:06:13.615Z",
+      "lastSeenAt": "2026-12-03T01:06:13.615Z",
+      "headlineSha256": "4c43fe9a128af83c732e5f25bfa91a4a639be80efc94495ef8a054796b08f777",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    }
+  ],
+  "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
+}

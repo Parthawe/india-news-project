@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "date": "2026-12-03",
+  "collectedAt": "2026-12-03T01:05:40.116Z",
+  "target": 5,
+  "status": "complete",
+  "items": [
+    {
+      "id": "pib-2345001",
+      "title": "Prime Minister Shri Narendra Modi addresses Rajya Sabha during the Special sitting of Parliament",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345001",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-02",
+      "publishedDateText": "Posted On: 02 DEC 2026 10:58PM by PIB Delhi",
+      "collectedAt": "2026-12-03T01:05:40.116Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Prime Minister's Office"
+    },
+    {
+      "id": "pib-2344974",
+      "title": "English rendering of PM's remarks in the Rajya Sabha",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344974",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-02",
+      "publishedDateText": "Posted On: 02 DEC 2026 9:11PM by PIB Delhi",
+      "collectedAt": "2026-12-03T01:05:40.116Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Prime Minister's Office"
+    },
+    {
+      "id": "pib-2344941",
+      "title": "Ministry of Finance organises one-day workshop on simplification and digitalisation of the KYC processes",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344941",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-02",
+      "publishedDateText": "Posted On: 02 DEC 2026 8:31PM by PIB Delhi",
+      "collectedAt": "2026-12-03T01:05:40.116Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Finance"
+    },
+    {
+      "id": "pib-2344906",
+      "title": "Day 5 of Kashi Tamil Sangamam 5.0 - Third batch of delegates comprising media persons visits cultural landmarks in Varanasi",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344906",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-02",
+      "publishedDateText": "Posted On: 02 DEC 2026 7:10PM by PIB Delhi",
+      "collectedAt": "2026-12-03T01:05:40.116Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Education"
+    },
+    {
+      "id": "pib-2344905",
+      "title": "6th National Apex Committee Meeting under the Urban Challenge Fund held today",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344905",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-02",
+      "publishedDateText": "Posted On: 02 DEC 2026 7:07PM by PIB Delhi",
+      "collectedAt": "2026-12-03T01:05:40.116Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Housing & Urban Affairs"
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "status": "ok",
+      "accepted": 16,
+      "attempted": 20,
+      "excluded": 4,
+      "failures": [
+        {
+          "id": "pib-2344945",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344945",
+          "status": "retrieval_failed"
+        },
+        {
+          "id": "pib-2344917",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344917",
+          "status": "retrieval_failed"
+        },
+        {
+          "id": "pib-2344907",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344907",
+          "status": "retrieval_failed"
+        },
+        {
+          "id": "pib-2344928",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344928",
+          "status": "retrieval_failed"
+        }
+      ]
+    }
+  ]
+}
