@@ -1,12 +1,12 @@
 /* Generated from design-system/tokens.json. */
 :root {
-  --color-brand: #A23B2A;
-  --color-ink: #1D2529;
-  --color-paper: #F7F4EE;
-  --color-muted: #5B6265;
-  --color-rule: #D4CFC6;
-  --color-wash: #ECE7DE;
-  --color-action: #A23B2A;
+  --color-brand: #E3120B;
+  --color-ink: #121212;
+  --color-paper: #F5F4EF;
+  --color-muted: #595959;
+  --color-rule: #D9D9D6;
+  --color-wash: #EBEBE6;
+  --color-action: #E3120B;
   --color-warning: #75571e;
   --color-success: #245c50;
   --color-error: #a52020;
@@ -37,63 +37,63 @@
   --focus-offset: 4px;
   --motion-fast: 120ms;
   --motion-standard: 180ms;
-  --color-brand-text: #A23B2A;
+  --color-brand-text: #CC100A;
   --color-on-solid: #ffffff;
-  --color-solid: #1D2529;
+  --color-solid: #121212;
   --color-inverse-ink: #ffffff;
-  --color-control-border: #7D817F;
+  --color-control-border: #797979;
   --color-error-surface: #f0e2dc;
-  --color-skeleton: #E7E1D7;
+  --color-skeleton: #E5E5E0;
   --color-left-text: #1b4b96;
   --color-right-text: #a92e48;
 }
 
 :root[data-theme=dark] {
-  --color-paper: #171C20;
-  --color-ink: #F3EFE7;
-  --color-muted: #B6B5AE;
-  --color-rule: #3D4449;
-  --color-wash: #22282D;
-  --color-brand-text: #EA9C80;
+  --color-paper: #121212;
+  --color-ink: #F5F4EF;
+  --color-muted: #BDBDBD;
+  --color-rule: #444444;
+  --color-wash: #202020;
+  --color-brand-text: #FF8178;
   --color-warning: #f1c879;
   --color-success: #8ed7b1;
   --color-error: #ff9c95;
   --color-error-surface: #381e1e;
-  --color-skeleton: #30383D;
-  --color-solid: #F3EFE7;
-  --color-inverse-ink: #171C20;
+  --color-skeleton: #303030;
+  --color-solid: #F5F4EF;
+  --color-inverse-ink: #121212;
   --color-left-text: #8eb8ff;
   --color-right-text: #ff9bb3;
-  --color-control-border: #868C8F;
+  --color-control-border: #888888;
 }
 @media(prefers-color-scheme:dark) {
  :root:not([data-theme=light]):not([data-theme=dark]) {
-  --color-paper: #171C20;
-  --color-ink: #F3EFE7;
-  --color-muted: #B6B5AE;
-  --color-rule: #3D4449;
-  --color-wash: #22282D;
-  --color-brand-text: #EA9C80;
+  --color-paper: #121212;
+  --color-ink: #F5F4EF;
+  --color-muted: #BDBDBD;
+  --color-rule: #444444;
+  --color-wash: #202020;
+  --color-brand-text: #FF8178;
   --color-warning: #f1c879;
   --color-success: #8ed7b1;
   --color-error: #ff9c95;
   --color-error-surface: #381e1e;
-  --color-skeleton: #30383D;
-  --color-solid: #F3EFE7;
-  --color-inverse-ink: #171C20;
+  --color-skeleton: #303030;
+  --color-solid: #F5F4EF;
+  --color-inverse-ink: #121212;
   --color-left-text: #8eb8ff;
   --color-right-text: #ff9bb3;
-  --color-control-border: #868C8F;
+  --color-control-border: #888888;
  }
 }
 @media print { :root {
-  --color-brand: #A23B2A !important;
-  --color-ink: #1D2529 !important;
-  --color-paper: #F7F4EE !important;
-  --color-muted: #5B6265 !important;
-  --color-rule: #D4CFC6 !important;
-  --color-wash: #ECE7DE !important;
-  --color-action: #A23B2A !important;
+  --color-brand: #E3120B !important;
+  --color-ink: #121212 !important;
+  --color-paper: #F5F4EF !important;
+  --color-muted: #595959 !important;
+  --color-rule: #D9D9D6 !important;
+  --color-wash: #EBEBE6 !important;
+  --color-action: #E3120B !important;
   --color-warning: #75571e !important;
   --color-success: #245c50 !important;
   --color-error: #a52020 !important;
@@ -101,13 +101,13 @@
   --color-centre: #706C63 !important;
   --color-right: #a92e48 !important;
   --color-unassessed: #777777 !important;
-  --color-brand-text: #A23B2A !important;
+  --color-brand-text: #CC100A !important;
   --color-on-solid: #ffffff !important;
-  --color-solid: #1D2529 !important;
+  --color-solid: #121212 !important;
   --color-inverse-ink: #ffffff !important;
-  --color-control-border: #7D817F !important;
+  --color-control-border: #797979 !important;
   --color-error-surface: #f0e2dc !important;
-  --color-skeleton: #E7E1D7 !important;
+  --color-skeleton: #E5E5E0 !important;
   --color-left-text: #1b4b96 !important;
   --color-right-text: #a92e48 !important;
 } }
