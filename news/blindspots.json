@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-04T17:26:19.206Z",
-  "collectionCheckedAt": "2026-12-04T17:26:19.206Z",
-  "windowStart": "2026-11-28",
-  "windowEnd": "2026-12-04",
+  "checkedAt": "2026-12-04T22:28:44.188Z",
+  "collectionCheckedAt": "2026-12-04T22:28:44.188Z",
+  "windowStart": "2026-11-29",
+  "windowEnd": "2026-12-05",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 1174,
+  "capturedLinks": 998,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -46,7 +46,7 @@
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-04T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 683,
+      "capturedLinks": 569,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -140,7 +140,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-12-04T17:26:19.206Z",
+      "continuousFrom": "2026-12-04T22:28:44.188Z",
       "newestPublishedAt": "2026-12-04T06:00:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 9,
@@ -164,7 +164,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-12-04T17:26:19.206Z",
+      "continuousFrom": "2026-12-04T22:28:44.188Z",
       "newestPublishedAt": "2026-12-04T04:36:20.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 1,
@@ -228,10 +228,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-04T17:26:19.206Z",
-      "newestPublishedAt": "2026-12-04T17:10:11.000Z",
+      "continuousFrom": "2026-12-04T22:28:44.188Z",
+      "newestPublishedAt": "2026-12-04T19:59:41.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 178,
+      "capturedLinks": 145,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -250,10 +250,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-04T17:26:19.206Z",
+      "continuousFrom": "2026-12-04T22:28:44.188Z",
       "newestPublishedAt": "2026-12-04T16:11:57.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 42,
+      "capturedLinks": 39,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -272,10 +272,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-04T17:26:19.206Z",
+      "continuousFrom": "2026-12-04T22:28:44.188Z",
       "newestPublishedAt": "2026-12-04T08:16:22.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 38,
+      "capturedLinks": 34,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -294,10 +294,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-04T17:26:19.206Z",
+      "continuousFrom": "2026-12-04T22:28:44.188Z",
       "newestPublishedAt": "2026-12-04T16:30:00.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 157,
+      "capturedLinks": 135,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -338,7 +338,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-04T17:26:19.206Z",
+      "continuousFrom": "2026-12-04T22:28:44.188Z",
       "newestPublishedAt": "2026-12-03T12:22:11.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 10,
@@ -360,7 +360,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-04T17:26:19.206Z",
+      "continuousFrom": "2026-12-04T22:28:44.188Z",
       "newestPublishedAt": "2026-12-02T09:28:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 28,
@@ -543,56 +543,6 @@
         {
           "url": "https://organiser.org/2026/11/29/429359/bharat/thirupparankundram-deepathon-row-sc-intervention-is-slap-on-face-of-tamil-nadu-govt-alok-kumar/",
           "title": "Thirupparankundram Deepathon Row: SC intervention is slap on face of Tamil Nadu Govt & anti-Hindu politics; Alok Kumar",
-          "publisherGroup": "organiser"
-        },
-        {
-          "url": "https://www.opindia.com/2026/11/sc-deepathoon-crpf-joseph-vijay-fans/",
-          "title": "SC orders Deepathoon lamp-lighting under CRPF protection: Locals welcome security forces with flower petals while Vijay fans glorify violence against them, challenge judiciary and Indian state",
-          "publisherGroup": "opindia"
-        },
-        {
-          "url": "https://tfipost.com/2026/11/deepathoon-row-vijay-government-faces-heat-over-hindu-religious-rights/",
-          "title": "Deepathoon Row: Vijay Government Faces Heat Over Hindu Religious Rights",
-          "publisherGroup": "tfipost"
-        },
-        {
-          "url": "https://organiser.org/2026/11/28/429486/bharat/thiruparankundram-karthigai-deepam-lit-devotees-turn-emotional-celebrate-historic-moment/",
-          "title": "Thiruparankundram: Karthigai deepam lit, devotees turn emotional & celebrate historic moment",
-          "publisherGroup": "organiser"
-        },
-        {
-          "url": "https://organiser.org/2026/11/28/429477/bharat/delhi/thiruparankundram-deepathoon-row-10-key-takeaways-from-26-page-order-of-supreme-court/",
-          "title": "Thiruparankundram Deepathoon Row: 10 key takeaways from 26-page order of Supreme Court",
-          "publisherGroup": "organiser"
-        },
-        {
-          "url": "https://organiser.org/2026/11/28/429116/bharat/tamil-nadu/thiruparankundram-deepam-row-tvk-government-review-petition-raises-questions-over-hindu-religious-rights/",
-          "title": "Thiruparankundram Deepathoon Row: TVK government review petition raises questions over Hindu religious rights",
-          "publisherGroup": "organiser"
-        },
-        {
-          "url": "https://organiser.org/2026/11/28/429454/bharat/thiruparankundram-women-perform-paal-kudam-ritual-as-madurai-gears-up-for-historic-kartigai-deepam-after-sc-order/",
-          "title": "Thiruparankundram: Women perform ‘Paal Kudam’ ritual as Madurai gears up for historic Kartigai Deepam after SC order",
-          "publisherGroup": "organiser"
-        },
-        {
-          "url": "https://www.opindia.com/2026/11/karthigai-deepam-thiruparankundram-deepathoon/",
-          "title": "‘No one can dilute court orders, if anybody tries, we will set it right’: Karthigai Deepam to be lit at Thiruparankundram Deepathoon today after SC comes down heavily on TVK govt",
-          "publisherGroup": "opindia"
-        },
-        {
-          "url": "https://organiser.org/2026/11/28/429404/bharat/thiruparankundram-deepam-pm-modi-echoes-victory-to-bhagwan-murugan-devotees-thank-sc-recall-the-battle/",
-          "title": "Thiruparankundram Deepam: PM Modi echoes “Victory to Bhagwan Murugan”; Devotees thank SC & recall the battle",
-          "publisherGroup": "organiser"
-        },
-        {
-          "url": "https://organiser.org/2026/11/28/429359/bharat/thirupparankundram-deepathon-row-sc-intervention-is-slap-on-face-of-tamil-nadu-govt-alok-kumar/",
-          "title": "Thirupparankundram Deepathon Row: SC intervention is slap on face of Tamil Nadu Govt & anti-Hindu politics; Alok Kumar",
-          "publisherGroup": "organiser"
-        },
-        {
-          "url": "https://organiser.org/2026/11/28/429389/bharat/tamil-nadu/tamil-nadu-villagers-welcome-crpf-deployment-at-thiruparankundram-hill-call-it-victory-of-100-year-struggle/",
-          "title": "Tamil Nadu: Villagers welcome CRPF deployment at Thiruparankundram Hill, call it victory of 100-year struggle",
           "publisherGroup": "organiser"
         }
       ],

@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "timeZone": "Asia/Kolkata",
+  "checkedAt": "2026-12-04T22:28:44.188Z",
+  "target": {
+    "links": 100,
+    "unit": "article_or_video_links",
+    "basis": "publication_day",
+    "ranking": "none"
+  },
+  "counts": {
+    "links": 1,
+    "shortfall": 99,
+    "publishers": 1,
+    "languages": [
+      "en"
+    ],
+    "fullTextAnalyses": 0,
+    "transcriptAnalyses": 0
+  },
+  "analysisStatus": "metadata_only",
+  "articles": [
+    {
+      "id": "report-7741e2683d9f52ac32fb4f7e",
+      "url": "https://organiser.org/2026/12/05/430730/bharat/lokmanthan-2026-650-idols-returned-womens-quota-clears-parliament-pm-modi-hails-living-heritage-of-bharat/",
+      "title": "LokManthan 2026: 650+ idols returned, women’s quota clears parliament: PM Modi hails living heritage of Bharat",
+      "author": "WEBDESK",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-04T19:59:41.000Z",
+      "firstSeenAt": "2026-12-04T22:28:44.188Z",
+      "lastSeenAt": "2026-12-04T22:28:44.188Z",
+      "headlineSha256": "5aad88847eaac52f7cd9212fbe95e7adc79c01fcf0422d9357c4ecfe224be3b4",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    }
+  ],
+  "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
+}
