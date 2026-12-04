@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "collectedAt": "2026-12-04T03:35:42.781Z",
+  "target": 5,
+  "status": "complete",
+  "items": [
+    {
+      "id": "pib-2345414",
+      "title": "National Inclusive Theatre Festival 2026 celebrates creativity, diversity and inclusion through the power of theatre",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345414",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-03",
+      "publishedDateText": "Posted On: 03 DEC 2026 10:10PM by PIB Delhi",
+      "collectedAt": "2026-12-04T03:35:42.781Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Education"
+    },
+    {
+      "id": "pib-2345398",
+      "title": "CSIR-CRRI Hosts One-Day Workshop in Amaravati on Road Infrastructure Development, Sustainable Technologies, and Road Safety",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345398",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-03",
+      "publishedDateText": "Posted On: 03 DEC 2026 9:41PM by PIB Delhi",
+      "collectedAt": "2026-12-04T03:35:42.781Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Science & Technology"
+    },
+    {
+      "id": "pib-2345378",
+      "title": "50 Crore People in India Lifted Out of Poverty, H.D. Kumaraswamy Terms It an Extraordinary Achievement Under PM Narendra Modi’s Leadership",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345378",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-03",
+      "publishedDateText": "Posted On: 03 DEC 2026 9:15PM by PIB Delhi",
+      "collectedAt": "2026-12-04T03:35:42.781Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Steel"
+    },
+    {
+      "id": "pib-2345375",
+      "title": "“Parliamentary passage of landmark Women’s Reservation Bill marks Historic Milestone for India:” Sarbananda Sonowal",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345375",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-03",
+      "publishedDateText": "Posted On: 03 DEC 2026 9:09PM by PIB Delhi",
+      "collectedAt": "2026-12-04T03:35:42.781Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Ports, Shipping and Waterways"
+    },
+    {
+      "id": "pib-2345368",
+      "title": "India Targets $1 Trillion in Exports in Current Financial Year: Union Minister of Commerce and Industry Shri Piyush Goyal",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345368",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-03",
+      "publishedDateText": "Posted On: 03 DEC 2026 9:03PM by PIB Delhi",
+      "collectedAt": "2026-12-04T03:35:42.781Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Commerce & Industry"
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "status": "ok",
+      "accepted": 20,
+      "attempted": 20,
+      "excluded": 0,
+      "failures": []
+    }
+  ]
+}
