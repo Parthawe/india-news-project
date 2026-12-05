@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "collectedAt": "2026-12-05T11:11:53.077Z",
+  "target": 5,
+  "status": "complete",
+  "items": [
+    {
+      "id": "pib-2345984",
+      "title": "Third National Wellbeing Conclave to be held on Dec 6–7, 2026 at IIT Ropar",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345984",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-05",
+      "publishedDateText": "Posted On: 05 DEC 2026 3:28PM by PIB Delhi",
+      "collectedAt": "2026-12-05T11:11:53.077Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Education"
+    },
+    {
+      "id": "pib-2345963",
+      "title": "NIA Jaipur Receives 79 Rare Ayurveda Manuscripts from Kerala’s Ashtavaidyan Pulamanthole Mooss Family",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345963",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-05",
+      "publishedDateText": "Posted On: 05 DEC 2026 2:19PM by PIB Delhi",
+      "collectedAt": "2026-12-05T11:11:53.077Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "AYUSH"
+    },
+    {
+      "id": "pib-2345962",
+      "title": "Prime Minister Shri Narendra Modi addresses a gathering during inauguration of Welspun's home textile unit in Kutch, Gujarat",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345962",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-05",
+      "publishedDateText": "Posted On: 05 DEC 2026 2:19PM by PIB Delhi",
+      "collectedAt": "2026-12-05T11:11:53.077Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Prime Minister's Office"
+    },
+    {
+      "id": "pib-2345958",
+      "title": "Ministry of Labour & Employment to Celebrate Contribution of Key Stakeholders in India’s Historic Milestone of Uplifting 50 Crore Citizens Out of Poverty",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345958",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-05",
+      "publishedDateText": "Posted On: 05 DEC 2026 2:08PM by PIB Delhi",
+      "collectedAt": "2026-12-05T11:11:53.077Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Labour & Employment"
+    },
+    {
+      "id": "pib-2345957",
+      "title": "Vice-President graces 74th Annual Convocation of Panjab University; calls upon graduates to contribute to Viksit Bharat",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345957",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-05",
+      "publishedDateText": "Posted On: 05 DEC 2026 2:08PM by PIB Delhi",
+      "collectedAt": "2026-12-05T11:11:53.077Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Vice President's Secretariat"
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "status": "ok",
+      "accepted": 20,
+      "attempted": 20,
+      "excluded": 0,
+      "failures": []
+    }
+  ]
+}
