@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "timeZone": "Asia/Kolkata",
+  "checkedAt": "2026-12-06T20:26:30.547Z",
+  "target": {
+    "links": 100,
+    "unit": "article_or_video_links",
+    "basis": "publication_day",
+    "ranking": "none"
+  },
+  "counts": {
+    "links": 1,
+    "shortfall": 99,
+    "publishers": 1,
+    "languages": [
+      "en"
+    ],
+    "fullTextAnalyses": 0,
+    "transcriptAnalyses": 0
+  },
+  "analysisStatus": "metadata_only",
+  "articles": [
+    {
+      "id": "report-35ea2fc68dbb0fb891140b58",
+      "url": "https://organiser.org/2026/12/07/431062/bharat/lokmanthan-2026-bharat-survived-as-a-multi-centric-society-must-pair-tradition-with-modernity-says-atul-limaye/",
+      "title": "LokManthan 2026: “Bharat survived as a multi-centric society, must pair tradition with modernity,” says Atul Limaye",
+      "author": "WEBDESK",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-06T19:08:13.000Z",
+      "firstSeenAt": "2026-12-06T20:26:30.547Z",
+      "lastSeenAt": "2026-12-06T20:26:30.547Z",
+      "headlineSha256": "ce5ee403b7f2d41338557e891c2901ff8a7561e0a741a168422580cd7954ba0d",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    }
+  ],
+  "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
+}
