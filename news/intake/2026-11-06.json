@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-11-06",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-06T10:54:51.845Z",
+  "checkedAt": "2026-12-06T11:59:13.265Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -10,8 +10,8 @@
     "ranking": "none"
   },
   "counts": {
-    "links": 4,
-    "shortfall": 96,
+    "links": 3,
+    "shortfall": 97,
     "publishers": 2,
     "languages": [
       "bn",
@@ -90,29 +90,6 @@
       "bodyRetrieved": false,
       "reviewStatus": "unreviewed",
       "sourceFeed": "https://bn.globalvoices.org/category/world/south-asia/india/feed/"
-    },
-    {
-      "id": "report-228d72ba7724f60875cb4b87",
-      "url": "https://india.mongabay.com/2026/11/two-losses-this-year-but-authorities-say-great-indian-bustards-rewilding-is-on-track/",
-      "title": "Two losses this year, but authorities say great Indian bustard’s rewilding is on track",
-      "author": "Arathi Menon",
-      "sourceId": "mongabay-en",
-      "publisher": "Mongabay India",
-      "publisherGroup": "mongabay",
-      "language": "en",
-      "kind": "reporting",
-      "publishedAt": "2026-11-06T11:56:30.000Z",
-      "firstSeenAt": "2026-11-18T15:17:50.994Z",
-      "lastSeenAt": "2026-11-18T15:17:50.994Z",
-      "headlineSha256": "408ebce1d9d363543e4ef57321641047ad87d56f977849d68644498fd8d94451",
-      "license": "CC BY-ND 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
-      "permissionUrl": "https://india.mongabay.com/about/",
-      "datePrecision": "timestamp",
-      "materialExamined": "feed_headline_and_publication_metadata",
-      "bodyRetrieved": false,
-      "reviewStatus": "unreviewed",
-      "sourceFeed": "https://india.mongabay.com/feed/"
     }
   ],
   "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
