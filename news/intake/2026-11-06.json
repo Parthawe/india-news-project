@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-11-06",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-06T03:16:49.390Z",
+  "checkedAt": "2026-12-06T10:54:51.845Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -10,13 +10,12 @@
     "ranking": "none"
   },
   "counts": {
-    "links": 5,
-    "shortfall": 95,
-    "publishers": 3,
+    "links": 4,
+    "shortfall": 96,
+    "publishers": 2,
     "languages": [
       "bn",
-      "en",
-      "hi"
+      "en"
     ],
     "fullTextAnalyses": 0,
     "transcriptAnalyses": 0
@@ -114,29 +113,6 @@
       "bodyRetrieved": false,
       "reviewStatus": "unreviewed",
       "sourceFeed": "https://india.mongabay.com/feed/"
-    },
-    {
-      "id": "report-f2e4f2d013d94c03d5c87a4c",
-      "url": "https://hindi.idronline.org/article/diwali-par-mahilaon-ka-samman/",
-      "title": "बिटिया, आज लक्ष्मी बनो… सवाल कल पूछना!",
-      "author": "Indresh Sharma",
-      "sourceId": "idr-hi",
-      "publisher": "India Development Review हिन्दी",
-      "publisherGroup": "idr",
-      "language": "hi",
-      "kind": "reporting",
-      "publishedAt": "2026-11-06T06:00:00.000Z",
-      "firstSeenAt": "2026-11-26T16:32:14.081Z",
-      "lastSeenAt": "2026-12-01T06:48:55.764Z",
-      "headlineSha256": "f5c10560f3fe639ed04a7733c62311dfddc4bff9923b87b5fa235a6ca34a8b63",
-      "license": "CC BY-SA 4.0; publisher guidelines apply",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "permissionUrl": "https://hindi.idronline.org/republishing-guidelines/",
-      "datePrecision": "timestamp",
-      "materialExamined": "feed_headline_and_publication_metadata",
-      "bodyRetrieved": false,
-      "reviewStatus": "unreviewed",
-      "sourceFeed": "https://hindi.idronline.org/feed/"
     }
   ],
   "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."

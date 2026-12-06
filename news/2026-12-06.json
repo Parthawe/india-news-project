@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "collectedAt": "2026-12-06T10:54:45.519Z",
+  "target": 5,
+  "status": "complete",
+  "items": [
+    {
+      "id": "pib-2346219",
+      "title": "Dr. Ambedkar Foundation Commemorates 71st Mahaparinirwan Diwas of Babasaheb Dr. B.R. Ambedkar at Prerna Sthal",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346219",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-06",
+      "publishedDateText": "Posted On: 06 DEC 2026 3:17PM by PIB Delhi",
+      "collectedAt": "2026-12-06T10:54:45.519Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Social Justice & Empowerment"
+    },
+    {
+      "id": "pib-2346204",
+      "title": "From Industrial Waste to World-Class Infrastructure: CSIR-CRRI Honoured with ET Infra Leadership Award 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346204",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-06",
+      "publishedDateText": "Posted On: 06 DEC 2026 2:21PM by PIB Delhi",
+      "collectedAt": "2026-12-06T10:54:45.519Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Science & Technology"
+    },
+    {
+      "id": "pib-2346203",
+      "title": "Central Bureau of Narcotics (CBN) Rajasthan Unit seizes 1.5 kg hydroponic weed (ganja) and 50 LSD blots in two separate operations involving international parcels received from Thailand and France",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346203",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-06",
+      "publishedDateText": "Posted On: 06 DEC 2026 2:18PM by PIB Delhi",
+      "collectedAt": "2026-12-06T10:54:45.519Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Finance"
+    },
+    {
+      "id": "pib-2346202",
+      "title": "Prime Minister shares ‘2026 Wrapped’ highlighting key national milestones across sectors; underscores ‘India First’ as the constant track",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346202",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-06",
+      "publishedDateText": "Posted On: 06 DEC 2026 2:18PM by PIB Delhi",
+      "collectedAt": "2026-12-06T10:54:45.519Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Prime Minister's Office"
+    },
+    {
+      "id": "pib-2346191",
+      "title": "PM to inaugurate The India Biennale’26 on 7th December",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346191",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-06",
+      "publishedDateText": "Posted On: 06 DEC 2026 1:46PM by PIB Delhi",
+      "collectedAt": "2026-12-06T10:54:45.519Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Prime Minister's Office"
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "status": "ok",
+      "accepted": 20,
+      "attempted": 20,
+      "excluded": 0,
+      "failures": []
+    }
+  ]
+}
