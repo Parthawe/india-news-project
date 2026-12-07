@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-06T20:26:30.547Z",
-  "collectionCheckedAt": "2026-12-06T20:26:30.547Z",
+  "checkedAt": "2026-12-07T02:30:33.209Z",
+  "collectionCheckedAt": "2026-12-07T02:30:33.209Z",
   "windowStart": "2026-12-01",
   "windowEnd": "2026-12-07",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 937,
+  "capturedLinks": 940,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -45,7 +45,7 @@
       "assessmentLeaning": null,
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-06T00:00:00.000Z",
-      "newestDatePrecision": "day",
+      "newestDatePrecision": "timestamp",
       "capturedLinks": 532,
       "eligible": false,
       "leaning": null,
@@ -140,7 +140,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-12-06T20:26:30.547Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
       "newestPublishedAt": "2026-12-04T06:00:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 8,
@@ -164,7 +164,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-12-06T20:26:30.547Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
       "newestPublishedAt": "2026-12-04T04:36:20.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 1,
@@ -228,10 +228,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
-      "newestPublishedAt": "2026-12-06T19:08:13.000Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
+      "newestPublishedAt": "2026-12-07T02:00:23.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 141,
+      "capturedLinks": 143,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -250,7 +250,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-06T20:26:30.547Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
       "newestPublishedAt": "2026-12-06T10:11:37.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 40,
@@ -272,7 +272,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-06T20:26:30.547Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
       "newestPublishedAt": "2026-12-06T15:07:28.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 26,
@@ -294,10 +294,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-06T20:26:30.547Z",
-      "newestPublishedAt": "2026-12-06T15:00:00.000Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
+      "newestPublishedAt": "2026-12-07T01:00:02.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 127,
+      "capturedLinks": 128,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -316,7 +316,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-06T20:26:30.547Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
       "newestPublishedAt": "2026-12-05T18:30:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 10,
@@ -338,7 +338,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-06T20:26:30.547Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
       "newestPublishedAt": "2026-12-05T10:33:18.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 9,
@@ -360,7 +360,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-06T20:26:30.547Z",
+      "continuousFrom": "2026-12-07T02:30:33.209Z",
       "newestPublishedAt": "2026-12-02T09:28:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 28,
@@ -531,11 +531,6 @@
           "publisherGroup": "organiser"
         },
         {
-          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346154",
-          "title": "Prime Minister shares an informative article on Thirupparankundram ahead of his visit; expresses anticipation for the divine experience",
-          "publisherGroup": "pib"
-        },
-        {
           "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346275",
           "title": "Prime Minister shares his divine experience of having an aerial Darshan of the sacred Deepathoon atop Thirupparankundram Hill in Madurai",
           "publisherGroup": "pib"
@@ -543,6 +538,11 @@
         {
           "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346352",
           "title": "Prime Minister offers prayers at Arulmigu Subramaniyaswamy Temple, Thirupparankundram; hails the eternal flame of Bhakti and India’s civilisational glory",
+          "publisherGroup": "pib"
+        },
+        {
+          "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346154",
+          "title": "Prime Minister shares an informative article on Thirupparankundram ahead of his visit; expresses anticipation for the divine experience",
           "publisherGroup": "pib"
         },
         {
