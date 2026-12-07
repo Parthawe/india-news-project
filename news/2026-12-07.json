@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "collectedAt": "2026-12-07T12:07:50.969Z",
+  "target": 5,
+  "status": "complete",
+  "items": [
+    {
+      "id": "pib-2346661",
+      "title": "MoFPI Receives Land for Establishment of NIFTEM in Bihar",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346661",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-07",
+      "publishedDateText": "Posted On: 07 DEC 2026 5:35PM by PIB Delhi",
+      "collectedAt": "2026-12-07T12:07:50.969Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Food Processing Industries"
+    },
+    {
+      "id": "pib-2346647",
+      "title": "Government Rolls Out ₹2,000 Crore Through TDB, Makes ₹1,000 Crore Available Through BIRAC, as a part of ₹1 Lakh Crore RDI Fund to Boost Industry Participation in Research and Innovation: Dr. Jitendra Singh",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346647",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-07",
+      "publishedDateText": "Posted On: 07 DEC 2026 5:23PM by PIB Delhi",
+      "collectedAt": "2026-12-07T12:07:50.969Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Science & Technology"
+    },
+    {
+      "id": "pib-2346644",
+      "title": "Union Health Minister Shri J.P. Nadda Reviews Nipah Situation in Telangana; Directs Officials to Ensure All Necessary Central Support for Effective Containment",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346644",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-07",
+      "publishedDateText": "Posted On: 07 DEC 2026 5:23PM by PIB Delhi",
+      "collectedAt": "2026-12-07T12:07:50.969Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Health and Family Welfare"
+    },
+    {
+      "id": "pib-2346613",
+      "title": "Union Health Minister Shri Jagat Prakash Nadda launches ‘Swasthya Sangam’ digital system for registration of Allied and Healthcare Professionals",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346613",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-07",
+      "publishedDateText": "Posted On: 07 DEC 2026 4:57PM by PIB Delhi",
+      "collectedAt": "2026-12-07T12:07:50.969Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Health and Family Welfare"
+    },
+    {
+      "id": "pib-2346604",
+      "title": "India, a natural investment destination, aims to become a global defence manufacturing hub through co-creation, co-development and resilient partnerships: Raksha Mantri at Invest Telangana Global Summit 2026 & maiden Raksha Expo in Hyderabad",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346604",
+      "publisher": "Press Information Bureau",
+      "language": "en",
+      "publishedDate": "2026-12-07",
+      "publishedDateText": "Posted On: 07 DEC 2026 4:49PM by PIB Delhi",
+      "collectedAt": "2026-12-07T12:07:50.969Z",
+      "sourceFeed": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "ministry": "Ministry of Defence"
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3&reg=48",
+      "status": "ok",
+      "accepted": 20,
+      "attempted": 20,
+      "excluded": 0,
+      "failures": []
+    }
+  ]
+}
