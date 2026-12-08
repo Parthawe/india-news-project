@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "builtAt": "2026-11-29T16:22:47.657Z",
+  "builtAt": "2026-12-08T19:54:51.133Z",
   "comparisons": [
     {
       "id": "thiruparankundram-compliance",
@@ -16,8 +16,8 @@
       "summary": "Seven examined articles from four publishers discuss the 24 November ceremony and the subsequent compliance dispute. Their accounts describe a lamp lit at the traditional site rather than the disputed pillar. Whether officials committed contempt, and the underlying title and customary-rights questions, are not settled by this comparison. The court orders and affidavits have not been independently audited by INP.",
       "notes": "Origin review completed for the examined text, with limits: Scroll expressly credits The Hindu, Bar and Bench, Live Law, PTI and other reporting; Organiser relies on RSS/Hindu Munnani statements and petition accounts; TFI and OpIndia combine commentary with attributed reporting and legal arguments. Shared statements and legal reporting can underlie several articles. Publisher counts measure coverage, not independent confirmations. No full wire-text licence or originality audit is claimed. OpIndia was examined through its RSS edition only.",
       "review": {
-        "reviewedAt": "2026-11-26T23:26:54.726Z",
-        "expiresAt": "2026-12-03T23:26:54.726Z",
+        "reviewedAt": "2026-12-08T19:51:33.908Z",
+        "expiresAt": "2026-12-15T19:51:33.908Z",
         "type": "ai_editorial",
         "humanReviewed": false,
         "evidenceHash": "f1ec9ad56ee274f5c07a33bc41a4d3e31d629cdc6e868283d0b078b666d7b991"
@@ -284,8 +284,8 @@
       "summary": "चार प्रकाशकों के सात जाँचे लेख 24 नवंबर के समारोह और बाद के अनुपालन विवाद पर हैं। उनके अनुसार दीप विवादित स्तंभ के बजाय पारंपरिक स्थान पर जला। अवमानना, स्वामित्व और प्रथागत अधिकारों के प्रश्न इस तुलना से तय नहीं होते। INP ने अदालती आदेशों और शपथपत्रों का स्वतंत्र ऑडिट नहीं किया है।",
       "notes": "जाँचे पाठ की स्रोत समीक्षा पूरी है, इन सीमाओं के साथ: Scroll ने The Hindu, Bar and Bench, Live Law, PTI व दूसरी रिपोर्टिंग को श्रेय दिया है; Organiser में RSS/हिंदू मुन्नानी के बयान और याचिका विवरण हैं; TFI और OpIndia टिप्पणी को स्रोत सहित रिपोर्टिंग व कानूनी तर्कों से जोड़ते हैं। कई लेख एक बयान या कानूनी रिपोर्ट पर आधारित हो सकते हैं। प्रकाशक गिनती कवरेज है, स्वतंत्र पुष्टि की गिनती नहीं। पूरे वायर पाठ का लाइसेंस या मौलिकता ऑडिट नहीं किया गया। OpIndia केवल RSS संस्करण से जाँचा गया।",
       "review": {
-        "reviewedAt": "2026-11-26T23:26:54.726Z",
-        "expiresAt": "2026-12-03T23:26:54.726Z",
+        "reviewedAt": "2026-12-08T19:51:33.908Z",
+        "expiresAt": "2026-12-15T19:51:33.908Z",
         "type": "ai_editorial",
         "humanReviewed": false,
         "evidenceHash": "f1ec9ad56ee274f5c07a33bc41a4d3e31d629cdc6e868283d0b078b666d7b991"
