@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "date": "2026-12-09",
+  "timeZone": "Asia/Kolkata",
+  "checkedAt": "2026-12-08T20:53:13.039Z",
+  "target": {
+    "links": 100,
+    "unit": "article_or_video_links",
+    "basis": "publication_day",
+    "ranking": "none"
+  },
+  "counts": {
+    "links": 2,
+    "shortfall": 98,
+    "publishers": 2,
+    "languages": [
+      "en"
+    ],
+    "fullTextAnalyses": 0,
+    "transcriptAnalyses": 0
+  },
+  "analysisStatus": "metadata_only",
+  "articles": [
+    {
+      "id": "report-25bdeada7411018bd6694575",
+      "url": "https://scroll.in/reel/1097627/watch-in-godzilla-x-kong-supernova-cosmic-threats-and-a-rogue-kong",
+      "title": "Watch: In ‘Godzilla x Kong: Supernova’, cosmic threats and a rogue Kong",
+      "author": "Scroll Staff",
+      "sourceId": "scroll-en",
+      "publisher": "Scroll English",
+      "publisherGroup": "scroll",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-08T19:12:57.000Z",
+      "firstSeenAt": "2026-12-08T20:53:13.039Z",
+      "lastSeenAt": "2026-12-08T20:53:13.039Z",
+      "headlineSha256": "a4b0c8587ae9e3159164417ed911836e87b854ef158c4f1c8de331b59fccea60",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://feeds.feedburner.com/ScrollinArticles.rss",
+      "permissionUrl": "https://feeds.feedburner.com/ScrollinArticles.rss",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://feeds.feedburner.com/ScrollinArticles.rss"
+    },
+    {
+      "id": "report-ebc0330c68bb9727dbd9d8c1",
+      "url": "https://india.mongabay.com/short-article/2026/12/aravallis-need-landscape-wide-protection-says-supreme-court-panel/",
+      "title": "Aravallis need landscape-wide protection, says Supreme Court panel",
+      "author": "Simrin Sirur",
+      "sourceId": "mongabay-en",
+      "publisher": "Mongabay India",
+      "publisherGroup": "mongabay",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-08T18:33:11.000Z",
+      "firstSeenAt": "2026-12-08T20:53:13.039Z",
+      "lastSeenAt": "2026-12-08T20:53:13.039Z",
+      "headlineSha256": "c76a401ba67f94885472471e91ea0a2d80fdde22fdc6f3660f3dc1ed2d9b8374",
+      "license": "CC BY-ND 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "permissionUrl": "https://india.mongabay.com/about/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://india.mongabay.com/feed/"
+    }
+  ],
+  "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
+}
