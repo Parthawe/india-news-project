@@ -1,0 +1,68 @@
+{
+  "slug": "india-fiscal-deficit-october-2026",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "cga",
+      "origin": "controller-general-of-accounts",
+      "name": "Controller General of Accounts, October monthly accounts",
+      "url": "https://cga.nic.in/writereaddata/MonthAccount/102026/DTL12627.HTM"
+    },
+    {
+      "id": "pnb",
+      "origin": "punjab-national-bank-economic-research",
+      "name": "Punjab National Bank research note",
+      "url": "https://www.pnb.bank.in/downloadprocess.aspx?fid=acEVDwwyaCeOsrmeiZXAaQ%3D%3D#page=3"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "India’s central fiscal deficit reached ₹9.54 lakh crore by October",
+    "dek": "The April–October gap accounted for 56.3% of the full-year budget estimate.",
+    "sections": [
+      {
+        "heading": "What the accounts show",
+        "text": "The central government spent ₹29.05 lakh crore over the seven months through October and took in ₹19.51 lakh crore in receipts excluding borrowing. The resulting ₹9.54 lakh crore deficit was 56.3% of the budget estimate, compared with 52.6% of the previous year’s estimate at the same point.",
+        "sources": [
+          "cga",
+          "pnb"
+        ]
+      },
+      {
+        "heading": "What could change by March",
+        "text": "A Punjab National Bank research note judged the full-year target of 4.3% of GDP achievable if advance tax payments, GST receipts and non-debt capital receipts met expectations. It flagged higher oil prices as a potential source of subsidy pressure. Those are conditions in the bank’s assessment of the remaining months.",
+        "sources": [
+          "pnb"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "अक्टूबर तक केंद्र का राजकोषीय घाटा ₹9.54 लाख करोड़ पहुंचा",
+    "dek": "अप्रैल से अक्टूबर तक का घाटा पूरे वित्त वर्ष के बजट अनुमान का 56.3% था।",
+    "sections": [
+      {
+        "heading": "सरकारी खाते क्या बताते हैं",
+        "text": "अक्टूबर तक के सात महीनों में केंद्र ने ₹29.05 लाख करोड़ खर्च किए और उधारी को छोड़कर ₹19.51 लाख करोड़ की प्राप्तियां दर्ज कीं। ₹9.54 लाख करोड़ का घाटा बजट अनुमान का 56.3% था। पिछले वित्त वर्ष की समान अवधि में यह अनुपात 52.6% था।",
+        "sources": [
+          "cga",
+          "pnb"
+        ]
+      },
+      {
+        "heading": "मार्च तक किन बातों पर नजर रहेगी",
+        "text": "पंजाब नेशनल बैंक के शोध पत्र के अनुसार, अग्रिम कर, जीएसटी और गैर-ऋण पूंजीगत प्राप्तियां उम्मीद के अनुरूप रहीं तो जीडीपी के 4.3% का सालाना घाटा लक्ष्य हासिल किया जा सकता है। पत्र के मुताबिक तेल की ऊंची कीमतें सब्सिडी खर्च पर दबाव डाल सकती हैं। ये आकलन वित्त वर्ष के शेष महीनों के लिए हैं।",
+        "sources": [
+          "pnb"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:55:27.733Z",
+    "note": "Official accounts establish the October totals and the bank’s own assessment adds a conditional full-year outlook. Distinguishes cumulative outturn from the annual target.",
+    "revision": "c5ca331984af85a2cf856e895767345490d4e21edf00d15fce0fb7f88fc116e0"
+  }
+}

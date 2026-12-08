@@ -1,0 +1,68 @@
+{
+  "slug": "india-nonprofit-core-costs",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "dasra",
+      "origin": "dasra-2026-nonprofit-survey",
+      "name": "Dasra India Nonprofit Report",
+      "url": "https://dasra.org/individual-resources/india-nonprofit-report-2026-state-of-the-sector-and-emerging-frontiers"
+    },
+    {
+      "id": "bridgespan",
+      "origin": "bridgespan-2025-pay-what-it-takes-survey",
+      "name": "The Bridgespan Group survey data and methods",
+      "url": "https://www.bridgespan.org/getmedia/768d4c3c-8b19-49b0-990d-d1b044d698f7/PWIT-India-Initiative-2020-and-2025-Data-Pack-English.pdf#page=50"
+    }
+  ],
+  "en": {
+    "topic": "Philanthropy",
+    "title": "What Indian nonprofits say about paying their operating costs",
+    "dek": "Two surveys point to funding shortfalls and limits on what some grants will cover.",
+    "sections": [
+      {
+        "heading": "Funding shortfalls",
+        "text": "Dasra surveyed 438 nonprofits for its 2026 report. In that group, 68% reported a funding deficit in the 2024–25 financial year. Four in five surveyed organisations operated on budgets below ₹3 crore, so the result describes a sample heavily weighted toward smaller organisations.",
+        "sources": [
+          "dasra"
+        ]
+      },
+      {
+        "heading": "What grants cover",
+        "text": "In a separate Bridgespan survey, nonprofit leaders raised concerns about short grants and caps on overheads. Some said programme funding left shared costs such as finance and human resources underfunded. The surveys describe the experiences of their participants and cannot establish how common those experiences are across all Indian nonprofits.",
+        "sources": [
+          "bridgespan",
+          "dasra"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परोपकार",
+    "title": "संचालन का खर्च जुटाने पर भारतीय गैर-लाभकारी संस्थाएं क्या कहती हैं",
+    "dek": "दो सर्वेक्षणों में धन की कमी और कुछ अनुदानों में खर्च पर लगी सीमाएं सामने आईं।",
+    "sections": [
+      {
+        "heading": "धन की कमी",
+        "text": "दसरा ने अपनी 2026 की रिपोर्ट के लिए 438 गैर-लाभकारी संस्थाओं का सर्वेक्षण किया। इनमें 68% ने वित्त वर्ष 2024–25 में धन की कमी की सूचना दी। सर्वेक्षण में शामिल पांच में से चार संस्थाओं का बजट ₹3 करोड़ से कम था, इसलिए नमूने में छोटी संस्थाओं का हिस्सा अधिक था।",
+        "sources": [
+          "dasra"
+        ]
+      },
+      {
+        "heading": "अनुदान से कौन-से खर्च पूरे होते हैं",
+        "text": "ब्रिजस्पैन के अलग सर्वेक्षण में संस्था प्रमुखों ने कम अवधि के अनुदानों और प्रशासनिक खर्च की सीमा पर चिंता जताई। कुछ ने बताया कि कार्यक्रमों के लिए मिली रकम से वित्त और मानव संसाधन जैसे साझा खर्च पूरे नहीं हो पाते। दोनों सर्वेक्षण भाग लेने वाली संस्थाओं के अनुभव बताते हैं। पूरे देश की संस्थाओं में ये समस्याएं कितनी आम हैं, इसका अनुमान इनसे नहीं लगाया जा सकता।",
+        "sources": [
+          "bridgespan",
+          "dasra"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:55:27.733Z",
+    "note": "The new Bridgespan evidence supports a reporting angle on the cost of keeping nonprofits running. Did not carry over the essay’s claim about the consequences of speaking out.",
+    "revision": "a881d7bab0409726b62aa7adc638899265f21206296ad1fe5de3f1b096c74d32"
+  }
+}

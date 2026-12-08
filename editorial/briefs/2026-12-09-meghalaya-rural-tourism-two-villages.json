@@ -1,0 +1,68 @@
+{
+  "slug": "meghalaya-rural-tourism-two-villages",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "study",
+      "origin": "east-khasi-hills-field-study",
+      "name": "Archives of Current Research International, East Khasi Hills field study",
+      "url": "https://journalacri.com/index.php/ACRI/article/view/2234"
+    },
+    {
+      "id": "policy",
+      "origin": "india-rural-tourism-policy",
+      "name": "Press Information Bureau, rural tourism policy note",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160922&lang=1&reg=3"
+    }
+  ],
+  "en": {
+    "topic": "Meghalaya",
+    "title": "What two Meghalaya villages show about rural tourism work",
+    "dek": "A local comparison found a wider range of livelihoods in the village receiving tourists.",
+    "sections": [
+      {
+        "heading": "A comparison in the East Khasi Hills",
+        "text": "Researchers compared Mawlynnong, where rural tourism operates, with Nongsohphan, where it did not operate in the study. Respondents in Mawlynnong reported work in homestays, handicrafts, food service and transport. Agriculture was the main source of employment in Nongsohphan.",
+        "sources": [
+          "study"
+        ]
+      },
+      {
+        "heading": "The policy question",
+        "text": "A central government note says Meghalaya allows homestay operators to combine state and national subsidies. The study records differences between the two villages. It cannot tell how much of the difference tourism or subsidies caused, or what other villages should expect.",
+        "sources": [
+          "study",
+          "policy"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "मेघालय",
+    "title": "ग्रामीण पर्यटन से जुड़े काम पर मेघालय के दो गांव क्या बताते हैं",
+    "dek": "स्थानीय अध्ययन में पर्यटकों की मेजबानी करने वाले गांव में आजीविका के ज्यादा तरह के साधन दिखे।",
+    "sections": [
+      {
+        "heading": "पूर्वी खासी हिल्स की तुलना",
+        "text": "शोधकर्ताओं ने ग्रामीण पर्यटन वाले मावलिननोंग की तुलना नोंगसोहफान से की, जहां अध्ययन के समय ग्रामीण पर्यटन संचालित नहीं था। मावलिननोंग के उत्तरदाताओं ने होमस्टे, हस्तशिल्प, खानपान और परिवहन में काम की जानकारी दी। नोंगसोहफान में कृषि रोजगार का प्रमुख साधन थी।",
+        "sources": [
+          "study"
+        ]
+      },
+      {
+        "heading": "नीति से जुड़ा सवाल",
+        "text": "केंद्र सरकार के एक नोट के अनुसार मेघालय में होमस्टे संचालक राज्य और केंद्र की सब्सिडी साथ ले सकते हैं। अध्ययन दोनों गांवों के बीच अंतर दर्ज करता है। इससे पता नहीं चलता कि उस अंतर में पर्यटन या सब्सिडी की कितनी भूमिका थी या दूसरे गांवों में क्या परिणाम होंगे।",
+        "sources": [
+          "study",
+          "policy"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:55:27.733Z",
+    "note": "Reframed from a national economic multiplier to a two-village study and the separately sourced policy context. Outcomes are local associations without a causal finding.",
+    "revision": "ebe67569ea9202da59a7a211b8e6742ad4f9329e97a3abd6f552f77612c49e83"
+  }
+}
