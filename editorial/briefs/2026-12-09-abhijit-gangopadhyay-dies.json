@@ -1,0 +1,68 @@
+{
+  "slug": "abhijit-gangopadhyay-dies",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "tribune",
+      "origin": "tribune-reporting",
+      "name": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/india/bjp-mp-and-former-calcutta-hc-judge-abhijit-gangopadhyay-dies-after-falling-ill-in-parliament/"
+    },
+    {
+      "id": "pmo",
+      "origin": "prime-minister-office",
+      "name": "Prime Minister’s Office",
+      "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2344085"
+    }
+  ],
+  "en": {
+    "topic": "Politics",
+    "title": "Abhijit Gangopadhyay, MP and former judge, dies at 64",
+    "dek": "The BJP lawmaker for Tamluk died in a New Delhi hospital on December 1 after falling ill in Parliament.",
+    "sections": [
+      {
+        "heading": "What happened",
+        "text": "The Tribune reported that Gangopadhyay fell ill in the Lok Sabha the previous evening and was taken to Ram Manohar Lohia Hospital, where he died on December 1.",
+        "sources": [
+          "tribune"
+        ]
+      },
+      {
+        "heading": "From the bench to Parliament",
+        "text": "Gangopadhyay resigned as a Calcutta High Court judge in March 2024, joined the BJP and later won the Lok Sabha seat of Tamluk in West Bengal. Prime Minister Narendra Modi offered condolences in a separate statement.",
+        "sources": [
+          "tribune",
+          "pmo"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "राजनीति",
+    "title": "सांसद और पूर्व न्यायाधीश अभिजीत गंगोपाध्याय का 64 वर्ष की उम्र में निधन",
+    "dek": "तमलुक से भाजपा सांसद गंगोपाध्याय का संसद में तबीयत बिगड़ने के बाद 1 दिसंबर को नई दिल्ली के एक अस्पताल में निधन हुआ।",
+    "sections": [
+      {
+        "heading": "क्या हुआ",
+        "text": "द ट्रिब्यून के अनुसार, एक शाम पहले लोकसभा में उनकी तबीयत बिगड़ी थी। उन्हें राम मनोहर लोहिया अस्पताल ले जाया गया, जहां 1 दिसंबर को उनका निधन हुआ।",
+        "sources": [
+          "tribune"
+        ]
+      },
+      {
+        "heading": "अदालत से संसद तक",
+        "text": "गंगोपाध्याय ने मार्च 2024 में कलकत्ता उच्च न्यायालय के न्यायाधीश पद से इस्तीफा दिया और भाजपा में शामिल हो गए। बाद में उन्होंने पश्चिम बंगाल की तमलुक लोकसभा सीट जीती। प्रधानमंत्री नरेंद्र मोदी ने एक अलग बयान में शोक जताया।",
+        "sources": [
+          "tribune",
+          "pmo"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:45:21.128Z",
+    "note": "Tribune reporting established the death and career timeline. The PM’s statement is attributed as a tribute. The rewrite excludes speculative medical details and consolidates four versions of one release.",
+    "revision": "f0044a4c836f8810d9b84c43504405eee35952cb0406165500349975088df06c"
+  }
+}

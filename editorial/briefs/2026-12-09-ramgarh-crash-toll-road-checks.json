@@ -1,0 +1,74 @@
+{
+  "slug": "ramgarh-crash-toll-road-checks",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "ie",
+      "origin": "indian-express-police-reporting",
+      "name": "The Indian Express, initial reporting",
+      "url": "https://indianexpress.com/article/india/jharkhand-road-accident-bihar-family-13-killed-ramgarh-scorpio-10983100/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti-hospital-reporting",
+      "name": "Press Trust of India, hospital follow-up via The Samaja",
+      "url": "https://www.thesamaja.com/en/entertainment/toll-in-nov-29-jharkhand-suv-accident-rises-to-14-as-lone-survivor-succumbs-to-injuries"
+    },
+    {
+      "id": "toi",
+      "origin": "times-of-india-road-safety-reporting",
+      "name": "The Times of India, road safety follow-up",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/over-30-killed-in-10-days-jharkhand-steps-up-measures-for-road-safety/amp_articleshow/136539705.cms"
+    }
+  ],
+  "en": {
+    "topic": "Jharkhand",
+    "title": "Ramgarh crash toll rises to 14 as Jharkhand steps up road checks",
+    "dek": "A hospital follow-up updates the initial death toll. The state’s checks come after a series of crashes.",
+    "sections": [
+      {
+        "heading": "Why the count changed",
+        "text": "The Indian Express initially reported 13 deaths in the November 29 crash in Ramgarh district. Press Trust of India later reported that the last surviving occupant died in hospital, bringing the toll to 14.",
+        "sources": [
+          "ie",
+          "pti"
+        ]
+      },
+      {
+        "heading": "The wider response",
+        "text": "On December 8, The Times of India reported that Jharkhand had stepped up road-safety checks after a series of crashes and was working to identify hazardous stretches. The follow-up concerns statewide measures prompted by several incidents.",
+        "sources": [
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "झारखंड",
+    "title": "रामगढ़ हादसे में मृतकों की संख्या 14 हुई, झारखंड ने सड़क जांच बढ़ाई",
+    "dek": "अस्पताल से मिली बाद की जानकारी में मृतकों की संख्या बढ़ी। राज्य ने कई हादसों के बाद जांच तेज की है।",
+    "sections": [
+      {
+        "heading": "संख्या क्यों बदली",
+        "text": "इंडियन एक्सप्रेस की शुरुआती रिपोर्ट में रामगढ़ जिले में 29 नवंबर के हादसे में 13 लोगों की मौत बताई गई थी। बाद में प्रेस ट्रस्ट ऑफ इंडिया ने बताया कि वाहन में सवार अंतिम जीवित यात्री की अस्पताल में मौत के बाद मृतकों की संख्या 14 हो गई।",
+        "sources": [
+          "ie",
+          "pti"
+        ]
+      },
+      {
+        "heading": "राज्य की कार्रवाई",
+        "text": "टाइम्स ऑफ इंडिया ने 8 दिसंबर को बताया कि कई हादसों के बाद झारखंड ने सड़क सुरक्षा जांच बढ़ाई और जोखिम वाले मार्गों की पहचान शुरू की। यह कार्रवाई कई घटनाओं के बाद पूरे राज्य में उठाए जा रहे कदमों का हिस्सा है।",
+        "sources": [
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:45:21.128Z",
+    "note": "Reconciled the initial toll with PTI’s hospital follow-up and later Times of India road-safety reporting. Excluded conflicting family details, omitted any inference of cause or payment, and consolidated two copies.",
+    "revision": "d99c352dbe9b7256ce6dfc82bda559dad3fc2bc5a4439c9b147175391ed8ecf8"
+  }
+}

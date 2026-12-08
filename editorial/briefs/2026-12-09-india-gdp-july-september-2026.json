@@ -1,0 +1,68 @@
+{
+  "slug": "india-gdp-july-september-2026",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "stats",
+      "origin": "national-statistical-office",
+      "name": "Ministry of Statistics and Programme Implementation",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3"
+    },
+    {
+      "id": "poll",
+      "origin": "reuters-economist-poll",
+      "name": "Reuters economist poll and reporting",
+      "url": "https://www.marketscreener.com/news/india-s-gdp-grows-7-9-in-july-september-ce7851dedd81f121"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "India’s economy grew 7.9% in July–September, with wide gaps between sectors",
+    "dek": "Government estimates show much faster growth in industry and services than in the primary sector.",
+    "sections": [
+      {
+        "heading": "The national figure",
+        "text": "India’s real gross domestic product grew 7.9% from a year earlier in July–September 2026, the statistics ministry estimated. Economists polled by Reuters had expected 7.6%. The poll measures expectations, while the ministry produces the GDP estimate.",
+        "sources": [
+          "stats",
+          "poll"
+        ]
+      },
+      {
+        "heading": "Where growth differed",
+        "text": "Real gross value added rose 9.6% in the secondary sector and 8.8% in services. It grew 1.2% in the primary sector, which includes agriculture and mining. The figures measure output after adjusting for prices.",
+        "sources": [
+          "stats"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "जुलाई–सितंबर में भारत की अर्थव्यवस्था 7.9% बढ़ी, क्षेत्रों में बड़ा अंतर",
+    "dek": "सरकारी अनुमान में उद्योग और सेवाओं की वृद्धि प्राथमिक क्षेत्र से कहीं तेज रही।",
+    "sections": [
+      {
+        "heading": "राष्ट्रीय आंकड़ा",
+        "text": "सांख्यिकी मंत्रालय के अनुमान के मुताबिक जुलाई–सितंबर 2026 में भारत का वास्तविक सकल घरेलू उत्पाद एक साल पहले की तुलना में 7.9% बढ़ा। रॉयटर्स के सर्वेक्षण में अर्थशास्त्रियों ने 7.6% वृद्धि का अनुमान लगाया था। सर्वेक्षण अर्थशास्त्रियों की अपेक्षाएं बताता है, जबकि जीडीपी का आधिकारिक अनुमान मंत्रालय जारी करता है।",
+        "sources": [
+          "stats",
+          "poll"
+        ]
+      },
+      {
+        "heading": "किन क्षेत्रों में कितना बदलाव",
+        "text": "द्वितीयक क्षेत्र का वास्तविक सकल मूल्य वर्धन 9.6% और सेवा क्षेत्र का 8.8% बढ़ा। कृषि और खनन वाले प्राथमिक क्षेत्र में वृद्धि 1.2% रही। इन आंकड़ों में कीमतों के बदलाव का असर समायोजित किया गया है।",
+        "sources": [
+          "stats"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:45:21.128Z",
+    "note": "Replaced the promotional framing with constant-price GDP and sector-level GVA from the statistical release. Reuters independently provides the economist poll, with its scope stated.",
+    "revision": "5b05f0195c5e2a2fcce9649614d14881203e72f3455d360b63e364df568b74f8"
+  }
+}

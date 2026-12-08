@@ -1,0 +1,68 @@
+{
+  "slug": "frontier-nagaland-interim-council",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "state",
+      "origin": "nagaland-government",
+      "name": "Nagaland Department of Information and Public Relations",
+      "url": "https://ipr.nagaland.gov.in/index.php/niis-news/rio-highlights-peace-process-inclusive-development-and-youth-opportunities-on-64th-statehood-day"
+    },
+    {
+      "id": "enpo",
+      "origin": "eastern-nagaland-peoples-organisation",
+      "name": "Eastern Mirror, reporting the ENPO statement",
+      "url": "https://www.easternmirrornagaland.com/enpo-sets-december-15-deadline-for-fnta-interim-council"
+    }
+  ],
+  "en": {
+    "topic": "Nagaland",
+    "title": "Eastern Nagaland group asks state to form interim council by December 15",
+    "dek": "The request sets out the next step in implementing the Frontier Nagaland Territorial Authority Act.",
+    "sections": [
+      {
+        "heading": "The state’s position",
+        "text": "In his statehood-day address, Chief Minister Neiphiu Rio said the state had brought the Frontier Nagaland Territorial Authority Act into force and was working to constitute the interim council.",
+        "sources": [
+          "state"
+        ]
+      },
+      {
+        "heading": "The organisation’s request",
+        "text": "The Eastern Nagaland Peoples’ Organisation called on the government to form the council by December 15, citing the Act. That date is the organisation’s request. The chief minister’s address described formation as work underway.",
+        "sources": [
+          "enpo",
+          "state"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "नगालैंड",
+    "title": "पूर्वी नगालैंड के संगठन ने 15 दिसंबर तक अंतरिम परिषद बनाने की मांग की",
+    "dek": "यह मांग फ्रंटियर नगालैंड प्रादेशिक प्राधिकरण अधिनियम को लागू करने के अगले कदम से जुड़ी है।",
+    "sections": [
+      {
+        "heading": "राज्य सरकार का पक्ष",
+        "text": "राज्य स्थापना दिवस के संबोधन में मुख्यमंत्री नेफ्यू रियो ने कहा कि सरकार ने फ्रंटियर नगालैंड प्रादेशिक प्राधिकरण अधिनियम लागू कर दिया है और अंतरिम परिषद के गठन पर काम चल रहा है।",
+        "sources": [
+          "state"
+        ]
+      },
+      {
+        "heading": "संगठन की मांग",
+        "text": "ईस्टर्न नगालैंड पीपल्स ऑर्गनाइजेशन ने अधिनियम का हवाला देते हुए सरकार से 15 दिसंबर तक परिषद बनाने को कहा। यह तारीख संगठन की मांग है। मुख्यमंत्री के संबोधन के अनुसार परिषद बनाने की प्रक्रिया जारी थी।",
+        "sources": [
+          "enpo",
+          "state"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:45:21.128Z",
+    "note": "State reporting establishes the government's position and Eastern Mirror adds the ENPO's independent statement. The rewrite follows the interim council and consolidates five versions of the greeting.",
+    "revision": "ae0a9690b41bf4ad2d021d675febfc02c78d242e9b5aeca86f7ae04a1c5765c6"
+  }
+}

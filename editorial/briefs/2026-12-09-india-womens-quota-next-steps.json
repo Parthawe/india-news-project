@@ -1,0 +1,84 @@
+{
+  "slug": "india-womens-quota-next-steps",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "vote",
+      "origin": "rajya-sabha-division-record",
+      "name": "Rajya Sabha division record",
+      "url": "https://sansad.in/getFile/dms/fetch/4627e3e3-962b-4f65-8c3e-cb7df9f57e64?source=dsp2rs#page=1"
+    },
+    {
+      "id": "prs",
+      "origin": "prs-legislative-research",
+      "name": "PRS Legislative Research",
+      "url": "https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026"
+    },
+    {
+      "id": "rat",
+      "origin": "indian-express-parliament-reporting",
+      "name": "The Indian Express, Parliament reporting",
+      "url": "https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/"
+    },
+    {
+      "id": "ap",
+      "origin": "ap-interviews",
+      "name": "Associated Press analysis and interviews",
+      "url": "https://apnews.com/article/8cc0a99f68b8a9b778668dc35bf1d019"
+    }
+  ],
+  "en": {
+    "topic": "Politics",
+    "title": "What remains before India’s women’s seat quota takes effect",
+    "dek": "Both houses cleared the amendment. State ratification and the redrawing of constituencies are still part of the process.",
+    "sections": [
+      {
+        "heading": "From Parliament to the states",
+        "text": "The Lok Sabha passed the constitutional amendment bill on December 1 and the Rajya Sabha followed on December 3. At least 14 of India’s 28 state legislatures must ratify it before it can go to the president for assent.",
+        "sources": [
+          "prs",
+          "vote",
+          "rat"
+        ]
+      },
+      {
+        "heading": "What the bill would change",
+        "text": "The 2023 amendment provided for a one-third quota for women in the Lok Sabha and state assemblies. The new bill links its implementation to the first delimitation after it comes into force and provides for a 50% expansion in seats. Some analysts interviewed by AP raised concerns about how new boundaries could affect representation. The effects will depend on how those boundaries are drawn.",
+        "sources": [
+          "prs",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "राजनीति",
+    "title": "भारत में महिलाओं की सीटों का आरक्षण लागू होने से पहले क्या बाकी है",
+    "dek": "संसद के दोनों सदनों ने संशोधन पारित किया। राज्यों की पुष्टि और निर्वाचन क्षेत्रों का परिसीमन अभी प्रक्रिया का हिस्सा हैं।",
+    "sections": [
+      {
+        "heading": "संसद से राज्यों तक",
+        "text": "लोकसभा ने संवैधानिक संशोधन विधेयक 1 दिसंबर को और राज्यसभा ने 3 दिसंबर को पारित किया। इसे राष्ट्रपति की मंजूरी के लिए भेजने से पहले 28 में से कम से कम 14 राज्यों के विधानमंडलों की पुष्टि जरूरी है।",
+        "sources": [
+          "prs",
+          "vote",
+          "rat"
+        ]
+      },
+      {
+        "heading": "विधेयक से क्या बदलेगा",
+        "text": "2023 के संशोधन ने लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक-तिहाई सीटों के आरक्षण का प्रावधान किया था। नया विधेयक इसे अपने लागू होने के बाद होने वाले पहले परिसीमन से जोड़ता है और सीटों की संख्या 50% बढ़ाने का प्रावधान करता है। एसोसिएटेड प्रेस से बात करने वाले कुछ विश्लेषकों ने प्रतिनिधित्व पर नई सीमाओं के असर को लेकर चिंता जताई। असर इस पर निर्भर करेगा कि सीमाएं कैसे तय होती हैं।",
+        "sources": [
+          "prs",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:45:21.128Z",
+    "note": "Official division record and independent legislative analysis clarify passage and the conditions for implementation. Distinguishes ratification from parliamentary approval and attributes boundary concerns.",
+    "revision": "bcbbcf95db1ec0a06e6ae99f72fffeca6d073f320e8f0dffbf0d90696480d5d2"
+  }
+}

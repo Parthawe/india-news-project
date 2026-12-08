@@ -1,0 +1,68 @@
+{
+  "slug": "nda-sarthakraj-patil",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "hindustan-times-family-interviews",
+      "name": "Hindustan Times, Pune reporting",
+      "url": "https://www.hindustantimes.com/cities/pune-news/maharashtras-sarthakraj-patil-leads-nda-parade-101795983510271.html"
+    },
+    {
+      "id": "pti",
+      "origin": "pti-cadet-interview",
+      "name": "Press Trust of India, via The Week",
+      "url": "https://www.theweek.in/wire-updates/national/2026/11/29/cadet-from-village-of-soldiers-breaks-family-mould-leads-passing-out-parade-at-nda.html"
+    }
+  ],
+  "en": {
+    "topic": "Education",
+    "title": "Sarthakraj Patil leads the National Defence Academy’s passing-out parade",
+    "dek": "The cadet from Maharashtra received a silver medal at the academy’s 151st course ceremony in Khadakwasla.",
+    "sections": [
+      {
+        "heading": "At the parade",
+        "text": "Patil led the parade for the academy’s autumn course and earned the silver medal. Hindustan Times spoke with his family about the achievement.",
+        "sources": [
+          "ht",
+          "pti"
+        ]
+      },
+      {
+        "heading": "An earlier setback",
+        "text": "Patil told Press Trust of India that he had tried unsuccessfully to get into a Sainik School before eventually joining the academy. His experience describes one route into military training.",
+        "sources": [
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "शिक्षा",
+    "title": "सार्थकराज पाटिल ने राष्ट्रीय रक्षा अकादमी की पासिंग आउट परेड का नेतृत्व किया",
+    "dek": "महाराष्ट्र के इस कैडेट को खड़कवासला में अकादमी के 151वें कोर्स के समारोह में रजत पदक मिला।",
+    "sections": [
+      {
+        "heading": "परेड में",
+        "text": "पाटिल ने अकादमी के शरद सत्र की परेड का नेतृत्व किया और रजत पदक हासिल किया। हिंदुस्तान टाइम्स ने इस उपलब्धि के बारे में उनके परिवार से बात की।",
+        "sources": [
+          "ht",
+          "pti"
+        ]
+      },
+      {
+        "heading": "पहले प्रयास में मिली असफलता",
+        "text": "पाटिल ने प्रेस ट्रस्ट ऑफ इंडिया को बताया कि अकादमी में आने से पहले उन्होंने सैनिक स्कूल में दाखिले की कोशिश की थी, जिसमें उन्हें सफलता नहीं मिली थी। उनका अनुभव सैन्य प्रशिक्षण तक पहुंचने की एक व्यक्तिगत कहानी है।",
+        "sources": [
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:45:21.128Z",
+    "note": "Independent Hindustan Times and PTI interviews supply biographical reporting beyond the ceremony. Focused the rewrite on one cadet’s documented achievement.",
+    "revision": "4870b8ebac8de6a5011bc3abecbfbc4982c08bf9f78504345a9488dd8db861a3"
+  }
+}
