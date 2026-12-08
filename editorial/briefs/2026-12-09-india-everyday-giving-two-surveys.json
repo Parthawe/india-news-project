@@ -1,0 +1,74 @@
+{
+  "slug": "india-everyday-giving-two-surveys",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "gt",
+      "origin": "udarta-nonprofit-survey",
+      "name": "GivingTuesday Data Commons, fundraising study",
+      "url": "https://www.givingtuesday.org/india/udarta-eg/report/fundraising/"
+    },
+    {
+      "id": "sample",
+      "origin": "udarta-nonprofit-survey",
+      "name": "GivingTuesday Data Commons, methodology",
+      "url": "https://www.givingtuesday.org/india/udarta-eg/report/"
+    },
+    {
+      "id": "study",
+      "origin": "indiana-university-survey",
+      "name": "Philanthropy in India survey report",
+      "url": "https://centersas.org/wp-content/uploads/2026/03/content-india.pdf#page=14"
+    }
+  ],
+  "en": {
+    "topic": "Philanthropy",
+    "title": "How two surveys measure everyday giving in India",
+    "dek": "One study starts with nonprofit budgets. The other asks Indian Muslim respondents about their own donations.",
+    "sections": [
+      {
+        "heading": "What nonprofits reported",
+        "text": "In a GivingTuesday study of 304 Indian nonprofits that volunteered to take part, donations from everyday givers accounted for about 30% to 33% of funding reported by participating organisations over the study period. The figures describe those nonprofits.",
+        "sources": [
+          "gt",
+          "sample"
+        ]
+      },
+      {
+        "heading": "What donors reported",
+        "text": "A separate survey of 4,000 Indian Muslims across eight regions found that 42% of respondents had donated money in the previous year and that giving went mainly to individuals. Its sample was predominantly male and urban. The survey describes respondents’ behaviour, with a different denominator from the nonprofit study’s share of funding.",
+        "sources": [
+          "study"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परोपकार",
+    "title": "भारत में रोजमर्रा के दान को दो सर्वेक्षण कैसे मापते हैं",
+    "dek": "एक अध्ययन गैर-लाभकारी संस्थाओं के बजट को देखता है। दूसरा भारतीय मुस्लिम उत्तरदाताओं से उनके अपने दान के बारे में पूछता है।",
+    "sections": [
+      {
+        "heading": "संस्थाओं ने क्या बताया",
+        "text": "गिविंगट्यूजडे के अध्ययन में 304 भारतीय गैर-लाभकारी संस्थाओं ने अपनी इच्छा से भाग लिया। अध्ययन की अवधि में इन संस्थाओं की बताई गई कुल धनराशि का करीब 30% से 33% रोजमर्रा के दानदाताओं से आया। ये आंकड़े भाग लेने वाली संस्थाओं के हैं।",
+        "sources": [
+          "gt",
+          "sample"
+        ]
+      },
+      {
+        "heading": "दानदाताओं ने क्या बताया",
+        "text": "आठ क्षेत्रों के 4,000 भारतीय मुसलमानों के अलग सर्वेक्षण में 42% उत्तरदाताओं ने पिछले साल धन दान करने की बात कही। दान मुख्य रूप से व्यक्तियों को दिया गया। नमूने में पुरुषों और शहरी उत्तरदाताओं की संख्या अधिक थी। यह सर्वेक्षण उत्तरदाताओं का व्यवहार मापता है, जबकि पहला अध्ययन संस्थाओं की धनराशि में दान का हिस्सा मापता है।",
+        "sources": [
+          "study"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:45:21.128Z",
+    "note": "Two independently produced surveys support a narrower explainer. Stated opt-in and demographic limits, and excluded the original broad national-share framing.",
+    "revision": "c15cf224d685f0cac8fd7b0cbfc5f0562d1bf12f213ea36a09cb408819f22825"
+  }
+}
