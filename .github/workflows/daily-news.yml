@@ -45,16 +45,17 @@ jobs:
       - name: Collect approved reporting feeds
         if: github.event_name != 'push'
         run: node automation/latest-news.mjs .
-      - name: Save the daily public archive
-        if: github.event_name != 'push'
+      - name: Render the current official briefs from the archive
+        if: github.event_name == 'push' || (github.event_name == 'schedule' && github.event.schedule != '45 2,8,14 * * *')
+        run: node automation/daily-news.mjs . --render-current
+      - name: Render approved editorial articles
+        run: node automation/publish-editorial.mjs .
+      - name: Stage generated reader files for validation
         run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add news en/index.html hi/index.html en/latest/index.html hi/latest/index.html en/blindspots/index.html hi/blindspots/index.html en/coverage-gaps/index.html hi/coverage-gaps/index.html
-          if ! git diff --cached --quiet; then
-            git commit -m 'Update dated news links and source collection health'
-            git push
-          fi
+          git add -- news en/index.html hi/index.html en/latest/index.html hi/latest/index.html en/blindspots/index.html hi/blindspots/index.html en/coverage-gaps/index.html hi/coverage-gaps/index.html
+          for folder in en/briefs hi/briefs en/stories hi/stories en/articles hi/articles; do
+            if [ -d "$folder" ]; then git add -- "$folder"; fi
+          done
       - name: Validate delivery files
         run: |
           npm test --prefix quality
@@ -68,10 +69,19 @@ jobs:
           ln -s "$GITHUB_WORKSPACE" /tmp/india-news-preview/india-news-project
           python3 -m http.server 3121 --bind 127.0.0.1 --directory /tmp/india-news-preview > /tmp/india-news-preview.log 2>&1 &
           QA_BASE_URL=http://127.0.0.1:3121/india-news-project/ node quality/smoke.mjs
+      - name: Save the validated public archive
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update dated news links and published briefs'
+            git push
+          fi
       - name: Prepare public Pages artifact
         run: |
           mkdir _site
-          rsync -a --exclude='.git' --exclude='.github' --exclude='automation' --exclude='quality' --exclude='ops' --exclude='_site' ./ _site/
+          rsync -a --exclude='.git' --exclude='.github' --exclude='automation' --exclude='quality' --exclude='ops' --exclude='editorial' --exclude='_site' ./ _site/
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4.0.0; compatible artifact lookup
         with:
           path: _site

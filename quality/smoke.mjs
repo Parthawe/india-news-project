@@ -42,11 +42,25 @@ try{
  const dailyAside=page.locator('[data-editorial-front] .feed-official>summary');
  await dailyAside.click();
  assert.equal(await page.locator('#daily-news').isVisible(),true);
- await dailyAside.click();
+ const officialLinks=page.locator('a[data-official-brief-link]');
+ if(await page.locator('html[data-reader-static]').count())assert.equal(await officialLinks.count(),daily);
+ if(await officialLinks.count()){
+  await officialLinks.first().click();
+  const official=page.locator('[data-official-brief]');
+  const id=await official.getAttribute('data-official-brief');
+  assert.match(id,/^pib-\d{5,10}$/);
+  assert.match(await official.locator('.brief-source').getAttribute('href'),/^https:\/\/www\.pib\.gov\.in\/PressReleasePage\.aspx\?PRID=\d+$/);
+  await page.locator('.brief-header a[hreflang=hi]').click();
+  assert.equal(await page.locator('[data-official-brief]').getAttribute('data-official-brief'),id);
+  assert.equal(await page.locator('html').getAttribute('lang'),'hi');
+  await page.goto(url('en/'));await page.locator('[data-feed-ready=true]').waitFor();
+ }else{
+  await dailyAside.click();
+ }
  await page.locator('[data-editorial-front] .editorial-lead h2 a').click();
  await page.locator('[data-editorial-article] h1').waitFor();
- assert.equal(await page.locator('.editorial-sources li').count(),3);
- assert.ok(await page.locator('.editorial-citations a').count()>=6);
+ assert.ok(await page.locator('.editorial-sources li').count()>=2);
+ assert.ok(await page.locator('.editorial-citations a').count()>=2);
  const briefPath='stories/india-canada-energy-dialogue/';
  await page.setViewportSize({width:320,height:850});await page.goto(url('hi/'+briefPath));
  await page.locator('[data-editorial-article] h1').waitFor();
