@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-11-23",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-07T13:11:37.293Z",
+  "checkedAt": "2026-12-08T02:57:26.636Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -242,7 +242,7 @@
       "kind": "reporting",
       "publishedAt": "2026-11-23T06:00:00.000Z",
       "firstSeenAt": "2026-11-26T16:32:14.081Z",
-      "lastSeenAt": "2026-12-07T12:08:02.421Z",
+      "lastSeenAt": "2026-12-08T02:57:26.636Z",
       "headlineSha256": "bfaaaa95b2afcba01a65835f738122e13bccfa51f2a2341ed67ef9b549d310ce",
       "license": "CC BY-SA 4.0; publisher guidelines apply",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
