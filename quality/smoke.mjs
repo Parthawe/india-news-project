@@ -13,7 +13,7 @@ try{
  await page.locator('.pilot-tools [data-theme-select]').selectOption('dark');await page.waitForFunction(()=>document.documentElement.dataset.theme==='dark');await page.locator('.pilot-tools [data-theme-select]').selectOption('light');await page.waitForFunction(()=>document.documentElement.dataset.theme==='light');
  if(await page.locator('html[data-reader-static]').count()){const snapshot=await(await page.request.get(new URL('news/latest-reporting.json',target).href)).json();assert.equal(await page.locator('.newsroom-checked time').getAttribute('datetime'),snapshot.checkedAt,'homepage must use the exported reporting snapshot');}
  if(await page.locator('[data-desk-comparison] [data-coverage-scope=comparison]').count())assert.match(await page.locator('[data-desk-comparison] .news-coverage-copy').innerText(),/Provisional source assessments/);assert.equal(await page.locator('[data-desk-magazine] img[loading=lazy]').count(),1);
- const leadBox=await page.locator('[data-desk-comparison] h3').boundingBox();assert.ok(leadBox.y+leadBox.height<1000,'reviewed account headline must fit the initial desktop viewport');
+ const leadBox=await page.locator('[data-editorial-front] h2').first().boundingBox();assert.ok(leadBox.y+leadBox.height<1000,'lead article headline must fit the initial desktop viewport');
  const newsroom=page.locator('[data-newsroom-link]');assert.equal(await newsroom.count(),6);assert.equal(await newsroom.locator('[data-label-material="headline"]').count(),6);assert.equal(await page.locator('.feed-official').getAttribute('open'),null);
  const sourceLinks=page.locator('.newsroom-source');assert.equal(await sourceLinks.count(),6);assert.equal(await page.locator('.newsroom-byline [data-examined-material]').count(),6);await sourceLinks.first().click();await page.waitForURL(/\/sources\//);assert.equal(await page.locator('#political-assessment').count(),1);await page.goBack();await page.locator('[data-feed-ready=true]').waitFor();
  const articleSave=page.locator('.newsroom-story [data-save-report]').first();await articleSave.waitFor();await page.waitForFunction(()=>document.querySelector('.newsroom-story [data-save-report]')?.disabled===false);await articleSave.click();assert.equal(await page.evaluate(()=>localStorage.getItem('india-news-reading-v1')),null);await page.locator('[data-feed-view=saved]').click();assert.equal(await page.locator('[data-saved-report-list] article').count(),1);await page.reload();await page.locator('[data-saved-report-list] article').waitFor();assert.equal(await page.locator('[data-saved-count]').innerText(),'1');await page.locator('[data-saved-report-list] [data-save-report]').click();assert.equal(await page.locator('[data-saved-report-list] article').count(),0);await page.locator('[data-feed-view=top]').click();
@@ -39,6 +39,19 @@ try{
  }
  await page.goto(url('en/'));await page.locator('[data-feed-ready=true]').waitFor();
  const daily=await page.locator('#daily-news li').count();assert.ok(daily<=dailyTarget,'daily cap exceeded');
+ const dailyAside=page.locator('[data-editorial-front] .feed-official>summary');
+ await dailyAside.click();
+ assert.equal(await page.locator('#daily-news').isVisible(),true);
+ await dailyAside.click();
+ await page.locator('[data-editorial-front] .editorial-lead h2 a').click();
+ await page.locator('[data-editorial-article] h1').waitFor();
+ assert.equal(await page.locator('.editorial-sources li').count(),3);
+ assert.ok(await page.locator('.editorial-citations a').count()>=6);
+ const briefPath='stories/india-canada-energy-dialogue/';
+ await page.setViewportSize({width:320,height:850});await page.goto(url('hi/'+briefPath));
+ await page.locator('[data-editorial-article] h1').waitFor();
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Hindi article overflows');
+ await page.setViewportSize({width:1440,height:1000});
  await page.goto(url('en/stories/ganga-cleaning/'));await page.locator('[data-comparison-ready=true]').waitFor();assert.ok(await page.locator('.editorial-illustration').count()>0);assert.equal((await page.locator('.illustration-seal').first().getAttribute('href')).replace('/#','#'),new URL('en/method',target).pathname+'#illustrations');assert.ok(await page.locator('[data-compare-source]').count()>=2);
  assert.equal(await page.locator('[data-comparison-unassessed]').isVisible(),true);assert.equal(await page.locator('[data-compare-leaning="left"],[data-compare-leaning="centre"],[data-compare-leaning="right"]').count(),0);
  await page.locator('[data-compare-language]').selectOption('hi');assert.ok(await page.locator('[data-compare-source]:visible').count()>0);
@@ -79,7 +92,7 @@ try{
   await page.setViewportSize({width,height:844});await page.goto(url(lang+'/chat/'));await page.locator('[data-chat-ready=true]').waitFor();
   const send=page.locator('[data-chat-send]'),nav=page.locator('.mobile-bottom-primary'),sendBox=await send.boundingBox(),navBox=await nav.boundingBox();assert.ok(sendBox.y+sendBox.height<=navBox.y,'chat send is covered by bottom navigation');assert.ok(await send.evaluate(el=>{const r=el.getBoundingClientRect(),hit=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return hit===el||el.contains(hit)}),'chat send is not reachable on '+lang+' '+width);
   assert.equal(await page.locator('[data-chat-guide]').getAttribute('open'),null);await page.locator('[data-chat-guide]>summary').click();assert.ok(await page.locator('.chat-context').isVisible());await page.locator('#chat-privacy>summary').click();assert.ok(await page.locator('#chat-privacy a').isVisible());
-  await page.goto(url(lang+'/'));await page.locator('[data-feed-ready=true]').waitFor();const title=await page.locator('[data-desk-comparison] h3').boundingBox();assert.ok(title.y<650,'reviewed account headline pushed too far down on mobile');assert.ok(await page.locator('.mobile-edition-switch').isVisible());assert.equal(await page.locator('.feed-search').isVisible(),false);await page.locator('[data-feed-view="for-you"]').click();assert.ok((await page.locator('[data-feed-heading]').boundingBox()).width>100,'For you heading is clipped');
+  await page.goto(url(lang+'/'));await page.locator('[data-feed-ready=true]').waitFor();const title=await page.locator('[data-editorial-front] h2').first().boundingBox();assert.ok(title.y<650,'lead article headline pushed too far down on mobile');assert.ok(await page.locator('.mobile-edition-switch').isVisible());assert.equal(await page.locator('.feed-search').isVisible(),false);await page.locator('[data-feed-view="for-you"]').click();assert.ok((await page.locator('[data-feed-heading]').boundingBox()).width>100,'For you heading is clipped');
  }
  for(const width of[320,768,1024]){
   await page.setViewportSize({width,height:850});await page.goto(url('en/'));const menu=page.locator('.menu-button');assert.equal(await menu.isVisible(),true,'menu unavailable at '+width);
