@@ -1,0 +1,68 @@
+{
+  "slug": "ongc-sunil-kumar-appointment",
+  "sources": [
+    {
+      "id": "ongc-board",
+      "origin": "ongc-exchange-disclosure",
+      "name": "ONGC board disclosure to NSE and BSE",
+      "url": "https://nsearchives.nseindia.in/corporate/ONGC_07122026101650_chairmanappointment07122026.pdf"
+    },
+    {
+      "id": "pib-meeting",
+      "origin": "petroleum-ministry-meeting-record",
+      "name": "Press Information Bureau meeting account",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346542"
+    }
+  ],
+  "en": {
+    "topic": "Energy & business",
+    "title": "What ONGC’s filing says about its new chairman",
+    "dek": "Sunil Kumar took charge on December 7. The exchange filing sets out the terms of his appointment.",
+    "sections": [
+      {
+        "heading": "The board decision",
+        "text": "ONGC’s board approved Sunil Kumar’s appointment as chairman effective December 7, 2026. Its disclosure says he will serve until his retirement on December 31, 2028, and then on contract, for a combined term of three years or until further orders, whichever comes first.",
+        "sources": [
+          "ongc-board"
+        ]
+      },
+      {
+        "heading": "What the ministry emphasized",
+        "text": "India’s Press Information Bureau said Kumar met petroleum minister Hardeep Singh Puri in New Delhi after taking charge. The ministry’s account emphasizes the meeting and congratulations. The company filing establishes the board decision and the term of appointment. Neither account gives a basis for judging the new chairman’s performance.",
+        "sources": [
+          "pib-meeting",
+          "ongc-board"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "ऊर्जा और कारोबार",
+    "title": "ओएनजीसी के नए अध्यक्ष पर कंपनी की सूचना क्या बताती है",
+    "dek": "सुनील कुमार ने 7 दिसंबर को कार्यभार संभाला। शेयर बाज़ारों को भेजी गई सूचना उनकी नियुक्ति की शर्तें बताती है।",
+    "sections": [
+      {
+        "heading": "बोर्ड का फ़ैसला",
+        "text": "ओएनजीसी के बोर्ड ने सुनील कुमार की अध्यक्ष पद पर नियुक्ति को 7 दिसंबर 2026 से मंज़ूरी दी। कंपनी की सूचना के अनुसार वे 31 दिसंबर 2028 को सेवानिवृत्त होने तक पद पर रहेंगे और उसके बाद अनुबंध पर काम करेंगे। कुल कार्यकाल तीन वर्ष या अगले आदेश तक होगा, जो भी पहले हो।",
+        "sources": [
+          "ongc-board"
+        ]
+      },
+      {
+        "heading": "मंत्रालय ने किस बात पर ज़ोर दिया",
+        "text": "पत्र सूचना कार्यालय के अनुसार कुमार ने कार्यभार संभालने के बाद नई दिल्ली में पेट्रोलियम मंत्री हरदीप सिंह पुरी से मुलाक़ात की। मंत्रालय का विवरण मुलाक़ात और बधाई पर केंद्रित है। कंपनी की सूचना बोर्ड का फ़ैसला और नियुक्ति की शर्तें दर्ज करती है। इनसे नए अध्यक्ष के कामकाज का आकलन नहीं किया जा सकता।",
+        "sources": [
+          "pib-meeting",
+          "ongc-board"
+        ]
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:27:33.479Z",
+    "note": "Checked the ONGC exchange filing and PIB account. Both editions distinguish the board decision and term from ceremonial coverage and future performance.",
+    "revision": "ebb9f9d316e545aa4b50fabe023466954d98a10805e3864f8311aa104e7d76bd"
+  }
+}
