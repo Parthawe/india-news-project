@@ -1,5 +1,5 @@
 import {buildStoryIndex} from './story-index.mjs';
-import Parser from 'rss-parser';import{load}from'cheerio';import{readFile,writeFile,mkdir,readdir}from'node:fs/promises';import{resolve,join}from'node:path';import{indiaDate,canonicalRelease,publisherDate,validItem,selectDaily,renderDaily}from'./daily-core.ts';
+import Parser from 'rss-parser';import{load}from'cheerio';import{readFile,writeFile,mkdir,readdir}from'node:fs/promises';import{resolve,join}from'node:path';import{indiaDate,canonicalRelease,publisherDate,validItem,selectDaily,renderDaily,dailyTarget}from'./daily-core.ts';
 const root=resolve(process.argv[2]||'.');const now=new Date();const day=indiaDate(now);const folder=join(root,'news');await mkdir(folder,{recursive:true});
 async function json(file,fallback){try{return JSON.parse(await readFile(file,'utf8'));}catch{return fallback;}}
 async function save(file,data){await writeFile(file,JSON.stringify(data,null,2)+'\n');}
@@ -11,12 +11,12 @@ for(const source of sources.filter(x=>x.enabled)){
 // Restore the publisher feed's order after bounded concurrent metadata checks.
 candidates.sort((a,b)=>b.publishedDate.localeCompare(a.publishedDate)||Number(b.id.slice(4))-Number(a.id.slice(4)));
 const existing=await json(join(folder,day+'.json'),{items:[]});const seen=new Set();for(const name of await readdir(folder)){if(/^20\d{2}-\d{2}-\d{2}\.json$/.test(name)&&name!==day+'.json'){const previous=await json(join(folder,name),{items:[]});for(const item of previous.items||[])if(validItem(item))seen.add(item.id);}}
-const items=selectDaily(candidates,existing.items||[],day,seen);const edition={version:1,date:day,collectedAt:now.toISOString(),target:5,status:items.length===5?'complete':items.length?'partial':'unavailable',items,feeds};
+const items=selectDaily(candidates,existing.items||[],day,seen);const edition={version:1,date:day,collectedAt:now.toISOString(),target:dailyTarget,status:items.length===dailyTarget?'complete':items.length?'partial':'unavailable',items,feeds};
 if(!candidates.length){console.error(JSON.stringify({date:day,status:'unavailable',feeds}));process.exitCode=1;}else{
  const previousIndex=await json(join(folder,'coverage-index.json'),null);
  const index=buildStoryIndex(previousIndex,candidates,feeds,now);
  await save(join(folder,'coverage-index.json'),index);
  await save(join(folder,day+'.json'),edition);await save(join(folder,'latest.json'),edition);await save(join(folder,'health.json'),{date:day,checkedAt:now.toISOString(),status:edition.status,count:items.length,feeds});
  for(const lang of ['en','hi']){const fragment=renderDaily(edition,lang,process.env.PAGES_BASE_PATH??'/india-news-project');await writeFile(join(folder,`fragment-${lang}.html`),fragment);const file=join(root,lang,'index.html');try{let html=await readFile(file,'utf8');const pattern=/<section\b[^>]*\bid="daily-news"[^>]*>[\s\S]*?<span\b[^>]*\bid="daily-news-end"[^>]*><\/span><\/section>/;if(!pattern.test(html))throw Error('Daily news insertion point missing');html=html.replace(pattern,()=>fragment);await writeFile(file,html);}catch(error){if(error.code!=='ENOENT')throw error;}}
- console.log(JSON.stringify({date:day,status:edition.status,count:items.length,feeds}));if(items.length<5)console.log('::warning::Fewer than five qualified releases; afternoon retry will fill remaining slots.');
+ console.log(JSON.stringify({date:day,status:edition.status,count:items.length,feeds}));if(items.length<dailyTarget)console.log('::warning::Daily batch is below target; the next run checks for more eligible releases.');
 }

@@ -22,6 +22,6 @@ P0: private data exposure, unexpected spending or widespread unavailable reading
 
 ## Health evidence
 
-Actions status, `/news/health.json`, `/news/coverage-index.json`, a valid five-item daily cap, and browser smoke results. A successful HTTP request alone does not establish correct analysis, source completeness, translated accuracy or full-text extraction.
+Actions status, `/news/health.json`, `/news/coverage-index.json`, a valid 15-item daily cap, and browser smoke results. A successful HTTP request alone does not establish correct analysis, source completeness, translated accuracy or full-text extraction.
 
 Production workflow failures create or update one sanitised public incident through `Production failure triage`. Only the main production workflow is eligible; PR failures do not open production incidents. The bot includes the run URL and conclusion, never logs or report text. It does not claim to diagnose, fix or close the incident. Recovery and follow-up remain a separate AI operating task.

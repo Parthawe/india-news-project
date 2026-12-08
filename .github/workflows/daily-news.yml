@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    # 08:15 and 14:15 India time. The second run fills gaps, never adds a second five.
-    - cron: '45 2,8 * * *'
+    # 08:15, 14:15 and 20:15 India time. Later runs fill the same daily batch.
+    - cron: '45 2,8,14 * * *'
     # Selected reporting feeds refresh hourly; GitHub scheduling may be delayed.
     - cron: '17 * * * *'
   workflow_dispatch:
@@ -39,8 +39,8 @@ jobs:
         run: npm ci --prefix quality --ignore-scripts
       - name: Test selection and evidence safeguards
         run: npm test --prefix automation
-      - name: Collect up to five official updates
-        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '45 2,8 * * *')
+      - name: Collect up to 15 official updates
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '45 2,8,14 * * *')
         run: node automation/daily-news.mjs .
       - name: Collect approved reporting feeds
         if: github.event_name != 'push'
