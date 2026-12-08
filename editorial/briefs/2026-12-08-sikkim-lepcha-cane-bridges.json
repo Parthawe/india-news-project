@@ -1,0 +1,68 @@
+{
+  "slug": "sikkim-lepcha-cane-bridges",
+  "sources": [
+    {
+      "id": "idr-reporting",
+      "origin": "idr-dzongu-interviews",
+      "name": "Aakriti Thatal, India Development Review",
+      "url": "https://idronline.org/article/technology/ru-soam-an-engineering-marvel-of-the-lepcha-people-in-north-sikkim/"
+    },
+    {
+      "id": "unesco-project",
+      "origin": "unesco-sikkim-research-record",
+      "name": "UNESCO and the Government of Sikkim",
+      "url": "https://www.unesco.org/en/articles/unesco-and-government-sikkim-partner-document-engineering-practices-ru-soam"
+    }
+  ],
+  "en": {
+    "topic": "Infrastructure & climate",
+    "title": "What Sikkim’s cane footbridges can teach about disaster recovery",
+    "dek": "Lepcha builders describe restoring crossings after the 2023 flood. A separate project will study how the bridges are built.",
+    "sections": [
+      {
+        "heading": "Restoring a local crossing",
+        "text": "After the October 2023 glacial-lake outburst flood cut roads in North Sikkim, residents in Dzongu built a traditional Ru-Soam crossing, India Development Review reported. Its interviews describe a cane-and-bamboo footbridge for people on foot and the risks builders faced during construction.",
+        "sources": [
+          "idr-reporting"
+        ]
+      },
+      {
+        "heading": "What researchers are examining",
+        "text": "In April 2026, UNESCO and the Sikkim government announced a project, supported by Airbnb, to document the bridges and study how their design could inform disaster preparedness. The local reporting describes particular crossings. The project announcement describes planned research. Those accounts provide no load comparisons with modern bridges or evidence that footbridges can replace permanent roads.",
+        "sources": [
+          "unesco-project",
+          "idr-reporting"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "बुनियादी ढाँचा और जलवायु",
+    "title": "आपदा के बाद रास्ते जोड़ने में सिक्किम के बेंत के पुलों से क्या सीख मिलती है",
+    "dek": "लेपचा कारीगरों ने बताया कि 2023 की बाढ़ के बाद उन्होंने नदी पार करने का रास्ता कैसे बनाया। एक अलग परियोजना इन पुलों की बनावट का अध्ययन करेगी।",
+    "sections": [
+      {
+        "heading": "लोगों ने रास्ता कैसे जोड़ा",
+        "text": "इंडिया डेवलपमेंट रिव्यू के मुताबिक, अक्टूबर 2023 में हिमनदीय झील फटने से आई बाढ़ ने उत्तर सिक्किम की सड़कें काट दीं। इसके बाद ज़ोंगू के लोगों ने नदी पार करने के लिए एक पारंपरिक रू-सोआम बनाया। रिपोर्ट में कारीगर बेंत और बाँस से बने पैदल पुल और उसे बनाते समय उठाए गए जोखिमों का वर्णन करते हैं।",
+        "sources": [
+          "idr-reporting"
+        ]
+      },
+      {
+        "heading": "शोधकर्ता क्या परख रहे हैं",
+        "text": "अप्रैल 2026 में यूनेस्को और सिक्किम सरकार ने एयरबीएनबी के सहयोग से इन पुलों का दस्तावेज़ तैयार करने की परियोजना घोषित की। इसमें देखा जाएगा कि उनकी बनावट से आपदा की तैयारी में क्या सीख मिल सकती है। घोषणा प्रस्तावित शोध बताती है और स्थानीय रिपोर्ट कुछ खास पुलों का अनुभव दर्ज करती है। इनसे आधुनिक पुलों की तुलना में भार सहने की क्षमता या स्थायी सड़कों की जगह लेने की संभावना तय नहीं होती।",
+        "sources": [
+          "unesco-project",
+          "idr-reporting"
+        ]
+      }
+    ]
+  },
+  "date": "2026-12-08",
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T18:27:33.479Z",
+    "note": "Checked IDR’s builder interviews and UNESCO’s independent announcement. Both editions separate accounts of actual crossings from planned engineering evaluation.",
+    "revision": "f6a877f278b19720c71c263adf740fbaeff1d3dd50cb84ec0a56d1a54df0f5e4"
+  }
+}
