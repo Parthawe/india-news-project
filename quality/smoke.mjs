@@ -2,8 +2,41 @@ import assert from'node:assert/strict';import{chromium}from'playwright';
 const base=process.env.QA_BASE_URL;if(!base)throw Error('QA_BASE_URL is required');const target=new URL(base.endsWith('/')?base:base+'/');let serving=false;for(let attempt=0;attempt<40;attempt++){try{const r=await fetch(new URL('en/',target),{signal:AbortSignal.timeout(1000)});const ok=r.ok;await r.body?.cancel();if(ok){serving=true;break;}}catch{}await new Promise(resolve=>setTimeout(resolve,250));}if(!serving)throw Error('Reader preview unavailable');const browser=await chromium.launch();const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage();const errors=[];
 page.on('pageerror',error=>errors.push(error.message));
 // Browser smoke never starts model inference, reads external publishers or sends mail.
-await context.route('**/*',route=>{const u=new URL(route.request().url());return u.origin===target.origin?route.continue():route.abort();});
+const routeLocalOnly = context => context.route('**/*', route => {
+ const requestUrl = new URL(route.request().url());
+ return requestUrl.origin === target.origin ? route.continue() : route.abort();
+});
+await routeLocalOnly(context);
 const url=path=>new URL(path,target).href;
+const comparisonFixture = {
+ id: 'thiruparankundram-compliance',
+ expiresAt: '2026-12-03T23:26:54.726Z',
+ freshAt: new Date('2026-12-03T23:26:53.726Z'),
+ expiredAt: new Date('2026-12-03T23:26:55.726Z'),
+};
+async function withFixturePage(time, run) {
+ const fixtureContext = await browser.newContext({viewport: {width: 1440, height: 1000}});
+ try {
+  await routeLocalOnly(fixtureContext);
+  const fixturePage = await fixtureContext.newPage();
+  fixturePage.on('pageerror', error => errors.push(error.message));
+  await fixturePage.clock.setFixedTime(time);
+  await run(fixturePage);
+ } finally {
+  await fixtureContext.close();
+ }
+}
+async function openComparison(page) {
+ await page.goto(url('en/comparisons/'));
+ assert.equal(await page.locator('[data-comparison-entry]').count(), 1);
+ assert.equal(await page.locator('[data-comparison-draft]').count(), 1);
+ await page.locator('[data-comparison-entry] h3 a').click();
+ assert.ok(new URL(page.url()).pathname.includes('/' + comparisonFixture.id + '/'));
+ const comparison = page.locator('[data-approved-comparison]');
+ await comparison.waitFor();
+ assert.equal(await comparison.getAttribute('data-review-expires'), comparisonFixture.expiresAt);
+ return comparison;
+}
 try{
  await page.goto(url('en/privacy/'));if(await page.locator('html[data-reader-static]').count()){await page.locator('[data-analytics-toggle]').click();assert.match(await page.locator('[data-analytics-status]').innerText(),/Analytics is off/);assert.equal(await page.evaluate(()=>localStorage.getItem('uin-analytics-opt-out-v1')),'off');await page.locator('[data-analytics-toggle]').click();assert.equal(await page.evaluate(()=>localStorage.getItem('uin-analytics-opt-out-v1')),null);}
  await page.goto(url('en/'));await page.locator('[data-feed-ready=true]').waitFor();assert.equal(await page.evaluate(()=>localStorage.getItem('india-news-reading-v1')),null);
@@ -15,7 +48,57 @@ try{
  const sourceLinks=page.locator('.newsroom-source');assert.equal(await sourceLinks.count(),6);assert.equal(await page.locator('.newsroom-byline [data-examined-material]').count(),6);await sourceLinks.first().click();await page.waitForURL(/\/sources\//);assert.equal(await page.locator('#political-assessment').count(),1);await page.goBack();await page.locator('[data-feed-ready=true]').waitFor();
  const articleSave=page.locator('.newsroom-story [data-save-report]').first();await articleSave.waitFor();await page.waitForFunction(()=>document.querySelector('.newsroom-story [data-save-report]')?.disabled===false);await articleSave.click();assert.equal(await page.evaluate(()=>localStorage.getItem('india-news-reading-v1')),null);await page.locator('[data-feed-view=saved]').click();assert.equal(await page.locator('[data-saved-report-list] article').count(),1);await page.reload();await page.locator('[data-saved-report-list] article').waitFor();assert.equal(await page.locator('[data-saved-count]').innerText(),'1');await page.locator('[data-saved-report-list] [data-save-report]').click();assert.equal(await page.locator('[data-saved-report-list] article').count(),0);await page.locator('[data-feed-view=top]').click();
  await page.locator('[data-feed-view=for-you]').click();await page.locator('[data-current-publishers] input').first().waitFor();await page.locator('[data-current-preferences] [name=pending]').check();const chosenGroup=await page.locator('[data-current-publishers] input').first().getAttribute('value');await page.locator('[data-current-publishers] input').first().check();await page.locator('[data-current-preferences] button[type=submit]').click();assert.ok(await page.locator('[data-current-report-list] article').count()>0);assert.ok((await page.locator('[data-current-report-list] article').evaluateAll(rows=>rows.map(r=>r.getAttribute('data-current-group')))).every(g=>g===chosenGroup));await page.reload();await page.locator('[data-current-report-list] article').first().waitFor();assert.equal(await page.locator('[data-current-preferences] [name=pending]').isChecked(),true);await page.locator('[data-feed-view=top]').click();
- await page.goto(url('en/comparisons/'));assert.equal(await page.locator('[data-comparison-entry]').count(),1);assert.equal(await page.locator('[data-comparison-draft]').count(),1);await page.locator('[data-comparison-entry] h3 a').click();await page.locator('[data-approved-comparison]').waitFor();assert.equal(await page.locator('[data-event-reports] li').count(),7);assert.equal(await page.locator('.comparison-timeline li').count(),8);await page.locator('.comparison-account-picker>summary').click();await page.locator('[data-account-option]').nth(0).check();await page.locator('[data-account-option]').nth(3).check();await page.locator('[data-accounts-compare]').click();assert.equal(await page.locator('[data-event-reports] li:visible').count(),2);assert.match(page.url(),/reports=/);await page.reload();await page.waitForFunction(()=>document.querySelector('[data-approved-comparison]')?.dataset.accountMode==='selected');assert.equal(await page.locator('[data-event-reports] li:visible').count(),2);await page.locator('.comparison-account-picker>summary').click();await page.locator('[data-accounts-reset]').click();assert.equal(await page.locator('[data-event-reports] li').count(),7);await page.locator('[data-account-option]').nth(0).check();await page.locator('[data-account-option]').nth(1).check();await page.locator('[data-accounts-compare]').click();assert.deepEqual(await page.locator('[data-account-tab]').allTextContents(),['Organiser · 1','Organiser · 2']);assert.notEqual(await page.locator('[data-account-tab]').nth(0).getAttribute('aria-label'),await page.locator('[data-account-tab]').nth(1).getAttribute('aria-label'));assert.equal(await page.locator('[data-event-reports] .news-report-category:visible').count(),2);await page.locator('[data-accounts-reset]').click();await page.locator('[data-event-cohort=centre]').click();assert.match(await page.locator('[data-event-filter-status]').innerText(),/No report from this cohort/);await page.locator('[data-event-cohort=right]').click();assert.match(await page.locator('[data-event-filter-status]').innerText(),/5 reports/);await page.locator('[data-event-cohort=all]').click();assert.equal(await page.locator('[data-comparison-source-evidence]').count(),7);await page.locator('[data-event-cohort=right]').click();assert.match(page.url(),/#perspective-right$/);await page.reload();await page.waitForFunction(()=>document.querySelector('[data-event-cohort=right]')?.getAttribute('aria-pressed')==='true');assert.match(await page.locator('[data-event-filter-status]').innerText(),/5 reports/);await page.locator('[data-comparison-headlines]').click();assert.equal(await page.locator('[data-event-reports] [data-report-framing]:visible').count(),0);assert.match(page.url(),/view=headlines/);await page.reload();await page.waitForFunction(()=>document.querySelector('[data-comparison-headlines]')?.getAttribute('aria-pressed')==='true');await page.locator('[data-comparison-headlines]').click();assert.ok(await page.locator('[data-event-reports] [data-report-framing]:visible').count()>0);await page.goto(url('en/'));await page.locator('[data-feed-ready=true]').waitFor();
+ await withFixturePage(comparisonFixture.freshAt, async page => {
+  await openComparison(page);
+  await page.locator('.comparison-account-picker > summary').waitFor();
+  assert.equal(await page.locator('[data-event-reports] li').count(),7);
+  assert.equal(await page.locator('.comparison-timeline li').count(),8);
+  await page.locator('.comparison-account-picker>summary').click();
+  await page.locator('[data-account-option]').nth(0).check();
+  await page.locator('[data-account-option]').nth(3).check();
+  await page.locator('[data-accounts-compare]').click();
+  assert.equal(await page.locator('[data-event-reports] li:visible').count(),2);
+  assert.match(page.url(),/reports=/);
+  await page.reload();
+  await page.waitForFunction(()=>document.querySelector('[data-approved-comparison]')?.dataset.accountMode==='selected');
+  assert.equal(await page.locator('[data-event-reports] li:visible').count(),2);
+  await page.locator('.comparison-account-picker>summary').click();
+  await page.locator('[data-accounts-reset]').click();
+  assert.equal(await page.locator('[data-event-reports] li').count(),7);
+  await page.locator('[data-account-option]').nth(0).check();
+  await page.locator('[data-account-option]').nth(1).check();
+  await page.locator('[data-accounts-compare]').click();
+  assert.deepEqual(await page.locator('[data-account-tab]').allTextContents(),['Organiser · 1','Organiser · 2']);
+  assert.notEqual(await page.locator('[data-account-tab]').nth(0).getAttribute('aria-label'),await page.locator('[data-account-tab]').nth(1).getAttribute('aria-label'));
+  assert.equal(await page.locator('[data-event-reports] .news-report-category:visible').count(),2);
+  await page.locator('[data-accounts-reset]').click();
+  await page.locator('[data-event-cohort=centre]').click();
+  assert.match(await page.locator('[data-event-filter-status]').innerText(),/No report from this cohort/);
+  await page.locator('[data-event-cohort=right]').click();
+  assert.match(await page.locator('[data-event-filter-status]').innerText(),/5 reports/);
+  await page.locator('[data-event-cohort=all]').click();
+  assert.equal(await page.locator('[data-comparison-source-evidence]').count(),7);
+  await page.locator('[data-event-cohort=right]').click();
+  assert.match(page.url(),/#perspective-right$/);
+  await page.reload();
+  await page.waitForFunction(()=>document.querySelector('[data-event-cohort=right]')?.getAttribute('aria-pressed')==='true');
+  assert.match(await page.locator('[data-event-filter-status]').innerText(),/5 reports/);
+  await page.locator('[data-comparison-headlines]').click();
+  assert.equal(await page.locator('[data-event-reports] [data-report-framing]:visible').count(),0);
+  assert.match(page.url(),/view=headlines/);
+  await page.reload();
+  await page.waitForFunction(()=>document.querySelector('[data-comparison-headlines]')?.getAttribute('aria-pressed')==='true');
+  await page.locator('[data-comparison-headlines]').click();
+  assert.ok(await page.locator('[data-event-reports] [data-report-framing]:visible').count()>0);
+ });
+ await withFixturePage(comparisonFixture.expiredAt, async page => {
+  const comparison = await openComparison(page);
+  await comparison.locator('[data-review-unavailable]').waitFor({state: 'visible'});
+  await comparison.locator('.comparison-account-picker').waitFor({state: 'hidden'});
+  assert.equal(await comparison.locator('.comparison-account-picker').count(), 1);
+ });
+ console.log('Reviewed comparison fixture passed before and after expiry.');
+ await page.goto(url('en/'));await page.locator('[data-feed-ready=true]').waitFor();
  const daily=await page.locator('#daily-news li').count();assert.ok(daily<=5,'daily cap exceeded');
  await page.goto(url('en/stories/ganga-cleaning/'));await page.locator('[data-comparison-ready=true]').waitFor();assert.ok(await page.locator('.editorial-illustration').count()>0);assert.equal((await page.locator('.illustration-seal').first().getAttribute('href')).replace('/#','#'),new URL('en/method',target).pathname+'#illustrations');assert.ok(await page.locator('[data-compare-source]').count()>=2);
  assert.equal(await page.locator('[data-comparison-unassessed]').isVisible(),true);assert.equal(await page.locator('[data-compare-leaning="left"],[data-compare-leaning="centre"],[data-compare-leaning="right"]').count(),0);
@@ -48,7 +131,42 @@ try{
  for(const path of ['hi/design-system/','hi/latest/']){await page.setViewportSize({width:320,height:760});await page.goto(url(path));assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),path+' overflows');}
  await page.goto(url('en/chat/'));await page.locator('[data-chat-ready=true]').waitFor();await page.route('**/api/chat',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({mode:'source_search',reason:'Test fixture: source search results',checkedAt:'2026-11-18T12:00:00Z',sources:[{id:'fixture',title:'Labelled QA source fixture',url:'https://www.pib.gov.in/',publisher:'QA fixture',publishedAt:'2026-11-18',kind:'headline',examinedText:'QA fixture'}],statements:[],limitations:'Fixture only; no model called.',politicalLeaning:'unassessed',model:null})}));await page.locator('[data-chat-starter]').first().click();assert.ok((await page.locator('#inp-question').inputValue()).length>3);await page.locator('[name=searchOnly]').check();await page.locator('[data-chat-send]').click();await page.locator('.chat-message--assistant').waitFor();assert.match(await page.locator('.chat-message--assistant').innerText(),/Test fixture/);assert.match(await page.locator('.chat-material-summary').innerText(),/1 headline/);assert.equal(await page.locator('.chat-search-results li').count(),1);assert.match(await page.locator('.chat-search-results').innerText(),/Labelled QA source fixture/);assert.ok((await page.locator('.chat-search-review').getAttribute('href')).includes('article-review/?url='));await page.locator('[data-chat-followup]').first().click();assert.match(await page.locator('#inp-question').inputValue(),/Compare the framing/);assert.equal(await page.locator('.chat-message--assistant').count(),1);await page.locator('.chat-reading-limits summary').click();assert.match(await page.locator('.chat-reading-limits').innerText(),/Headlines alone/);await page.locator('[data-chat-clear]').click();assert.equal(await page.locator('.chat-message').count(),0);assert.equal(await page.locator('[data-chat-welcome]').isVisible(),true);
  const recoveredQuestion='Explain this collected reporting';let recoveryCalls=0;await page.route('**/api/chat',route=>{recoveryCalls++;const request=route.request().postDataJSON();assert.equal(request.question,recoveredQuestion);if(recoveryCalls===1)return route.fulfill({status:503,contentType:'application/json',body:JSON.stringify({error:'Labelled QA service failure'})});assert.equal(request.mode,'search');return route.fulfill({contentType:'application/json',body:JSON.stringify({mode:'source_search',sources:[],statements:[],limitations:'Fixture: no matches.',politicalLeaning:'unassessed',checkedAt:null,model:null})});});await page.locator('[name=searchOnly]').uncheck();await page.locator('#inp-question').fill(recoveredQuestion);await page.locator('[data-chat-send]').click();await page.locator('[data-chat-recovery]').waitFor();assert.equal(await page.locator('#inp-question').inputValue(),recoveredQuestion);await page.locator('[data-chat-recovery]').click();await page.locator('.chat-search-results').waitFor();assert.equal(recoveryCalls,2);assert.equal(await page.locator('[name=searchOnly]').isChecked(),true);await page.locator('[data-chat-clear]').click();
- const reviewedResponse=await page.request.get(url('chat/comparisons.json'));assert.ok(reviewedResponse.ok());const reviewedCatalogue=await reviewedResponse.json(),reviewed=reviewedCatalogue.comparisons.find(c=>c.language==='en'&&Date.parse(c.review.expiresAt)>=Date.now());if(reviewed){await page.route('**/api/chat',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({mode:'answer',delivery:'reviewed_comparison',comparison:{...reviewed,focus:'assessments'},sources:[{id:'comparison-'+reviewed.id,title:reviewed.title,url:reviewed.url,publisher:'UIN',publishedAt:reviewed.review.reviewedAt,kind:'reviewed_comparison',examinedText:reviewed.summary}],statements:[{text:reviewed.summary.slice(0,900),evidence:[{id:'comparison-'+reviewed.id,quote:reviewed.summary.slice(0,240)}]}],limitations:'Labelled QA transport fixture using the published reviewed sample.',politicalLeaning:'unassessed',checkedAt:reviewed.review.reviewedAt,model:null})}));await page.locator('[name=searchOnly]').uncheck();await page.locator('#inp-question').fill('Show a reviewed comparison across newsrooms.');await page.locator('[data-chat-send]').click();await page.locator('[data-chat-comparison]').waitFor();assert.equal(await page.locator('.chat-comparison-account').count(),new Set(reviewed.reports.map(r=>r.publisherGroup)).size);assert.match(await page.locator('.chat-comparison-legend').innerText(),/Centre 0%/);await page.locator('.chat-source-evidence>summary').first().click();assert.ok(await page.locator('.chat-source-evidence[open] a').count()>1);await page.locator('[data-chat-followup]').first().click();assert.match(await page.locator('#inp-question').inputValue(),/Thiruparankundram/);await page.locator('[data-chat-send]').click();await page.waitForFunction(()=>document.querySelectorAll('[data-chat-comparison]').length===2);assert.equal(await page.locator('.chat-previous-answer:not([open])').count(),1);assert.equal(await page.locator('.chat-comparison-account:visible').count(),4);assert.equal(await page.locator('.chat-thread').evaluate(e=>getComputedStyle(e).overflowY),'visible');await page.locator('.chat-previous-answer>summary').click();assert.equal(await page.locator('.chat-previous-answer[open]').count(),1);await page.locator('[data-chat-clear]').click();}
+ await withFixturePage(comparisonFixture.freshAt, async page => {
+  await page.goto(url('en/chat/'));
+  await page.locator('[data-chat-ready=true]').waitFor();
+  const response = await page.request.get(url('chat/comparisons.json'));
+  assert.ok(response.ok());
+  const catalogue = await response.json();
+  const fixtureTime = comparisonFixture.freshAt.getTime();
+  const reviewed = catalogue.comparisons.find(entry =>
+   entry.id === comparisonFixture.id &&
+   entry.language === 'en' &&
+   entry.review.expiresAt === comparisonFixture.expiresAt &&
+   Date.parse(entry.review.reviewedAt) <= fixtureTime &&
+   fixtureTime < Date.parse(entry.review.expiresAt));
+  assert.ok(reviewed, 'Expected an eligible English reviewed-answer fixture');
+  await page.route('**/api/chat',route=>route.fulfill({contentType:'application/json',body:JSON.stringify({mode:'answer',delivery:'reviewed_comparison',comparison:{...reviewed,focus:'assessments'},sources:[{id:'comparison-'+reviewed.id,title:reviewed.title,url:reviewed.url,publisher:'UIN',publishedAt:reviewed.review.reviewedAt,kind:'reviewed_comparison',examinedText:reviewed.summary}],statements:[{text:reviewed.summary.slice(0,900),evidence:[{id:'comparison-'+reviewed.id,quote:reviewed.summary.slice(0,240)}]}],limitations:'Labelled QA transport fixture using the published reviewed sample.',politicalLeaning:'unassessed',checkedAt:reviewed.review.reviewedAt,model:null})}));
+  await page.locator('[name=searchOnly]').uncheck();
+  await page.locator('#inp-question').fill('Show a reviewed comparison across newsrooms.');
+  await page.locator('[data-chat-send]').click();
+  await page.locator('[data-chat-comparison]').waitFor();
+  assert.equal(await page.locator('.chat-comparison-account').count(),new Set(reviewed.reports.map(r=>r.publisherGroup)).size);
+  assert.match(await page.locator('.chat-comparison-legend').innerText(),/Centre 0%/);
+  await page.locator('.chat-source-evidence>summary').first().click();
+  assert.ok(await page.locator('.chat-source-evidence[open] a').count()>1);
+  await page.locator('[data-chat-followup]').first().click();
+  assert.match(await page.locator('#inp-question').inputValue(),/Thiruparankundram/);
+  await page.locator('[data-chat-send]').click();
+  await page.waitForFunction(()=>document.querySelectorAll('[data-chat-comparison]').length===2);
+  assert.equal(await page.locator('.chat-previous-answer:not([open])').count(),1);
+  assert.equal(await page.locator('.chat-comparison-account:visible').count(),4);
+  assert.equal(await page.locator('.chat-thread').evaluate(e=>getComputedStyle(e).overflowY),'visible');
+  await page.locator('.chat-previous-answer>summary').click();
+  assert.equal(await page.locator('.chat-previous-answer[open]').count(),1);
+  await page.locator('[data-chat-clear]').click();
+ });
+ console.log('Ask UIN reviewed-answer fixture passed.');
+
 
 
  for(const path of ['hi/chat/','hi/brand/']){await page.setViewportSize({width:320,height:760});await page.goto(url(path));await page.locator('h1').waitFor();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),path+' overflows');}
