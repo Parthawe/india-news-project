@@ -1,3 +1,4 @@
+import {applyStoryCoverage} from './apply-story-coverage.mjs';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -195,6 +196,11 @@ export async function publishEditorial(root, base = '/india-news-project', now =
     }
     $home('<a class="editorial-archive-link"></a>').attr('href', `${base}/${lang}/articles/`)
       .text(lang === 'hi' ? 'सभी लेख' : 'All articles').appendTo(lead);
+    const updates=$home('[data-editorial-front] .editorial-updates');
+    const compareUrl=`${base}/${lang}/latest/#publisher-perspectives`;
+    if(updates.length && !updates.find('a[href$="#publisher-perspectives"]').length){
+      updates.append($home('<a></a>').attr('href',compareUrl).text(lang==='hi'?'वाम, मध्य और दक्षिण की कवरेज की तुलना करें':'Compare left, centre and right coverage'));
+    }
     await writeFile(homePath, $home.html());
   }
   return { published: briefs.length, lead: briefs[0].slug };
@@ -202,5 +208,7 @@ export async function publishEditorial(root, base = '/india-news-project', now =
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const root = resolve(process.argv[2] || '.');
-  console.log(JSON.stringify(await publishEditorial(root, process.env.PAGES_BASE_PATH ?? '/india-news-project')));
+  const base=process.env.PAGES_BASE_PATH ?? '/india-news-project';
+  console.log(JSON.stringify(await publishEditorial(root, base)));
+  await applyStoryCoverage(root,base);
 }

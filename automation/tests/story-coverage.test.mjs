@@ -1,0 +1,23 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {load} from 'cheerio';
+import {renderStoryCoverage} from '../story-coverage.mjs';
+
+test('unmatched stories and official briefs have no numeric coverage claims in either language',()=>{
+  for(const lang of ['en','hi']){
+    const $=load(renderStoryCoverage('unmatched',lang,'',0,[]));
+    assert.equal($('[data-story-coverage]').length,1);
+    assert.equal($('.story-spectrum-empty span').length,3);
+    assert.doesNotMatch($.text(),/%/);
+  }
+});
+
+test('only the selected approved event can contribute reports, and expired samples lose their shares',()=>{
+  const reports=['one','two'].map(publisher=>({publisher,publisherGroup:publisher,url:'https://example.org/'+publisher,title:publisher}));
+  const sample={id:'matched',comparison:reports,urls:reports.map(r=>r.url),review:{type:'ai_editorial',humanReviewed:false,evidenceHash:'a'.repeat(64),reviewedAt:'2026-11-25',expiresAt:'2026-12-01'}};
+  for(const [slug,now,count] of [['matched','2026-11-26',2],['other','2026-11-26',0],['matched','2026-12-02',0]]){
+    const $=load(renderStoryCoverage(slug,'en','',Date.parse(now),[sample]));
+    assert.equal($('[data-perspective] li').length,count);
+    assert.equal($('[data-coverage-event]').length,count?1:0);
+  }
+});
