@@ -1,0 +1,206 @@
+import { createHash } from 'node:crypto';
+import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { load } from 'cheerio';
+
+const editions = ['en', 'hi'];
+const templateSlug = 'india-canada-energy-dialogue';
+const sourceIdPattern = /^[a-z][a-z0-9-]{1,39}$/;
+const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const text = (value, max) => typeof value === 'string' && value === value.trim() && value.length > 0 && value.length <= max;
+const date = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && new Date(value).toJSON()?.slice(0, 10) === value;
+
+function evidenceURL(value) {
+  if (!text(value, 900)) return false;
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.username && !url.password && !url.port && url.hostname.includes('.');
+  } catch {
+    return false;
+  }
+}
+
+export function editorialRevision(brief) {
+  const approvedContent = [brief.slug, brief.date, brief.sources, brief.en, brief.hi];
+  return createHash('sha256').update(JSON.stringify(approvedContent)).digest('hex');
+}
+
+export function validateEditorialBrief(brief, now = new Date()) {
+  if (!brief || !slugPattern.test(brief.slug ?? '') || !text(brief.slug, 72) || !date(brief.date)) {
+    throw Error('Editorial brief needs a URL-safe slug and a publication date');
+  }
+  const reviewed = Date.parse(brief.review?.at);
+  if (brief.review?.decision !== 'publish' || !Number.isFinite(reviewed) || reviewed > now.getTime() ||
+      new Date(reviewed).toISOString() !== brief.review.at ||
+      brief.date < new Date(reviewed).toISOString().slice(0, 10) || !text(brief.review?.note, 600) || brief.review?.revision !== editorialRevision(brief)) {
+    throw Error(brief.slug + ': missing current editorial decision');
+  }
+  if (!Array.isArray(brief.sources) || brief.sources.length < 2 || brief.sources.length > 8) {
+    throw Error(brief.slug + ': cite between two and eight examined sources');
+  }
+  const ids = new Set(), urls = new Set(), origins = new Set();
+  for (const source of brief.sources) {
+    if (!sourceIdPattern.test(source?.id ?? '') || !sourceIdPattern.test(source.origin ?? '') ||
+        !text(source.name, 140) || !evidenceURL(source.url) || ids.has(source.id) || urls.has(source.url)) {
+      throw Error(brief.slug + ': invalid or duplicate evidence source');
+    }
+    ids.add(source.id);
+    urls.add(source.url);
+    origins.add(source.origin);
+  }
+  if (origins.size < 2 || new Set(brief.sources.map(source => new URL(source.url).hostname.replace(/^www\./, ''))).size < 2) {
+    throw Error(brief.slug + ': use two independent evidence origins');
+  }
+  for (const lang of editions) {
+    const copy = brief[lang];
+    if (!text(copy?.topic, 90) || !text(copy.title, 180) || !text(copy.dek, 350) ||
+        !Array.isArray(copy.sections) || copy.sections.length < 2 || copy.sections.length > 5) {
+      throw Error(brief.slug + ': missing ' + lang + ' edition');
+    }
+    const used = new Set();
+    for (const section of copy.sections) {
+      if (!text(section?.heading, 100) || !text(section.text, 1900) ||
+          !Array.isArray(section.sources) || section.sources.length === 0 ||
+          new Set(section.sources).size !== section.sources.length || !section.sources.every(id => ids.has(id))) {
+        throw Error(brief.slug + ': each section needs valid evidence references');
+      }
+      section.sources.forEach(id => used.add(id));
+    }
+    if (used.size !== ids.size) throw Error(brief.slug + ': use every listed source in each edition');
+  }
+  if (!/\p{Script=Devanagari}/u.test(brief.hi.title) || brief.hi.sections.some(section => !/\p{Script=Devanagari}/u.test(section.text))) {
+    throw Error(brief.slug + ': Hindi copy is missing');
+  }
+  return brief;
+}
+
+function dateLabel(value, lang) {
+  return new Intl.DateTimeFormat(lang === 'hi' ? 'hi-IN' : 'en-IN', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(value));
+}
+
+function fillStory($, brief, lang, base) {
+  const copy = brief[lang];
+  const title = copy.title + ' · Unfiltered India News';
+  const label = lang === 'hi' ? { home: 'मुखपृष्ठ', sources: 'स्रोत' } : { home: 'Home', sources: 'Sources' };
+  const story = $('<article class="editorial-article" data-editorial-article></article>');
+  const header = $('<header class="page-head"></header>').appendTo(story);
+  $('<a></a>').attr('href', `${base}/${lang}/`).text(label.home).appendTo(header);
+  $('<p class="editorial-kicker"></p>').text(copy.topic).appendTo(header);
+  $('<h1></h1>').text(copy.title).appendTo(header);
+  $('<p class="lead"></p>').text(copy.dek).appendTo(header);
+  $('<p class="editorial-meta"></p>').append($('<time></time>').attr('datetime', brief.date).text(dateLabel(brief.date, lang))).appendTo(header);
+  const body = $('<div class="editorial-article-body"></div>').appendTo(story);
+  const byId = new Map(brief.sources.map(source => [source.id, source]));
+  const linked = source => $('<li></li>').append($('<a></a>').attr('href', source.url).text(source.name));
+  for (const section of copy.sections) {
+    const node = $('<section></section>').appendTo(body);
+    $('<h2></h2>').text(section.heading).appendTo(node);
+    $('<p></p>').text(section.text).appendTo(node);
+    const list = $('<ul class="editorial-citations"></ul>').attr('aria-label', label.sources).appendTo(node);
+    for (const id of section.sources) list.append(linked(byId.get(id)));
+  }
+  const aside = $('<aside class="editorial-sources"></aside>').appendTo(body);
+  $('<h2></h2>').text(label.sources).appendTo(aside);
+  const sources = $('<ul></ul>').appendTo(aside);
+  for (const source of brief.sources) sources.append(linked(source));
+  $('#main').empty().append(story);
+  $('title').text(title);
+  $('meta[property="og:title"], meta[name="twitter:title"]').attr('content', title);
+  $('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]').attr('content', copy.dek);
+}
+
+async function writeArchive(root, template, briefs, lang, base) {
+  const $ = load(template.replaceAll('stories/' + templateSlug, 'articles'));
+  const title = lang === 'hi' ? 'समाचार लेख' : 'News articles';
+  const article = $('<article class="editorial-article"></article>');
+  const header = $('<header class="page-head"></header>').appendTo(article);
+  $('<h1></h1>').text(title).appendTo(header);
+  const list = $('<ul class="editorial-article-body"></ul>').appendTo(article);
+  const entries = briefs.map(brief => ({ slug: brief.slug, title: brief[lang].title, date: brief.date }));
+  entries.push({
+    slug: templateSlug,
+    title: lang === 'hi' ? 'भारत–कनाडा ऊर्जा वार्ता' : 'India–Canada energy talks',
+    date: '2026-12-08',
+  });
+  entries.sort((a, b) => b.date.localeCompare(a.date));
+  for (const entry of entries) {
+    const row = $('<li></li>').appendTo(list);
+    $('<a></a>').attr('href', `${base}/${lang}/stories/${entry.slug}/`).text(entry.title).appendTo(row);
+    row.append(' · ', $('<time></time>').attr('datetime', entry.date).text(dateLabel(entry.date, lang)));
+  }
+  $('#main').empty().append(article);
+  $('title').text(title + ' · Unfiltered India News');
+  $('meta[property="og:title"], meta[name="twitter:title"]').attr('content', title);
+  $('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]').attr('content', title);
+  const output = join(root, lang, 'articles');
+  await mkdir(output, { recursive: true });
+  await writeFile(join(output, 'index.html'), $.html());
+}
+
+export async function publishEditorial(root, base = '/india-news-project', now = new Date()) {
+  if (base !== '' && !/^\/[a-z0-9-]+$/.test(base)) throw Error('Invalid editorial site prefix');
+  const folder = join(root, 'editorial', 'briefs');
+  const names = await readdir(folder).catch(error => {
+    if (error.code === 'ENOENT') return [];
+    throw error;
+  });
+  const dateToday = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+  const readBrief = async name => {
+    const brief = validateEditorialBrief(JSON.parse(await readFile(join(folder, name), 'utf8')), now);
+    if (name !== `${brief.date}-${brief.slug}.json` || brief.slug === templateSlug) throw Error('Unexpected editorial filename: ' + name);
+    return brief;
+  };
+  const briefs = (await Promise.all(names.filter(name => name.endsWith('.json')).map(readBrief)))
+    .filter(brief => brief.date <= dateToday)
+    .sort((a, b) => b.date.localeCompare(a.date) || b.review.at.localeCompare(a.review.at) || a.slug.localeCompare(b.slug));
+  if (!briefs.length) return { published: 0 };
+  if (new Set(briefs.map(brief => brief.slug)).size !== briefs.length) throw Error('Duplicate editorial story slug');
+
+  for (const lang of editions) {
+    const storyRoot = join(root, lang, 'stories');
+    const template = await readFile(join(storyRoot, templateSlug, 'index.html'), 'utf8');
+    const homePath = join(root, lang, 'index.html');
+    const $home = load(await readFile(homePath, 'utf8'));
+    if ($home('[data-editorial-front] .editorial-lead h2 a').length !== 1) throw Error('Editorial lead insertion point missing');
+    for (const brief of briefs) {
+      const output = join(storyRoot, brief.slug);
+      const destination = join(output, 'index.html');
+      const prior = await readFile(destination, 'utf8').catch(error => {
+        if (error.code === 'ENOENT') return null;
+        throw error;
+      });
+      if (prior && load(prior)('[data-editorial-brief-slug]').attr('data-editorial-brief-slug') !== brief.slug) {
+        throw Error(brief.slug + ': refusing to overwrite an existing story');
+      }
+      const $ = load(template.replaceAll(templateSlug, brief.slug));
+      if ($('#main').length !== 1) throw Error('Editorial article template missing main region');
+      fillStory($, brief, lang, base);
+      $('[data-editorial-article]').attr('data-editorial-brief-slug', brief.slug);
+      await mkdir(output, { recursive: true });
+      await writeFile(destination, $.html());
+    }
+    await writeArchive(root, template, briefs, lang, base);
+    const newest = briefs[0], copy = newest[lang], lead = $home('[data-editorial-front] .editorial-lead');
+    lead.find('.editorial-kicker').text(copy.topic);
+    lead.find('h2 a').attr('href', `${base}/${lang}/stories/${newest.slug}/`).text(copy.title);
+    lead.find('.editorial-dek').text(copy.dek);
+    lead.find('time').attr('datetime', newest.date).text(dateLabel(newest.date, lang));
+    lead.find('.editorial-previous, .editorial-archive-link').remove();
+    const older = briefs.slice(1, 6).map(brief => ({ slug: brief.slug, title: brief[lang].title }));
+    older.push({ slug: templateSlug, title: lang === 'hi' ? 'भारत–कनाडा ऊर्जा वार्ता' : 'India–Canada energy talks' });
+    const earlier = $home('<ul class="editorial-previous"></ul>').attr('aria-label', lang === 'hi' ? 'और लेख' : 'More articles').appendTo(lead);
+    for (const item of older) {
+      earlier.append($home('<li></li>').append($home('<a></a>').attr('href', `${base}/${lang}/stories/${item.slug}/`).text(item.title)));
+    }
+    $home('<a class="editorial-archive-link"></a>').attr('href', `${base}/${lang}/articles/`)
+      .text(lang === 'hi' ? 'सभी लेख' : 'All articles').appendTo(lead);
+    await writeFile(homePath, $home.html());
+  }
+  return { published: briefs.length, lead: briefs[0].slug };
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  const root = resolve(process.argv[2] || '.');
+  console.log(JSON.stringify(await publishEditorial(root, process.env.PAGES_BASE_PATH ?? '/india-news-project')));
+}

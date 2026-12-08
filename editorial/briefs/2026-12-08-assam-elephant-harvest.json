@@ -1,0 +1,82 @@
+{
+  "slug": "assam-elephant-harvest",
+  "date": "2026-12-08",
+  "sources": [
+    {
+      "id": "elephant-tracking",
+      "origin": "assam-wwf-gps-study",
+      "name": "Rituparna Sengupta, Scroll.in",
+      "url": "https://scroll.in/article/1097350/a-five-year-study-followed-elephants-across-assam-the-findings-could-help-save-lives"
+    },
+    {
+      "id": "nagaon-claims",
+      "origin": "gauhati-university-nagaon-claims",
+      "name": "Chandan Bhuyan, Chiranjib Bora and Madhushree Das, Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-026-76745-w"
+    }
+  ],
+  "en": {
+    "topic": "Wildlife & farming",
+    "title": "Assam’s elephant maps point beyond forest boundaries",
+    "dek": "GPS collars show how some herds moved after the monsoon. A separate study of compensation records shows when reported losses peaked in one district.",
+    "sections": [
+      {
+        "heading": "Where the herds went",
+        "text": "After the monsoon, two herds tracked in Assam’s Sonitpur district ranged much farther than they did in winter. They moved towards the Brahmaputra, passing through tea estates and farm country as the paddy harvest approached. Scroll reported on December 8 that the Assam Forest Department and WWF-India project followed five elephants across three districts between 2021 and 2026. Its findings were released in October.",
+        "sources": [
+          "elephant-tracking"
+        ]
+      },
+      {
+        "heading": "What the compensation records show",
+        "text": "Researchers from Gauhati University took a different approach in Nagaon district. They mapped 1,915 incidents from compensation records covering 1999 to 2020. About 23% of those incidents fell in December, during the Sali rice harvest. The figures describe incidents that entered the compensation records. Losses that went unreported are outside that count.",
+        "sources": [
+          "nagaon-claims"
+        ]
+      },
+      {
+        "heading": "What to watch next",
+        "text": "The studies cover different districts and periods. Together they make a case for planning ahead of harvest. Movement maps can help decide where to test warnings, and claims records can show where residents have reported recurring damage. Whether warnings reduce losses would require tracking what happens after they are introduced.",
+        "sources": [
+          "elephant-tracking",
+          "nagaon-claims"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "वन्यजीव और खेती",
+    "title": "असम में हाथियों के नक्शे जंगल की सीमाओं से आगे जाते हैं",
+    "dek": "जीपीएस कॉलर से पता चला कि मानसून के बाद कुछ झुंड कहाँ गए। मुआवज़े के रिकॉर्ड पर हुए एक अलग अध्ययन ने दिखाया कि एक ज़िले में दर्ज नुकसान की घटनाएँ कब सबसे ज़्यादा थीं।",
+    "sections": [
+      {
+        "heading": "झुंड कहाँ गए",
+        "text": "असम के सोनितपुर ज़िले में जिन दो झुंडों पर नज़र रखी गई, वे मानसून के बाद सर्दियों की तुलना में कहीं बड़े इलाक़े में घूमे। धान की कटाई का समय पास आते ही वे चाय बागानों और खेतों से होते हुए ब्रह्मपुत्र की ओर गए। स्क्रॉल ने 8 दिसंबर को बताया कि असम के वन विभाग और डब्ल्यूडब्ल्यूएफ़-इंडिया ने 2021 से 2026 के बीच तीन ज़िलों में पाँच हाथियों की गतिविधियाँ दर्ज कीं। अध्ययन के नतीजे अक्टूबर में जारी हुए थे।",
+        "sources": [
+          "elephant-tracking"
+        ]
+      },
+      {
+        "heading": "मुआवज़े के रिकॉर्ड क्या बताते हैं",
+        "text": "गौहाटी विश्वविद्यालय के शोधकर्ताओं ने नगाँव ज़िले में एक अलग तरीका अपनाया। उन्होंने 1999 से 2020 तक के मुआवज़े के रिकॉर्ड में दर्ज 1,915 घटनाओं की जगहों को नक्शे पर अंकित किया। इनमें लगभग 23 फ़ीसदी घटनाएँ दिसंबर में हुईं, जब साली धान की कटाई होती है। इस गिनती में वही घटनाएँ हैं जो मुआवज़े के रिकॉर्ड में दर्ज हुईं। जिन नुकसानों की सूचना नहीं दी गई, वे इससे बाहर हैं।",
+        "sources": [
+          "nagaon-claims"
+        ]
+      },
+      {
+        "heading": "अब किन बातों पर नज़र रखें",
+        "text": "दोनों अध्ययन अलग-अलग ज़िलों और समयावधियों के हैं। फिर भी इनसे कटाई से पहले तैयारी करने की वजह मिलती है। हाथियों के रास्तों के नक्शे यह तय करने में मदद कर सकते हैं कि चेतावनी देने की व्यवस्था कहाँ आज़माई जाए। मुआवज़े के रिकॉर्ड दिखा सकते हैं कि लोगों ने किन जगहों पर बार-बार नुकसान की सूचना दी। चेतावनी से नुकसान घटता है या नहीं, यह जानने के लिए व्यवस्था शुरू होने के बाद के नतीजों पर नज़र रखनी होगी।",
+        "sources": [
+          "elephant-tracking",
+          "nagaon-claims"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-08T17:59:18.590Z",
+    "note": "Checked the full December 8 Scroll report from intake for the timing and scope of the Assam Forest Department and WWF-India tracking. Checked the independent Gauhati University paper abstract for the Nagaon compensation dataset, date range and December share. Both language versions preserve the difference between movement observations, reported incidents and untested warning outcomes.",
+    "revision": "d63e437c2ae34873cf26aaa2d66270f505a6321410c528bee8bc5809c5d26bd9"
+  }
+}
