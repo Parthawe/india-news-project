@@ -1,0 +1,68 @@
+{
+  "slug": "delhi-untreated-waste-deadline",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "indian-express-delhi-officials-report",
+      "name": "The Indian Express, Delhi waste review reporting",
+      "url": "https://indianexpress.com/article/india/amit-shah-sets-june-2028-deadline-100-percent-waste-processing-delhi-landfills-10996131/"
+    },
+    {
+      "id": "dpcc",
+      "origin": "delhi-pollution-control-monitoring",
+      "name": "Delhi Pollution Control Committee monitoring report",
+      "url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/generic_multiple_files/mpr_august%2C_2026_1%29.pdf#page=8"
+    }
+  ],
+  "en": {
+    "topic": "Delhi",
+    "title": "Delhi given a June 2028 deadline to stop sending untreated waste to landfills",
+    "dek": "The deadline makes the city’s processing capacity a measure to watch.",
+    "sections": [
+      {
+        "heading": "The new target",
+        "text": "The Indian Express reported that Union Home Minister Amit Shah directed Delhi officials to ensure that untreated waste stops going to landfill sites by June 30, 2028. He also called for processing capacity to keep pace with the amount of waste generated and for a public dashboard.",
+        "sources": [
+          "express"
+        ]
+      },
+      {
+        "heading": "How to track it",
+        "text": "Delhi Pollution Control Committee monitoring records provide a baseline for waste handling. Progress toward the new target will depend on how much fresh waste the city generates, how much it actually processes, and how much untreated waste still reaches landfill sites.",
+        "sources": [
+          "dpcc",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "दिल्ली",
+    "title": "दिल्ली में बिना प्रसंस्करण वाला कचरा लैंडफिल भेजना बंद करने के लिए जून 2028 तक का समय",
+    "dek": "इस लक्ष्य तक पहुंचने के लिए शहर की कचरा प्रसंस्करण क्षमता पर नजर रहेगी।",
+    "sections": [
+      {
+        "heading": "नया लक्ष्य",
+        "text": "इंडियन एक्सप्रेस के अनुसार केंद्रीय गृह मंत्री अमित शाह ने दिल्ली के अधिकारियों को 30 जून 2028 तक लैंडफिल स्थलों पर बिना प्रसंस्करण वाला कचरा भेजना बंद करने का निर्देश दिया। उन्होंने कचरे की मात्रा के अनुरूप प्रसंस्करण क्षमता बढ़ाने और एक सार्वजनिक डैशबोर्ड बनाने को भी कहा।",
+        "sources": [
+          "express"
+        ]
+      },
+      {
+        "heading": "प्रगति कैसे मापी जाएगी",
+        "text": "दिल्ली प्रदूषण नियंत्रण समिति की निगरानी रिपोर्ट कचरा प्रबंधन की स्थिति का आधार देती है। लक्ष्य की प्रगति इस पर निर्भर करेगी कि शहर में कितना नया कचरा निकलता है, उसमें कितना वास्तव में प्रसंस्कृत होता है और कितना बिना प्रसंस्करण के लैंडफिल पहुंचता है।",
+        "sources": [
+          "dpcc",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-09T02:59:43.496Z",
+    "note": "Compared independently originating evidence and reviewed both language editions. Attributed dated findings and limited the copy to supported claims.",
+    "revision": "a8b687dd49efce06bdd5a8698fe7a4d9523fea9a2a44401aa5b14f270246d448"
+  }
+}

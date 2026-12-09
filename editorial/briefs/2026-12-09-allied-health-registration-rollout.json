@@ -1,0 +1,68 @@
+{
+  "slug": "allied-health-registration-rollout",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "launch",
+      "origin": "union-health-ministry-launch",
+      "name": "Union Health Ministry rollout announcement",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346613&lang=1&reg=48"
+    },
+    {
+      "id": "rules",
+      "origin": "allied-health-gazette-regulations",
+      "name": "Registration regulations, Gazette copy via Kerala State Allied and Healthcare Council",
+      "url": "https://kesahc.kerala.gov.in/storage/2026/01/Registration-of-Allied-and-Healthcare-Professionals-Regulations_2026.pdf#page=66"
+    }
+  ],
+  "en": {
+    "topic": "Health workforce",
+    "title": "Allied health registration portal starts in three states",
+    "dek": "Gujarat, Karnataka and Himachal Pradesh are first in the rollout announced by the health ministry.",
+    "sections": [
+      {
+        "heading": "Where it starts",
+        "text": "The health ministry launched Swasthya Sangam for allied and healthcare professionals. It named Gujarat, Karnataka and Himachal Pradesh for the first phase. The announcement described an online system for registration and verification, with the remaining states and territories to be added in phases.",
+        "sources": [
+          "launch"
+        ]
+      },
+      {
+        "heading": "Why registration matters",
+        "text": "The registration regulations set the framework for recognised allied and healthcare professions. The rollout announcement gives the sequence for the first phase. Practitioners elsewhere should check their own council for applicable arrangements and dates.",
+        "sources": [
+          "rules",
+          "launch"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "स्वास्थ्य सेवाएं",
+    "title": "सहायक स्वास्थ्य पेशेवरों के पंजीकरण का पोर्टल तीन राज्यों से शुरू",
+    "dek": "स्वास्थ्य मंत्रालय की घोषणा के मुताबिक गुजरात, कर्नाटक और हिमाचल प्रदेश पहले चरण में हैं।",
+    "sections": [
+      {
+        "heading": "शुरुआत कहां हुई",
+        "text": "स्वास्थ्य मंत्रालय ने सहायक स्वास्थ्य पेशेवरों के लिए स्वास्थ्य संगम शुरू किया। उसने गुजरात, कर्नाटक और हिमाचल प्रदेश को पहले चरण में रखा। घोषणा में ऑनलाइन पंजीकरण और सत्यापन की व्यवस्था बताई गई है। बाकी राज्यों और केंद्रशासित प्रदेशों को चरणों में जोड़ा जाएगा।",
+        "sources": [
+          "launch"
+        ]
+      },
+      {
+        "heading": "पंजीकरण का महत्व",
+        "text": "पंजीकरण नियम मान्यता प्राप्त सहायक स्वास्थ्य पेशों के लिए व्यवस्था तय करते हैं। पोर्टल की घोषणा पहले चरण की जानकारी देती है। दूसरे राज्यों के पेशेवर लागू व्यवस्था और तारीखों के लिए अपनी परिषद से जानकारी ले सकते हैं।",
+        "sources": [
+          "rules",
+          "launch"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-09T02:59:43.496Z",
+    "note": "Compared independently originating evidence and reviewed both language editions. Attributed dated findings and limited the copy to supported claims.",
+    "revision": "7119799d1ca2f6a7817e6a2d6425be102e04df6512f7f49c9b2960662d0161b5"
+  }
+}

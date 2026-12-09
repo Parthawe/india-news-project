@@ -1,0 +1,70 @@
+{
+  "slug": "ganga-water-treaty-expiry",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "dhaka",
+      "origin": "al-jazeera-dhaka-reporting",
+      "name": "Al Jazeera, Dhaka reporting",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry"
+    },
+    {
+      "id": "delhi",
+      "origin": "indian-express-diplomatic-reporting",
+      "name": "The Indian Express diplomatic reporting",
+      "url": "https://indianexpress.com/article/india/india-bangladesh-ganga-water-sharing-treaty-sheikh-hasina-extradition-10995877/"
+    }
+  ],
+  "en": {
+    "topic": "Water",
+    "title": "India–Bangladesh Ganga water treaty nears its December 12 expiry",
+    "dek": "Reporting from both countries points to uncertainty over the dry-season sharing framework.",
+    "sections": [
+      {
+        "heading": "What is due to expire",
+        "text": "The 1996 treaty governing how India and Bangladesh share Ganga water at Farakka is due to expire on December 12. It sets a framework for allocating flows during the dry season.",
+        "sources": [
+          "dhaka",
+          "delhi"
+        ]
+      },
+      {
+        "heading": "Where discussions stand",
+        "text": "Bangladesh has sought talks on continuity. Al Jazeera reported from Dhaka that India had directed water matters to the Joint Rivers Commission, while formal negotiations on a renewal or replacement had yet to start. The Indian Express also reported that negotiations had not begun. A lapsed treaty would leave those seasonal allocations without the existing agreement.",
+        "sources": [
+          "dhaka",
+          "delhi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जल",
+    "title": "भारत और बांग्लादेश की गंगा जल संधि 12 दिसंबर को समाप्त होने वाली है",
+    "dek": "दोनों देशों से आई रिपोर्टों के अनुसार सूखे मौसम में जल बंटवारे की व्यवस्था पर अनिश्चितता है।",
+    "sections": [
+      {
+        "heading": "किस समझौते की अवधि पूरी हो रही है",
+        "text": "फरक्का पर भारत और बांग्लादेश के बीच गंगा जल के बंटवारे पर 1996 में हुई संधि की अवधि 12 दिसंबर को पूरी होगी। यह सूखे मौसम में जल प्रवाह के आवंटन की व्यवस्था तय करती है।",
+        "sources": [
+          "dhaka",
+          "delhi"
+        ]
+      },
+      {
+        "heading": "बातचीत कहां तक पहुंची",
+        "text": "बांग्लादेश ने व्यवस्था जारी रखने पर बातचीत चाही है। ढाका से अल जजीरा की रिपोर्ट के मुताबिक भारत ने जल से जुड़े मामलों के लिए संयुक्त नदी आयोग का रास्ता सुझाया है। अल जजीरा और इंडियन एक्सप्रेस दोनों के अनुसार संधि के नवीनीकरण या उसकी जगह नए समझौते पर औपचारिक वार्ता शुरू नहीं हुई थी। संधि की अवधि पूरी होने पर मौजूदा जल आवंटन का समझौता खत्म हो जाएगा।",
+        "sources": [
+          "dhaka",
+          "delhi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-09T02:59:43.496Z",
+    "note": "Compared independently originating evidence and reviewed both language editions. Attributed dated findings and limited the copy to supported claims.",
+    "revision": "0b53a66ad0599d5a4a2b1114fea49a53daeca572ea86721c31ebeab49979ee59"
+  }
+}
