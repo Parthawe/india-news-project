@@ -1,0 +1,70 @@
+{
+  "slug": "ugc-equity-regulations-review",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "law",
+      "origin": "livelaw-court-reporting",
+      "name": "LiveLaw courtroom reporting",
+      "url": "https://www.livelaw.in/top-stories/committee-constituted-to-review-ugc-equity-regulations-2026-ugc-tells-supreme-court-561448"
+    },
+    {
+      "id": "express",
+      "origin": "indian-express-court-reporting",
+      "name": "The Indian Express courtroom reporting",
+      "url": "https://indianexpress.com/article/legal-news/ugc-equity-rules-centre-committee-review-supreme-court-10995894/lite/"
+    }
+  ],
+  "en": {
+    "topic": "Education",
+    "title": "Supreme Court expects report on university equity rules in eight weeks",
+    "dek": "The University Grants Commission has set up a panel to examine the 2026 rules, which remain stayed.",
+    "sections": [
+      {
+        "heading": "What the court heard",
+        "text": "The Centre told the Supreme Court on December 7 that a University Grants Commission panel had begun reviewing the 2026 equity regulations. The bench said it expected a report within eight weeks. The rules were drawn up to address discrimination at higher education institutions and had been stayed in January.",
+        "sources": [
+          "law",
+          "express"
+        ]
+      },
+      {
+        "heading": "Which rules apply meanwhile",
+        "text": "The Indian Express reported that the bench pointed to its earlier order keeping the previous framework in place during the stay. The government’s lawyer said the UGC would provide an online channel for submissions. The committee’s report is a step in the court proceedings and any change in the rules will require further action.",
+        "sources": [
+          "express",
+          "law"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "शिक्षा",
+    "title": "विश्वविद्यालयों के समानता नियमों पर सुप्रीम कोर्ट को आठ हफ्तों में रिपोर्ट की उम्मीद",
+    "dek": "विश्वविद्यालय अनुदान आयोग ने 2026 के नियमों की समीक्षा के लिए समिति बनाई है। नियमों पर रोक जारी है।",
+    "sections": [
+      {
+        "heading": "अदालत में क्या बताया गया",
+        "text": "केंद्र ने 7 दिसंबर को सुप्रीम कोर्ट को बताया कि विश्वविद्यालय अनुदान आयोग की समिति ने 2026 के समानता नियमों की समीक्षा शुरू कर दी है। पीठ ने आठ हफ्तों में रिपोर्ट मिलने की उम्मीद जताई। उच्च शिक्षण संस्थानों में भेदभाव से निपटने के लिए बनाए गए इन नियमों पर जनवरी में रोक लगी थी।",
+        "sources": [
+          "law",
+          "express"
+        ]
+      },
+      {
+        "heading": "फिलहाल कौन से नियम लागू हैं",
+        "text": "इंडियन एक्सप्रेस के अनुसार पीठ ने अपने पुराने आदेश का जिक्र किया, जिसके तहत रोक के दौरान पिछली व्यवस्था लागू है। सरकार के वकील ने कहा कि आयोग सुझाव देने के लिए ऑनलाइन सुविधा देगा। समिति की रिपोर्ट अदालती प्रक्रिया का एक चरण है। नियम बदलने के लिए आगे कार्रवाई जरूरी होगी।",
+        "sources": [
+          "express",
+          "law"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-09T02:59:43.496Z",
+    "note": "Compared independently originating evidence and reviewed both language editions. Attributed dated findings and limited the copy to supported claims.",
+    "revision": "aa70a5a500d9184d25c7deb1d6aa342af2f3ba1bf317c148de7e5334a2f2adc7"
+  }
+}

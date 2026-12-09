@@ -1,0 +1,70 @@
+{
+  "slug": "ladakh-eight-council-election-results",
+  "date": "2026-12-09",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "indian-express-ladakh-reporting",
+      "name": "The Indian Express, local election reporting",
+      "url": "https://indianexpress.com/article/political-pulse/congress-sweeps-ladakh-local-body-elections-2026-lahdc-leh-kargil-municipal-committee-results-10994269/lite/"
+    },
+    {
+      "id": "toi",
+      "origin": "times-of-india-ladakh-reporting",
+      "name": "The Times of India, Ladakh results and reactions",
+      "url": "https://timesofindia.indiatimes.com/india/congress-sweeps-ladakh-hill-council-polls-wins-50-seats/articleshow/136508479.cms"
+    }
+  ],
+  "en": {
+    "topic": "Ladakh",
+    "title": "Congress wins 50 of 96 seats in Ladakh hill council elections",
+    "dek": "The result spans eight councils and changes the balance of local representation.",
+    "sections": [
+      {
+        "heading": "The overall result",
+        "text": "The Indian Express and The Times of India reported that Congress won 50 seats in elections covering eight Ladakh hill councils. The reported tally includes 20 seats for the BJP, with independents winning more seats than the BJP.",
+        "sources": [
+          "express",
+          "toi"
+        ]
+      },
+      {
+        "heading": "How to read the result",
+        "text": "The overall tally combines contests for separate councils. The Indian Express reported that Congress led the seat counts in five councils. The composition and leadership of each council depend on its own results.",
+        "sources": [
+          "express",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "लद्दाख",
+    "title": "लद्दाख की पर्वतीय परिषदों के चुनाव में कांग्रेस को 96 में से 50 सीटें",
+    "dek": "आठ परिषदों के इन चुनावों से स्थानीय प्रतिनिधित्व का संतुलन बदला है।",
+    "sections": [
+      {
+        "heading": "कुल नतीजे",
+        "text": "इंडियन एक्सप्रेस और टाइम्स ऑफ इंडिया के अनुसार लद्दाख की आठ पर्वतीय परिषदों के चुनावों में कांग्रेस ने 50 सीटें जीतीं। भाजपा को 20 सीटें मिलीं और निर्दलीयों ने भाजपा से अधिक सीटें जीतीं।",
+        "sources": [
+          "express",
+          "toi"
+        ]
+      },
+      {
+        "heading": "कुल आंकड़े का मतलब",
+        "text": "कुल आंकड़े में अलग-अलग परिषदों के चुनाव शामिल हैं। इंडियन एक्सप्रेस के मुताबिक पांच परिषदों में कांग्रेस सीटों की संख्या में आगे रही। हर परिषद का गठन और नेतृत्व उसके अपने नतीजों पर निर्भर करता है।",
+        "sources": [
+          "express",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-09T02:59:43.496Z",
+    "note": "Compared independently originating evidence and reviewed both language editions. Attributed dated findings and limited the copy to supported claims.",
+    "revision": "8c1c677ed053bff1c14386273b69e54ffc9d301b819acba713aeb844826ae027"
+  }
+}
