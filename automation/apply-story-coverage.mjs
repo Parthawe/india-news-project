@@ -2,7 +2,7 @@ import {renderSpectrumShell} from './latest-render.mjs';
 import {readFile,readdir,writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import {load} from 'cheerio';
-import {renderStoryCoverage} from './story-coverage.mjs';
+import {renderStoryCoverage,reviewedStorySamples} from './story-coverage.mjs';
 
 // Official briefs are archived across editions. Refresh earlier pages as well as today's.
 export async function applyStoryCoverage(root,base) {
@@ -16,6 +16,25 @@ export async function applyStoryCoverage(root,base) {
       tray.before(renderSpectrumShell(lang));
       await writeFile(latest,$.html());
     }
+  }
+  const reviewed=reviewedStorySamples();
+  for(const lang of ['en','hi']){
+    const path=join(root,lang,'comparisons','index.html');
+    const original=await readFile(path,'utf8'),$=load(original);
+    $('[data-reviewed-story-directory]').remove();
+    const section=$('<section data-reviewed-story-directory class="comparison-library"></section>');
+    section.append($('<h2></h2>').text(lang==='hi'?'और घटनाओं की रिपोर्टों की तुलना':'Compare reports on more events'));
+    const list=$('<ul></ul>').appendTo(section);
+    for(const sample of reviewed){
+      const family=sample.id.startsWith('pib-')?'briefs':'stories';
+      try{await readFile(join(root,lang,family,sample.id,'index.html'),'utf8');}
+      catch(error){if(error.code==='ENOENT')continue;throw error;}
+      const link=$('<a></a>').attr('href',`${base}/${lang}/${family}/${sample.id}/#story-coverage`).text(sample.title[lang]);
+      list.append($('<li></li>').append(link));
+    }
+    if(list.children().length)$('[data-comparison-index]').after(section);
+    const updated=$.html();
+    if(updated!==original)await writeFile(path,updated);
   }
   for(const lang of ['en','hi'])for(const section of ['stories','briefs','compare']){
     const dir=join(root,lang,section);
@@ -31,9 +50,10 @@ export async function applyStoryCoverage(root,base) {
       const headline=$('main h1').first();
       if(!headline.length)throw Error('Story heading missing: '+path);
       const anchor=headline.closest('header').length?headline.closest('header'):headline;
-      const html=renderStoryCoverage(section==='stories'?entry.name:'',lang,base);
+      const html=renderStoryCoverage(section!=='compare'?entry.name:'',lang,base);
       if($('[data-story-coverage]').length)$('[data-story-coverage]').first().replaceWith(html);
       else anchor.after(html);
+      $('[data-story-coverage]').attr('id','story-coverage');
       const next=$.html();
       if(next!==original)await writeFile(path,next);
     }

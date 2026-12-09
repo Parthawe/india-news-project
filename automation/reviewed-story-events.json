@@ -1,0 +1,931 @@
+[
+  {
+    "id": "india-gdp-july-september-2026",
+    "title": {
+      "en": "India’s July–September GDP estimate",
+      "hi": "जुलाई–सितंबर का जीडीपी अनुमान"
+    },
+    "scope": {
+      "en": "India’s November 30 release of its July–September 2026 growth estimate.",
+      "hi": "30 नवंबर को जारी जुलाई–सितंबर 2026 की वृद्धि का अनुमान।"
+    },
+    "originNotes": {
+      "en": "All four accounts use the same ministry estimate. Reuters also surveyed economists before the release.",
+      "hi": "चारों रिपोर्ट उसी मंत्रालय के अनुमान पर आधारित हैं। रॉयटर्स ने आँकड़े आने से पहले अर्थशास्त्रियों का सर्वेक्षण भी किया था।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre",
+      "https://www.opindia.com/2026/11/india-posts-7-9-gdp-growth-in-september-quarter-fy-2026-27-what-is-driving-this-growth/",
+      "https://organiser.org/2026/11/30/429928/bharat/pm-modi-hails-7-9-gdp-of-india-as-global-bright-spot-manufacturing-services-export-reflect-economic-resilience/",
+      "https://www.marketscreener.com/news/india-s-gdp-grows-7-9-in-july-september-ce7851dedd81f121"
+    ],
+    "comparison": [
+      {
+        "publisher": "Scroll English",
+        "publisherGroup": "scroll",
+        "title": "India’s GDP grew at 7.9% in July-September quarter, says Centre",
+        "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre",
+        "publishedAt": "2026-11-30T17:25:00+05:30",
+        "framing": {
+          "en": "Sets manufacturing and construction growth alongside slower agricultural growth.",
+          "hi": "विनिर्माण और निर्माण की वृद्धि के साथ कृषि वृद्धि की धीमी रफ्तार बताता है।"
+        }
+      },
+      {
+        "publisher": "OpIndia English",
+        "publisherGroup": "opindia",
+        "title": "India beats estimate to post 7.9% GDP growth in September quarter of FY 2026-27: What is driving this momentous growth",
+        "url": "https://www.opindia.com/2026/11/india-posts-7-9-gdp-growth-in-september-quarter-fy-2026-27-what-is-driving-this-growth/",
+        "publishedAt": "2026-11-30",
+        "framing": {
+          "en": "Breaks the estimate down by sector and discusses the government’s explanation for growth.",
+          "hi": "क्षेत्रवार आँकड़े देकर वृद्धि पर सरकार की व्याख्या बताता है।"
+        }
+      },
+      {
+        "publisher": "Organiser",
+        "publisherGroup": "organiser",
+        "title": "PM Modi hails 7.9% GDP of India as ‘global bright spot’; Manufacturing, services & export reflect economic resilience",
+        "url": "https://organiser.org/2026/11/30/429928/bharat/pm-modi-hails-7-9-gdp-of-india-as-global-bright-spot-manufacturing-services-export-reflect-economic-resilience/",
+        "publishedAt": "2026-11-30T13:10:30+00:00",
+        "framing": {
+          "en": "Leads with the prime minister’s response and links the figures to the government’s reform agenda.",
+          "hi": "प्रधानमंत्री की प्रतिक्रिया को प्रमुखता देते हुए आँकड़ों को सरकार के सुधार कार्यक्रम से जोड़ता है।"
+        }
+      },
+      {
+        "publisher": "Reuters via MarketScreener",
+        "publisherGroup": "reuters",
+        "title": "India's GDP grows 7.9% in July-September",
+        "url": "https://www.marketscreener.com/news/india-s-gdp-grows-7-9-in-july-september-ce7851dedd81f121",
+        "publishedAt": "2026-11-30",
+        "framing": {
+          "en": "Compares the official estimate with the 7.6% growth economists expected in its poll.",
+          "hi": "सरकारी अनुमान की तुलना अपने सर्वेक्षण में अर्थशास्त्रियों के 7.6% अनुमान से करता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "4ee86149362ad58af4bd003f8f41e620f3d87042d7b2ef43b23575d15b362543"
+    }
+  },
+  {
+    "id": "india-womens-quota-next-steps",
+    "title": {
+      "en": "Rajya Sabha vote on the women’s quota package",
+      "hi": "महिला आरक्षण से जुड़े विधेयकों पर राज्यसभा का वोट"
+    },
+    "scope": {
+      "en": "The December 3 Rajya Sabha vote on the constitutional amendment and companion bills.",
+      "hi": "3 दिसंबर को संविधान संशोधन और संबंधित विधेयकों पर राज्यसभा का मतदान।"
+    },
+    "originNotes": {
+      "en": "The recorded division and the speeches were common sources. The 177–65 division concerned the constitutional amendment.",
+      "hi": "सदन की मतगणना और भाषण साझा स्रोत थे। 177–65 का मतविभाजन संविधान संशोधन पर हुआ था।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://scroll.in/latest/1097499/delimitation-updates-rajya-sabha-continues-debate-on-bill",
+      "https://www.opindia.com/news-updates/delimitation-bills-clear-rajya-sabha-with-177-votes-parliament-approves-three-landmark-legislations/",
+      "https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/"
+    ],
+    "comparison": [
+      {
+        "publisher": "Scroll English",
+        "publisherGroup": "scroll",
+        "title": "Updates: Rajya Sabha passes delimitation bill",
+        "url": "https://scroll.in/latest/1097499/delimitation-updates-rajya-sabha-continues-debate-on-bill",
+        "publishedAt": "2026-12-03T11:14:00+05:30",
+        "framing": {
+          "en": "Tracks the debate and the vote as they happened, including opposition objections.",
+          "hi": "बहस, विपक्ष की आपत्तियों और मतदान का घटनाक्रम दर्ज करता है।"
+        }
+      },
+      {
+        "publisher": "OpIndia English",
+        "publisherGroup": "opindia",
+        "title": "Delimitation Bills clear Rajya Sabha with 177 votes, Parliament approves three landmark legislations",
+        "url": "https://www.opindia.com/news-updates/delimitation-bills-clear-rajya-sabha-with-177-votes-parliament-approves-three-landmark-legislations/",
+        "publishedAt": "2026-12-03T18:44:33+05:30",
+        "framing": {
+          "en": "Emphasises parliamentary passage, the government’s assurances and the remaining ratification steps.",
+          "hi": "संसदीय मंज़ूरी, सरकार के आश्वासन और राज्यों से अनुमोदन के अगले चरण बताता है।"
+        }
+      },
+      {
+        "publisher": "The Indian Express",
+        "publisherGroup": "indian-express",
+        "title": "A sea(t) change: 50% more MPs, 33% women, India’s political map to be redrawn",
+        "url": "https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/",
+        "publishedAt": "2026-12-03T15:56:42+05:30",
+        "framing": {
+          "en": "Explains the change in seats and distinguishes the recorded division from the two voice votes.",
+          "hi": "सीटों का बदलाव समझाता है और दर्ज मतविभाजन तथा दो ध्वनिमतों का अंतर बताता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "ed622179aa3e85b9bf964425fc3f10a7e7b52f379ea2f7840f9c3518c0d6eceb"
+    }
+  },
+  {
+    "id": "cop31-outcome",
+    "title": {
+      "en": "COP31’s closing session in Antalya",
+      "hi": "अंताल्या में COP31 का समापन"
+    },
+    "scope": {
+      "en": "The November 22 closing session ended without adoption of the proposed overarching text.",
+      "hi": "22 नवंबर के समापन सत्र में प्रस्तावित मुख्य दस्तावेज़ पर सहमति नहीं बनी।"
+    },
+    "originNotes": {
+      "en": "The reports draw on the same negotiations, draft text and delegations. Some individual decisions were adopted.",
+      "hi": "रिपोर्टें एक ही वार्ता, मसौदे और प्रतिनिधिमंडलों के बयानों पर आधारित हैं। कुछ अलग फैसले पारित हुए।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://scroll.in/latest/1097241/cop31-ends-without-agreement-as-countries-disagree-about-fossil-fuel-phase-out",
+      "https://m.thewire.in/article/environment/profound-disappointment-un-climate-summit-talks-break-down",
+      "https://india.mongabay.com/2026/11/fossil-fuel-divide-fractures-consensus-at-climate-talks-in-antalya/",
+      "https://www.downtoearth.org.in/climate-change/cop31-ends-with-no-major-deal-divisions-over-fossil-fuels-and-climate-finance-deepen",
+      "https://www.isignal.in/climate-change/cop31-ends-without-consensus-even-as-2026-is-set-to-be-among-hottest-years-991871",
+      "https://organiser.org/2026/11/24/428630/international/turkey-un-cop31-talks-collapse-as-nations-fail-to-agree-on-fossil-fuels-finance-and-a-path-to-curb-global-warming/"
+    ],
+    "comparison": [
+      {
+        "publisher": "Scroll English",
+        "publisherGroup": "scroll",
+        "title": "COP31 ends without agreement as countries disagree about fossil fuel phase-out",
+        "url": "https://scroll.in/latest/1097241/cop31-ends-without-agreement-as-countries-disagree-about-fossil-fuel-phase-out",
+        "publishedAt": "2026-11-23T11:36:00+05:30",
+        "framing": {
+          "en": "Uses India’s environment minister’s account to explain the fossil-fuel disagreement.",
+          "hi": "भारत के पर्यावरण मंत्री के बयान से जीवाश्म ईंधन पर मतभेद बताता है।"
+        }
+      },
+      {
+        "publisher": "The Wire English",
+        "publisherGroup": "the-wire",
+        "title": "‘Profound Disappointment’ a Common Refrain As UN Climate Summit Talks Break Down, Find No Consensus On Final Cover Decision",
+        "url": "https://m.thewire.in/article/environment/profound-disappointment-un-climate-summit-talks-break-down",
+        "publishedAt": "2026-11-23T00:09:43+05:30",
+        "framing": {
+          "en": "Traces which blocs rejected the final text and why India was willing to accept it.",
+          "hi": "बताता है कि किन समूहों ने अंतिम मसौदा ठुकराया और भारत उसे क्यों स्वीकार करने को तैयार था।"
+        }
+      },
+      {
+        "publisher": "Mongabay India",
+        "publisherGroup": "mongabay",
+        "title": "Fossil fuel divide fractures consensus at climate talks in Antalya",
+        "url": "https://india.mongabay.com/2026/11/fossil-fuel-divide-fractures-consensus-at-climate-talks-in-antalya/",
+        "publishedAt": "2026-11-23T10:31:46+00:00",
+        "framing": {
+          "en": "Examines the fossil-fuel dispute through energy supply and climate justice.",
+          "hi": "ऊर्जा आपूर्ति और जलवायु न्याय के संदर्भ में जीवाश्म ईंधन का विवाद देखता है।"
+        }
+      },
+      {
+        "publisher": "Down To Earth",
+        "publisherGroup": "down-to-earth",
+        "title": "COP31 ends with no major deal, divisions over fossil fuels and climate finance deepen",
+        "url": "https://www.downtoearth.org.in/climate-change/cop31-ends-with-no-major-deal-divisions-over-fossil-fuels-and-climate-finance-deepen",
+        "publishedAt": "2026-11-22T21:38:06.966Z",
+        "framing": {
+          "en": "Separates the failed overall agreement from decisions adopted in individual negotiations.",
+          "hi": "मुख्य समझौते की विफलता और अलग वार्ताओं में हुए फैसलों का अंतर बताता है।"
+        }
+      },
+      {
+        "publisher": "ISignal (formerly IndiaSpend)",
+        "publisherGroup": "isignal",
+        "title": "COP31 Ends Without Consensus Even As 2026 Is Set To Be Among Hottest Years",
+        "url": "https://www.isignal.in/climate-change/cop31-ends-without-consensus-even-as-2026-is-set-to-be-among-hottest-years-991871",
+        "publishedAt": "2026-11-22T21:47:16+05:30",
+        "framing": {
+          "en": "Connects the deadlock with temperature trends and the absence of a strong finance target.",
+          "hi": "गतिरोध को तापमान के रुझानों और ठोस वित्तीय लक्ष्य की कमी से जोड़ता है।"
+        }
+      },
+      {
+        "publisher": "Organiser",
+        "publisherGroup": "organiser",
+        "title": "Turkey: UN COP31 talks collapse as nations fail to agree on fossil fuels, finance and a path to curb global warming",
+        "url": "https://organiser.org/2026/11/24/428630/international/turkey-un-cop31-talks-collapse-as-nations-fail-to-agree-on-fossil-fuels-finance-and-a-path-to-curb-global-warming/",
+        "publishedAt": "2026-11-24T06:50:40+00:00",
+        "framing": {
+          "en": "Centres the dispute over fuels and financial support for countries exposed to climate risks.",
+          "hi": "ईंधन और जलवायु जोखिम वाले देशों की वित्तीय सहायता पर मतभेद को प्रमुखता देता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "664a773756db6f3c8601d11a540d019f2b7dcb8a596e532efb53951803fc0483"
+    }
+  },
+  {
+    "id": "chandrayaan-3",
+    "title": {
+      "en": "Chandrayaan-3’s lunar landing",
+      "hi": "चंद्रयान-3 की चंद्रमा पर लैंडिंग"
+    },
+    "scope": {
+      "en": "Vikram’s August 23, 2023 landing. Publisher labels are from the current assessment register.",
+      "hi": "23 अगस्त 2023 को विक्रम की लैंडिंग। प्रकाशक श्रेणियाँ मौजूदा आकलन रजिस्टर से हैं।"
+    },
+    "originNotes": {
+      "en": "All three draw on ISRO’s landing announcement. The prime minister’s speech supplies a second perspective on the same landing.",
+      "hi": "तीनों रिपोर्ट इसरो की लैंडिंग घोषणा पर आधारित हैं। प्रधानमंत्री का भाषण उसी घटना की एक और प्रतिक्रिया देता है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://scroll.in/latest/1054770/indias-chandrayaan-3-lands-successfully-on-the-moon",
+      "https://m.thewire.in/article/space/chandrayaan-3-vikram-lander-successful-soft-landing-moon",
+      "https://www.opindia.com/2023/08/we-saw-a-dream-on-earth-and-fulfilled-it-on-the-moon-pm-modi-on-chandrayaan-3-landing/"
+    ],
+    "comparison": [
+      {
+        "publisher": "Scroll English",
+        "publisherGroup": "scroll",
+        "title": "India’s Chandrayaan-3 lands successfully on the moon",
+        "url": "https://scroll.in/latest/1054770/indias-chandrayaan-3-lands-successfully-on-the-moon",
+        "publishedAt": "2023-08-23T18:05:00+05:30",
+        "framing": {
+          "en": "Leads with where the spacecraft landed and what the mission would study.",
+          "hi": "लैंडिंग के स्थान और मिशन की प्रस्तावित जाँच को प्रमुखता देता है।"
+        }
+      },
+      {
+        "publisher": "The Wire English",
+        "publisherGroup": "the-wire",
+        "title": "Chandrayaan-3: Vikram Lander Successfully Achieves Soft Landing on Moon",
+        "url": "https://m.thewire.in/article/space/chandrayaan-3-vikram-lander-successful-soft-landing-moon",
+        "publishedAt": "2023-08-23T21:09:06+05:30",
+        "framing": {
+          "en": "Follows the descent, the communications link and the first images sent to ISRO.",
+          "hi": "उतरने की प्रक्रिया, संचार संपर्क और इसरो को भेजी पहली तस्वीरें बताता है।"
+        }
+      },
+      {
+        "publisher": "OpIndia English",
+        "publisherGroup": "opindia",
+        "title": "“We saw a dream on Earth and fulfilled it on the Moon,” PM Modi hails the successful Chandrayaan-3 landing on moon",
+        "url": "https://www.opindia.com/2023/08/we-saw-a-dream-on-earth-and-fulfilled-it-on-the-moon-pm-modi-on-chandrayaan-3-landing/",
+        "publishedAt": "2023-08-23",
+        "framing": {
+          "en": "Organises the landing report around the prime minister’s address to the country.",
+          "hi": "लैंडिंग की रिपोर्ट को देश के नाम प्रधानमंत्री के संबोधन पर केंद्रित करता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "61a90794ed471968f2a8f42398338d03af9722bec239fb98244ef34ed73bca1c"
+    }
+  },
+  {
+    "id": "assam-elephant-harvest",
+    "title": {
+      "en": "The Assam elephant-tracking study",
+      "hi": "असम में हाथियों की आवाजाही का अध्ययन"
+    },
+    "scope": {
+      "en": "Release of the five-year GPS study of elephants in Assam. The separate Nagaon compensation study is outside this sample.",
+      "hi": "असम में हाथियों की आवाजाही पर पाँच साल के जीपीएस अध्ययन का प्रकाशन। नागाँव के मुआवज़े का अलग अध्ययन इस नमूने से बाहर है।"
+    },
+    "originNotes": {
+      "en": "Both examine findings from the same Forest Department and WWF-India project.",
+      "hi": "दोनों रिपोर्ट वन विभाग और डब्ल्यूडब्ल्यूएफ़-इंडिया की एक ही परियोजना के नतीजे देखती हैं।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://scroll.in/article/1097350/a-five-year-study-followed-elephants-across-assam-the-findings-could-help-save-lives",
+      "https://www.newindianexpress.com/india/2026/Oct/06/five-year-gps-study-tracks-wild-elephants-movements-across-assam"
+    ],
+    "comparison": [
+      {
+        "publisher": "Scroll English",
+        "publisherGroup": "scroll",
+        "title": "A five-year study followed elephants across Assam. The findings could help save lives",
+        "url": "https://scroll.in/article/1097350/a-five-year-study-followed-elephants-across-assam-the-findings-could-help-save-lives",
+        "publishedAt": "2026-12-08T09:00:00+05:30",
+        "framing": {
+          "en": "Follows two named elephants to show how their ranges changed around harvest.",
+          "hi": "दो नामित हथिनियों के रास्तों से दिखाता है कि फसल कटाई के आसपास उनका क्षेत्र कैसे बदला।"
+        }
+      },
+      {
+        "publisher": "The New Indian Express",
+        "publisherGroup": "new-indian-express",
+        "title": "Five-year GPS study tracks wild elephants’ movements across Assam",
+        "url": "https://www.newindianexpress.com/india/2026/Oct/06/five-year-gps-study-tracks-wild-elephants-movements-across-assam",
+        "publishedAt": "2026-10-06T13:28:14.261Z",
+        "framing": {
+          "en": "Reports on the study’s release and its potential use for habitat protection.",
+          "hi": "अध्ययन जारी होने और आवास संरक्षण में उसके संभावित इस्तेमाल पर रिपोर्ट करता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "358a5d32afe3d6154be02d92b57d59d3b71297d3120397e523659402164e328b"
+    }
+  },
+  {
+    "id": "abhijit-gangopadhyay-dies",
+    "title": {
+      "en": "Abhijit Gangopadhyay’s death",
+      "hi": "अभिजीत गंगोपाध्याय का निधन"
+    },
+    "scope": {
+      "en": "The December 1 death of the Tamluk MP after he fell ill in Parliament.",
+      "hi": "संसद में तबीयत बिगड़ने के बाद 1 दिसंबर को तमलुक के सांसद का निधन।"
+    },
+    "originNotes": {
+      "en": "The accounts cover the same hospitalisation. Neither establishes a medical cause here.",
+      "hi": "दोनों रिपोर्ट एक ही अस्पताल भर्ती का विवरण देती हैं। यहाँ मृत्यु के चिकित्सीय कारण का निष्कर्ष नहीं दिया गया है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://m.thewire.in/article/politics/bjp-mp-abhijit-gangopadhyay-who-quit-as-judge-to-contest-polls-passes-away",
+      "https://www.tribuneindia.com/news/india/bjp-mp-and-former-calcutta-hc-judge-abhijit-gangopadhyay-dies-after-falling-ill-in-parliament/"
+    ],
+    "comparison": [
+      {
+        "publisher": "The Wire English",
+        "publisherGroup": "the-wire",
+        "title": "BJP MP Abhijit Gangopadhyay, Who Quit as Judge to Contest Polls, Passes Away",
+        "url": "https://m.thewire.in/article/politics/bjp-mp-abhijit-gangopadhyay-who-quit-as-judge-to-contest-polls-passes-away",
+        "publishedAt": "2026-12-01T09:40:33+05:30",
+        "framing": {
+          "en": "Revisits his move from the Calcutta High Court to electoral politics.",
+          "hi": "कलकत्ता उच्च न्यायालय से चुनावी राजनीति में उनके आने का संदर्भ देता है।"
+        }
+      },
+      {
+        "publisher": "The Tribune",
+        "publisherGroup": "tribune",
+        "title": "BJP MP and former Calcutta HC judge Abhijit Gangopadhyay dies after falling ill in Parliament",
+        "url": "https://www.tribuneindia.com/news/india/bjp-mp-and-former-calcutta-hc-judge-abhijit-gangopadhyay-dies-after-falling-ill-in-parliament/",
+        "publishedAt": "2026-12-01T09:57:03+05:30",
+        "framing": {
+          "en": "Recounts the hospitalisation and the condolences from political leaders.",
+          "hi": "अस्पताल में भर्ती होने और नेताओं के शोक संदेशों का विवरण देता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "973547155de86b9de687ba918f641116b1ef39f1475531f7589dac8b192c17ab"
+    }
+  },
+  {
+    "id": "ramgarh-crash-toll-road-checks",
+    "title": {
+      "en": "The November 29 Ramgarh crash",
+      "hi": "29 नवंबर की रामगढ़ दुर्घटना"
+    },
+    "scope": {
+      "en": "The SUV crash near Kujju and the hospital follow-up concerning its last surviving occupant.",
+      "hi": "कुजू के पास एसयूवी की दुर्घटना और अंतिम जीवित यात्री पर अस्पताल से आई अगली सूचना।"
+    },
+    "originNotes": {
+      "en": "The reports were filed at different times. The later PTI dispatch attributes its update to the hospital.",
+      "hi": "रिपोर्टें अलग समय पर आईं। पीटीआई की बाद की खबर में अस्पताल को सूचना का स्रोत बताया गया है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://indianexpress.com/article/india/jharkhand-road-accident-bihar-family-13-killed-ramgarh-scorpio-10983100/",
+      "https://www.thesamaja.com/en/entertainment/toll-in-nov-29-jharkhand-suv-accident-rises-to-14-as-lone-survivor-succumbs-to-injuries"
+    ],
+    "comparison": [
+      {
+        "publisher": "The Indian Express",
+        "publisherGroup": "indian-express",
+        "title": "On prayer trip after woman gets job, 13 of family killed in Jharkhand crash",
+        "url": "https://indianexpress.com/article/india/jharkhand-road-accident-bihar-family-13-killed-ramgarh-scorpio-10983100/",
+        "publishedAt": "2026-11-29T10:15:47+05:30",
+        "framing": {
+          "en": "The initial report recorded 13 deaths and one survivor receiving treatment.",
+          "hi": "पहली रिपोर्ट में 13 मौतें और एक जीवित यात्री का इलाज दर्ज था।"
+        }
+      },
+      {
+        "publisher": "PTI via The Samaja",
+        "publisherGroup": "the-samaja",
+        "title": "Toll in Nov 29 Jharkhand SUV accident rises to 14 as lone survivor succumbs to injuries",
+        "url": "https://www.thesamaja.com/en/entertainment/toll-in-nov-29-jharkhand-suv-accident-rises-to-14-as-lone-survivor-succumbs-to-injuries",
+        "publishedAt": "2026-12-02T15:21:34.000Z",
+        "framing": {
+          "en": "The hospital follow-up raised the toll to 14 after the survivor died.",
+          "hi": "अस्पताल की अगली सूचना में अंतिम यात्री की मौत के बाद संख्या 14 हुई।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "e7078513ccd31eaa1f2a3d32c7a5c94ae90f1c7f1df3c95538835a98640562a4"
+    }
+  },
+  {
+    "id": "nda-sarthakraj-patil",
+    "title": {
+      "en": "Sarthakraj Patil leads the NDA parade",
+      "hi": "एनडीए परेड की अगुवाई करते सार्थकराज पाटिल"
+    },
+    "scope": {
+      "en": "The 151st course passing-out parade at Khadakwasla on November 29.",
+      "hi": "29 नवंबर को खड़कवासला में 151वें कोर्स की पासिंग आउट परेड।"
+    },
+    "originNotes": {
+      "en": "One account includes family interviews. The Week carries a PTI dispatch.",
+      "hi": "एक रिपोर्ट में परिवार के साक्षात्कार हैं। द वीक में पीटीआई की खबर प्रकाशित हुई।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://www.hindustantimes.com/cities/pune-news/maharashtras-sarthakraj-patil-leads-nda-parade-101795983510271.html",
+      "https://www.theweek.in/wire-updates/national/2026/11/29/cadet-from-village-of-soldiers-breaks-family-mould-leads-passing-out-parade-at-nda.html"
+    ],
+    "comparison": [
+      {
+        "publisher": "Hindustan Times",
+        "publisherGroup": "hindustan-times",
+        "title": "Maharashtra’s Sarthakraj Patil leads NDA Parade",
+        "url": "https://www.hindustantimes.com/cities/pune-news/maharashtras-sarthakraj-patil-leads-nda-parade-101795983510271.html",
+        "publishedAt": "2026-11-30T07:51:00+05:30",
+        "framing": {
+          "en": "Uses the family’s account to trace Patil’s route to academy cadet captain and the silver medal.",
+          "hi": "परिवार से बातचीत के ज़रिए अकादमी कैडेट कप्तान और रजत पदक तक का सफर बताता है।"
+        }
+      },
+      {
+        "publisher": "PTI via The Week",
+        "publisherGroup": "the-week",
+        "title": "Cadet from ‘village of soldiers’ breaks family mould leads passing-out parade at NDA",
+        "url": "https://www.theweek.in/wire-updates/national/2026/11/29/cadet-from-village-of-soldiers-breaks-family-mould-leads-passing-out-parade-at-nda.html",
+        "publishedAt": "2026-11-29",
+        "framing": {
+          "en": "Places the cadet’s achievement in the military tradition of his village.",
+          "hi": "कैडेट की उपलब्धि को उनके गाँव की सैन्य परंपरा के संदर्भ में रखता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "7c2345c0201c01e96a9b7ebf2158454e67b14e8c835347b47658f217d06e55c7"
+    }
+  },
+  {
+    "id": "india-canada-energy-dialogue",
+    "title": {
+      "en": "The India–Canada ministerial energy meeting",
+      "hi": "भारत–कनाडा की ऊर्जा मंत्रिस्तरीय बैठक"
+    },
+    "scope": {
+      "en": "The December 7 meeting between the Indian and Canadian energy ministers.",
+      "hi": "7 दिसंबर को भारत और कनाडा के ऊर्जा मंत्रियों की बैठक।"
+    },
+    "originNotes": {
+      "en": "Both reports draw on the ministry’s account of the talks. The sample contains no signed supply contract.",
+      "hi": "दोनों रिपोर्ट मंत्रालय के बैठक विवरण पर आधारित हैं। इस नमूने में कोई हस्ताक्षरित आपूर्ति अनुबंध नहीं है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://www.moneycontrol.com/news/business/india-canada-discuss-boosting-trade-in-crude-oil-lng-lpg-investments-in-upstream-sector-14098240.html",
+      "https://timesofindia.indiatimes.com/business/india-business/india-canada-hold-energy-dialogue/articleshow/136535818.cms"
+    ],
+    "comparison": [
+      {
+        "publisher": "Moneycontrol",
+        "publisherGroup": "network18",
+        "title": "India, Canada discuss boosting trade in crude oil, LNG, LPG; investments in upstream sector",
+        "url": "https://www.moneycontrol.com/news/business/india-canada-discuss-boosting-trade-in-crude-oil-lng-lpg-investments-in-upstream-sector-14098240.html",
+        "publishedAt": "2026-12-07",
+        "framing": {
+          "en": "Details the fuels discussed and the invitation to invest in exploration.",
+          "hi": "चर्चा में शामिल ईंधनों और अन्वेषण में निवेश के निमंत्रण का विवरण देता है।"
+        }
+      },
+      {
+        "publisher": "The Times of India",
+        "publisherGroup": "times-group",
+        "title": "India, Canada hold energy dialogue",
+        "url": "https://timesofindia.indiatimes.com/business/india-business/india-canada-hold-energy-dialogue/articleshow/136535818.cms",
+        "publishedAt": "2026-12-07",
+        "framing": {
+          "en": "Highlights engagement between companies and possible technology partnerships.",
+          "hi": "कंपनियों के बीच संपर्क और संभावित तकनीकी साझेदारी पर ज़ोर देता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "b2381acbf78d199d8afc62c4b10eb4c2b6456780ec6466e6b1f9c4f8908f7065"
+    }
+  },
+  {
+    "id": "frontier-nagaland-interim-council",
+    "title": {
+      "en": "Rio’s Statehood Day update on the interim council",
+      "hi": "अंतरिम परिषद पर स्थापना दिवस में रियो का बयान"
+    },
+    "scope": {
+      "en": "Rio’s December 1 Statehood Day address on implementing the territorial authority.",
+      "hi": "क्षेत्रीय प्राधिकरण लागू करने पर स्थापना दिवस, 1 दिसंबर को रियो का संबोधन।"
+    },
+    "originNotes": {
+      "en": "Both publications report the same speech. The later ENPO deadline was a separate development.",
+      "hi": "दोनों प्रकाशनों ने एक ही भाषण की रिपोर्ट दी। ईएनपीओ की बाद की समय सीमा एक अलग घटनाक्रम था।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://nagalandtribune.in/rio-renews-call-for-honourable-naga-political-solution-inclusive-development/",
+      "https://nagalandnewsnetwork.com/2026/12/01/64th-statehood-day-cm-highlights-peace-fnta-development-and-naga-unity/"
+    ],
+    "comparison": [
+      {
+        "publisher": "Nagaland Tribune",
+        "publisherGroup": "nagaland-tribune",
+        "title": "Rio renews call for honourable Naga political solution, inclusive development - Nagaland Tribune",
+        "url": "https://nagalandtribune.in/rio-renews-call-for-honourable-naga-political-solution-inclusive-development/",
+        "publishedAt": "2026-12-01T14:59:05+00:00",
+        "framing": {
+          "en": "Places implementation of the authority in the wider peace and development agenda.",
+          "hi": "प्राधिकरण को लागू करने की बात शांति और विकास के व्यापक कार्यक्रम के संदर्भ में रखता है।"
+        }
+      },
+      {
+        "publisher": "Nagaland News Network",
+        "publisherGroup": "nagaland-news-network",
+        "title": "64TH STATEHOOD DAY: CM HIGHLIGHTS PEACE, FNTA, DEVELOPMENT AND NAGA UNITY",
+        "url": "https://nagalandnewsnetwork.com/2026/12/01/64th-statehood-day-cm-highlights-peace-fnta-development-and-naga-unity/",
+        "publishedAt": "2026-12-01T14:46:30+00:00",
+        "framing": {
+          "en": "Sets out the agreement, passage of the bill and the work to constitute the council.",
+          "hi": "समझौते, विधेयक पारित होने और परिषद गठन की तैयारी का क्रम बताता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "f2dc4ee0939f3362fec9fd78474827aae293a69ca84dcb42697ceef76b35b8c0"
+    }
+  },
+  {
+    "id": "ongc-sunil-kumar-appointment",
+    "title": {
+      "en": "Sunil Kumar takes charge at ONGC",
+      "hi": "सुनील कुमार ने ओएनजीसी का कार्यभार संभाला"
+    },
+    "scope": {
+      "en": "The December 7 appointment taking effect at ONGC.",
+      "hi": "7 दिसंबर को ओएनजीसी में नियुक्ति का प्रभावी होना।"
+    },
+    "originNotes": {
+      "en": "The board appointment and company disclosures underpin both accounts.",
+      "hi": "दोनों रिपोर्टों का आधार बोर्ड की नियुक्ति और कंपनी की सूचना है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://www.business-standard.com/companies/news/sunil-kumar-takes-over-as-ongc-chairman-amid-rising-domestic-energy-demand-126120701002_1.html",
+      "https://energy.economictimes.indiatimes.com/news/oil-and-gas/sunil-kumar-takes-charge-as-ongc-chairman-appointed-for-three-year-tenure/136515858"
+    ],
+    "comparison": [
+      {
+        "publisher": "Business Standard",
+        "publisherGroup": "business-standard",
+        "title": "Sunil Kumar takes over as ONGC chairman amid rising domestic energy demand",
+        "url": "https://www.business-standard.com/companies/news/sunil-kumar-takes-over-as-ongc-chairman-amid-rising-domestic-energy-demand-126120701002_1.html",
+        "publishedAt": "2026-12-07",
+        "framing": {
+          "en": "Connects the leadership change to ONGC’s exploration and production priorities.",
+          "hi": "नेतृत्व परिवर्तन को ओएनजीसी की अन्वेषण और उत्पादन प्राथमिकताओं से जोड़ता है।"
+        }
+      },
+      {
+        "publisher": "ETEnergyworld",
+        "publisherGroup": "times-group",
+        "title": "Sunil Kumar takes charge as ONGC Chairman, appointed for three-year tenure",
+        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/sunil-kumar-takes-charge-as-ongc-chairman-appointed-for-three-year-tenure/136515858",
+        "publishedAt": "2026-12-07",
+        "framing": {
+          "en": "Describes Kumar’s tenure and his background in offshore and subsea projects.",
+          "hi": "कुमार के कार्यकाल और अपतटीय परियोजनाओं में उनके अनुभव का विवरण देता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "c2c1fa218c4127189d8f65cc2a8837c4e052873a5035d0efb11f80fea847d47a"
+    }
+  },
+  {
+    "id": "india-fiscal-deficit-october-2026",
+    "title": {
+      "en": "The April–October fiscal accounts",
+      "hi": "अप्रैल–अक्टूबर के राजकोषीय खाते"
+    },
+    "scope": {
+      "en": "The Controller General of Accounts’ release of the first seven months of FY2026–27.",
+      "hi": "वित्त वर्ष 2026–27 के पहले सात महीनों के लिए महालेखा नियंत्रक के आँकड़े।"
+    },
+    "originNotes": {
+      "en": "Both use the same government accounts and examine different spending categories.",
+      "hi": "दोनों समान सरकारी खातों से अलग-अलग खर्च मदों की चर्चा करती हैं।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://www.business-standard.com/economy/news/india-s-april-october-fiscal-deficit-at-56-3-of-2026-27-target-govt-data-126113000773_1.html",
+      "https://www.livemint.com/economy/fiscal-deficit-touches-56-3-of-fy27-target-by-october-as-subsidy-spending-rises/amp-11796040019107.html"
+    ],
+    "comparison": [
+      {
+        "publisher": "Business Standard",
+        "publisherGroup": "business-standard",
+        "title": "Fiscal deficit hits 56% of target in April-October on higher capex",
+        "url": "https://www.business-standard.com/economy/news/india-s-april-october-fiscal-deficit-at-56-3-of-2026-27-target-govt-data-126113000773_1.html",
+        "publishedAt": "2026-11-30",
+        "framing": {
+          "en": "Highlights capital expenditure and how far tax receipts had progressed against the budget.",
+          "hi": "पूंजीगत व्यय और बजट अनुमान के मुकाबले कर प्राप्ति को प्रमुखता देता है।"
+        }
+      },
+      {
+        "publisher": "Mint",
+        "publisherGroup": "ht-media",
+        "title": "Rising subsidy spending piles pressure, fiscal deficit at 56.3% of target by October",
+        "url": "https://www.livemint.com/economy/fiscal-deficit-touches-56-3-of-fy27-target-by-october-as-subsidy-spending-rises/amp-11796040019107.html",
+        "publishedAt": "2026-11-30T18:23:18+05:30",
+        "framing": {
+          "en": "Examines subsidy spending and the pace of receipts relative to expenditure.",
+          "hi": "सब्सिडी पर खर्च और व्यय के मुकाबले प्राप्तियों की रफ्तार देखता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "5dd9b54625e6d49db4637bdd726784f3890e381b320374cefd037069bf454b24"
+    }
+  },
+  {
+    "id": "ganga-cleaning",
+    "title": {
+      "en": "The Haridwar canal clean-up",
+      "hi": "हरिद्वार में नहर की सफाई"
+    },
+    "scope": {
+      "en": "The 18-day clean-up of the canal-fed stretch at Haridwar and its immediate aftermath.",
+      "hi": "हरिद्वार में नहर से पानी पाने वाले हिस्से की 18 दिन की सफाई और उसके तुरंत बाद की स्थिति।"
+    },
+    "originNotes": {
+      "en": "Municipal estimates and circulating images recur across reports. Visible clarity alone cannot establish water quality.",
+      "hi": "कई रिपोर्टों में नगर निकाय के अनुमान और प्रसारित तस्वीरें हैं। पानी साफ दिखने भर से उसकी गुणवत्ता तय नहीं होती।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://indianexpress.com/article/long-reads/what-it-takes-to-clean-ganga-haridwar-ardh-kumbh-upper-ganga-canal-10958005/",
+      "https://www.newindianexpress.com/india/2026/Nov/14/river-ganga-shimmers-after-150-tonnes-of-waste-cleared-ahead-of-haridwar-ardh-kumbh",
+      "https://ndtv.in/zara-hatke/haridwar-ganga-cleaning-waste-ganga-river-pollution-again-12330101",
+      "https://pioneeredge.in/ganga-dirtied-again-few-days-after-clean-up-drive-in-haridwar-mch-plans-year-round-measures/"
+    ],
+    "comparison": [
+      {
+        "publisher": "The Indian Express",
+        "publisherGroup": "indian-express",
+        "title": "For 18 days, the Ganga recedes at Haridwar. What emerges is staggering",
+        "url": "https://indianexpress.com/article/long-reads/what-it-takes-to-clean-ganga-haridwar-ardh-kumbh-upper-ganga-canal-10958005/",
+        "publishedAt": "2026-11-11T07:00:26+05:30",
+        "framing": {
+          "en": "Reports from the exposed riverbed during the annual canal closure.",
+          "hi": "नहर की सालाना बंदी के दौरान खुले तल से रिपोर्ट करता है।"
+        }
+      },
+      {
+        "publisher": "The New Indian Express",
+        "publisherGroup": "new-indian-express",
+        "title": "River Ganga shimmers after 150 tonnes of waste cleared ahead of Haridwar Ardh Kumbh",
+        "url": "https://www.newindianexpress.com/india/2026/Nov/14/river-ganga-shimmers-after-150-tonnes-of-waste-cleared-ahead-of-haridwar-ardh-kumbh",
+        "publishedAt": "2026-11-14T12:59:02.382Z",
+        "framing": {
+          "en": "Examines footage of clearer water after the waste removal.",
+          "hi": "कचरा हटने के बाद साफ दिख रहे पानी की तस्वीरों पर रिपोर्ट करता है।"
+        }
+      },
+      {
+        "publisher": "NDTV India",
+        "publisherGroup": "ndtv",
+        "title": "'कूड़ा फेंकने वालों पर 10000 का जुर्माना' शीशे जैसी साफ गंगा में कचरा फेंकने पर भड़के लोग",
+        "url": "https://ndtv.in/zara-hatke/haridwar-ganga-cleaning-waste-ganga-river-pollution-again-12330101",
+        "framing": {
+          "en": "Records reactions to renewed littering, including calls for fines.",
+          "hi": "फिर कचरा फेंके जाने पर प्रतिक्रियाएँ और जुर्माने की माँग दर्ज करता है।"
+        }
+      },
+      {
+        "publisher": "Pioneer Edge",
+        "publisherGroup": "pioneer-edge",
+        "title": "Ganga dirtied again few days after clean-up drive in Haridwar, MCH plans year-round measures",
+        "url": "https://pioneeredge.in/ganga-dirtied-again-few-days-after-clean-up-drive-in-haridwar-mch-plans-year-round-measures/",
+        "publishedAt": "2026-11-16T21:57:34+05:30",
+        "framing": {
+          "en": "Follows up with the municipality on plans for year-round cleaning.",
+          "hi": "सालभर सफाई की योजना पर नगर निकाय से जानकारी लेता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "a97ce5d2362aa64822d708374658dae993220672393babc4c1161c67214e5c4a"
+    }
+  },
+  {
+    "id": "sikkim-lepcha-cane-bridges",
+    "title": {
+      "en": "Dzongu’s crossings after the Sikkim flood",
+      "hi": "सिक्किम की बाढ़ के बाद ज़ोंगू के पैदल पुल"
+    },
+    "scope": {
+      "en": "The use of ru-soam crossings after the October 2023 flood isolated Dzongu.",
+      "hi": "अक्टूबर 2023 की बाढ़ से ज़ोंगू का संपर्क कटने के बाद रू-सोम पुलों का इस्तेमाल।"
+    },
+    "originNotes": {
+      "en": "These retrospective interviews cover the same community response. They do not identify every crossing as the same bridge.",
+      "hi": "बाद में लिए गए साक्षात्कार समुदाय के उसी प्रयास को देखते हैं। इनमें बताए गए सभी पुलों को एक ही पुल नहीं माना गया है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://idronline.org/article/technology/ru-soam-an-engineering-marvel-of-the-lepcha-people-in-north-sikkim/",
+      "https://shaastramag.iitm.ac.in/special-feature/bridge-too-far-out"
+    ],
+    "comparison": [
+      {
+        "publisher": "India Development Review",
+        "publisherGroup": "idr",
+        "title": "Ru-Soam: An engineering marvel of the Lepcha people in North Sikkim",
+        "url": "https://idronline.org/article/technology/ru-soam-an-engineering-marvel-of-the-lepcha-people-in-north-sikkim/",
+        "publishedAt": "2026-11-26",
+        "framing": {
+          "en": "Interviews a builder about the risks of restoring a crossing at Sangkalang.",
+          "hi": "संगकालंग में रास्ता बहाल करने के जोखिमों पर एक पुल निर्माता से बात करता है।"
+        }
+      },
+      {
+        "publisher": "Shaastra",
+        "publisherGroup": "shaastra-iitm",
+        "title": "A bridge too far out",
+        "url": "https://shaastramag.iitm.ac.in/special-feature/bridge-too-far-out",
+        "publishedAt": "2025-02",
+        "framing": {
+          "en": "Uses a resident’s recollection of isolation to explain the design and materials.",
+          "hi": "एक निवासी के अनुभव से पुल की बनावट और सामग्री समझाता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "4c5df92a6b6bdb4ecac71c68e45929ac0853b9ae944018b2a76388bdec4d792a"
+    }
+  },
+  {
+    "id": "pib-2347196",
+    "title": {
+      "en": "The Lucknow–Bahraich gold seizure",
+      "hi": "लखनऊ–बहराइच मार्ग पर सोने की जब्ती"
+    },
+    "scope": {
+      "en": "The December 7 vehicle interception and the seizure announced on December 8.",
+      "hi": "7 दिसंबर को वाहन रोके जाने और 8 दिसंबर को बताई गई जब्ती की घटना।"
+    },
+    "originNotes": {
+      "en": "Both accounts attribute the allegations to the Directorate of Revenue Intelligence. ThePrint identifies its report as PTI copy.",
+      "hi": "दोनों रिपोर्ट आरोपों के लिए राजस्व आसूचना निदेशालय का हवाला देती हैं। द प्रिंट की खबर पीटीआई की है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://www.hindustantimes.com/cities/lucknow-news/dri-seizes-1-8-kg-smuggled-gold-worth-2-32-crore-2-held-on-lucknow-bahraich-route-101796750476950.html",
+      "https://theprint.in/india/up-dri-seizes-smuggled-gold-worth-rs-2-32-crore-arrests-two/3121368/"
+    ],
+    "comparison": [
+      {
+        "publisher": "Hindustan Times",
+        "publisherGroup": "ht-media",
+        "title": "DRI seizes 1.8 kg smuggled gold worth ₹2.32 crore; 2 held on Lucknow-Bahraich route",
+        "url": "https://www.hindustantimes.com/cities/lucknow-news/dri-seizes-1-8-kg-smuggled-gold-worth-2-32-crore-2-held-on-lucknow-bahraich-route-101796750476950.html",
+        "publishedAt": "2026-12-08",
+        "framing": {
+          "en": "Details the interception and the agency’s allegations about the markings on the gold.",
+          "hi": "वाहन रोके जाने और सोने पर निशानों के बारे में एजेंसी के आरोप बताता है।"
+        }
+      },
+      {
+        "publisher": "PTI via ThePrint",
+        "publisherGroup": "theprint",
+        "title": "UP: DRI seizes smuggled gold worth Rs 2.32 crore, arrests two",
+        "url": "https://theprint.in/india/up-dri-seizes-smuggled-gold-worth-rs-2-32-crore-arrests-two/3121368/",
+        "publishedAt": "2026-12-08",
+        "framing": {
+          "en": "Lists the recovered items and attributes the arrests and investigation to the agency statement.",
+          "hi": "बरामद सामग्री की सूची देता है और गिरफ़्तारी व जाँच के लिए एजेंसी के बयान का हवाला देता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-09T02:34:36.376Z",
+      "expiresAt": "2026-12-16T02:34:36.376Z",
+      "evidenceHash": "b86777e8a192287187590c3d7eeb82b6f64f1d3c1248ebe090c93511ffbd4ccf"
+    }
+  }
+]
