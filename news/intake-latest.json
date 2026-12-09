@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-09",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-08T20:53:13.039Z",
+  "checkedAt": "2026-12-09T01:17:13.934Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -10,8 +10,8 @@
     "ranking": "none"
   },
   "counts": {
-    "links": 2,
-    "shortfall": 98,
+    "links": 3,
+    "shortfall": 97,
     "publishers": 2,
     "languages": [
       "en"
@@ -21,6 +21,29 @@
   },
   "analysisStatus": "metadata_only",
   "articles": [
+    {
+      "id": "report-043a9ae9338b4e17983f1e90",
+      "url": "https://scroll.in/article/1097623/uttar-pradesh-added-12-lakh-voters-in-six-weeks-most-were-gen-z-shows-ec-data",
+      "title": "Uttar Pradesh added 12 lakh voters in six weeks. Most were Gen Z, shows EC data",
+      "author": "Ayush Tiwari",
+      "sourceId": "scroll-en",
+      "publisher": "Scroll English",
+      "publisherGroup": "scroll",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-09T01:00:02.000Z",
+      "firstSeenAt": "2026-12-09T01:17:13.934Z",
+      "lastSeenAt": "2026-12-09T01:17:13.934Z",
+      "headlineSha256": "1a85f0851c885f1b487ed50f89beaad8907db6037dc276bbe6e05f68d4b09751",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://feeds.feedburner.com/ScrollinArticles.rss",
+      "permissionUrl": "https://feeds.feedburner.com/ScrollinArticles.rss",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://feeds.feedburner.com/ScrollinArticles.rss"
+    },
     {
       "id": "report-25bdeada7411018bd6694575",
       "url": "https://scroll.in/reel/1097627/watch-in-godzilla-x-kong-supernova-cosmic-threats-and-a-rogue-kong",
@@ -33,7 +56,7 @@
       "kind": "reporting",
       "publishedAt": "2026-12-08T19:12:57.000Z",
       "firstSeenAt": "2026-12-08T20:53:13.039Z",
-      "lastSeenAt": "2026-12-08T20:53:13.039Z",
+      "lastSeenAt": "2026-12-09T01:17:13.934Z",
       "headlineSha256": "a4b0c8587ae9e3159164417ed911836e87b854ef158c4f1c8de331b59fccea60",
       "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
       "licenseUrl": "https://feeds.feedburner.com/ScrollinArticles.rss",
