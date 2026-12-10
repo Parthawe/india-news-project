@@ -1,3 +1,4 @@
+@import url("./design-system/tokens.css?v=d3468d4de276");
 @font-face { font-family: "Source Serif"; src: url("fonts/source-serif-4-latin-wght-normal.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Source Serif"; src: url("fonts/source-serif-4-latin-wght-italic.woff2") format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap; }
 @font-face { font-family: "Source Sans"; src: url("fonts/source-sans-3-latin-wght-normal.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
@@ -133,8 +134,9 @@ html[data-uin-journal] .feed-rail { margin-bottom: .75rem; padding-bottom: .25re
 .editorial-front .editorial-lead { padding-block: .8rem; }
 .editorial-front .editorial-kicker { margin-block: 0 .35rem; }
 .editorial-front .editorial-lead h2 {
-  font-size: clamp(1.85rem, 3.1vw, 2.85rem);
-  line-height: 1.15;
+  font-size: clamp(2rem, 3.55vw, 3.35rem);
+  font-weight: 550;
+  line-height: 1.1;
   max-width: 29ch;
 }
 .editorial-front .editorial-dek { margin-block: .45rem; font-size: 1.04rem; }
@@ -280,14 +282,49 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
 }
 .site-header:has(.oneindian-wordmark) .masthead-note { display: none; }
 .editorial-front .editorial-updates {
-  background: var(--wash);
+  background: var(--paper);
   padding-inline: clamp(.85rem, 2vw, 1.3rem);
 }
 .editorial-front .editorial-updates h2 {
-  font: 650 1rem/1.35 var(--sans);
+  font: 600 clamp(1.15rem, 2vw, 1.5rem)/1.2 var(--serif);
   margin-block: 0 .35rem;
 }
 .editorial-front .editorial-lead > .editorial-illustration { background: var(--wash); }
+@media (min-width: 1000px) {
+  html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    min-height: 94px;
+  }
+  html[data-uin-journal] .site-header .oneindian-wordmark {
+    grid-column: 2;
+    font-size: clamp(2.5rem, 4.5vw, 4rem);
+  }
+  .site-header:has(.oneindian-wordmark) .header-tools {
+    grid-column: 3;
+    justify-self: end;
+  }
+  html[data-uin-journal] .site-header:has(.oneindian-wordmark) .nav {
+    justify-content: center;
+  }
+}
+
+.editorial-ad {
+  inline-size: min(100%, 970px);
+  margin: .6rem auto 1.5rem;
+  padding-block: .45rem .7rem;
+  border-block: 1px solid var(--line);
+  text-align: center;
+}
+.editorial-ad-label {
+  margin: 0 0 .4rem;
+  color: var(--muted);
+  font: 500 .725rem/1.4 var(--sans);
+}
+.editorial-ad .adsbygoogle { min-block-size: 90px; }
+.editorial-ad:has(.adsbygoogle[data-ad-status="unfilled"]) { display: none; }
+@media print { .editorial-ad { display: none !important; } }
+
 @media (max-width: 700px) {
   html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar { min-height: 62px; gap: .55rem; }
   .site-header:has(.oneindian-wordmark) .header-tools { margin-inline-start: auto; }
@@ -325,10 +362,14 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
 .cartoon-date, .cartoon-credit { color: var(--muted); font-size: .875rem; margin-block: .3rem .5rem; }
 .cartoon-entry details { margin-block: .75rem; }
 .cartoon-story { max-width: 52rem; margin-inline: auto; }
+.chintu-column .cartoon-art { margin-inline: 0; }
+.chintu-column .cartoon-art img { display: block; width: 100%; height: auto; }
+.chintu-column figcaption { margin-top: .65rem; font: 500 clamp(1.15rem, 2.3vw, 1.65rem)/1.45 var(--serif); }
+.chintu-column .prose, .chintu-column footer { max-width: 42rem; margin-inline: auto; }
+.chintu-column footer { border-top: 1px solid var(--line); padding-block: .5rem 1.25rem; }
 @media (max-width: 620px) {
   .cartoon-feature { grid-template-columns: 1fr; gap: .5rem; }
 }
-
 
 /* Cartoon materials use print colors in both site themes. */
 .cartoon-material {
@@ -431,6 +472,7 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
 @media (max-width: 680px) {
   .cover-gradient-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
 }
+
 .cartoon-system fieldset {
   display: flex;
   flex-wrap: wrap;
@@ -477,9 +519,3 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
 .concern-desk :is(input,textarea) { display: block; width: 100%; max-width: 100%; }
 .concern-desk textarea { resize: vertical; }
 .concern-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .75rem; }
-
-.chintu-column .cartoon-art { margin-inline: 0; }
-.chintu-column .cartoon-art img { display: block; width: 100%; height: auto; }
-.chintu-column figcaption { margin-top: .65rem; font: 500 clamp(1.15rem, 2.3vw, 1.65rem)/1.45 var(--serif); }
-.chintu-column .prose, .chintu-column footer { max-width: 42rem; margin-inline: auto; }
-.chintu-column footer { border-top: 1px solid var(--line); padding-block: .5rem 1.25rem; }

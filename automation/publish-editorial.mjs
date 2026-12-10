@@ -1,4 +1,5 @@
 import { applyDailyCartoon } from './apply-daily-cartoon.mjs';
+import { applyAdSense } from './apply-adsense.mjs';
 import {applyPublicationBrand} from './apply-publication-brand.mjs';
 import { articleIllustration } from './article-illustrations.mjs';
 import { illustrationHTML } from './illustrations.mjs';
@@ -240,4 +241,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   await applyStoryCoverage(root,base);
   await applyPublicationBrand(root);
   await applyDailyCartoon(root,base);
+  await applyAdSense(root);
 }

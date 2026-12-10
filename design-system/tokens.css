@@ -2,10 +2,10 @@
 :root {
   --color-brand: #A23B2A;
   --color-ink: #1D2529;
-  --color-paper: #F7F4EE;
+  --color-paper: #FFFFFF;
   --color-muted: #5B6265;
-  --color-rule: #D4CFC6;
-  --color-wash: #ECE7DE;
+  --color-rule: #DADAD7;
+  --color-wash: #F5F5F3;
   --color-action: #A23B2A;
   --color-warning: #75571e;
   --color-success: #245c50;
@@ -89,10 +89,10 @@
 @media print { :root {
   --color-brand: #A23B2A !important;
   --color-ink: #1D2529 !important;
-  --color-paper: #F7F4EE !important;
+  --color-paper: #FFFFFF !important;
   --color-muted: #5B6265 !important;
-  --color-rule: #D4CFC6 !important;
-  --color-wash: #ECE7DE !important;
+  --color-rule: #DADAD7 !important;
+  --color-wash: #F5F5F3 !important;
   --color-action: #A23B2A !important;
   --color-warning: #75571e !important;
   --color-success: #245c50 !important;
