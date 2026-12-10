@@ -366,6 +366,7 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
 .cartoon-material[data-grain="off"] { --cartoon-grain: 0; }
 .cartoon-material[data-grain="strong"] { --cartoon-grain: .46; }
 .cartoon-art .cartoon-material { padding: clamp(.3rem, 1vw, .7rem); }
+.cartoon-ink-panel { background: #faf9f7; border-block: 1px solid var(--line); }
 .cartoon-art figcaption { padding-inline: .3rem; }
 .cartoon-system section { padding-block: 1rem; border-top: 1px solid var(--line); }
 .cartoon-system section h2 { margin: 0 0 .7rem; }

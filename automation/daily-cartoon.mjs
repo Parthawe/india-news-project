@@ -59,7 +59,10 @@ export async function loadDailyCartoons(root, assets = root, now = new Date()) {
 function cartoonArt(edition, lang, base) {
   const local = edition[lang];
   const image = `<img src="${base}/images/cartoons/${edition.slug}.webp" alt="${escape(local.alt)}" width="1080" height="720" loading="lazy" decoding="async">`;
-  return `<figure class="cartoon-art"><div class="cartoon-material" data-paper="paper" data-grain="fine">${image}</div><figcaption>“${escape(local.caption)}”</figcaption></figure>`;
+  const frame = edition.character === 'chintu'
+    ? 'class="cartoon-ink-panel"'
+    : 'class="cartoon-material" data-paper="paper" data-grain="fine"';
+  return `<figure class="cartoon-art"><div ${frame}>${image}</div><figcaption>“${escape(local.caption)}”</figcaption></figure>`;
 }
 
 export function renderStoryCartoon(editions, slug, lang, base = '') {
