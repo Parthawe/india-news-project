@@ -365,6 +365,78 @@ ul.editorial-article-body > .article-archive-with-image {
   padding-top: .55rem;
 }
 .edition-reading-list > header h2 { margin: 0; font: 500 clamp(1.55rem, 2.8vw, 2.25rem)/1.12 var(--serif); }
+.edition-coverage-pair {
+  margin-block: 1.8rem 2.35rem;
+  padding-block: .85rem;
+  border-block: 1px solid var(--ink);
+}
+.edition-coverage-pair > header h2 { margin: 0; font: 500 clamp(1.7rem, 3.4vw, 2.65rem)/1.14 var(--serif); }
+.edition-coverage-pair > header p { max-width: 66ch; margin: .5rem 0 1.05rem; color: var(--muted); font-size: .95rem; }
+.edition-coverage-pair-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.7rem, 2vw, 1.4rem); }
+.edition-coverage-pair-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-block-start: 4px solid var(--pair-color);
+}
+.edition-coverage-pair-card[data-pair-side="left"] { --pair-color: var(--color-left); --pair-text: var(--color-left-text); }
+.edition-coverage-pair-card[data-pair-side="right"] { --pair-color: var(--color-right); --pair-text: var(--color-right-text); }
+.edition-coverage-pair-card > .editorial-illustration { margin: 0; }
+.edition-coverage-pair-card > .editorial-illustration img { aspect-ratio: 2.05 / 1; object-fit: cover; }
+.edition-coverage-pair-copy { display: flex; flex-direction: column; flex: 1; padding: clamp(.8rem, 2vw, 1.25rem); }
+.edition-coverage-pair-card > :is(h3,p) { padding-inline: .8rem; }
+.edition-pair-category { margin: 0 0 .35rem; color: var(--pair-text); font: 650 .8rem/1.35 var(--sans); }
+.edition-coverage-pair-card h3 { margin-block: .05rem .45rem; font: 550 clamp(1.3rem, 2.4vw, 2rem)/1.16 var(--serif); }
+.edition-coverage-pair-card h3 a { text-decoration: none; }
+.edition-coverage-pair-card h3 a:is(:hover,:focus-visible) { text-decoration: underline; }
+.edition-pair-scope { margin: 0 0 .6rem; color: var(--muted); font: .9rem/1.45 var(--sans); }
+.edition-pair-mix { margin-top: auto; }
+.edition-pair-mix .news-coverage { display: grid; gap: .3rem; padding: 0; }
+.edition-pair-mix .news-coverage .news-coverage-track { width: 100%; max-width: none; height: 10px; border-radius: 2px; }
+.edition-coverage-pair-links { display: flex; flex-wrap: wrap; gap: .35rem 1.2rem; margin-top: .6rem; }
+.edition-coverage-pair-links a { display: inline-flex; align-items: center; min-height: 44px; font: 650 .875rem/1.3 var(--sans); }
+@media (max-width: 620px) { .edition-coverage-pair-grid { grid-template-columns: minmax(0, 1fr); } }
+
+html[data-uin-journal] .publication-footer { display: block; background: var(--paper); padding-block: 1.75rem 2.2rem; }
+.wrap .publication-footer nav[data-footer-directory] {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.35rem;
+  margin-block-end: 1.4rem;
+}
+.publication-footer nav h2 { margin: 0 0 .45rem; font: 550 1.15rem/1.3 var(--serif); }
+.publication-footer nav ul { list-style: none; margin: 0; padding: 0; }
+.wrap .publication-footer nav li a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  color: var(--ink);
+  text-decoration: none;
+}
+.wrap .publication-footer nav li a:is(:hover,:focus-visible) { text-decoration: underline; }
+.publication-footer-bottom {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+  border-block-start: 1px solid var(--line);
+  padding-block: .8rem .6rem;
+}
+.publication-footer-bottom > a { display: inline-flex; align-items: center; min-height: 44px; font: 650 .9rem/1.4 var(--sans); }
+.publication-footer-bottom p { margin: 0; }
+.publication-footer-wordmark {
+  display: inline-block;
+  font: 550 clamp(2rem, 8vw, 6rem)/1 var(--serif);
+  letter-spacing: -.055em;
+  text-decoration: none;
+}
+.publication-footer-wordmark span { color: var(--color-brand-text); font-size: .6em; }
+@media (max-width: 720px) {
+  .wrap .publication-footer nav[data-footer-directory] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem .75rem; }
+  .wrap .publication-footer nav li a { min-height: 44px; }
+}
 .editorial-story-list > .editorial-story-row {
   display: grid;
   align-items: center;
