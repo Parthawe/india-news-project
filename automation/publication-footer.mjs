@@ -22,7 +22,7 @@ export function renderPublicationFooter(lang, base='') {
       ['comparisons',t('Compare coverage','कवरेज की तुलना')],
       ['coverage-gaps',t('Uneven coverage','कवरेज में अंतर')],
       ['coverage-desk',t('Coverage desk','कवरेज डेस्क')],
-      ['chat',t('Ask oneIndian.news','oneIndian.news से पूछें')],
+      ['chat',t('Ask Unfiltered India News','Unfiltered India News से पूछें')],
     ]],
     [t('Policies & preferences','नीतियाँ और प्राथमिकताएँ'), [
       ['privacy',t('Privacy','गोपनीयता')],
@@ -38,6 +38,6 @@ export function renderPublicationFooter(lang, base='') {
     <a href="${edition}languages/" data-language-picker>${t('Edition language','संस्करण की भाषा')}</a>
     <p class="translation-disclosure">${t('Google-translated views are machine translations. Check names, numbers and claims against the original.','Google से अनूदित पाठ मशीन अनुवाद हैं। नाम, आँकड़े और दावे मूल पाठ से जाँचें।')}</p>
   </div>
-  <a class="publication-footer-wordmark notranslate" translate="no" href="${edition}" aria-label="oneIndian.news">oneIndian<span>.news</span></a>
+  <a class="publication-footer-wordmark notranslate" translate="no" href="${edition}" aria-label="Unfiltered India News">Unfiltered India<span> News</span></a>
 </footer>`;
 }

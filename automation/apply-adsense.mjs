@@ -4,7 +4,7 @@ import { load } from 'cheerio';
 
 const publisherPattern = /^ca-pub-\d{16}$/;
 const slotPattern = /^\d{1,20}$/;
-const sellerMarker = '# oneIndian.news managed AdSense seller';
+const sellerMarker = '# Unfiltered India News managed AdSense seller';
 const adsenseScript = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js';
 
 async function readOptional(path) {
@@ -17,7 +17,7 @@ async function readOptional(path) {
 async function updateSellerFile(root, publisherId) {
   const path = join(root, 'ads.txt');
   const original = await readOptional(path);
-  const existing = original.replace(/^# oneIndian\.news managed AdSense seller\r?\ngoogle\.com, pub-\d{16}, DIRECT, f08c47fec0942fa0(?:\r?\n|$)/m, '');
+  const existing = original.replace(/^# (?:oneIndian\.news|Unfiltered India News) managed AdSense seller\r?\ngoogle\.com, pub-\d{16}, DIRECT, f08c47fec0942fa0(?:\r?\n|$)/m, '');
   const seller = publisherId
     ? `google.com, ${publisherId.slice(3)}, DIRECT, f08c47fec0942fa0`
     : '';

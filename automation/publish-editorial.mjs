@@ -230,7 +230,7 @@ function insertCoveragePair($, readingList, pair, lang, base) {
 
 function fillStory($, brief, lang, base) {
   const copy = brief[lang];
-  const title = copy.title + ' · oneIndian.news';
+  const title = copy.title + ' · Unfiltered India News';
   const label = lang === 'hi' ? { home: 'मुखपृष्ठ', sources: 'स्रोत' } : { home: 'Home', sources: 'Sources' };
   const story = $('<article class="editorial-article" data-editorial-article></article>');
   const header = $('<header class="page-head"></header>').appendTo(story);
@@ -275,7 +275,7 @@ async function writeArchive(root, template, briefs, lang, base, now) {
     appendStoryRow($, list, entry, lang, base, now);
   }
   $('#main').empty().append(article);
-  $('title').text(title + ' · oneIndian.news');
+  $('title').text(title + ' · Unfiltered India News');
   $('meta[property="og:title"], meta[name="twitter:title"]').attr('content', title);
   $('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]').attr('content', title);
   const output = join(root, lang, 'articles');

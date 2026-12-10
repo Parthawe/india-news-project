@@ -25,7 +25,7 @@ export function renderCartoonDesign(lang, base='') {
   const options=presets.map(({id,en,hi:hindi})=>`<option value="${id}">${t(en,hindi)}</option>`).join('');
   return `<section class="cartoon-desk cartoon-system" data-cartoon-system>
   <header class="page-head"><h1>${t('The cartoon design system','कार्टून की चित्र शैली')}</h1>
-  <p class="lead">${t('Paper, ink and type for the oneIndian.news cartoon desk.','oneIndian.news के कार्टूनों के लिए कागज़, स्याही और अक्षर।')}</p>
+  <p class="lead">${t('Paper, ink and type for the Unfiltered India News cartoon desk.','Unfiltered India News के कार्टूनों के लिए कागज़, स्याही और अक्षर।')}</p>
   ${cartoonDeskLinks(lang,base)}</header>
   <section id="cover-gradients" aria-labelledby="cover-gradient-title">
     <h2 id="cover-gradient-title">${t('Cover gradients','कवर के रंग')}</h2>
