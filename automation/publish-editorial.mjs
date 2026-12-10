@@ -133,11 +133,17 @@ function insertEditionHero($, front, briefs, reviews, lang, base, now) {
     ?? candidates[0] ?? { brief: briefs[0] };
   const hero = $('<section class="edition-hero" data-edition-hero data-feed-top-only aria-labelledby="edition-hero-title"></section>');
   const intro = $('<div class="edition-hero-intro"></div>').appendTo(hero);
-  $('<h2 id="edition-hero-title"></h2>').text(t('One story. Many perspectives.', 'एक खबर। कई नज़रिए।')).appendTo(intro);
+  $('<p class="edition-hero-kicker"></p>').text(t('The coverage desk','कवरेज डेस्क')).appendTo(intro);
+  $('<h2 id="edition-hero-title"></h2>').text(t('The story from several sides', 'एक खबर, कई नज़रिए')).appendTo(intro);
   $('<p></p>').text(t('See how different newsrooms cover the same story.', 'देखें कि अलग-अलग न्यूज़रूम एक ही खबर कैसे दिखाते हैं।')).appendTo(intro);
   $('<a class="edition-hero-action" href="#today-stories"></a>').text(t('Browse today’s stories','आज की खबरें देखें')).appendTo(intro);
   const card = $('<article class="edition-hero-card"></article>').appendTo(hero);
   const url = `${base}/${lang}/stories/${brief.slug}/`;
+  const figure = briefImage($, brief, lang, base);
+  if (figure) {
+    figure.find('img').attr({ loading: 'eager', sizes: '(max-width: 700px) 68px, 440px' });
+    card.append(figure);
+  }
   $('<p class="editorial-row-topic"></p>').text(brief[lang].topic).appendTo(card);
   const title = reviews.get(brief.slug)?.title[lang] ?? brief[lang].title;
   $('<h3></h3>').append($('<a></a>').attr('href', url).text(title)).appendTo(card);
@@ -146,11 +152,6 @@ function insertEditionHero($, front, briefs, reviews, lang, base, now) {
       .attr('data-review-expires', new Date(mix.expiresAt).toISOString()).appendTo(card);
     $('<div data-review-current></div>').append(renderNewsCoverage(mix, 'unassessed', lang)).appendTo(coverage);
     $('<p data-review-unavailable hidden></p>').text(t('Comparison pending', 'तुलना बाकी')).appendTo(coverage);
-  }
-  const figure = briefImage($, brief, lang, base);
-  if (figure) {
-    figure.find('img').attr({ loading: 'eager', sizes: '(max-width: 700px) calc(100vw - 64px), 440px' });
-    card.append(figure);
   }
   $('<a class="edition-hero-comparison"></a>').attr('href', mix ? url + '#story-coverage' : url)
     .text(mix ? t('Compare the reports', 'रिपोर्टों की तुलना करें') : t('Read the story', 'पूरी खबर पढ़ें')).appendTo(card);
@@ -273,19 +274,23 @@ export async function publishEditorial(root, base = '/india-news-project', now =
     const figure = briefImage($home, newest, lang, base);
     if (figure) dek.after(figure);
     lead.find('time').attr('datetime', newest.date).text(dateLabel(newest.date, lang));
-    lead.find('.editorial-previous, .editorial-archive-link').remove();
+    $home('[data-edition-reading-list], .editorial-previous, .editorial-archive-link').remove();
     const reviews = new Map(reviewedStorySamples(+now).map(sample => [sample.id, sample]));
     insertEditionHero($home, $home('[data-editorial-front]'), briefs, reviews, lang, base, now);
     const recent = briefs.slice(1, 6);
     const compared = briefs.slice(6).filter(brief => reviews.has(brief.slug)).slice(0, 2);
     const older = [...recent, ...compared].map(brief => storyEntry(brief, lang));
     older.push(energyEntry(lang));
-    const earlier = $home('<ul class="editorial-previous editorial-story-list"></ul>').attr('aria-label', lang === 'hi' ? 'और लेख' : 'More articles').appendTo(lead);
+    const readingList = $home('<section class="edition-reading-list" data-edition-reading-list data-feed-top-only aria-labelledby="edition-reading-title"></section>');
+    const readingHeader = $home('<header></header>').appendTo(readingList);
+    $home('<h2 id="edition-reading-title"></h2>').text(lang === 'hi' ? 'और खबरें' : 'More to read').appendTo(readingHeader);
+    const earlier = $home('<ul class="editorial-previous editorial-story-list"></ul>').appendTo(readingList);
     for (const item of older) {
       appendStoryRow($home, earlier, item, lang, base, now);
     }
     $home('<a class="editorial-archive-link"></a>').attr('href', `${base}/${lang}/articles/`)
-      .text(lang === 'hi' ? 'सभी लेख' : 'All articles').appendTo(lead);
+      .text(lang === 'hi' ? 'सभी लेख' : 'All articles').appendTo(readingHeader);
+    $home('[data-editorial-front]').after(readingList);
     const updates=$home('[data-editorial-front] .editorial-updates');
     const compareUrl=`${base}/${lang}/latest/#publisher-perspectives`;
     if(updates.length && !updates.find('a[href$="#publisher-perspectives"]').length){
