@@ -2,7 +2,7 @@ import { renderCartoonDesign, renderConcernDesk } from './cartoon-desk.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { load } from 'cheerio';
-import { loadDailyCartoons, renderCartoon, renderCartoonPage } from './daily-cartoon.mjs';
+import { loadDailyCartoons, renderCartoon, renderCartoonPage, renderStoryCartoon } from './daily-cartoon.mjs';
 import { publicationName } from './publication.mjs';
 
 export async function applyDailyCartoon(root, base) {
@@ -15,6 +15,23 @@ export async function applyDailyCartoon(root, base) {
     $home('[data-cartoon-feature-host], [data-daily-cartoon]').remove();
     $home('[data-editorial-front]').after(renderCartoon(editions[0], lang, base, true));
     await writeFile(homePath,$home.html());
+
+    for (const slug of new Set(editions.map(edition => edition.storySlug))) {
+      const storyPath = join(host,'stories',slug,'index.html');
+      const original = await readFile(storyPath,'utf8').catch(error => {
+        if (error.code === 'ENOENT') return null;
+        throw error;
+      });
+      if (!original) continue;
+      const $story = load(original);
+      const headline = $story('main h1').first();
+      const header = headline.closest('header');
+      $story('[data-story-cartoon]').remove();
+      const placement = header.length ? header : headline.next('[data-story-coverage]').addBack().last();
+      placement.after(renderStoryCartoon(editions,slug,lang,base));
+      const updated = $story.html();
+      if (updated !== original) await writeFile(storyPath,updated);
+    }
 
     const $ = load(await readFile(join(host,'articles','index.html'),'utf8'));
     $('#main').html(renderCartoonPage(editions,lang,base));

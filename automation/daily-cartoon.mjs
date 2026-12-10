@@ -54,27 +54,47 @@ export async function loadDailyCartoons(root, assets = root, now = new Date()) {
   return editions;
 }
 
+function cartoonArt(edition, lang, base) {
+  const local = edition[lang];
+  const image = `<img src="${base}/images/cartoons/${edition.slug}.webp" alt="${escape(local.alt)}" width="1080" height="720" loading="lazy" decoding="async">`;
+  return `<figure class="cartoon-art"><div class="cartoon-material" data-paper="paper" data-grain="fine">${image}</div><figcaption>“${escape(local.caption)}”</figcaption></figure>`;
+}
+
+export function renderStoryCartoon(editions, slug, lang, base = '') {
+  const edition = editions.find(item => item.storySlug === slug);
+  if (!edition) return '';
+  const hi = lang === 'hi';
+  return `<section class="cartoon-feature cartoon-story" id="story-cartoon" data-story-cartoon aria-labelledby="story-cartoon-title">
+  <div class="cartoon-feature-copy">
+    <p class="editorial-kicker">${hi?'मीरा का कार्टून':'Meera’s cartoon'}</p>
+    <h2 id="story-cartoon-title">${escape(edition[lang].title)}</h2>
+    <p class="cartoon-credit">${hi?'संपादकीय व्यंग्य। संवाद काल्पनिक है।':'Editorial satire. The dialogue is fictional.'}</p>
+    <a class="cartoon-feature-link" href="${base}/${lang}/cartoons/#${edition.slug}">${hi?'कार्टून के पीछे की खबर और स्रोत':'Cartoon context and sources'} <span aria-hidden="true">↗</span></a>
+  </div>
+  ${cartoonArt(edition,lang,base)}
+</section>`;
+}
+
 export function renderCartoon(edition, lang, base = '', featured = false) {
   const local = edition[lang];
   const hi = lang === 'hi';
   const title = escape(local.title);
   const story = `${base}/${lang}/stories/${edition.storySlug}/`;
-  const image = `<img src="${base}/images/cartoons/${edition.slug}.webp" alt="${escape(local.alt)}" width="1080" height="720" loading="lazy" decoding="async">`;
-  const caption = `<figcaption>“${escape(local.caption)}”</figcaption>`;
   if (featured) {
     return `<section class="cartoon-feature" data-daily-cartoon data-feed-top-only aria-labelledby="cartoon-feature-title">
   <div class="cartoon-feature-copy"><p class="editorial-kicker">${hi?'व्यंग्य चित्र':'Editorial cartoon'}</p>
   <h2 id="cartoon-feature-title"><a href="${base}/${lang}/cartoons/#${edition.slug}">${title}</a></h2>
   <a class="cartoon-feature-link" href="${base}/${lang}/cartoons/">${hi?'सभी कार्टून':'All cartoons'} <span aria-hidden="true">↗</span></a></div>
-  <figure class="cartoon-art"><div class="cartoon-material" data-paper="paper" data-grain="fine">${image}</div>${caption}</figure>
+  ${cartoonArt(edition,lang,base)}
 </section>`;
   }
   const sources = edition.sources.map(source => `<li><a href="${escape(source.url)}">${escape(source[lang].label)}</a></li>`).join('');
   return `<article class="cartoon-entry" id="${edition.slug}">
   <p class="cartoon-date"><time datetime="${edition.date}">${escape(new Intl.DateTimeFormat(hi?'hi-IN':'en-IN',{dateStyle:'long',timeZone:'UTC'}).format(new Date(edition.date)))}</time></p>
-  <h2>${title}</h2><figure class="cartoon-art"><div class="cartoon-material" data-paper="paper" data-grain="fine">${image}</div>${caption}</figure>
+  <h2>${title}</h2>${cartoonArt(edition,lang,base)}
+  <a class="cartoon-feature-link" href="${story}">${hi?'पूरी रिपोर्ट पढ़ें':'Read the full story'} <span aria-hidden="true">↗</span></a>
   <details><summary>${hi?'इसके पीछे की खबर':'The news behind the cartoon'}</summary>
-  <p>${escape(local.context)}</p><ul>${sources}<li><a href="${story}">${hi?'हमारी रिपोर्ट पढ़ें':'Read our reporting'}</a></li></ul></details>
+  <p>${escape(local.context)}</p><ul>${sources}</ul></details>
   <p class="cartoon-credit">${hi?'मूल एआई-सहायित संपादकीय व्यंग्य। संवाद काल्पनिक है।':'Original AI-assisted editorial satire. The dialogue is fictional.'}</p>
 </article>`;
 }
