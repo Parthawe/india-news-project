@@ -81,7 +81,7 @@ jobs:
       - name: Prepare public Pages artifact
         run: |
           mkdir _site
-          rsync -a --exclude='.git' --exclude='.github' --exclude='automation' --exclude='quality' --exclude='ops' --exclude='editorial' --exclude='_site' ./ _site/
+          rsync -a --exclude='.git' --exclude='.github' --exclude='automation' --exclude='quality' --exclude='ops' --exclude='/editorial' --exclude='_site' ./ _site/
       - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4.0.0; compatible artifact lookup
         with:
           path: _site
