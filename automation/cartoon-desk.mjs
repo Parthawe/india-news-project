@@ -67,9 +67,9 @@ export function renderCartoonDesign(lang, base='') {
   </section>
   <section aria-labelledby="chintu-character-title">
     <h2 id="chintu-character-title">${t('Chintu','चिंटू')}</h2>
-    <figure class="cartoon-character"><img src="${base}/images/cartoons/chintu-reference.webp?v=ink" width="1200" height="800" loading="lazy" decoding="async" alt="${t('Black-and-white drawings show Chintu’s expressions and how he stands, walks and speaks.','स्याही के रेखाचित्रों में चिंटू के हाव-भाव और उसके खड़े होने, चलने व बोलने की मुद्राएँ हैं।')}">
-    <figcaption>${t('One loose curl, an open overshirt and a small satchel drawn in black ink.','माथे पर एक लट, खुली कमीज़ और कंधे पर छोटा झोला। चित्र काली स्याही में है।')}</figcaption></figure>
-    <a class="cartoon-feature-link" href="${base}/images/cartoons/chintu-reference.webp?v=ink" download>${t('Download Chintu’s reference sheet','चिंटू की चित्र-संदर्शिका डाउनलोड करें')}</a>
+    <figure class="cartoon-character"><img src="${base}/images/cartoons/chintu-reference.webp?v=comic" width="1200" height="800" loading="lazy" decoding="async" alt="${t('Black ink drawings show Chintu with a crooked grin and a startled face, and in three poses.','स्याही के रेखाचित्रों में चिंटू मुस्कुराता, चौंकता और तीन अलग मुद्राओं में दिखता है।')}">
+    <figcaption>${t('A swept curl, expressive eyebrows, an open overshirt and a black satchel.','माथे पर घुमावदार लट, भाव दिखाती भौंहें, खुली कमीज़ और कंधे पर काला झोला।')}</figcaption></figure>
+    <a class="cartoon-feature-link" href="${base}/images/cartoons/chintu-reference.webp?v=comic" download>${t('Download Chintu’s reference sheet','चिंटू की चित्र-संदर्शिका डाउनलोड करें')}</a>
     <p><a href="${base}/${lang}/cartoons/chintu/">${t('Read Chintu’s Take','चिंटू की नज़र से पढ़ें')}</a></p>
   </section>
 </section>`;
@@ -86,7 +86,7 @@ export function renderChintu(lang, base='') {
   </header>
   <figure class="cartoon-art">
     <div class="cartoon-ink-panel">
-      <img src="${base}/images/cartoons/chintu-the-long-way-round.webp?v=ink" width="1200" height="800" decoding="async" alt="${t('Chintu looks up at a tall temporary footbridge built over a tiny hole in the pavement.','फुटपाथ के एक छोटे से गड्ढे के ऊपर बनी ऊँची अस्थायी पुलिया को चिंटू देख रहा है।')}">
+      <img src="${base}/images/cartoons/chintu-the-long-way-round.webp?v=comic" width="1200" height="800" decoding="async" alt="${t('Chintu points to a tiny hole in the pavement as commuters crowd around. A worker points up a tall footbridge and says, “Go straight!”','चिंटू फुटपाथ के छोटे से गड्ढे की ओर इशारा करता है और राहगीर उसे घेरे हैं। एक कामगार ऊँचे पैदल पुल की ओर इशारा कर कहता है, “सीधा जाओ!”')}">
     </div>
     <figcaption>“${t('Is this the detour or the infrastructure project?','ये पैदल चलने का रास्ता है या कोई बड़ी परियोजना?')}”</figcaption>
   </figure>
