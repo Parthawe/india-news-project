@@ -4,9 +4,18 @@ import {join} from 'node:path';
 import {load} from 'cheerio';
 import {renderStoryCoverage,reviewedStorySamples} from './story-coverage.mjs';
 
+import {renderArticleAssessmentMethod} from './article-assessments.mjs';
+
 // Official briefs are archived across editions. Refresh earlier pages as well as today's.
 export async function applyStoryCoverage(root,base) {
   for(const lang of ['en','hi']){
+    const method=join(root,lang,'method','index.html');
+    const methodHtml=await readFile(method,'utf8');
+    const methodPage=load(methodHtml);
+    methodPage('#article-assessments').remove();
+    methodPage('#coverage-gaps').first().after(renderArticleAssessmentMethod(lang));
+    if(methodPage.html()!==methodHtml)await writeFile(method,methodPage.html());
+
     const latest=join(root,lang,'latest','index.html');
     const original=await readFile(latest,'utf8');
     if(!original.includes('data-latest-spectrum')){
