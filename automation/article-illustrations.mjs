@@ -22,6 +22,7 @@ const subjects = {
 
 export function articleIllustration(brief) {
   if (Object.hasOwn(subjects, brief.slug)) return subjects[brief.slug];
+  if (/\b(?:cyclone|cyclonic storm)\b/i.test(brief.en.title)) return 'weather';
   const art = illustrationFor({id:brief.slug,title:brief.en.title});
   return art.id === 'year-in-review' ? null : art.id;
 }
