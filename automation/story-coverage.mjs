@@ -25,9 +25,11 @@ export function renderStoryCoverage(slug, lang='en', base='', now=Date.now(), ca
     return `<section id="story-coverage" data-story-coverage>${heading}${emptyBar}<p>${unavailable}</p></section>`;
   }
   const context=sample.scope?`<p>${escape(sample.scope[lang])}</p><p>${escape(sample.originNotes[lang])}</p><p>${hi?'एआई संपादकीय समीक्षा':'AI editorial review'} · <time datetime="${escape(sample.review.reviewedAt)}">${escape(sample.review.reviewedAt.slice(0,10))} UTC</time></p>`:'';
-  const rated=mix.total>mix.counts.outside;
-  const chart=rated?renderNewsCoverage(mix,'unassessed',lang):`${emptyBar}<p data-coverage-event="${escape(sample.id)}">${hi?'इस नमूने में किसी प्रकाशक समूह की मौजूदा वाम, मध्य या दक्षिण रेटिंग नहीं है।':'None of the publisher groups in this sample has a current left, centre or right rating.'}</p>`;
-  const details=barOnly||compact?'':`<details data-review-current><summary>${hi?'रिपोर्टों की तुलना करें':'Compare the reports'}</summary><div class="news-labels">${context}${renderCoverageReports(mix,lang,3,base)}</div></details>`;
+  const chart=renderNewsCoverage(mix,'unassessed',lang);
+  const label=hi?'रिपोर्टों की तुलना करें':'Compare the reports';
+  const details=compact
+    ? `<p data-review-current><a href="${escape(base)}/${hi?'hi':'en'}/stories/${encodeURIComponent(slug)}/#story-coverage">${label} (${mix.articles})</a></p>`
+    : barOnly?'':`<details data-review-current><summary>${label} (${mix.articles})</summary><div class="news-labels">${context}${renderCoverageReports(mix,lang,3,base)}</div></details>`;
   const fallback=`<div data-review-unavailable hidden>${emptyBar}<p>${unavailable}</p></div>`;
   return `<section id="story-coverage" data-story-coverage data-review-expires="${new Date(mix.expiresAt).toISOString()}">${heading}<div class="news-labels story-coverage-chart" data-review-current>${chart}</div>${fallback}${details}</section>`;
 }

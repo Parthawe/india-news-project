@@ -21,9 +21,14 @@ test('only the selected approved event can contribute reports, and expired sampl
     assert.equal($('[data-coverage-event]').length,count?1:0);
     assert.equal($('.story-spectrum-empty').first().parents('details').length,0);
     if(count){
+      assert.equal($('.news-coverage-track .outside').attr('style'),'flex-basis:100%');
+      assert.match($('.news-coverage-copy').text(),/Outside L\/C\/R 100%/);
       assert.equal($('[data-story-coverage] > details[open]').length,0);
       assert.equal($('[data-story-coverage] > details [data-perspective] li').length,count);
       assert.equal($('[data-story-coverage] > [data-review-unavailable][hidden] .story-spectrum-empty').length,1);
     }
   }
+  const compact=load(renderStoryCoverage('matched','hi','/news',Date.parse('2026-11-26'),[sample],{compact:true}));
+  assert.equal(compact('[data-story-coverage] a').attr('href'),'/news/hi/stories/matched/#story-coverage');
+  assert.equal(compact('[data-story-coverage] a').text(),'रिपोर्टों की तुलना करें (2)');
 });
