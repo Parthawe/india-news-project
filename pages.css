@@ -102,3 +102,9 @@ html:root { --font-editorial: "Source Serif"; --font-interface: "Source Sans"; }
 [data-story-coverage] {margin-block:1.5rem;padding-block:1rem;border-block:1px solid var(--line)}
 .story-spectrum-empty {display:grid;grid-template-columns:repeat(3,1fr);gap:2px;max-width:38rem}
 .story-spectrum-empty span {border-top:5px solid var(--line);padding-block:.35rem;font:600 .875rem/1.5 var(--sans,system-ui)}
+[data-story-coverage] {margin-block:1rem;padding-block:.75rem;text-align:start}
+[data-story-coverage] h2 {margin:0 0 .4rem;font:600 1rem/1.4 var(--sans,system-ui)}
+[data-story-coverage] p {margin:.4rem 0}
+[data-story-coverage] summary {cursor:pointer;padding-block:.45rem}
+.story-coverage-chart .news-coverage {display:flex;width:100%;max-width:38rem}
+.story-coverage-chart .news-coverage-track {flex:0 0 100%;height:.65rem}

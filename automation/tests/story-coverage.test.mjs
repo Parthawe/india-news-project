@@ -19,5 +19,11 @@ test('only the selected approved event can contribute reports, and expired sampl
     const $=load(renderStoryCoverage(slug,'en','',Date.parse(now),[sample]));
     assert.equal($('[data-perspective] li').length,count);
     assert.equal($('[data-coverage-event]').length,count?1:0);
+    assert.equal($('.story-spectrum-empty').first().parents('details').length,0);
+    if(count){
+      assert.equal($('[data-story-coverage] > details[open]').length,0);
+      assert.equal($('[data-story-coverage] > details [data-perspective] li').length,count);
+      assert.equal($('[data-story-coverage] > [data-review-unavailable][hidden] .story-spectrum-empty').length,1);
+    }
   }
 });
