@@ -6,19 +6,18 @@ import { publicationName } from './publication.mjs';
 import { renderEditionSidebar } from './edition-sidebar.mjs';
 import { renderPublicationFooter } from './publication-footer.mjs';
 
-const previousName = 'Unfiltered India News';
 const inlineCopy = value => value
   .replaceAll("Undated publisher statement, observed on the check date. It is not an Unfiltered India News rating or an eligible coverage-gap classification.", "The publisher supplied this undated declaration. Coverage gap calculations use our published ratings.")
-  .replaceAll('an Unfiltered India News rating', 'a oneIndian.news rating')
-  .replaceAll(previousName, publicationName)
+  .replaceAll('a oneIndian.news rating', 'an Unfiltered India News rating')
+  .replaceAll('oneIndian.news', publicationName)
   .replaceAll('Ask UIN', `Ask ${publicationName}`)
   .replaceAll('UIN से पूछें', `${publicationName} से पूछें`)
   .replaceAll('More from UIN', `More from ${publicationName}`)
   .replaceAll('UIN के अन्य अनुभाग', `${publicationName} के अन्य अनुभाग`);
 const assetNames = {
-  'uin-icon.svg': 'oneindian-icon.svg',
-  'uin-wordmark.svg': 'oneindian-wordmark.svg',
-  'uin-social.png': 'oneindian-social.png',
+  'oneindian-icon.svg': 'uin-icon.svg',
+  'oneindian-wordmark.svg': 'uin-wordmark.svg',
+  'oneindian-social.png': 'uin-social.png',
 };
 
 async function brandPage(path, styleVersion, base, lang) {
@@ -37,15 +36,15 @@ async function brandPage(path, styleVersion, base, lang) {
       }
     });
   }
-  $('.uin-wordmark').each((_, anchor) => {
-    $(anchor).removeClass('uin-wordmark').addClass('oneindian-wordmark')
-      .html('oneIndian<span>.news</span>');
+  $('.uin-wordmark, .oneindian-wordmark').each((_, anchor) => {
+    $(anchor).removeClass('uin-wordmark oneindian-wordmark').addClass('publication-wordmark')
+      .html('Unfiltered India<span> News</span>');
   });
   $('[aria-label], [alt], [title], meta[content], link[href], .brand-assets a[href], .brand-assets img[src], .brand-section a[download]').each((_, node) => {
     for (const name of ['aria-label', 'alt', 'title', 'content', 'href', 'src']) {
       const value = $(node).attr(name);
       if (!value) continue;
-      const updated = inlineCopy(value).replace(/\/brand\/(uin-(?:icon\.svg|wordmark\.svg|social\.png))$/g, (_, file) => '/brand/'+assetNames[file]);
+      const updated = inlineCopy(value).replace(/\/brand\/(oneindian-(?:icon\.svg|wordmark\.svg|social\.png))$/g, (_, file) => '/brand/'+assetNames[file]);
       if (updated !== value) $(node).attr(name, updated);
     }
   });
@@ -59,8 +58,8 @@ async function brandPage(path, styleVersion, base, lang) {
     const prefix = $('link[rel=icon]').attr('href')?.split('/brand/')[0] ?? '';
     const hi = $('html').attr('lang') === 'hi';
     const label = hi ? 'पूरा शब्द-चिह्न डाउनलोड करें' : 'Download the wordmark';
-    $('.brand-assets').empty().append($('<a download></a>').attr('href',`${prefix}/brand/oneindian-wordmark.svg`).text(label));
-    $('.brand-assets').parent().find('p').first().text(hi ? 'oneIndian.news के शब्द-चिह्न में सेरिफ़ अक्षर और लाल प्रत्यय है।' : 'The oneIndian.news wordmark pairs a serif name with an oxide-red suffix.');
+    $('.brand-assets').empty().append($('<a download></a>').attr('href',`${prefix}/brand/uin-wordmark.svg`).text(label));
+    $('.brand-assets').parent().find('p').first().text(hi ? 'Unfiltered India News के शब्द-चिह्न में सेरिफ़ अक्षर हैं।' : 'The Unfiltered India News wordmark is set in serif type.');
     $('.brand-assets').siblings('a[download]').remove();
   }
   const updated = $.html();

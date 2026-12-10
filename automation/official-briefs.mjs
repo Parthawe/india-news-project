@@ -42,8 +42,8 @@ function renderPage(item, selectedDate, lang, base) {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="${labels.type} · ${labels.publisher}">
-  <title>${title} · oneIndian.news</title>
-  <link rel="icon" href="${base}/brand/oneindian-icon.svg">
+  <title>${title} · Unfiltered India News</title>
+  <link rel="icon" href="${base}/brand/uin-icon.svg">
   <link rel="alternate" hreflang="${labels.alternate}" href="${alternateUrl}">
   <link rel="stylesheet" href="${base}/pages.css">
   <style>
@@ -72,7 +72,7 @@ function renderPage(item, selectedDate, lang, base) {
 </head>
 <body>
   <header class="brief-header">
-    <a class="brief-brand" href="${base}/${lang}/">oneIndian.news</a>
+    <a class="brief-brand" href="${base}/${lang}/">Unfiltered India News</a>
     <a href="${alternateUrl}" hreflang="${labels.alternate}" lang="${labels.alternate}">${labels.languageSwitch}</a>
   </header>
   <main>

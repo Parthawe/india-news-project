@@ -71,7 +71,7 @@
       const url = URL.createObjectURL(new Blob([brief.value+'\n'], {type:'text/plain;charset=utf-8'}));
       const link = document.createElement('a');
       link.href = url;
-      link.download = 'oneindian-concern.txt';
+      link.download = 'unfiltered-india-concern.txt';
       link.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
     });
