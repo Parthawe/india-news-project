@@ -4,6 +4,8 @@ import {applyPublicationBrand} from './apply-publication-brand.mjs';
 import { articleIllustration } from './article-illustrations.mjs';
 import { illustrationHTML } from './illustrations.mjs';
 import {applyStoryCoverage} from './apply-story-coverage.mjs';
+import {renderStoryCoverageSummary,reviewedStorySamples} from './story-coverage.mjs';
+import {newsCoverageInfo,renderNewsCoverage} from './news-labels.mjs';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -93,6 +95,71 @@ function briefImage($, brief, lang, base, thumbnail = false) {
   return figure;
 }
 
+function appendStoryRow($, list, { slug, title, topic, brief, date }, lang, base, now) {
+  const row = $('<li class="editorial-story-row"></li>').appendTo(list);
+  const text = $('<div></div>').appendTo(row);
+  const meta = $('<p class="editorial-row-topic"></p>').text(topic).appendTo(text);
+  meta.append(' · ', $('<time></time>').attr('datetime', date).text(dateLabel(date, lang)));
+  const headline = $(list.hasClass('editorial-previous') ? '<h3></h3>' : '<h2></h2>').appendTo(text);
+  $('<a></a>').attr('href', `${base}/${lang}/stories/${slug}/`).text(title).appendTo(headline);
+  text.append(renderStoryCoverageSummary(slug, lang, base, +now));
+  const figure = briefImage($, brief, lang, base, true);
+  if (figure) {
+    figure.find('img').attr('sizes', '(max-width: 600px) 76px, 112px');
+    row.append(figure);
+  }
+}
+
+function storyEntry(brief, lang) {
+  return { slug: brief.slug, title: brief[lang].title, topic: brief[lang].topic, date: brief.date, brief };
+}
+
+function energyEntry(lang) {
+  return { slug: templateSlug, title: lang === 'hi' ? 'भारत–कनाडा ऊर्जा वार्ता' : 'India–Canada energy talks',
+    topic: lang === 'hi' ? 'ऊर्जा' : 'Energy', date: '2026-12-08', brief: { slug: templateSlug } };
+}
+
+function insertEditionHero($, front, briefs, reviews, lang, base, now) {
+  const hi = lang === 'hi';
+  const t = (en, hindi) => hi ? hindi : en;
+  const candidates = briefs.filter(brief => reviews.has(brief.slug)).map(brief => {
+    const event = reviews.get(brief.slug);
+    const mix = newsCoverageInfo(event.comparison[0], +now, undefined, [event]);
+    return { brief, mix };
+  });
+  const distinctRatings = ({ mix }) => ['left','centre','right'].filter(key => mix.counts[key] > 0).length;
+  const { brief, mix } = candidates.find(candidate => distinctRatings(candidate) > 1)
+    ?? candidates.find(candidate => distinctRatings(candidate) > 0)
+    ?? candidates[0] ?? { brief: briefs[0] };
+  const hero = $('<section class="edition-hero" data-edition-hero data-feed-top-only aria-labelledby="edition-hero-title"></section>');
+  const intro = $('<div class="edition-hero-intro"></div>').appendTo(hero);
+  $('<h2 id="edition-hero-title"></h2>').text(t('One story. Many perspectives.', 'एक खबर। कई नज़रिए।')).appendTo(intro);
+  $('<p></p>').text(t('Follow the news across Indian and international newsrooms. See which publishers we reviewed and what each report emphasised.', 'भारतीय और अंतरराष्ट्रीय न्यूज़रूम में खबर का पीछा करें। देखें कि हमने किन प्रकाशकों की रिपोर्टें पढ़ीं और हर रिपोर्ट ने किस बात पर ज़ोर दिया।')).appendTo(intro);
+  $('<a class="edition-hero-action" href="#today-stories"></a>').text(t('Browse today’s stories','आज की खबरें देखें')).appendTo(intro);
+  const card = $('<article class="edition-hero-card"></article>').appendTo(hero);
+  const url = `${base}/${lang}/stories/${brief.slug}/`;
+  $('<p class="editorial-row-topic"></p>').text(brief[lang].topic).appendTo(card);
+  $('<h3></h3>').append($('<a></a>').attr('href', url).text(brief[lang].title)).appendTo(card);
+  if (mix?.scope === 'comparison') {
+    const coverage = $('<div class="edition-hero-coverage news-labels"></div>')
+      .attr('data-review-expires', new Date(mix.expiresAt).toISOString()).appendTo(card);
+    $('<div data-review-current></div>').append(renderNewsCoverage(mix, 'unassessed', lang)).appendTo(coverage);
+    $('<p data-review-unavailable hidden></p>').text(t('Comparison pending', 'तुलना बाकी')).appendTo(coverage);
+  }
+  const figure = briefImage($, brief, lang, base);
+  if (figure) {
+    figure.find('img').attr({ loading: 'eager', sizes: '(max-width: 700px) calc(100vw - 64px), 440px' });
+    card.append(figure);
+  }
+  $('<a class="edition-hero-comparison"></a>').attr('href', mix ? url + '#story-coverage' : url)
+    .text(mix ? t('Compare the reports', 'रिपोर्टों की तुलना करें') : t('Read the story', 'पूरी खबर पढ़ें')).appendTo(card);
+  $('[data-edition-hero]').remove();
+  front.attr('id', 'today-stories');
+  const feed = front.closest('[data-news-feed]');
+  if (feed.length) feed.prepend(hero);
+  else front.before(hero);
+}
+
 function fillStory($, brief, lang, base) {
   const copy = brief[lang];
   const title = copy.title + ' · oneIndian.news';
@@ -126,28 +193,18 @@ function fillStory($, brief, lang, base) {
   $('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]').attr('content', copy.dek);
 }
 
-async function writeArchive(root, template, briefs, lang, base) {
+async function writeArchive(root, template, briefs, lang, base, now) {
   const $ = load(template.replaceAll('stories/' + templateSlug, 'articles'));
   const title = lang === 'hi' ? 'समाचार लेख' : 'News articles';
   const article = $('<article class="editorial-article"></article>');
   const header = $('<header class="page-head"></header>').appendTo(article);
   $('<h1></h1>').text(title).appendTo(header);
-  const list = $('<ul class="editorial-article-body"></ul>').appendTo(article);
-  const entries = briefs.map(brief => ({ slug: brief.slug, title: brief[lang].title, date: brief.date, brief }));
-  entries.push({
-    slug: templateSlug,
-    title: lang === 'hi' ? 'भारत–कनाडा ऊर्जा वार्ता' : 'India–Canada energy talks',
-    date: '2026-12-08',
-    brief: {slug:templateSlug},
-  });
+  const list = $('<ul class="editorial-article-body editorial-story-list"></ul>').appendTo(article);
+  const entries = briefs.map(brief => storyEntry(brief, lang));
+  entries.push(energyEntry(lang));
   entries.sort((a, b) => b.date.localeCompare(a.date));
   for (const entry of entries) {
-    const row = $('<li></li>').appendTo(list);
-    const figure = briefImage($, entry.brief, lang, base, true);
-    if (figure) row.addClass('article-archive-with-image').append(figure);
-    const description = $('<div></div>').appendTo(row);
-    $('<a></a>').attr('href', `${base}/${lang}/stories/${entry.slug}/`).text(entry.title).appendTo(description);
-    description.append(' · ', $('<time></time>').attr('datetime', entry.date).text(dateLabel(entry.date, lang)));
+    appendStoryRow($, list, entry, lang, base, now);
   }
   $('#main').empty().append(article);
   $('title').text(title + ' · oneIndian.news');
@@ -200,7 +257,7 @@ export async function publishEditorial(root, base = '/india-news-project', now =
       await mkdir(output, { recursive: true });
       await writeFile(destination, $.html());
     }
-    await writeArchive(root, template, briefs, lang, base);
+    await writeArchive(root, template, briefs, lang, base, now);
     const $template = load(template);
     const templateBody = $template('.editorial-article-body');
     if (templateBody.length && !templateBody.children('.editorial-illustration').length) {
@@ -216,11 +273,15 @@ export async function publishEditorial(root, base = '/india-news-project', now =
     if (figure) dek.after(figure);
     lead.find('time').attr('datetime', newest.date).text(dateLabel(newest.date, lang));
     lead.find('.editorial-previous, .editorial-archive-link').remove();
-    const older = briefs.slice(1, 6).map(brief => ({ slug: brief.slug, title: brief[lang].title }));
-    older.push({ slug: templateSlug, title: lang === 'hi' ? 'भारत–कनाडा ऊर्जा वार्ता' : 'India–Canada energy talks' });
-    const earlier = $home('<ul class="editorial-previous"></ul>').attr('aria-label', lang === 'hi' ? 'और लेख' : 'More articles').appendTo(lead);
+    const reviews = new Map(reviewedStorySamples(+now).map(sample => [sample.id, sample]));
+    insertEditionHero($home, $home('[data-editorial-front]'), briefs, reviews, lang, base, now);
+    const recent = briefs.slice(1, 6);
+    const compared = briefs.slice(6).filter(brief => reviews.has(brief.slug)).slice(0, 2);
+    const older = [...recent, ...compared].map(brief => storyEntry(brief, lang));
+    older.push(energyEntry(lang));
+    const earlier = $home('<ul class="editorial-previous editorial-story-list"></ul>').attr('aria-label', lang === 'hi' ? 'और लेख' : 'More articles').appendTo(lead);
     for (const item of older) {
-      earlier.append($home('<li></li>').append($home('<a></a>').attr('href', `${base}/${lang}/stories/${item.slug}/`).text(item.title)));
+      appendStoryRow($home, earlier, item, lang, base, now);
     }
     $home('<a class="editorial-archive-link"></a>').attr('href', `${base}/${lang}/articles/`)
       .text(lang === 'hi' ? 'सभी लेख' : 'All articles').appendTo(lead);
@@ -239,7 +300,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const base=process.env.PAGES_BASE_PATH ?? '/india-news-project';
   console.log(JSON.stringify(await publishEditorial(root, base)));
   await applyStoryCoverage(root,base);
-  await applyPublicationBrand(root);
+  await applyPublicationBrand(root,base);
   await applyDailyCartoon(root,base);
   await applyAdSense(root);
 }

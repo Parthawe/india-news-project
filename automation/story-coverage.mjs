@@ -12,13 +12,26 @@ export function reviewedStorySamples(now=Date.now()){
   });
 }
 
+function storySample(slug, now, catalogue) {
+  const sample=(catalogue??samples).find(entry=>entry.id===slug)??(catalogue?undefined:reviewedStorySamples(now).find(entry=>entry.id===slug));
+  const first=sample?.comparison?.[0];
+  return { sample, mix: first && newsCoverageInfo(first,now,undefined,[sample]) };
+}
+
+export function renderStoryCoverageSummary(slug, lang='en', base='', now=Date.now(), catalogue) {
+  const hi=lang==='hi';
+  const {mix}=storySample(slug,now,catalogue);
+  const pending=`<span class="story-row-pending"><span aria-hidden="true"></span>${hi?'तुलना बाकी':'Comparison pending'}</span>`;
+  if (mix?.scope!=='comparison') return pending;
+  const href=`${escape(base)}/${hi?'hi':'en'}/stories/${encodeURIComponent(slug)}/#story-coverage`;
+  return `<span data-review-expires="${new Date(mix.expiresAt).toISOString()}"><a class="story-row-coverage-link news-labels" href="${href}" data-review-current>${renderNewsCoverage(mix,'unassessed',lang,{compact:true})}</a><span data-review-unavailable hidden>${pending}</span></span>`;
+}
+
 export function renderStoryCoverage(slug, lang='en', base='', now=Date.now(), catalogue, {barOnly=false,compact=false}={}) {
   const hi=lang==='hi';
   const title=hi?'इस घटना की वाम, मध्य और दक्षिण कवरेज':'Left, centre and right coverage of this event';
   const unavailable=hi?'इस घटना के लिए अभी कई प्रकाशकों की समीक्षित तुलना उपलब्ध नहीं है।':'A reviewed comparison of publishers covering this event is currently unavailable.';
-  const sample=(catalogue??samples).find(entry=>entry.id===slug)??(catalogue?undefined:reviewedStorySamples(now).find(entry=>entry.id===slug));
-  const first=sample?.comparison?.[0];
-  const mix=first && newsCoverageInfo(first,now,undefined,[sample]);
+  const {sample,mix}=storySample(slug,now,catalogue);
   const emptyBar=`<div class="story-spectrum-empty"><span>${hi?'वाम':'Left'} —</span><span>${hi?'मध्य':'Centre'} —</span><span>${hi?'दक्षिण':'Right'} —</span></div>`;
   const heading=compact?'':`<h2>${title}</h2>`;
   if(mix?.scope!=='comparison'){

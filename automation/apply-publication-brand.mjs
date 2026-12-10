@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { load } from 'cheerio';
 import { publicationName } from './publication.mjs';
+import { renderEditionSidebar } from './edition-sidebar.mjs';
 
 const previousName = 'Unfiltered India News';
 const inlineCopy = value => value
@@ -19,9 +20,13 @@ const assetNames = {
   'uin-social.png': 'oneindian-social.png',
 };
 
-async function brandPage(path, styleVersion) {
+async function brandPage(path, styleVersion, base, lang) {
   const input = await readFile(path, 'utf8');
   const $ = load(input);
+  if (lang) {
+    $('[data-edition-sidebar], .edition-sidebar-host').remove();
+    $('.wrap .site-header').first().after(renderEditionSidebar(lang,base));
+  }
   if (styleVersion) {
     $('link[rel="stylesheet"]').each((_, link) => {
       const href = $(link).attr('href');
@@ -60,20 +65,20 @@ async function brandPage(path, styleVersion) {
   if (updated !== input) await writeFile(path, updated);
 }
 
-export async function applyPublicationBrand(root) {
+export async function applyPublicationBrand(root, base='') {
   const style = await readFile(join(root, 'pages.css')).catch(error => {
     if (error.code === 'ENOENT') return null;
     throw error;
   });
   const styleVersion = style && createHash('sha256').update(style).digest('hex').slice(0, 12);
-  const walk = async directory => {
+  const walk = async (directory, lang) => {
     const entries = await readdir(directory, {withFileTypes:true});
     for (const entry of entries) {
       const path = join(directory, entry.name);
-      if (entry.isDirectory()) await walk(path);
-      else if (entry.name === 'index.html') await brandPage(path, styleVersion);
+      if (entry.isDirectory()) await walk(path, lang);
+      else if (entry.name === 'index.html') await brandPage(path, styleVersion, base, lang);
     }
   };
   await brandPage(join(root,'index.html'), styleVersion);
-  await Promise.all(['en','hi'].map(lang => walk(join(root,lang))));
+  await Promise.all(['en','hi'].map(lang => walk(join(root,lang),lang)));
 }
