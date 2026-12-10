@@ -257,3 +257,44 @@ ul.editorial-article-body > .article-archive-with-image {
   .editorial-lead > .editorial-previous,
   .editorial-lead > .editorial-archive-link { grid-column: 1 / -1; }
 }
+
+/* oneIndian.news masthead and the daily front. */
+html[data-uin-journal] .brand.oneindian-wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  width: auto;
+  min-height: 0;
+  padding: 0;
+  color: var(--ink);
+  background: none;
+  font: 650 clamp(1.45rem, 3.05vw, 2.65rem)/1 var(--serif);
+  letter-spacing: -.055em;
+  text-decoration: none;
+  white-space: nowrap;
+  flex: 0 0 auto;
+}
+.brand.oneindian-wordmark > span { color: var(--color-brand-text); }
+html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
+  min-height: 76px;
+  gap: clamp(.65rem, 2vw, 1.4rem);
+}
+.site-header:has(.oneindian-wordmark) .masthead-note { display: none; }
+.editorial-front .editorial-updates {
+  background: var(--wash);
+  padding-inline: clamp(.85rem, 2vw, 1.3rem);
+}
+.editorial-front .editorial-updates h2 {
+  font: 650 1rem/1.35 var(--sans);
+  margin-block: 0 .35rem;
+}
+.editorial-front .editorial-lead > .editorial-illustration { background: var(--wash); }
+@media (max-width: 700px) {
+  html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar { min-height: 62px; gap: .55rem; }
+  .site-header:has(.oneindian-wordmark) .header-tools { margin-inline-start: auto; }
+}
+@media (max-width: 380px) {
+  html[data-uin-journal] .site-header .oneindian-wordmark { font-size: 1.2rem; }
+  html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar { gap: .35rem; }
+  .site-header:has(.oneindian-wordmark) .header-tools { gap: .25rem; }
+  html[data-uin-journal] .site-header:has(.oneindian-wordmark) .mobile-edition-switch { font-size: .7rem; }
+}

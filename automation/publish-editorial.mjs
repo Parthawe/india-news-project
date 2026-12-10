@@ -1,3 +1,4 @@
+import {applyPublicationBrand} from './apply-publication-brand.mjs';
 import { articleIllustration } from './article-illustrations.mjs';
 import { illustrationHTML } from './illustrations.mjs';
 import {applyStoryCoverage} from './apply-story-coverage.mjs';
@@ -92,7 +93,7 @@ function briefImage($, brief, lang, base, thumbnail = false) {
 
 function fillStory($, brief, lang, base) {
   const copy = brief[lang];
-  const title = copy.title + ' · Unfiltered India News';
+  const title = copy.title + ' · oneIndian.news';
   const label = lang === 'hi' ? { home: 'मुखपृष्ठ', sources: 'स्रोत' } : { home: 'Home', sources: 'Sources' };
   const story = $('<article class="editorial-article" data-editorial-article></article>');
   const header = $('<header class="page-head"></header>').appendTo(story);
@@ -147,7 +148,7 @@ async function writeArchive(root, template, briefs, lang, base) {
     description.append(' · ', $('<time></time>').attr('datetime', entry.date).text(dateLabel(entry.date, lang)));
   }
   $('#main').empty().append(article);
-  $('title').text(title + ' · Unfiltered India News');
+  $('title').text(title + ' · oneIndian.news');
   $('meta[property="og:title"], meta[name="twitter:title"]').attr('content', title);
   $('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]').attr('content', title);
   const output = join(root, lang, 'articles');
@@ -236,4 +237,5 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const base=process.env.PAGES_BASE_PATH ?? '/india-news-project';
   console.log(JSON.stringify(await publishEditorial(root, base)));
   await applyStoryCoverage(root,base);
+  await applyPublicationBrand(root);
 }
