@@ -1,4 +1,5 @@
 import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { load } from 'cheerio';
 import { publicationName } from './publication.mjs';
@@ -18,9 +19,17 @@ const assetNames = {
   'uin-social.png': 'oneindian-social.png',
 };
 
-async function brandPage(path) {
+async function brandPage(path, styleVersion) {
   const input = await readFile(path, 'utf8');
   const $ = load(input);
+  if (styleVersion) {
+    $('link[rel="stylesheet"]').each((_, link) => {
+      const href = $(link).attr('href');
+      if (href && /\/pages\.css(?:\?.*)?$/.test(href)) {
+        $(link).attr('href', href.split('?')[0] + '?v=' + styleVersion);
+      }
+    });
+  }
   $('.uin-wordmark').each((_, anchor) => {
     $(anchor).removeClass('uin-wordmark').addClass('oneindian-wordmark')
       .html('oneIndian<span>.news</span>');
@@ -52,14 +61,19 @@ async function brandPage(path) {
 }
 
 export async function applyPublicationBrand(root) {
+  const style = await readFile(join(root, 'pages.css')).catch(error => {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  });
+  const styleVersion = style && createHash('sha256').update(style).digest('hex').slice(0, 12);
   const walk = async directory => {
     const entries = await readdir(directory, {withFileTypes:true});
     for (const entry of entries) {
       const path = join(directory, entry.name);
       if (entry.isDirectory()) await walk(path);
-      else if (entry.name === 'index.html') await brandPage(path);
+      else if (entry.name === 'index.html') await brandPage(path, styleVersion);
     }
   };
-  await brandPage(join(root,'index.html'));
+  await brandPage(join(root,'index.html'), styleVersion);
   await Promise.all(['en','hi'].map(lang => walk(join(root,lang))));
 }
