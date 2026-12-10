@@ -1,0 +1,68 @@
+{
+  "slug": "punjab-paddy-diversification-incentives",
+  "date": "2026-12-10",
+  "sources": [
+    {
+      "id": "idr",
+      "origin": "idr-authors-analysis",
+      "name": "India Development Review, crop incentives analysis",
+      "url": "https://idronline.org/article/agriculture/what-do-punjabs-farmers-need-to-shift-from-paddy-monoculture/"
+    },
+    {
+      "id": "study",
+      "origin": "icrier-crop-diversification-study",
+      "name": "ICRIER crop diversification study",
+      "url": "https://icrier.org/pdf/Diversification-to-augment-farmers-incomes-and-promote-sustainable-agriculture-in-punjab-and-haryana.pdf#page=10"
+    }
+  ],
+  "en": {
+    "topic": "Agriculture",
+    "title": "Why changing crops in Punjab also means changing what farmers can sell",
+    "dek": "Research points to the combined effect of input subsidies and predictable buyers for paddy.",
+    "sections": [
+      {
+        "heading": "The incentives to stay with paddy",
+        "text": "ICRIER’s diversification study compares the economics of crops in Punjab and Haryana. An analysis in India Development Review notes that Punjab’s paddy growers benefit from input subsidies and established procurement. Those arrangements affect the financial risk of switching crops.",
+        "sources": [
+          "idr",
+          "study"
+        ]
+      },
+      {
+        "heading": "The gap alternatives have to close",
+        "text": "The IDR authors argue that support for crops such as maize or pulses would work better if farmers also had dependable buyers. That is a policy argument. Farm income after switching will depend on local costs, yields and the price farmers are actually paid.",
+        "sources": [
+          "idr"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कृषि",
+    "title": "पंजाब में फसल बदलने के लिए किसानों को नए खरीदारों की भी जरूरत क्यों है",
+    "dek": "शोध धान के लिए लागत पर सब्सिडी और भरोसेमंद खरीद के मिले-जुले असर की ओर इशारा करता है।",
+    "sections": [
+      {
+        "heading": "धान पर टिके रहने की वजहें",
+        "text": "आईसीआरआईईआर का अध्ययन पंजाब और हरियाणा की फसलों के आर्थिक पहलुओं की तुलना करता है। इंडिया डेवलपमेंट रिव्यू के विश्लेषण में कहा गया है कि पंजाब के धान किसानों को लागत पर सब्सिडी और स्थापित खरीद व्यवस्था का लाभ मिलता है। इनसे फसल बदलने का आर्थिक जोखिम प्रभावित होता है।",
+        "sources": [
+          "idr",
+          "study"
+        ]
+      },
+      {
+        "heading": "दूसरी फसलों की चुनौती",
+        "text": "इंडिया डेवलपमेंट रिव्यू के लेखकों का तर्क है कि मक्का या दाल जैसी फसलों की सहायता तब ज्यादा असरदार होगी जब किसानों को भरोसेमंद खरीदार भी मिलें। यह एक नीतिगत तर्क है। बदलाव के बाद आय स्थानीय लागत, उपज और किसानों को मिले वास्तविक दाम पर निर्भर करेगी।",
+        "sources": [
+          "idr"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-10T03:07:04.199Z",
+    "note": "Checked cited claims and source origins, reviewed the English and Hindi wording, and scoped the story to the dated evidence.",
+    "revision": "80ea6bd0aee12cad6d356afc4a98da79a89f40066f2475227a00ea6913d3dc1d"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "india-steel-output-and-spot-prices",
+  "date": "2026-12-10",
+  "sources": [
+    {
+      "id": "ministry",
+      "origin": "steel-ministry-november-tables",
+      "name": "Ministry of Steel, November production and consumption",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2346003&lang=2&reg=48"
+    },
+    {
+      "id": "market",
+      "origin": "bigmint-december-8-billet-index",
+      "name": "BigMint, steel market assessment",
+      "url": "https://www.bigmint.co/association?aco=sima"
+    }
+  ],
+  "en": {
+    "topic": "Markets",
+    "title": "India’s steel consumption estimate rose, while a Raipur billet quote moved higher",
+    "dek": "The national consumption figures and the local spot price measure different parts of the market.",
+    "sections": [
+      {
+        "heading": "The national figures",
+        "text": "The steel ministry’s provisional release estimated that finished steel consumption rose 7.6% from a year earlier to 113.4 million tonnes in April–November. These figures describe national consumption over eight months.",
+        "sources": [
+          "ministry"
+        ]
+      },
+      {
+        "heading": "One view of the spot market",
+        "text": "BigMint’s Raipur billet index rose by ₹150 to ₹43,150 per tonne on December 8. The daily move tracks a specific product in one market. It offers a local price indication alongside the government’s national consumption series.",
+        "sources": [
+          "market",
+          "ministry"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "बाजार",
+    "title": "भारत में इस्पात खपत का अनुमान बढ़ा, रायपुर में बिलेट का भाव भी चढ़ा",
+    "dek": "राष्ट्रीय खपत का आंकड़ा और स्थानीय हाजिर भाव बाजार के अलग पहलुओं को मापते हैं।",
+    "sections": [
+      {
+        "heading": "राष्ट्रीय आंकड़े",
+        "text": "इस्पात मंत्रालय के अस्थायी आंकड़ों के मुताबिक अप्रैल से नवंबर में तैयार इस्पात की खपत एक साल पहले से 7.6% बढ़कर 11.34 करोड़ टन रही। यह आंकड़ा आठ महीनों की राष्ट्रीय खपत का है।",
+        "sources": [
+          "ministry"
+        ]
+      },
+      {
+        "heading": "हाजिर बाजार की एक झलक",
+        "text": "बिगमिंट का रायपुर बिलेट सूचकांक 8 दिसंबर को ₹150 बढ़कर ₹43,150 प्रति टन हुआ। दिन भर का यह बदलाव एक बाजार के एक उत्पाद का है। यह राष्ट्रीय खपत के सरकारी आंकड़े के साथ स्थानीय कीमत की जानकारी देता है।",
+        "sources": [
+          "market",
+          "ministry"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-10T03:07:04.199Z",
+    "note": "Checked cited claims and source origins, reviewed the English and Hindi wording, and scoped the story to the dated evidence.",
+    "revision": "3f0a169195cfa6d05da1fb3b2fc80ab2f23e898749625ca78817f69cf3f07b82"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "northeast-womens-quota-ratification",
+  "date": "2026-12-10",
+  "sources": [
+    {
+      "id": "radio",
+      "origin": "akashvani-assembly-reporting",
+      "name": "Akashvani, state assembly reporting",
+      "url": "https://newsonair.gov.in/mizoram-meghalaya-arunachal-pradesh-ratify-constitution-132nd-amendment-bill-2026/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti-state-assembly-reporting",
+      "name": "Press Trust of India, via The Week",
+      "url": "https://www.theweek.in/wire-updates/national/2026/12/09/meghalaya-arunachal-mizoram-ratify-bill-linked-to-delimitation-women-s-quota.amp.html"
+    }
+  ],
+  "en": {
+    "topic": "Politics",
+    "title": "Three northeastern states ratify the amendment linked to women’s reservation",
+    "dek": "Meghalaya, Mizoram and Arunachal Pradesh approved the measure on December 9.",
+    "sections": [
+      {
+        "heading": "What the assemblies did",
+        "text": "Akashvani and Press Trust of India reported approval by all three state assemblies. These were state ratification votes on the constitutional amendment linked to women’s reservation and the redrawing of constituencies.",
+        "sources": [
+          "radio",
+          "pti"
+        ]
+      },
+      {
+        "heading": "What still has to happen",
+        "text": "The amendment requires approval by at least half of the states before it can go to the president for assent. The December 9 votes advance that process. Implementation of the quota remains linked to the subsequent delimitation exercise.",
+        "sources": [
+          "pti",
+          "radio"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "राजनीति",
+    "title": "महिला आरक्षण से जुड़े संशोधन की पूर्वोत्तर के तीन राज्यों ने पुष्टि की",
+    "dek": "मेघालय, मिजोरम और अरुणाचल प्रदेश ने 9 दिसंबर को प्रस्ताव मंजूर किया।",
+    "sections": [
+      {
+        "heading": "विधानसभाओं ने क्या किया",
+        "text": "आकाशवाणी और प्रेस ट्रस्ट ऑफ इंडिया ने तीनों राज्य विधानसभाओं की मंजूरी की खबर दी। ये महिला आरक्षण और निर्वाचन क्षेत्रों के परिसीमन से जुड़े संविधान संशोधन की पुष्टि के लिए राज्य स्तर पर हुए मतदान थे।",
+        "sources": [
+          "radio",
+          "pti"
+        ]
+      },
+      {
+        "heading": "आगे की प्रक्रिया",
+        "text": "संशोधन राष्ट्रपति की मंजूरी के लिए भेजे जाने से पहले कम से कम आधे राज्यों की मंजूरी जरूरी है। 9 दिसंबर के मतदान से यह प्रक्रिया आगे बढ़ी। आरक्षण लागू होने की प्रक्रिया आगे होने वाले परिसीमन से जुड़ी है।",
+        "sources": [
+          "pti",
+          "radio"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-10T03:07:04.199Z",
+    "note": "Checked cited claims and source origins, reviewed the English and Hindi wording, and scoped the story to the dated evidence.",
+    "revision": "7321aeab3073c81e0e57741bb2873cb4a438116f5f26aca290ddc0d7ac0172f2"
+  }
+}
