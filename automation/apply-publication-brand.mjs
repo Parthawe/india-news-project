@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { load } from 'cheerio';
 import { publicationName } from './publication.mjs';
 import { renderEditionSidebar } from './edition-sidebar.mjs';
+import { renderPublicationFooter } from './publication-footer.mjs';
 
 const previousName = 'Unfiltered India News';
 const inlineCopy = value => value
@@ -26,6 +27,7 @@ async function brandPage(path, styleVersion, base, lang) {
   if (lang) {
     $('[data-edition-sidebar], .edition-sidebar-host').remove();
     $('.wrap .site-header').first().after(renderEditionSidebar(lang,base));
+    $('.wrap .publication-footer-host, .wrap .footer').first().replaceWith(renderPublicationFooter(lang,base));
   }
   if (styleVersion) {
     $('link[rel="stylesheet"]').each((_, link) => {
