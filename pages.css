@@ -108,3 +108,14 @@ html:root { --font-editorial: "Source Serif"; --font-interface: "Source Sans"; }
 [data-story-coverage] summary {cursor:pointer;padding-block:.45rem}
 .story-coverage-chart .news-coverage {display:flex;width:100%;max-width:38rem}
 .story-coverage-chart .news-coverage-track {flex:0 0 100%;height:.65rem}
+.article-archive-with-image {
+  display: grid;
+  grid-template-columns: 144px minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  margin-block: 1rem;
+}
+.article-archive-with-image .editorial-illustration { margin: 0; }
+@media (max-width: 600px) {
+  .article-archive-with-image { grid-template-columns: 88px minmax(0, 1fr); gap: .75rem; }
+}

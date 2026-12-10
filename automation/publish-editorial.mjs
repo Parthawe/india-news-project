@@ -1,3 +1,5 @@
+import { articleIllustration } from './article-illustrations.mjs';
+import { illustrationHTML } from './illustrations.mjs';
 import {applyStoryCoverage} from './apply-story-coverage.mjs';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
@@ -80,6 +82,14 @@ function dateLabel(value, lang) {
   return new Intl.DateTimeFormat(lang === 'hi' ? 'hi-IN' : 'en-IN', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(value));
 }
 
+function briefImage($, brief, lang, base, thumbnail = false) {
+  const illustration = articleIllustration(brief);
+  if (!illustration) return null;
+  const figure = $(illustrationHTML(illustration, lang, base, thumbnail)).attr('data-article-image', '');
+  if (thumbnail) figure.find('img').attr('sizes', '(max-width: 600px) 88px, 144px');
+  return figure;
+}
+
 function fillStory($, brief, lang, base) {
   const copy = brief[lang];
   const title = copy.title + ' · Unfiltered India News';
@@ -92,6 +102,8 @@ function fillStory($, brief, lang, base) {
   $('<p class="lead"></p>').text(copy.dek).appendTo(header);
   $('<p class="editorial-meta"></p>').append($('<time></time>').attr('datetime', brief.date).text(dateLabel(brief.date, lang))).appendTo(header);
   const body = $('<div class="editorial-article-body"></div>').appendTo(story);
+  const figure = briefImage($, brief, lang, base);
+  if (figure) body.append(figure);
   const byId = new Map(brief.sources.map(source => [source.id, source]));
   const linked = source => $('<li></li>').append($('<a></a>').attr('href', source.url).text(source.name));
   for (const section of copy.sections) {
@@ -118,17 +130,21 @@ async function writeArchive(root, template, briefs, lang, base) {
   const header = $('<header class="page-head"></header>').appendTo(article);
   $('<h1></h1>').text(title).appendTo(header);
   const list = $('<ul class="editorial-article-body"></ul>').appendTo(article);
-  const entries = briefs.map(brief => ({ slug: brief.slug, title: brief[lang].title, date: brief.date }));
+  const entries = briefs.map(brief => ({ slug: brief.slug, title: brief[lang].title, date: brief.date, brief }));
   entries.push({
     slug: templateSlug,
     title: lang === 'hi' ? 'भारत–कनाडा ऊर्जा वार्ता' : 'India–Canada energy talks',
     date: '2026-12-08',
+    brief: {slug:templateSlug},
   });
   entries.sort((a, b) => b.date.localeCompare(a.date));
   for (const entry of entries) {
     const row = $('<li></li>').appendTo(list);
-    $('<a></a>').attr('href', `${base}/${lang}/stories/${entry.slug}/`).text(entry.title).appendTo(row);
-    row.append(' · ', $('<time></time>').attr('datetime', entry.date).text(dateLabel(entry.date, lang)));
+    const figure = briefImage($, entry.brief, lang, base, true);
+    if (figure) row.addClass('article-archive-with-image').append(figure);
+    const description = $('<div></div>').appendTo(row);
+    $('<a></a>').attr('href', `${base}/${lang}/stories/${entry.slug}/`).text(entry.title).appendTo(description);
+    description.append(' · ', $('<time></time>').attr('datetime', entry.date).text(dateLabel(entry.date, lang)));
   }
   $('#main').empty().append(article);
   $('title').text(title + ' · Unfiltered India News');
@@ -182,10 +198,19 @@ export async function publishEditorial(root, base = '/india-news-project', now =
       await writeFile(destination, $.html());
     }
     await writeArchive(root, template, briefs, lang, base);
+    const $template = load(template);
+    const templateBody = $template('.editorial-article-body');
+    if (templateBody.length && !templateBody.children('.editorial-illustration').length) {
+      templateBody.prepend(briefImage($template, {slug:templateSlug}, lang, base));
+      await writeFile(join(storyRoot, templateSlug, 'index.html'), $template.html());
+    }
     const newest = briefs[0], copy = newest[lang], lead = $home('[data-editorial-front] .editorial-lead');
     lead.find('.editorial-kicker').text(copy.topic);
     lead.find('h2 a').attr('href', `${base}/${lang}/stories/${newest.slug}/`).text(copy.title);
-    lead.find('.editorial-dek').text(copy.dek);
+    const dek = lead.find('.editorial-dek').text(copy.dek);
+    lead.find('[data-article-image], .editorial-illustration').remove();
+    const figure = briefImage($home, newest, lang, base);
+    if (figure) dek.after(figure);
     lead.find('time').attr('datetime', newest.date).text(dateLabel(newest.date, lang));
     lead.find('.editorial-previous, .editorial-archive-link').remove();
     const older = briefs.slice(1, 6).map(brief => ({ slug: brief.slug, title: brief[lang].title }));
