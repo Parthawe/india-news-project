@@ -324,6 +324,7 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
 .cartoon-entry { padding-block: 1rem 1.4rem; border-top: 1px solid var(--line); margin-bottom: .9rem; }
 .cartoon-date, .cartoon-credit { color: var(--muted); font-size: .875rem; margin-block: .3rem .5rem; }
 .cartoon-entry details { margin-block: .75rem; }
+.cartoon-story { max-width: 52rem; margin-inline: auto; }
 @media (max-width: 620px) {
   .cartoon-feature { grid-template-columns: 1fr; gap: .5rem; }
 }
