@@ -69,10 +69,14 @@ test('publication gives both editions a lead and sourced pages while preserving 
       const body = await readFile(publicStory, 'utf8');
       const article = load(body);
       assert.equal(home('.editorial-lead h2 a').attr('href'), `/india-news-project/${lang}/stories/${brief.slug}/`);
+      assert.equal(home('[data-edition-hero] + #today-stories').length, 1);
+      assert.equal(home('[data-edition-hero] .edition-hero-card h3 a').attr('href'), `/india-news-project/${lang}/stories/${brief.slug}/`);
       assert.equal(home('#daily-news').text(), 'Official links');
       assert.equal(home('.editorial-archive-link').attr('href'), `/india-news-project/${lang}/articles/`);
       const archive = load(await readFile(join(root, lang, 'articles', 'index.html'), 'utf8'));
       assert.equal(archive('#main li').length, 2);
+      assert.equal(archive('.editorial-story-row .editorial-row-topic time').length, 2);
+      assert.equal(archive('.editorial-story-row h2 a').length, 2);
       assert.equal(article('h1').text(), brief[lang].title);
       assert.equal(article('script').length, 0);
       assert.equal(article('.editorial-citations a').length, 2);

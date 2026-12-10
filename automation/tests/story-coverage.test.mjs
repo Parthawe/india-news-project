@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {load} from 'cheerio';
-import {renderStoryCoverage} from '../story-coverage.mjs';
+import {renderStoryCoverage,renderStoryCoverageSummary} from '../story-coverage.mjs';
 
 test('unmatched stories and official briefs have no numeric coverage claims in either language',()=>{
   for(const lang of ['en','hi']){
@@ -31,4 +31,9 @@ test('only the selected approved event can contribute reports, and expired sampl
   const compact=load(renderStoryCoverage('matched','hi','/news',Date.parse('2026-11-26'),[sample],{compact:true}));
   assert.equal(compact('[data-story-coverage] a').attr('href'),'/news/hi/stories/matched/#story-coverage');
   assert.equal(compact('[data-story-coverage] a').text(),'रिपोर्टों की तुलना करें (2)');
+  const row=load(renderStoryCoverageSummary('matched','en','/news',Date.parse('2026-11-26'),[sample]));
+  assert.equal(row('.story-row-coverage-link').attr('href'),'/news/en/stories/matched/#story-coverage');
+  assert.match(row('.news-coverage-copy').text(),/2 publishers · Ratings unavailable/);
+  assert.equal(row('[data-review-unavailable][hidden]').length,1);
+  assert.doesNotMatch(renderStoryCoverageSummary('matched','en','/news',Date.parse('2026-12-02'),[sample]),/publisher|%/);
 });

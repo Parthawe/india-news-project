@@ -22,13 +22,24 @@ export function newsCoverageInfo(item,now=Date.now(),catalogue=profiles,eventCat
  for(const a of articles){const values=groups.get(a.publisherGroup||a.publisher),value=values.size===1?[...values][0]:null;reportGroups[['left','centre','right'].includes(value)?value:'outside'].push({...a,leaning:newsLabelInfo(a,now,catalogue).leaning});}
  return{counts,reportGroups,total:groups.size,scope:event?'comparison':'single',eventId:event?.id||null,articles:articles.length,expiresAt:expiry.sort((a,b)=>Date.parse(a)-Date.parse(b))[0]||null};
 }
-export function renderNewsCoverage(data,leaning,lang='en'){
+export function renderNewsCoverage(data,leaning,lang='en',{compact=false}={}){
  const t=(en,hi)=>productCopy(en,hi,lang),names={left:t('Left','वाम'),centre:t('Centre','मध्य'),right:t('Right','दक्षिण'),outside:t('Outside L/C/R','वाम/मध्य/दक्षिण से बाहर')};
  const format=n=>new Intl.NumberFormat(lang==='hi'?'hi-IN':'en-IN',{maximumFractionDigits:1}).format(n),keys=Object.keys(names),max=Math.max(...keys.slice(0,3).map(k=>data.counts[k])),leaders=keys.slice(0,3).filter(k=>data.counts[k]===max);
  const single={left:t('Provisional Left','अस्थायी वाम'),centre:t('Provisional Centre','अस्थायी मध्य'),right:t('Provisional Right','अस्थायी दक्षिण'),unassessed:t('Assessment pending','आकलन बाकी'),'issue-dependent':t('Issue-dependent','विषय-निर्भर'),official:t('Official source','आधिकारिक स्रोत'),'reviewed-specialist':t('Reviewed · No broad political rating','समीक्षा पूरी · व्यापक राजनीतिक रेटिंग नहीं')};
  const caption=data.scope==='single'?`${['left','centre','right'].includes(leaning)?t('Source leaning: ','स्रोत का झुकाव: '):t('Source assessment: ','स्रोत आकलन: ')}${single[leaning]||single.unassessed} · ${t('1 captured publisher','1 संकलित प्रकाशक')}`:max&&leaders.length===1?`${format(100*max/data.total)}% ${names[leaders[0]]} · ${data.total} ${t('publishers','प्रकाशक')}`:`${t('Mixed / unassessed','मिश्रित / अनाकलित')} · ${data.total} ${t('publishers','प्रकाशक')}`;
  if(data.scope==='single')return `<span class="news-coverage news-source-category" data-news-coverage data-coverage-scope="single" data-category="${escape(leaning)}"><span class="news-source-dot ${escape(leaning)}" aria-hidden="true"></span><span class="news-coverage-copy"><strong>${escape(caption)}</strong></span></span>`;
- return `<span class="news-coverage" data-news-coverage data-coverage-scope="${data.scope}"${data.eventId?` data-coverage-event="${escape(data.eventId)}"`:''}><span class="news-coverage-track" role="img" aria-label="${escape(keys.map(k=>`${names[k]} ${data.counts[k]}/${data.total}`).join('; '))}">${keys.filter(k=>data.counts[k]).map(k=>`<span class="${k}" style="flex-basis:${100*data.counts[k]/data.total}%"></span>`).join('')}</span><span class="news-coverage-copy"><strong>${escape(caption)}</strong>${data.scope==='comparison'?`<span class="news-coverage-percentages">${keys.slice(0,3).map(k=>`${names[k]} ${format(100*data.counts[k]/data.total)}%`).join(' · ')}${data.counts.outside?` · ${names.outside} ${format(100*data.counts.outside/data.total)}%`:''}</span><span>${data.counts.left+data.counts.centre+data.counts.right?t('Comparison sample · Provisional source assessments','तुलना का नमूना · अस्थायी स्रोत आकलन'):t('Comparison sample · No current ratings','तुलना का नमूना · वर्तमान आकलन नहीं')}</span>`:''}</span></span>`;
+ if(compact){
+  const total=`${format(data.total)} ${t('publishers','प्रकाशक')}`;
+  const summary=!max?`${total} · ${t('Ratings unavailable','रेटिंग उपलब्ध नहीं')}`:
+    leaders.length===1?`${format(100*max/data.total)}% ${names[leaders[0]]} · ${total}`:
+    `${total} · ${t('Mixed coverage','मिली-जुली कवरेज')}`;
+  return `<span class="news-coverage" data-news-coverage data-coverage-scope="comparison" data-coverage-event="${escape(data.eventId)}">${coverageTrack(data,keys,names)}<span class="news-coverage-copy">${escape(summary)}</span></span>`;
+ }
+ return `<span class="news-coverage" data-news-coverage data-coverage-scope="${data.scope}"${data.eventId?` data-coverage-event="${escape(data.eventId)}"`:''}>${coverageTrack(data,keys,names)}<span class="news-coverage-copy"><strong>${escape(caption)}</strong>${data.scope==='comparison'?`<span class="news-coverage-percentages">${keys.slice(0,3).map(k=>`${names[k]} ${format(100*data.counts[k]/data.total)}%`).join(' · ')}${data.counts.outside?` · ${names.outside} ${format(100*data.counts.outside/data.total)}%`:''}</span><span>${data.counts.left+data.counts.centre+data.counts.right?t('Comparison sample · Provisional source assessments','तुलना का नमूना · अस्थायी स्रोत आकलन'):t('Comparison sample · No current ratings','तुलना का नमूना · वर्तमान आकलन नहीं')}</span>`:''}</span></span>`;
+}
+
+function coverageTrack(data,keys,names){
+ return `<span class="news-coverage-track" role="img" aria-label="${escape(keys.map(k=>`${names[k]} ${data.counts[k]}/${data.total}`).join('; '))}">${keys.filter(k=>data.counts[k]).map(k=>`<span class="${k}" style="flex-basis:${100*data.counts[k]/data.total}%"></span>`).join('')}</span>`;
 }
 
 // Report links and source-group shares use the same exact-event membership.
