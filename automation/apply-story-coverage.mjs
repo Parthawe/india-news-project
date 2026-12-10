@@ -46,14 +46,16 @@ export async function applyStoryCoverage(root,base) {
       const path=join(dir,entry.name,'index.html');
       const original=await readFile(path,'utf8');
       const $=load(original);
-      if($('[data-approved-comparison]').length)continue; // Dedicated event template owns its review lifecycle.
+      const dedicated=$('[data-approved-comparison]');
+      if(dedicated.length){
+        dedicated.children('[data-review-unavailable]').remove();
+        dedicated.find('a[href="#event-coverage-heading"]').attr('href','#story-coverage');
+      }
       const headline=$('main h1').first();
       if(!headline.length)throw Error('Story heading missing: '+path);
-      const anchor=headline.closest('header').length?headline.closest('header'):headline;
-      const html=renderStoryCoverage(section!=='compare'?entry.name:'',lang,base);
-      if($('[data-story-coverage]').length)$('[data-story-coverage]').first().replaceWith(html);
-      else anchor.after(html);
-      $('[data-story-coverage]').attr('id','story-coverage');
+      const html=renderStoryCoverage(section!=='compare'?entry.name:'',lang,base,undefined,undefined,{barOnly:dedicated.length>0});
+      $('[data-story-coverage]').remove();
+      headline.after(html);
       const next=$.html();
       if(next!==original)await writeFile(path,next);
     }
