@@ -927,5 +927,83 @@
       "expiresAt": "2026-12-16T02:34:36.376Z",
       "evidenceHash": "b86777e8a192287187590c3d7eeb82b6f64f1d3c1248ebe090c93511ffbd4ccf"
     }
+  },
+  {
+    "id": "cyclone-kaani-maldives-forecast",
+    "title": {
+      "en": "Cyclone Kaani approaches the Maldives",
+      "hi": "चक्रवात कानी मालदीव की ओर"
+    },
+    "scope": {
+      "en": "December 10 reporting on Cyclone Kaani’s approach to the Maldives and the forecast for it to cross the islands on December 11.",
+      "hi": "मालदीव की ओर बढ़ते चक्रवात कानी और 11 दिसंबर को उसके द्वीपों से गुजरने के पूर्वानुमान पर 10 दिसंबर की रिपोर्टें।"
+    },
+    "originNotes": {
+      "en": "The reports share official forecasts. AP reports from Malé, The Edition cites an interview with Island Aviation, and Down To Earth uses the IMD bulletin. Hindustan Times mixes its tracking updates with credited AFP and PTI entries. Those wire items are not counted as additional publishers.",
+      "hi": "रिपोर्टों में कुछ आधिकारिक पूर्वानुमान साझा हैं। एपी ने माले से रिपोर्ट की, द एडिशन ने आइलैंड एविएशन के साक्षात्कार का हवाला दिया और डाउन टू अर्थ ने आईएमडी के बुलेटिन का इस्तेमाल किया। हिंदुस्तान टाइम्स के लाइव ब्लॉग में एएफपी और पीटीआई की खबरें भी हैं। इन्हें अतिरिक्त प्रकाशक के तौर पर नहीं गिना गया है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "comparison": [
+      {
+        "publisher": "Associated Press",
+        "publisherGroup": "ap",
+        "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
+        "url": "https://apnews.com/article/maldives-cyclone-kaani-climate-el-nino-58a2c4e373f33bfc66afa277f0944d62",
+        "publishedAt": "2026-12-10",
+        "framing": {
+          "en": "Leads with the disaster declaration and describes preparations in Malé and on other islands.",
+          "hi": "राष्ट्रीय आपदा की घोषणा को प्रमुखता देकर माले और दूसरे द्वीपों में तैयारियों का वर्णन करता है।"
+        }
+      },
+      {
+        "publisher": "The Edition",
+        "publisherGroup": "mihaaru",
+        "title": "Flights to some areas may be suspended due to weather: Island Aviation",
+        "url": "https://www.edition.mv/news/56481",
+        "publishedAt": "2026-12-10",
+        "framing": {
+          "en": "Focuses on flight disruptions and distinguishes possible domestic cancellations from the suspension of one operator’s seaplanes.",
+          "hi": "उड़ानों में व्यवधान पर ध्यान देता है और संभावित घरेलू उड़ान रद्द होने को एक कंपनी की सीप्लेन सेवाएँ रुकने से अलग रखता है।"
+        }
+      },
+      {
+        "publisher": "Down To Earth",
+        "publisherGroup": "down-to-earth",
+        "title": "Daily weather tracker: Cyclone Kaani to intensify, cross Maldives December 11",
+        "url": "https://www.downtoearth.org.in/amp/story/climate-change/daily-weather-tracker-cyclone-kaani-to-intensify-cross-maldives-december-11",
+        "publishedAt": "2026-12-10T11:17:00+05:30",
+        "framing": {
+          "en": "Places the IMD cyclone forecast alongside separate weather forecasts for northern India.",
+          "hi": "चक्रवात के आईएमडी पूर्वानुमान को उत्तर भारत के अलग मौसम पूर्वानुमानों के साथ रखता है।"
+        }
+      },
+      {
+        "publisher": "Hindustan Times",
+        "publisherGroup": "ht-media",
+        "title": "Cyclone Kaani highlights: ‘Severe’ cyclonic storm brings heavy rain to Maldives, likely to pass island on December 11",
+        "url": "https://www.hindustantimes.com/india-news/cyclone-kaani-cyclone-bertrand-live-updates-equator-cyclone-tracker-landfall-maldives-kerala-imd-weather-today-101796864676699.html",
+        "publishedAt": "2026-12-10",
+        "framing": {
+          "en": "Tracks the cyclone in a live blog, including updates on flooding and the Indian advisory for travellers.",
+          "hi": "लाइव ब्लॉग में चक्रवात की स्थिति, बाढ़ की खबरें और यात्रियों के लिए भारतीय परामर्श शामिल करता है।"
+        }
+      }
+    ],
+    "urls": [
+      "https://apnews.com/article/maldives-cyclone-kaani-climate-el-nino-58a2c4e373f33bfc66afa277f0944d62",
+      "https://www.edition.mv/news/56481",
+      "https://www.downtoearth.org.in/amp/story/climate-change/daily-weather-tracker-cyclone-kaani-to-intensify-cross-maldives-december-11",
+      "https://www.hindustantimes.com/india-news/cyclone-kaani-cyclone-bertrand-live-updates-equator-cyclone-tracker-landfall-maldives-kerala-imd-weather-today-101796864676699.html"
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "oneIndian.news AI editorial review",
+      "reviewedAt": "2026-12-10T20:36:39.907Z",
+      "expiresAt": "2026-12-17T20:36:39.907Z",
+      "evidenceHash": "943bc34180cdf16b523ddcfbb5e76dc99dd6fbf4fb574d05f27b85e7b43fbd13"
+    }
   }
 ]
