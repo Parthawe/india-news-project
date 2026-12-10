@@ -166,7 +166,7 @@ html:root { --font-editorial: "Source Serif"; --font-interface: "Source Sans"; }
   grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
   align-items: center;
   gap: clamp(1.1rem, 4vw, 3.5rem);
-  padding: clamp(1.1rem, 3vw, 2.75rem);
+  padding: clamp(1.1rem, 2.1vw, 1.9rem);
   margin-block: .8rem 1.4rem;
   background: var(--wash);
   border-top: 2px solid var(--color-brand);
@@ -199,11 +199,25 @@ html:lang(hi) .edition-hero-intro h2 { line-height: 1.15; letter-spacing: 0; }
 .edition-hero-coverage .news-coverage .news-coverage-track { width: 100%; max-width: none; height: 12px; border-radius: 2px; }
 .edition-hero-coverage .news-coverage-copy { font-size: .78rem; }
 .edition-hero-card > .editorial-illustration { margin: .7rem 0 .35rem; }
-.edition-hero-card > .editorial-illustration img { aspect-ratio: 2.15 / 1; object-fit: cover; }
+.edition-hero-card > .editorial-illustration img { aspect-ratio: 2.15 / 1; max-height: 150px; object-fit: cover; }
 .edition-hero-comparison { display: inline-flex; align-items: center; min-height: 42px; font: 650 .875rem/1.3 var(--sans); }
 @media (max-width: 700px) {
-  .edition-hero { grid-template-columns: minmax(0, 1fr); }
-  .edition-hero-intro h2 { max-width: 17ch; }
+  .edition-hero { grid-template-columns: minmax(0, 1fr); gap: .65rem; padding: .85rem; }
+  .edition-hero-intro h2 { max-width: 19ch; font-size: clamp(1.75rem, 6vw, 2.5rem); }
+  .edition-hero-intro p { margin: .45rem 0 .15rem; }
+  .edition-hero-action { display: none; }
+  .edition-hero-card:has(> .editorial-illustration) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 68px;
+    column-gap: .55rem;
+  }
+  .edition-hero-card > :is(.editorial-row-topic,h3) { grid-column: 1; }
+  .edition-hero-card > :is(.edition-hero-coverage,.edition-hero-comparison) { grid-column: 1 / -1; }
+  .edition-hero-card > .editorial-illustration { grid-column: 2; grid-row: 1 / 3; margin: 0; }
+  .edition-hero-card > .editorial-illustration img { aspect-ratio: 1; }
+  html[data-uin-journal] .edition-hero-card .illustration-seal { width: 24px; font-size: .65rem; }
+  .edition-hero-coverage .news-coverage-copy > strong,
+  .edition-hero-coverage .news-coverage-copy > span:not(.news-coverage-percentages) { display: none; }
 }
 html[data-uin-journal] .news-feed:has([data-feed-view="top"][aria-current="page"]) .feed-heading {
   position: absolute;

@@ -134,12 +134,13 @@ function insertEditionHero($, front, briefs, reviews, lang, base, now) {
   const hero = $('<section class="edition-hero" data-edition-hero data-feed-top-only aria-labelledby="edition-hero-title"></section>');
   const intro = $('<div class="edition-hero-intro"></div>').appendTo(hero);
   $('<h2 id="edition-hero-title"></h2>').text(t('One story. Many perspectives.', 'एक खबर। कई नज़रिए।')).appendTo(intro);
-  $('<p></p>').text(t('Follow the news across Indian and international newsrooms. See which publishers we reviewed and what each report emphasised.', 'भारतीय और अंतरराष्ट्रीय न्यूज़रूम में खबर का पीछा करें। देखें कि हमने किन प्रकाशकों की रिपोर्टें पढ़ीं और हर रिपोर्ट ने किस बात पर ज़ोर दिया।')).appendTo(intro);
+  $('<p></p>').text(t('See how different newsrooms cover the same story.', 'देखें कि अलग-अलग न्यूज़रूम एक ही खबर कैसे दिखाते हैं।')).appendTo(intro);
   $('<a class="edition-hero-action" href="#today-stories"></a>').text(t('Browse today’s stories','आज की खबरें देखें')).appendTo(intro);
   const card = $('<article class="edition-hero-card"></article>').appendTo(hero);
   const url = `${base}/${lang}/stories/${brief.slug}/`;
   $('<p class="editorial-row-topic"></p>').text(brief[lang].topic).appendTo(card);
-  $('<h3></h3>').append($('<a></a>').attr('href', url).text(brief[lang].title)).appendTo(card);
+  const title = reviews.get(brief.slug)?.title[lang] ?? brief[lang].title;
+  $('<h3></h3>').append($('<a></a>').attr('href', url).text(title)).appendTo(card);
   if (mix?.scope === 'comparison') {
     const coverage = $('<div class="edition-hero-coverage news-labels"></div>')
       .attr('data-review-expires', new Date(mix.expiresAt).toISOString()).appendTo(card);
