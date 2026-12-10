@@ -17,6 +17,19 @@ export async function applyStoryCoverage(root,base) {
       await writeFile(latest,$.html());
     }
   }
+  for(const lang of ['en','hi']){
+    const path=join(root,lang,'index.html');
+    const original=await readFile(path,'utf8'),$=load(original);
+    const lead=$('[data-editorial-front] .editorial-lead');
+    const headline=lead.children('h2').first();
+    const href=headline.children('a').attr('href')??'';
+    const slug=href.match(/\/stories\/([a-z0-9-]+)\/?$/)?.[1];
+    if(!slug)continue;
+    lead.find('[data-story-coverage]').remove();
+    headline.after(renderStoryCoverage(slug,lang,base,undefined,undefined,{compact:true}));
+    const updated=$.html();
+    if(updated!==original)await writeFile(path,updated);
+  }
   const reviewed=reviewedStorySamples();
   for(const lang of ['en','hi']){
     const path=join(root,lang,'comparisons','index.html');
