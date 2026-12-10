@@ -1,0 +1,68 @@
+{
+  "slug": "pm-setu-iti-investment-approvals",
+  "date": "2026-12-10",
+  "sources": [
+    {
+      "id": "gov",
+      "origin": "india-skills-ministry-approvals",
+      "name": "Government of India, PM-SETU investment plans",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346954"
+    },
+    {
+      "id": "wb",
+      "origin": "world-bank-financing-board",
+      "name": "World Bank, programme financing decision",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/02/02/world-bank-supports-india-s-ambitious-skills-program-to-better-prepare-youth-for-the-job-market"
+    }
+  ],
+  "en": {
+    "topic": "Jobs and skills",
+    "title": "PM-SETU approves ₹1,769 crore in new training institute plans",
+    "dek": "The latest approvals take the announced value of approved plans past ₹5,400 crore.",
+    "sections": [
+      {
+        "heading": "What was approved",
+        "text": "The Indian government announced fresh investment plans worth ₹1,769 crore under PM-SETU. The plans are for upgrading industrial training institutes. Approval records the proposed investment and does not measure the amount spent or training delivered.",
+        "sources": [
+          "gov"
+        ]
+      },
+      {
+        "heading": "What the programme aims to change",
+        "text": "The World Bank approved a separate $830 million financing package for the programme in February. It identified outdated facilities and a mismatch between training and employer needs. Whether the approved upgrades improve job prospects will depend in part on placement outcomes after implementation.",
+        "sources": [
+          "wb",
+          "gov"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "रोजगार और कौशल",
+    "title": "पीएम-सेतु में प्रशिक्षण संस्थानों की ₹1,769 करोड़ की नई योजनाएं मंजूर",
+    "dek": "नई मंजूरी के बाद स्वीकृत योजनाओं का घोषित मूल्य ₹5,400 करोड़ से अधिक हो गया है।",
+    "sections": [
+      {
+        "heading": "क्या मंजूर हुआ",
+        "text": "भारत सरकार ने पीएम-सेतु के तहत ₹1,769 करोड़ की नई निवेश योजनाओं की घोषणा की। इनका मकसद औद्योगिक प्रशिक्षण संस्थानों का उन्नयन है। मंजूरी प्रस्तावित निवेश की जानकारी देती है। वास्तविक खर्च और दिए गए प्रशिक्षण का आकलन अलग होगा।",
+        "sources": [
+          "gov"
+        ]
+      },
+      {
+        "heading": "योजना का उद्देश्य",
+        "text": "विश्व बैंक ने फरवरी में कार्यक्रम के लिए 83 करोड़ डॉलर के वित्तपोषण की अलग मंजूरी दी। उसने पुरानी सुविधाओं और प्रशिक्षण व नियोक्ताओं की जरूरतों के बीच अंतर को समस्या बताया। उन्नयन के बाद रोजगार की संभावनाओं में सुधार का आकलन करने के लिए नियुक्ति के नतीजे देखने होंगे।",
+        "sources": [
+          "wb",
+          "gov"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-10T03:07:04.199Z",
+    "note": "Checked cited claims and source origins, reviewed the English and Hindi wording, and scoped the story to the dated evidence.",
+    "revision": "ab0d36f31502ac0c31eb89a92734caf50423154f5b6d2b08d571cbb2d8d562ea"
+  }
+}

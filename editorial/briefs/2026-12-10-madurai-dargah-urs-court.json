@@ -1,0 +1,68 @@
+{
+  "slug": "madurai-dargah-urs-court",
+  "date": "2026-12-10",
+  "sources": [
+    {
+      "id": "hearing",
+      "origin": "court-hearing-via-federal",
+      "name": "The Federal, Supreme Court hearing coverage",
+      "url": "https://thefederal.com/category/states/south/tamil-nadu/supreme-court-thirupparankundram-dargah-265572"
+    },
+    {
+      "id": "local",
+      "origin": "indian-express-madurai-reporting",
+      "name": "The Indian Express, Madurai reporting",
+      "url": "https://indianexpress.com/article/cities/chennai/madurai-dargah-urs-nears-lamp-could-be-lit-why-not-our-flag-10997301/"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Supreme Court clears Madurai dargah festival and seeks report on flag site",
+    "dek": "The annual observance is scheduled for December 10–27. The proposed location for hoisting the flag was still before the court after the December 9 hearing.",
+    "sections": [
+      {
+        "heading": "What the court said",
+        "text": "The Federal reported that the Supreme Court said the annual Urs and Sandhana Koodu could go ahead. The bench called for an Archaeological Survey of India report on the distances between the dargah, the proposed flag site and the nearby stone pillar.",
+        "sources": [
+          "hearing"
+        ]
+      },
+      {
+        "heading": "How the dispute arose",
+        "text": "The Indian Express reported from Madurai on disagreements over where the flag should be hoisted on the hill. The December 9 hearing dealt separately with the observance and the proposed flag location. The next order on that location was expected on December 10.",
+        "sources": [
+          "local",
+          "hearing"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "सुप्रीम कोर्ट ने मदुरै दरगाह के उर्स को हरी झंडी दी, झंडे की जगह पर रिपोर्ट मांगी",
+    "dek": "सालाना आयोजन 10 से 27 दिसंबर तक प्रस्तावित है। 9 दिसंबर की सुनवाई के बाद झंडा फहराने की जगह का सवाल अदालत के सामने था।",
+    "sections": [
+      {
+        "heading": "अदालत ने क्या कहा",
+        "text": "द फेडरल के अनुसार सुप्रीम कोर्ट ने कहा कि सालाना उर्स और संदना कूडु का आयोजन हो सकता है। पीठ ने भारतीय पुरातत्व सर्वेक्षण से दरगाह, झंडे के प्रस्तावित स्थान और पास के पत्थर के स्तंभ के बीच की दूरी पर रिपोर्ट मांगी।",
+        "sources": [
+          "hearing"
+        ]
+      },
+      {
+        "heading": "विवाद कैसे उठा",
+        "text": "इंडियन एक्सप्रेस ने मदुरै से पहाड़ी पर झंडा फहराने की जगह को लेकर मतभेदों की खबर दी। 9 दिसंबर की सुनवाई में आयोजन और झंडे के प्रस्तावित स्थान को अलग-अलग देखा गया। स्थान पर अगला आदेश 10 दिसंबर को अपेक्षित था।",
+        "sources": [
+          "local",
+          "hearing"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-10T03:07:04.199Z",
+    "note": "Checked cited claims and source origins, reviewed the English and Hindi wording, and scoped the story to the dated evidence.",
+    "revision": "27156e4f9f4eb75cd0fe19cbd25f8bc3255644a2f70139f15579080189d287ab"
+  }
+}

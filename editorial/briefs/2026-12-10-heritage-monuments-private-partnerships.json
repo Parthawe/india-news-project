@@ -1,0 +1,68 @@
+{
+  "slug": "heritage-monuments-private-partnerships",
+  "date": "2026-12-10",
+  "sources": [
+    {
+      "id": "policy",
+      "origin": "union-cabinet-heritage-policy",
+      "name": "Government of India, heritage partnership policy",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10712_20261209_16565401.pdf#page=11"
+    },
+    {
+      "id": "print",
+      "origin": "the-print-heritage-reporting",
+      "name": "ThePrint, policy and prior programme reporting",
+      "url": "https://theprint.in/india/governance/cabinet-opens-door-for-pvt-operators-to-run-visitor-infra-at-monuments-aims-for-500-ticketed-sites/3122151/"
+    }
+  ],
+  "en": {
+    "topic": "Heritage",
+    "title": "Cabinet opens visitor facilities at protected monuments to private partnerships",
+    "dek": "The policy sets out project-by-project terms. The details will matter for visitors and conservation.",
+    "sections": [
+      {
+        "heading": "What the policy covers",
+        "text": "The cabinet approved a framework for public-private partnerships at centrally protected monuments. It covers visitor infrastructure and services. ThePrint reported that the Archaeological Survey of India would handle project development through a dedicated cell.",
+        "sources": [
+          "policy",
+          "print"
+        ]
+      },
+      {
+        "heading": "What comes next",
+        "text": "ThePrint reported that individual project reports will specify revenue sharing, risk and implementation. Its reporting also places the policy alongside India’s earlier Adopt a Heritage programme. The final terms for any specific site will depend on the project documents.",
+        "sources": [
+          "print"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "विरासत",
+    "title": "संरक्षित स्मारकों पर आगंतुक सुविधाओं के लिए निजी भागीदारी को कैबिनेट की मंजूरी",
+    "dek": "नीति के तहत हर परियोजना की अपनी शर्तें होंगी। इनका असर आगंतुकों और संरक्षण पर पड़ेगा।",
+    "sections": [
+      {
+        "heading": "नीति का दायरा",
+        "text": "कैबिनेट ने केंद्र द्वारा संरक्षित स्मारकों में सार्वजनिक-निजी भागीदारी का ढांचा मंजूर किया। इसमें आगंतुकों के लिए बुनियादी ढांचा और सेवाएं शामिल हैं। द प्रिंट के अनुसार भारतीय पुरातत्व सर्वेक्षण का एक विशेष प्रकोष्ठ परियोजनाओं को विकसित करेगा।",
+        "sources": [
+          "policy",
+          "print"
+        ]
+      },
+      {
+        "heading": "आगे क्या होगा",
+        "text": "द प्रिंट के अनुसार हर परियोजना की रिपोर्ट में राजस्व बांटने, जोखिम और अमल की शर्तें तय होंगी। उसकी रिपोर्ट इस नीति को पुराने एडॉप्ट अ हेरिटेज कार्यक्रम के संदर्भ में भी रखती है। किसी खास स्मारक की अंतिम शर्तें उसके परियोजना दस्तावेजों से स्पष्ट होंगी।",
+        "sources": [
+          "print"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-10T03:07:04.199Z",
+    "note": "Checked cited claims and source origins, reviewed the English and Hindi wording, and scoped the story to the dated evidence.",
+    "revision": "4291709f9efe17a63ced55d60303f706b490f740320cdbf9ce52b63d063161b7"
+  }
+}
