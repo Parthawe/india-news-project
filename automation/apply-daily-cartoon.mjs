@@ -1,3 +1,4 @@
+import { renderCartoonDesign, renderConcernDesk } from './cartoon-desk.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { load } from 'cheerio';
@@ -29,5 +30,21 @@ export async function applyDailyCartoon(root, base) {
     const folder = join(host,'cartoons');
     await mkdir(folder,{recursive:true});
     await writeFile(join(folder,'index.html'),$.html());
+    for (const [route,render,en,hi] of [
+      ['design',renderCartoonDesign,'Cartoon design system','कार्टून की चित्र शैली'],
+      ['concerns',renderConcernDesk,'Voice a concern','अपनी चिंता लिखें'],
+    ]) {
+      $('#main').html(render(lang,base));
+      const title = `${lang==='hi'?hi:en} · ${publicationName}`;
+      $('title').text(title);
+      $('meta[property="og:title"],meta[name="twitter:title"]').attr('content',title);
+      const alternateLink = `${base}/${alternate}/cartoons/${route}/`;
+      $('head [rel="alternate"][hreflang], .lang-switch, .menu-language').attr('href',alternateLink);
+      $('head script[src$="/cartoon-desk.js"]').remove();
+      $('head').append($('<script defer></script>').attr('src',`${base}/cartoon-desk.js`));
+      const routeFolder = join(folder,route);
+      await mkdir(routeFolder,{recursive:true});
+      await writeFile(join(routeFolder,'index.html'),$.html());
+    }
   }
 }
