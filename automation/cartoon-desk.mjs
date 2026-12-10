@@ -4,6 +4,13 @@ const presets = [
   {id:'dusk', en:'Dusk', hi:'साँझ'},
 ];
 
+const coverGradients = [
+  {id:'ember-tide', en:'Ember Tide', hi:'अंगार और लहर', use:['Lead stories and issue covers','मुख्य खबरें और अंक के कवर']},
+  {id:'monsoon', en:'Monsoon', hi:'मानसून', use:['Civic stories and reader questions','शहर की खबरें और पाठकों के सवाल']},
+  {id:'indigo-bloom', en:'Indigo Bloom', hi:'नील की छटा', use:['Cartoon teasers and culture','कार्टून की झलक और संस्कृति']},
+  {id:'evening-gold', en:'Evening Gold', hi:'सुनहरी शाम', use:['Explainers and timelines','व्याख्याएँ और घटनाक्रम']},
+];
+
 export function cartoonDeskLinks(lang, base='') {
   const hi=lang==='hi', path=`${base}/${lang}/cartoons`;
   return `<nav class="cartoon-desk-links" aria-label="${hi?'कार्टून डेस्क':'Cartoon desk'}">
@@ -20,6 +27,19 @@ export function renderCartoonDesign(lang, base='') {
   <header class="page-head"><h1>${t('The cartoon design system','कार्टून की चित्र शैली')}</h1>
   <p class="lead">${t('Paper, ink and type for the oneIndian.news cartoon desk.','oneIndian.news के कार्टूनों के लिए कागज़, स्याही और अक्षर।')}</p>
   ${cartoonDeskLinks(lang,base)}</header>
+  <section id="cover-gradients" aria-labelledby="cover-gradient-title">
+    <h2 id="cover-gradient-title">${t('Cover gradients','कवर के रंग')}</h2>
+    <p>${t('Grainy, 4:5 backgrounds for covers and social cards. Each 1080 × 1350 download is ready for your own headline.','कवर और सोशल कार्ड के लिए दानेदार 4:5 पृष्ठभूमि। हर 1080 × 1350 फ़ाइल पर अपना शीर्षक लगाएँ।')}</p>
+    <ul class="cover-gradient-grid">
+      ${coverGradients.map(({id,en,hi:hindi,use})=>`<li>
+        <div class="cover-gradient" data-cover="${id}"><span>${t(en,hindi)}</span></div>
+        <div class="cover-gradient-actions">
+          <p>${t(...use)}</p>
+          <a href="${base}/images/gradients/${id}.webp" download aria-label="${t('Download','डाउनलोड करें')} ${t(en,hindi)} (WebP)">${t('Download WebP','WebP डाउनलोड करें')}</a>
+        </div>
+      </li>`).join('')}
+    </ul>
+  </section>
   <section aria-labelledby="cartoon-material-title">
     <h2 id="cartoon-material-title">${t('Paper and grain','कागज़ और बनावट')}</h2>
     <fieldset data-cartoon-controls disabled>
@@ -42,13 +62,15 @@ export function renderCartoonDesign(lang, base='') {
     <h2 id="cartoon-character-title">${t('Meera','मीरा')}</h2>
     <figure class="cartoon-character"><img src="${base}/images/cartoons/meera-reference.webp" width="1200" height="800" loading="lazy" decoding="async" alt="${t('Meera’s reference sheet with three expressions and standing, speaking and listening poses.','मीरा के तीन भाव और खड़े होने, बोलने व सुनने की मुद्राएँ।')}">
     <figcaption>${t('Round glasses, a black bob and an oxide pencil. Keep these cues consistent across stories.','गोल चश्मा, छोटे काले बाल और लाल पेंसिल। हर कहानी में ये पहचान बनी रहे।')}</figcaption></figure>
+    <a class="cartoon-feature-link" href="${base}/images/cartoons/meera-reference.webp" download>${t('Download Meera’s reference sheet','मीरा की चित्र-संदर्शिका डाउनलोड करें')}</a>
     <p>${t('Use Source Serif 4 and Noto Serif Devanagari for the dialogue. Use the interface sans for labels, dates and sources.','संवाद के लिए Source Serif 4 और Noto Serif Devanagari रखें। लेबल, तारीख और स्रोतों के लिए सैंस अक्षर रखें।')}</p>
   </section>
   <section aria-labelledby="chintu-character-title">
     <h2 id="chintu-character-title">${t('Chintu','चिंटू')}</h2>
     <figure class="cartoon-character"><img src="${base}/images/cartoons/chintu-reference.webp" width="1200" height="800" loading="lazy" decoding="async" alt="${t('Chintu’s reference sheet shows three expressions and standing, speaking and listening poses.','चिंटू के तीन भाव और खड़े होने, बोलने व सुनने की मुद्राएँ।')}">
     <figcaption>${t('A sweep of black hair, an indigo overshirt and a faded red crossbody bag.','माथे पर काले बालों की लट, नीली कमीज़ और कंधे से लटका फीका लाल झोला।')}</figcaption></figure>
-    <a href="${base}/${lang}/cartoons/chintu/">${t('Read Chintu’s Take','चिंटू की नज़र से पढ़ें')}</a>
+    <a class="cartoon-feature-link" href="${base}/images/cartoons/chintu-reference.webp" download>${t('Download Chintu’s reference sheet','चिंटू की चित्र-संदर्शिका डाउनलोड करें')}</a>
+    <p><a href="${base}/${lang}/cartoons/chintu/">${t('Read Chintu’s Take','चिंटू की नज़र से पढ़ें')}</a></p>
   </section>
 </section>`;
 }
@@ -74,7 +96,10 @@ export function renderChintu(lang, base='') {
   </div>
   <footer>
     <p class="cartoon-credit">${t('Chintu is a fictional 24-year-old commuter. This illustrated column is editorial satire.', 'चिंटू 24 साल का एक काल्पनिक मुसाफ़िर है। यह चित्रित कॉलम संपादकीय व्यंग्य है।')}</p>
-    <a class="cartoon-feature-link" href="${base}/${lang}/cartoons/concerns/">${t('Write about a concern you’ve noticed','अपने आस-पास की किसी समस्या के बारे में लिखें')} <span aria-hidden="true">↗</span></a>
+    <div class="cartoon-desk-links">
+      <a href="${base}/${lang}/cartoons/concerns/">${t('Write about a concern you’ve noticed','अपने आस-पास की किसी समस्या के बारे में लिखें')}</a>
+      <a href="${base}/${lang}/cartoons/design/#chintu-character-title">${t('Chintu’s character reference','चिंटू की चित्र-संदर्शिका')}</a>
+    </div>
   </footer>
 </article>`;
 }

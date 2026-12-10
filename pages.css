@@ -344,7 +344,7 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
   background: radial-gradient(ellipse at 20% 10%, var(--cartoon-glow), transparent 65%),
               linear-gradient(145deg, var(--cartoon-warm), var(--cartoon-shade));
 }
-.cartoon-material::before {
+.cartoon-material::before, .cover-gradient::before {
   content: "";
   position: absolute;
   z-index: -1;
@@ -369,6 +369,67 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
 .cartoon-art figcaption { padding-inline: .3rem; }
 .cartoon-system section { padding-block: 1rem; border-top: 1px solid var(--line); }
 .cartoon-system section h2 { margin: 0 0 .7rem; }
+
+/* Layered cover color and the same fine grain used on cartoon paper. */
+.cover-gradient-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 .25rem;
+}
+.cover-gradient {
+  --cartoon-grain: .43;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: end;
+  padding: .7rem;
+  aspect-ratio: 4 / 5;
+  color: #fffaf2;
+  background: radial-gradient(ellipse at var(--cover-first-position), var(--cover-first), transparent 67%),
+              radial-gradient(ellipse at var(--cover-second-position), var(--cover-second), transparent 76%),
+              radial-gradient(ellipse at var(--cover-third-position), var(--cover-third), transparent 73%),
+              var(--cover-base);
+}
+.cover-gradient[data-cover="ember-tide"] {
+  --cover-first: #e37b53; --cover-first-position: 91% 4%;
+  --cover-second: #497e95; --cover-second-position: 13% 93%;
+  --cover-third: #bc526c; --cover-third-position: 84% 57%;
+  --cover-base: #2a2841;
+}
+.cover-gradient[data-cover="monsoon"] {
+  --cover-first: #91b39a; --cover-first-position: 20% 4%;
+  --cover-second: #458277; --cover-second-position: 86% 94%;
+  --cover-third: #738b56; --cover-third-position: 95% 37%;
+  --cover-base: #18363e;
+}
+.cover-gradient[data-cover="indigo-bloom"] {
+  --cover-first: #a75e8b; --cover-first-position: 16% 8%;
+  --cover-second: #6b86bc; --cover-second-position: 88% 99%;
+  --cover-third: #4e4a93; --cover-third-position: 92% 34%;
+  --cover-base: #211e3a;
+}
+.cover-gradient[data-cover="evening-gold"] {
+  --cover-first: #d9ae61; --cover-first-position: 91% 94%;
+  --cover-second: #788d9b; --cover-second-position: 13% 68%;
+  --cover-third: #6b697a; --cover-third-position: 95% 43%;
+  --cover-base: #242639;
+}
+.cover-gradient span {
+  padding: .2rem .45rem;
+  color: #fffaf2;
+  background: #242332;
+  font: 650 clamp(.95rem, 2vw, 1.2rem)/1.25 var(--serif);
+}
+.cover-gradient-actions { padding-block: .45rem; font: 600 .85rem/1.4 var(--sans); }
+.cover-gradient-actions p { margin: 0; }
+.cover-gradient-actions a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+@media (max-width: 680px) {
+  .cover-gradient-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+}
 .cartoon-system fieldset {
   display: flex;
   flex-wrap: wrap;
