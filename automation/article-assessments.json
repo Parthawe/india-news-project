@@ -1,0 +1,380 @@
+[
+  {
+    "id": "india-gdp-july-september-2026",
+    "eventHash": "4ee86149362ad58af4bd003f8f41e620f3d87042d7b2ef43b23575d15b362543",
+    "subject": {
+      "en": "India’s July–September GDP growth",
+      "hi": "भारत की जुलाई–सितंबर की जीडीपी वृद्धि"
+    },
+    "takeaway": {
+      "note": {
+        "en": "Reuters compares the result with its economists’ forecast. OpIndia and Organiser frame the result as evidence of economic strength. All three use the same official growth estimate.",
+        "hi": "रॉयटर्स नतीजे की तुलना अर्थशास्त्रियों के अपने सर्वेक्षण से करता है। ओपइंडिया और ऑर्गनाइज़र इसे अर्थव्यवस्था की मजबूती का संकेत बताते हैं। तीनों वृद्धि के लिए एक ही सरकारी अनुमान का इस्तेमाल करते हैं।"
+      },
+      "urls": [
+        "https://www.marketscreener.com/news/india-s-gdp-grows-7-9-in-july-september-ce7851dedd81f121",
+        "https://www.opindia.com/2026/11/india-posts-7-9-gdp-growth-in-september-quarter-fy-2026-27-what-is-driving-this-growth/",
+        "https://organiser.org/2026/11/30/429928/bharat/pm-modi-hails-7-9-gdp-of-india-as-global-bright-spot-manufacturing-services-export-reflect-economic-resilience/"
+      ]
+    },
+    "reports": [
+      {
+        "url": "https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre",
+        "tone": "neutral",
+        "toneNote": {
+          "en": "Leads with the ministry estimate and attributes both the prime minister’s praise and the opposition’s criticism.",
+          "hi": "रिपोर्ट मंत्रालय के अनुमान से शुरू होती है और प्रधानमंत्री की प्रशंसा तथा विपक्ष की आलोचना को उनके हवाले से बताती है।"
+        },
+        "vagueness": "partial",
+        "vaguenessNote": {
+          "en": "Names the quarter and the ministry, but gives manufacturing growth without specifying current prices.",
+          "hi": "तिमाही और मंत्रालय का नाम है, लेकिन विनिर्माण वृद्धि के आँकड़े के साथ चालू कीमतों का उल्लेख नहीं है।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "Real GDP grew 7.9% year on year in July–September 2026. The reports in this sample draw on the same ministry estimate.",
+              "hi": "जुलाई–सितंबर 2026 में वास्तविक जीडीपी पिछले साल की इसी तिमाही से 7.9% बढ़ी। इस नमूने की रिपोर्टें मंत्रालय के इसी अनुमान पर आधारित हैं।"
+            },
+            "evidence": [
+              "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf#page=4"
+            ]
+          },
+          {
+            "status": "partial",
+            "note": {
+              "en": "The reported 12% manufacturing increase matches current-price GVA. The release puts constant-price manufacturing GVA growth at 9.3%.",
+              "hi": "विनिर्माण में रिपोर्ट की 12% वृद्धि चालू कीमतों पर सकल मूल्य वर्धन (जीवीए) से मेल खाती है। स्थिर कीमतों पर यह वृद्धि 9.3% थी।"
+            },
+            "evidence": [
+              "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+            ]
+          },
+          {
+            "status": "partial",
+            "note": {
+              "en": "Agricultural GVA growth slowed from 3.6% to 2.1%. The ministry’s data show that output still grew.",
+              "hi": "कृषि और संबद्ध क्षेत्रों की जीवीए वृद्धि 3.6% से घटकर 2.1% हुई। मंत्रालय के आँकड़ों में उत्पादन फिर भी बढ़ा।"
+            },
+            "evidence": [
+              "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf"
+            ]
+          }
+        ]
+      },
+      {
+        "url": "https://www.opindia.com/2026/11/india-posts-7-9-gdp-growth-in-september-quarter-fy-2026-27-what-is-driving-this-growth/",
+        "tone": "positive",
+        "toneNote": {
+          "en": "The opening describes the result as evidence of a robust economy before quoting the prime minister.",
+          "hi": "शुरुआत में रिपोर्ट खुद नतीजे को मज़बूत अर्थव्यवस्था का संकेत बताती है। इसके बाद प्रधानमंत्री का बयान देती है।"
+        },
+        "vagueness": "specific",
+        "vaguenessNote": {
+          "en": "Distinguishes real and nominal GDP and gives the quarter, comparison period and rupee values.",
+          "hi": "वास्तविक और नाममात्र जीडीपी को अलग करती है और तिमाही, तुलना की अवधि व रुपये में आँकड़े बताती है।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "Real GDP grew 7.9% year on year in July–September 2026. The reports in this sample draw on the same ministry estimate.",
+              "hi": "जुलाई–सितंबर 2026 में वास्तविक जीडीपी पिछले साल की इसी तिमाही से 7.9% बढ़ी। इस नमूने की रिपोर्टें मंत्रालय के इसी अनुमान पर आधारित हैं।"
+            },
+            "evidence": [
+              "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf#page=4"
+            ]
+          },
+          {
+            "status": "supported",
+            "note": {
+              "en": "The ministry estimates real GDP at ₹81.39 lakh crore and nominal growth at 12.5% for the quarter.",
+              "hi": "मंत्रालय ने तिमाही की वास्तविक जीडीपी ₹81.39 लाख करोड़ और नाममात्र वृद्धि 12.5% आँकी।"
+            },
+            "evidence": [
+              "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf#page=4"
+            ]
+          }
+        ]
+      },
+      {
+        "url": "https://organiser.org/2026/11/30/429928/bharat/pm-modi-hails-7-9-gdp-of-india-as-global-bright-spot-manufacturing-services-export-reflect-economic-resilience/",
+        "tone": "positive",
+        "toneNote": {
+          "en": "Leads with Modi’s attributed praise and concludes in its own voice that the figures show economic resilience.",
+          "hi": "शुरुआत मोदी की प्रशंसा से होती है। अंत में रिपोर्ट खुद इन आँकड़ों को आर्थिक मजबूती का संकेत बताती है।"
+        },
+        "vagueness": "specific",
+        "vaguenessNote": {
+          "en": "Names the quarter and provides separate figures for manufacturing, construction and agriculture.",
+          "hi": "तिमाही बताती है और विनिर्माण, निर्माण व कृषि के अलग-अलग आँकड़े देती है।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "Real GDP grew 7.9% year on year in July–September 2026. The reports in this sample draw on the same ministry estimate.",
+              "hi": "जुलाई–सितंबर 2026 में वास्तविक जीडीपी पिछले साल की इसी तिमाही से 7.9% बढ़ी। इस नमूने की रिपोर्टें मंत्रालय के इसी अनुमान पर आधारित हैं।"
+            },
+            "evidence": [
+              "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf#page=4"
+            ]
+          },
+          {
+            "status": "supported",
+            "note": {
+              "en": "Modi publicly praised the growth figure and said the government would continue its reform push. The PMO release documents the statement.",
+              "hi": "मोदी ने वृद्धि दर की सार्वजनिक प्रशंसा की और कहा कि सरकार सुधारों को आगे बढ़ाएगी। प्रधानमंत्री कार्यालय की विज्ञप्ति में उनका बयान दर्ज है।"
+            },
+            "evidence": [
+              "https://www.pmindia.gov.in/en/news_updates/pm-hails-7-9-gdp-growth-in-q2-fy-2026-27-as-a-testament-to-indias-soaring-development-trajectory-assures-continued-reform-momentum/"
+            ]
+          }
+        ]
+      },
+      {
+        "url": "https://www.marketscreener.com/news/india-s-gdp-grows-7-9-in-july-september-ce7851dedd81f121",
+        "tone": "neutral",
+        "toneNote": {
+          "en": "The lead presents the government figure and the poll benchmark. Outlook judgments are attributed to named analysts.",
+          "hi": "शुरुआत में सरकारी आँकड़ा और सर्वेक्षण का अनुमान दिया गया है। आगे की स्थिति पर राय नामित विश्लेषकों के हवाले से है।"
+        },
+        "vagueness": "specific",
+        "vaguenessNote": {
+          "en": "States the quarter, year-on-year comparison and the median forecast separately.",
+          "hi": "तिमाही, पिछले साल से तुलना और सर्वेक्षण के मध्य अनुमान को अलग-अलग बताती है।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "Real GDP grew 7.9% year on year in July–September 2026. The reports in this sample draw on the same ministry estimate.",
+              "hi": "जुलाई–सितंबर 2026 में वास्तविक जीडीपी पिछले साल की इसी तिमाही से 7.9% बढ़ी। इस नमूने की रिपोर्टें मंत्रालय के इसी अनुमान पर आधारित हैं।"
+            },
+            "evidence": [
+              "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf#page=4"
+            ]
+          },
+          {
+            "status": "supported",
+            "note": {
+              "en": "The earlier Reuters survey of 43 economists gives a median estimate of 7.6%.",
+              "hi": "रॉयटर्स के पहले सर्वेक्षण में 43 अर्थशास्त्रियों के अनुमानों का मध्य मान 7.6% था।"
+            },
+            "evidence": [
+              "https://finance.yahoo.com/economy/articles/indian-economic-growth-seen-annual-072326557.html"
+            ]
+          }
+        ]
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewedAt": "2026-12-10T21:37:00.665Z",
+      "evidenceHash": "0f32ad07420d1f8763f64151eac088f2b2a065c36fb0ecf502920c43b0dbbd05"
+    }
+  },
+  {
+    "id": "cop31-outcome",
+    "eventHash": "664a773756db6f3c8601d11a540d019f2b7dcb8a596e532efb53951803fc0483",
+    "subject": {
+      "en": "the COP31 closing outcome",
+      "hi": "COP31 का समापन नतीजा"
+    },
+    "takeaway": {
+      "note": {
+        "en": "The Wire foregrounds delegates’ objections to the proposed pact. Down To Earth distinguishes the failed pact from decisions adopted on individual issues.",
+        "hi": "द वायर प्रस्तावित समझौते पर प्रतिनिधियों की आपत्तियों को प्रमुखता देता है। डाउन टू अर्थ असफल समझौते और अलग-अलग मुद्दों पर अपनाए गए फ़ैसलों के बीच अंतर बताता है।"
+      },
+      "urls": [
+        "https://m.thewire.in/article/environment/profound-disappointment-un-climate-summit-talks-break-down",
+        "https://www.downtoearth.org.in/climate-change/cop31-ends-with-no-major-deal-divisions-over-fossil-fuels-and-climate-finance-deepen"
+      ]
+    },
+    "reports": [
+      {
+        "url": "https://scroll.in/latest/1097241/cop31-ends-without-agreement-as-countries-disagree-about-fossil-fuel-phase-out",
+        "tone": "neutral",
+        "toneNote": {
+          "en": "Reports the lack of consensus and attributes the positions on fossil fuels to the countries and blocs involved.",
+          "hi": "आम सहमति न बनने की ख़बर देती है और जीवाश्म ईंधन पर रुख संबंधित देशों और समूहों के हवाले से बताती है।"
+        },
+        "vagueness": "specific",
+        "vaguenessNote": {
+          "en": "Identifies the cover decision and names the EU and Saudi Arabia among the parties on different sides of the dispute.",
+          "hi": "मुख्य प्रस्ताव की पहचान करती है और विवाद के अलग-अलग पक्षों में यूरोपीय संघ तथा सऊदी अरब का नाम देती है।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "The proposed Antalya Pact failed to win consensus.",
+              "hi": "प्रस्तावित अंताल्या समझौते पर आम सहमति नहीं बनी।"
+            },
+            "evidence": [
+              "https://unfccc.int/news/strengthening-climate-multilateralism-for-a-new-era-of-delivery-statement-from-un-climate-change"
+            ]
+          },
+          {
+            "status": "supported",
+            "note": {
+              "en": "The closing plenary took place on November 22.",
+              "hi": "समापन सत्र 22 नवंबर को हुआ।"
+            },
+            "evidence": [
+              "https://unfccc.int/news/un-climate-change-executive-secretary-simon-stiell-remarks-at-the-closing-plenary-of-cop31"
+            ]
+          }
+        ]
+      },
+      {
+        "url": "https://m.thewire.in/article/environment/profound-disappointment-un-climate-summit-talks-break-down",
+        "tone": "negative",
+        "toneNote": {
+          "en": "The report foregrounds a breakdown in talks and objections, while attributing individual expressions of disappointment to their speakers.",
+          "hi": "रिपोर्ट वार्ता टूटने और आपत्तियों को प्रमुखता देती है। निराशा के बयानों को उनके वक्ताओं के हवाले से देती है।"
+        },
+        "vagueness": "specific",
+        "vaguenessNote": {
+          "en": "Names the Antalya Pact, the November 22 plenary and the official who spoke for the EU.",
+          "hi": "अंताल्या समझौते, 22 नवंबर के सत्र और यूरोपीय संघ की ओर से बोलने वाले अधिकारी का नाम देती है।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "The proposed Antalya Pact failed to win consensus.",
+              "hi": "प्रस्तावित अंताल्या समझौते पर आम सहमति नहीं बनी।"
+            },
+            "evidence": [
+              "https://unfccc.int/news/strengthening-climate-multilateralism-for-a-new-era-of-delivery-statement-from-un-climate-change"
+            ]
+          },
+          {
+            "status": "supported",
+            "note": {
+              "en": "The closing plenary took place on November 22.",
+              "hi": "समापन सत्र 22 नवंबर को हुआ।"
+            },
+            "evidence": [
+              "https://unfccc.int/news/un-climate-change-executive-secretary-simon-stiell-remarks-at-the-closing-plenary-of-cop31"
+            ]
+          }
+        ]
+      },
+      {
+        "url": "https://india.mongabay.com/2026/11/fossil-fuel-divide-fractures-consensus-at-climate-talks-in-antalya/",
+        "tone": "negative",
+        "toneNote": {
+          "en": "The author frames the failed pact as a retreat from the earlier fossil-fuel commitment and a setback for climate action.",
+          "hi": "लेखक असफल समझौते को जीवाश्म ईंधन पर पहले की प्रतिबद्धता से पीछे हटना और जलवायु कार्रवाई के लिए झटका मानता है।"
+        },
+        "vagueness": "specific",
+        "vaguenessNote": {
+          "en": "Distinguishes the November 16, 19 and 22 drafts and explains how their fossil-fuel language changed.",
+          "hi": "16, 19 और 22 नवंबर के मसौदों को अलग करती है और बताती है कि जीवाश्म ईंधन वाली भाषा कैसे बदली।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "The proposed Antalya Pact failed to win consensus.",
+              "hi": "प्रस्तावित अंताल्या समझौते पर आम सहमति नहीं बनी।"
+            },
+            "evidence": [
+              "https://unfccc.int/news/strengthening-climate-multilateralism-for-a-new-era-of-delivery-statement-from-un-climate-change"
+            ]
+          },
+          {
+            "status": "supported",
+            "note": {
+              "en": "The final proposed pact does not explicitly mention fossil fuels.",
+              "hi": "अंतिम प्रस्तावित समझौते में जीवाश्म ईंधन का स्पष्ट उल्लेख नहीं है।"
+            },
+            "evidence": [
+              "https://docs.unfccc.int/documents/10000419/files/en/dt_cop31_cover_decision_COP.pdf"
+            ]
+          }
+        ]
+      },
+      {
+        "url": "https://www.downtoearth.org.in/climate-change/cop31-ends-with-no-major-deal-divisions-over-fossil-fuels-and-climate-finance-deepen",
+        "tone": "mixed",
+        "toneNote": {
+          "en": "The analysis calls the missing pact a setback while recording decisions and progress in individual negotiating tracks.",
+          "hi": "विश्लेषण मुख्य समझौता न होने को झटका बताता है और अलग-अलग वार्ताओं में हुए फ़ैसलों व प्रगति को भी दर्ज करता है।"
+        },
+        "vagueness": "specific",
+        "vaguenessNote": {
+          "en": "Names the proposal and distinguishes the overall agreement from specific negotiating tracks, including just transition.",
+          "hi": "प्रस्ताव का नाम बताती है और मुख्य समझौते को न्यायपूर्ण बदलाव जैसे अलग वार्ता विषयों से अलग रखती है।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "The proposed Antalya Pact failed to win consensus.",
+              "hi": "प्रस्तावित अंताल्या समझौते पर आम सहमति नहीं बनी।"
+            },
+            "evidence": [
+              "https://unfccc.int/news/strengthening-climate-multilateralism-for-a-new-era-of-delivery-statement-from-un-climate-change"
+            ]
+          },
+          {
+            "status": "supported",
+            "note": {
+              "en": "The draft reaffirmed the 1.5°C goal and omitted an explicit commitment to move away from fossil fuels.",
+              "hi": "मसौदे में 1.5°C लक्ष्य दोहराया गया, लेकिन जीवाश्म ईंधन से दूर जाने की स्पष्ट प्रतिबद्धता नहीं थी।"
+            },
+            "evidence": [
+              "https://docs.unfccc.int/documents/10000419/files/en/dt_cop31_cover_decision_COP.pdf"
+            ]
+          }
+        ]
+      },
+      {
+        "url": "https://organiser.org/2026/11/24/428630/international/turkey-un-cop31-talks-collapse-as-nations-fail-to-agree-on-fossil-fuels-finance-and-a-path-to-curb-global-warming/",
+        "tone": "negative",
+        "toneNote": {
+          "en": "The report frames the breakdown as a setback and foregrounds the unresolved fossil-fuel and finance disputes.",
+          "hi": "रिपोर्ट वार्ता टूटने को झटका बताती है और जीवाश्म ईंधन व वित्त पर अनसुलझे विवादों को प्रमुखता देती है।"
+        },
+        "vagueness": "partial",
+        "vaguenessNote": {
+          "en": "Names the Pact and the closing date. Its claim about the first major breakdown since 2009 does not define a major breakdown.",
+          "hi": "समझौते का नाम और समापन तारीख बताती है। 2009 के बाद पहली बड़ी विफलता वाले दावे में बड़ी विफलता का मतलब तय नहीं करती।"
+        },
+        "claims": [
+          {
+            "status": "supported",
+            "note": {
+              "en": "The proposed Antalya Pact failed to win consensus.",
+              "hi": "प्रस्तावित अंताल्या समझौते पर आम सहमति नहीं बनी।"
+            },
+            "evidence": [
+              "https://unfccc.int/news/strengthening-climate-multilateralism-for-a-new-era-of-delivery-statement-from-un-climate-change"
+            ]
+          },
+          {
+            "status": "unverified",
+            "note": {
+              "en": "The claim that this was the first major breakdown since Copenhagen in 2009 depends on an undefined comparison. The outcome record confirms the Antalya result alone.",
+              "hi": "2009 के कोपेनहेगन सम्मेलन के बाद यह पहली बड़ी विफलता थी, इस दावे का तुलना का आधार स्पष्ट नहीं है। आधिकारिक रिकॉर्ड अंताल्या के नतीजे की पुष्टि करता है।"
+            },
+            "evidence": [
+              "https://unfccc.int/news/strengthening-climate-multilateralism-for-a-new-era-of-delivery-statement-from-un-climate-change"
+            ]
+          }
+        ]
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewedAt": "2026-12-10T21:37:00.666Z",
+      "evidenceHash": "a67f41bf7dd5065371ac0e75fbf16300d736b967b56389f020dca3fd9c27d25d"
+    }
+  }
+]
