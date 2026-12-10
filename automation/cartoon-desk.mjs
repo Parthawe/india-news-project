@@ -8,6 +8,7 @@ export function cartoonDeskLinks(lang, base='') {
   const hi=lang==='hi', path=`${base}/${lang}/cartoons`;
   return `<nav class="cartoon-desk-links" aria-label="${hi?'कार्टून डेस्क':'Cartoon desk'}">
   <a href="${path}/">${hi?'रोज़ का कार्टून':'Daily Cartoon'}</a>
+  <a href="${path}/chintu/">${hi?'चिंटू की नज़र से':'Chintu’s Take'}</a>
   <a href="${path}/concerns/">${hi?'अपनी चिंता लिखें':'Voice a concern'}</a>
   <a href="${path}/design/">${hi?'चित्र शैली':'Design system'}</a></nav>`;
 }
@@ -17,7 +18,7 @@ export function renderCartoonDesign(lang, base='') {
   const options=presets.map(({id,en,hi:hindi})=>`<option value="${id}">${t(en,hindi)}</option>`).join('');
   return `<section class="cartoon-desk cartoon-system" data-cartoon-system>
   <header class="page-head"><h1>${t('The cartoon design system','कार्टून की चित्र शैली')}</h1>
-  <p class="lead">${t('Meera’s ink, paper and type in a set of reusable settings.','मीरा की स्याही, कागज़ और अक्षरों के लिए दोबारा इस्तेमाल की जा सकने वाली शैली।')}</p>
+  <p class="lead">${t('Paper, ink and type for the oneIndian.news cartoon desk.','oneIndian.news के कार्टूनों के लिए कागज़, स्याही और अक्षर।')}</p>
   ${cartoonDeskLinks(lang,base)}</header>
   <section aria-labelledby="cartoon-material-title">
     <h2 id="cartoon-material-title">${t('Paper and grain','कागज़ और बनावट')}</h2>
@@ -32,7 +33,7 @@ export function renderCartoonDesign(lang, base='') {
       </select>
     </fieldset>
     <div class="cartoon-material" data-cartoon-preview data-paper="paper" data-grain="fine">
-      <span>${t('Meera · Editorial cartoon','मीरा · संपादकीय कार्टून')}</span>
+      <span>${t('Editorial cartoon','संपादकीय कार्टून')}</span>
     </div>
     <p>${t('The gradient and grain frame the drawing. Captions stay on a plain reading surface.','रंग और बनावट चित्र के चारों ओर हैं। संवाद सादे हिस्से पर रहता है।')}</p>
     <div class="cartoon-palette">${[['Ink','#1D2529','स्याही'],['Paper','#F7F4EE','कागज़'],['Oxide','#A23B2A','लाल मिट्टी']].map(([name,colour,hindi])=>`<div><span style="background:${colour}" aria-hidden="true"></span><strong>${t(name,hindi)}</strong><code>${colour}</code></div>`).join('')}</div>
@@ -43,7 +44,39 @@ export function renderCartoonDesign(lang, base='') {
     <figcaption>${t('Round glasses, a black bob and an oxide pencil. Keep these cues consistent across stories.','गोल चश्मा, छोटे काले बाल और लाल पेंसिल। हर कहानी में ये पहचान बनी रहे।')}</figcaption></figure>
     <p>${t('Use Source Serif 4 and Noto Serif Devanagari for the dialogue. Use the interface sans for labels, dates and sources.','संवाद के लिए Source Serif 4 और Noto Serif Devanagari रखें। लेबल, तारीख और स्रोतों के लिए सैंस अक्षर रखें।')}</p>
   </section>
+  <section aria-labelledby="chintu-character-title">
+    <h2 id="chintu-character-title">${t('Chintu','चिंटू')}</h2>
+    <figure class="cartoon-character"><img src="${base}/images/cartoons/chintu-reference.webp" width="1200" height="800" loading="lazy" decoding="async" alt="${t('Chintu’s reference sheet shows three expressions and standing, speaking and listening poses.','चिंटू के तीन भाव और खड़े होने, बोलने व सुनने की मुद्राएँ।')}">
+    <figcaption>${t('A sweep of black hair, an indigo overshirt and a faded red crossbody bag.','माथे पर काले बालों की लट, नीली कमीज़ और कंधे से लटका फीका लाल झोला।')}</figcaption></figure>
+    <a href="${base}/${lang}/cartoons/chintu/">${t('Read Chintu’s Take','चिंटू की नज़र से पढ़ें')}</a>
+  </section>
 </section>`;
+}
+
+export function renderChintu(lang, base='') {
+  const hi=lang==='hi', t=(en,hindi)=>hi?hindi:en;
+  return `<article class="cartoon-desk chintu-column" data-chintu-column>
+  <header class="page-head">
+    <p class="editorial-kicker">${t('Chintu’s Take · Fictional pilot','चिंटू की नज़र से · काल्पनिक पहला अंक')}</p>
+    <h1>${t('The long way round','इतना लंबा चक्कर')}</h1>
+    <p class="lead">${t('A short walk to the bus stop gets complicated.','बस स्टॉप तक का छोटा-सा रास्ता आज कुछ लंबा हो गया।')}</p>
+    ${cartoonDeskLinks(lang,base)}
+  </header>
+  <figure class="cartoon-art">
+    <div class="cartoon-material" data-paper="paper" data-grain="fine">
+      <img src="${base}/images/cartoons/chintu-the-long-way-round.webp" width="1200" height="800" decoding="async" alt="${t('Chintu stops where barricades block the pavement. A yellow route loops through the street before returning to the pavement.','फुटपाथ पर बैरिकेड के सामने चिंटू रुका है। पीली लकीर सड़क का लंबा चक्कर काटकर फिर फुटपाथ पर लौटती है।')}">
+    </div>
+    <figcaption>“${t('Does the footpath also have a connecting bus?','इस फुटपाथ के लिए भी बस बदलनी पड़ेगी क्या?')}”</figcaption>
+  </figure>
+  <div class="section prose">
+    <p>${t('I left five minutes early for the bus. The footpath was right where I’d left it yesterday. So was the bus stop. Only the bit between them had changed.', 'आज बस के लिए पाँच मिनट पहले निकला। फुटपाथ वहीं था जहाँ कल था। बस स्टॉप भी वहीं था। बस बीच का रास्ता बदल गया था।')}</p>
+    <p>${t('I could see the pavement start again on the other side of the barricades. I could also see the road I was apparently meant to walk down to get there. I wondered who tried the detour on foot before deciding it was ready.', 'बैरिकेड के उस पार फुटपाथ फिर शुरू होता दिख रहा था। वहाँ तक पहुँचने के लिए जिस सड़क पर पैदल जाना था, वह भी दिख रही थी। सोचा, रास्ता खोलने से पहले किसी ने इस चक्कर को पैदल चलकर देखा भी होगा?')}</p>
+  </div>
+  <footer>
+    <p class="cartoon-credit">${t('Chintu is a fictional 24-year-old commuter. This illustrated column is editorial satire.', 'चिंटू 24 साल का एक काल्पनिक मुसाफ़िर है। यह चित्रित कॉलम संपादकीय व्यंग्य है।')}</p>
+    <a class="cartoon-feature-link" href="${base}/${lang}/cartoons/concerns/">${t('Write about a concern you’ve noticed','अपने आस-पास की किसी समस्या के बारे में लिखें')} <span aria-hidden="true">↗</span></a>
+  </footer>
+</article>`;
 }
 
 export function renderConcernDesk(lang, base='') {

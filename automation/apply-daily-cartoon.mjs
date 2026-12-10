@@ -1,4 +1,4 @@
-import { renderCartoonDesign, renderConcernDesk } from './cartoon-desk.mjs';
+import { renderCartoonDesign, renderConcernDesk, renderChintu } from './cartoon-desk.mjs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { load } from 'cheerio';
@@ -39,7 +39,7 @@ export async function applyDailyCartoon(root, base) {
     $('title').text(title);
     $('meta[property="og:title"],meta[name="twitter:title"]').attr('content',title);
     $('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]')
-      .attr('content',lang==='hi'?'मीरा के साथ ख़बरों पर संपादकीय व्यंग्य।':'Editorial satire about the news with Meera.');
+      .attr('content',lang==='hi'?'ख़बरों पर संपादकीय व्यंग्य।':'Editorial satire about the news.');
     const alternate = lang==='hi'?'en':'hi';
     $('head [rel="alternate"][hreflang]').remove();
     $('head').append($('<link rel="alternate">').attr({hreflang:alternate,href:`${base}/${alternate}/cartoons/`}));
@@ -50,6 +50,7 @@ export async function applyDailyCartoon(root, base) {
     for (const [route,render,en,hi] of [
       ['design',renderCartoonDesign,'Cartoon design system','कार्टून की चित्र शैली'],
       ['concerns',renderConcernDesk,'Voice a concern','अपनी चिंता लिखें'],
+      ['chintu',renderChintu,'The long way round · Chintu’s Take','इतना लंबा चक्कर · चिंटू की नज़र से'],
     ]) {
       $('#main').html(render(lang,base));
       const title = `${lang==='hi'?hi:en} · ${publicationName}`;
@@ -58,7 +59,7 @@ export async function applyDailyCartoon(root, base) {
       const alternateLink = `${base}/${alternate}/cartoons/${route}/`;
       $('head [rel="alternate"][hreflang], .lang-switch, .menu-language').attr('href',alternateLink);
       $('head script[src$="/cartoon-desk.js"]').remove();
-      $('head').append($('<script defer></script>').attr('src',`${base}/cartoon-desk.js`));
+      if (route !== 'chintu') $('head').append($('<script defer></script>').attr('src',`${base}/cartoon-desk.js`));
       const routeFolder = join(folder,route);
       await mkdir(routeFolder,{recursive:true});
       await writeFile(join(routeFolder,'index.html'),$.html());
