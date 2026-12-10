@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-10",
+  "slug": "the-average-customer",
+  "imageSha256": "5c998ac902634f69968903280f44a01ec0f80efa8b184fa983c992dd137232c1",
+  "storySlug": "india-gdp-july-september-2026",
+  "en": {
+    "title": "The average customer",
+    "caption": "Could the average customer come in for a fitting?",
+    "alt": "Meera measures a pair of trousers much wider than the tailor’s counter. Three differently sized dress forms stand behind them.",
+    "context": "The November 30 release estimated 7.9% growth in real GDP for July–September. It also reported very different growth rates across broad sectors."
+  },
+  "hi": {
+    "title": "औसत ग्राहक",
+    "caption": "क्या औसत ग्राहक नाप देने आ सकते हैं?",
+    "alt": "मीरा दर्ज़ी की मेज़ से भी चौड़ी पतलून नाप रही है। पीछे तीन अलग आकार के पुतले खड़े हैं।",
+    "context": "30 नवंबर को जारी अनुमान के अनुसार जुलाई–सितंबर में वास्तविक जीडीपी 7.9% बढ़ी। अलग-अलग क्षेत्रों की वृद्धि दर में बड़ा अंतर था।"
+  },
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758",
+      "en": {
+        "label": "Statistics ministry’s quarterly estimates"
+      },
+      "hi": {
+        "label": "सांख्यिकी मंत्रालय के तिमाही अनुमान"
+      }
+    }
+  ],
+  "review": {
+    "decision": "publish",
+    "type": "ai_editorial",
+    "humanReviewed": false,
+    "at": "2026-12-10T03:37:51.324Z",
+    "note": "Checked the GDP estimate and sector breakdown against the November 30 release. The drawn scene and both captions describe a fictional fitting and make no claim about a particular individual or firm.",
+    "revision": "bafeb5aac388362066c6fbbe4ce639e2634cff25f4fdb575d6bb157c776468c8"
+  }
+}

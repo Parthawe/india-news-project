@@ -298,3 +298,32 @@ html[data-uin-journal] .site-header:has(.oneindian-wordmark) .topbar {
   .site-header:has(.oneindian-wordmark) .header-tools { gap: .25rem; }
   html[data-uin-journal] .site-header:has(.oneindian-wordmark) .mobile-edition-switch { font-size: .7rem; }
 }
+
+/* Editorial cartoon. The caption stays as readable type outside the artwork. */
+.cartoon-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  border-block: 1px solid var(--line);
+  padding-block: 1rem;
+  margin-block: 1.25rem;
+}
+.cartoon-feature-copy .editorial-kicker { margin: 0 0 .25rem; }
+.cartoon-feature h2, .cartoon-entry h2 {
+  font: 550 clamp(1.55rem, 3.4vw, 2.5rem)/1.2 var(--serif);
+  margin: 0 0 .6rem;
+}
+.cartoon-feature h2 a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: .16em; }
+.cartoon-feature-link { display: inline-block; padding-block: .4rem; font: 600 .9rem/1.45 var(--sans); }
+.cartoon-feature figure, .cartoon-entry figure { margin: 0; }
+.cartoon-feature img, .cartoon-entry img { display: block; width: 100%; height: auto; }
+.cartoon-feature figcaption, .cartoon-entry figcaption { font: 450 clamp(1.05rem, 2.2vw, 1.4rem)/1.5 var(--serif); margin-top: .55rem; }
+.cartoon-desk { width: min(100%, 52rem); margin-inline: auto; }
+.cartoon-desk > .page-head { padding-block: 1.25rem 1rem; }
+.cartoon-entry { padding-block: 1rem 1.4rem; border-top: 1px solid var(--line); margin-bottom: .9rem; }
+.cartoon-date, .cartoon-credit { color: var(--muted); font-size: .875rem; margin-block: .3rem .5rem; }
+.cartoon-entry details { margin-block: .75rem; }
+@media (max-width: 620px) {
+  .cartoon-feature { grid-template-columns: 1fr; gap: .5rem; }
+}
