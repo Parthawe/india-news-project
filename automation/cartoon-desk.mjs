@@ -67,9 +67,9 @@ export function renderCartoonDesign(lang, base='') {
   </section>
   <section aria-labelledby="chintu-character-title">
     <h2 id="chintu-character-title">${t('Chintu','चिंटू')}</h2>
-    <figure class="cartoon-character"><img src="${base}/images/cartoons/chintu-reference.webp" width="1200" height="800" loading="lazy" decoding="async" alt="${t('Chintu’s reference sheet shows three expressions and standing, speaking and listening poses.','चिंटू के तीन भाव और खड़े होने, बोलने व सुनने की मुद्राएँ।')}">
-    <figcaption>${t('A sweep of black hair, an indigo overshirt and a faded red crossbody bag.','माथे पर काले बालों की लट, नीली कमीज़ और कंधे से लटका फीका लाल झोला।')}</figcaption></figure>
-    <a class="cartoon-feature-link" href="${base}/images/cartoons/chintu-reference.webp" download>${t('Download Chintu’s reference sheet','चिंटू की चित्र-संदर्शिका डाउनलोड करें')}</a>
+    <figure class="cartoon-character"><img src="${base}/images/cartoons/chintu-reference.webp?v=ink" width="1200" height="800" loading="lazy" decoding="async" alt="${t('Black-and-white drawings show Chintu’s expressions and how he stands, walks and speaks.','स्याही के रेखाचित्रों में चिंटू के हाव-भाव और उसके खड़े होने, चलने व बोलने की मुद्राएँ हैं।')}">
+    <figcaption>${t('One loose curl, an open overshirt and a small satchel drawn in black ink.','माथे पर एक लट, खुली कमीज़ और कंधे पर छोटा झोला। चित्र काली स्याही में है।')}</figcaption></figure>
+    <a class="cartoon-feature-link" href="${base}/images/cartoons/chintu-reference.webp?v=ink" download>${t('Download Chintu’s reference sheet','चिंटू की चित्र-संदर्शिका डाउनलोड करें')}</a>
     <p><a href="${base}/${lang}/cartoons/chintu/">${t('Read Chintu’s Take','चिंटू की नज़र से पढ़ें')}</a></p>
   </section>
 </section>`;
@@ -85,14 +85,14 @@ export function renderChintu(lang, base='') {
     ${cartoonDeskLinks(lang,base)}
   </header>
   <figure class="cartoon-art">
-    <div class="cartoon-material" data-paper="paper" data-grain="fine">
-      <img src="${base}/images/cartoons/chintu-the-long-way-round.webp" width="1200" height="800" decoding="async" alt="${t('Chintu stops where barricades block the pavement. A yellow route loops through the street before returning to the pavement.','फुटपाथ पर बैरिकेड के सामने चिंटू रुका है। पीली लकीर सड़क का लंबा चक्कर काटकर फिर फुटपाथ पर लौटती है।')}">
+    <div class="cartoon-ink-panel">
+      <img src="${base}/images/cartoons/chintu-the-long-way-round.webp?v=ink" width="1200" height="800" decoding="async" alt="${t('Chintu looks up at a tall temporary footbridge built over a tiny hole in the pavement.','फुटपाथ के एक छोटे से गड्ढे के ऊपर बनी ऊँची अस्थायी पुलिया को चिंटू देख रहा है।')}">
     </div>
-    <figcaption>“${t('Does the footpath also have a connecting bus?','इस फुटपाथ के लिए भी बस बदलनी पड़ेगी क्या?')}”</figcaption>
+    <figcaption>“${t('Is this the detour or the infrastructure project?','ये पैदल चलने का रास्ता है या कोई बड़ी परियोजना?')}”</figcaption>
   </figure>
   <div class="section prose">
     <p>${t('I left five minutes early for the bus. The footpath was right where I’d left it yesterday. So was the bus stop. Only the bit between them had changed.', 'आज बस के लिए पाँच मिनट पहले निकला। फुटपाथ वहीं था जहाँ कल था। बस स्टॉप भी वहीं था। बस बीच का रास्ता बदल गया था।')}</p>
-    <p>${t('I could see the pavement start again on the other side of the barricades. I could also see the road I was apparently meant to walk down to get there. I wondered who tried the detour on foot before deciding it was ready.', 'बैरिकेड के उस पार फुटपाथ फिर शुरू होता दिख रहा था। वहाँ तक पहुँचने के लिए जिस सड़क पर पैदल जाना था, वह भी दिख रही थी। सोचा, रास्ता खोलने से पहले किसी ने इस चक्कर को पैदल चलकर देखा भी होगा?')}</p>
+    <p>${t('There was a hole in the pavement about the size of my lunchbox. The way round had two flights of stairs. I wondered who’d walked it before deciding it was ready.', 'फुटपाथ में मेरे डिब्बे जितना गड्ढा था। उससे बचने के लिए एक सीढ़ी चढ़नी थी, दूसरी उतरनी थी। सोचा, इसे खोलने से पहले किसी ने ख़ुद चलकर देखा भी होगा?')}</p>
   </div>
   <footer>
     <p class="cartoon-credit">${t('Chintu is a fictional 24-year-old commuter. This illustrated column is editorial satire.', 'चिंटू 24 साल का एक काल्पनिक मुसाफ़िर है। यह चित्रित कॉलम संपादकीय व्यंग्य है।')}</p>
