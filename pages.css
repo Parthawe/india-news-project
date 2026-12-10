@@ -763,6 +763,19 @@ html[data-uin-journal] .site-header:has(.publication-wordmark) .topbar {
 .article-tone h3 { margin-block: 0 .45rem; font: 650 1rem/1.3 var(--sans); }
 .article-tone-track { display: flex; block-size: .5rem; gap: 2px; overflow: hidden; border-radius: 2px; }
 .article-tone-track span { flex-basis: 0; }
+.article-assessment-bar + .article-assessment-bar {
+  margin-block-start: .7rem;
+  padding-block-start: .7rem;
+  border-block-start: 1px solid var(--line);
+}
+.article-assessment-bar .article-assessment-meta { margin-block: .35rem 0; }
+[data-assessment-metric="vagueness"] .specific { background: #416e7b; }
+[data-assessment-metric="vagueness"] .partial { background: #b38951; }
+[data-assessment-metric="vagueness"] .vague { background: #9b565b; }
+[data-assessment-metric="factual-support"] .supported { background: #27836b; }
+[data-assessment-metric="factual-support"] .partial { background: #b38951; }
+[data-assessment-metric="factual-support"] .unverified { background: #808895; }
+[data-assessment-metric="factual-support"] .contradicted { background: #9b565b; }
 .article-tone .positive { background: #27836b; }
 .article-tone .neutral { background: #808895; }
 .article-tone .mixed { background: #86609d; }

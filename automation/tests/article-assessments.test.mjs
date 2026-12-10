@@ -16,7 +16,12 @@ test('two story pages render the tone bar and evidence beside report groups in b
       const $=load(renderStoryCoverage(id,lang,'/news',now));
       assert.equal($('.story-coverage-chart + [data-article-tone]').length,1);
       assert.equal($('[data-article-tone] a[href$="/method/#article-assessments"]').length,1);
-      assert.equal($('.article-tone-legend li').length,4);
+      const counts=metric=>$('[data-assessment-metric="'+metric+'"] [data-category]').map((_,item)=>Number($(item).attr('data-count'))).get();
+      assert.deepEqual(counts('tone'),id==='cop31-outcome'?[0,1,1,3]:[2,2,0,0]);
+      assert.deepEqual(counts('vagueness'),id==='cop31-outcome'?[4,1,0]:[3,1,0]);
+      assert.deepEqual(counts('factual-support'),id==='cop31-outcome'?[9,0,1,0]:[7,2,0,0]);
+      assert.equal($('[data-assessment-metric="vagueness"] .article-tone-track span').length,2);
+      assert.equal($('[data-assessment-metric="factual-support"] .article-tone-track span').length,2);
       assert.equal($('.article-tone-takeaway a').length>=2,true);
       assert.equal($('[data-perspective] [data-article-assessment]').length,assessed);
       assert.equal($('[data-perspective] .article-assessments-pending').length,unassessed);

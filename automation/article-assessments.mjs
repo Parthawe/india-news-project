@@ -62,12 +62,29 @@ export function pendingArticleAssessments(lang) {
   return `<p class="article-assessments-pending" data-article-assessments-pending>${t(lang,'Article assessments pending','लेखों का आकलन बाकी है')}</p>`;
 }
 
-export function renderArticleTone(assessment, lang, base) {
-  const {counts,record,reports,total,sourceReports} = assessment;
-  const legend = Object.entries(tones).map(([key,label]) =>
-    `<li><span class="article-tone-swatch ${key}" aria-hidden="true"></span>${label[lang]} ${counts[key]}</li>`).join('');
+function renderAssessmentBar(metric, title, categories, counts, lang, caption = '') {
+  const legend = Object.entries(categories).map(([key,label]) =>
+    `<li data-category="${key}" data-count="${counts[key]}"><span class="article-tone-swatch ${key}" aria-hidden="true"></span>${label[lang]} ${counts[key]}</li>`).join('');
   const segments = Object.entries(counts).filter(([,count]) => count).map(([key,count]) =>
     `<span class="${key}" style="flex-grow:${count}"></span>`).join('');
+  return `<div class="article-assessment-bar" data-assessment-metric="${metric}">
+    <h3>${title}</h3>
+    <div class="article-tone-track" aria-hidden="true">${segments}</div>
+    <ul class="article-tone-legend">${legend}</ul>
+    ${caption ? `<p class="article-assessment-meta">${caption}</p>` : ''}
+  </div>`;
+}
+
+export function renderArticleTone(assessment, lang, base) {
+  const {counts,record,reports,total,sourceReports} = assessment;
+  const clarityCounts = Object.fromEntries(Object.keys(vagueness).map(key => [key, 0]));
+  const evidenceCounts = Object.fromEntries(Object.keys(claimStatus).map(key => [key, 0]));
+  let checkedClaims = 0;
+  for (const report of reports.values()) {
+    clarityCounts[report.vagueness]++;
+    checkedClaims += report.claims.length;
+    for (const claim of report.claims) evidenceCounts[claim.status]++;
+  }
   const sources = record.takeaway.urls.map(url =>
     `<a href="${escape(url)}" target="_blank" rel="noreferrer">${escape(sourceReports.get(url).publisher)}</a>`).join(' · ');
   const count = t(lang,`${reports.size} of ${total} publisher groups assessed · ${total-reports.size} unassessed`,
@@ -76,10 +93,13 @@ export function renderArticleTone(assessment, lang, base) {
     ? t(lang,'Human editorial review','मानव संपादकीय समीक्षा')
     : t(lang,'AI editorial review','एआई संपादकीय समीक्षा');
   return `<section class="article-tone" data-article-tone data-review-current>
-    <h3>${t(lang,'Tone toward','प्रस्तुति का रुख:')} ${escape(record.subject[lang])}</h3>
-    <div class="article-tone-track" aria-hidden="true">${segments}</div>
-    <ul class="article-tone-legend">${legend}</ul>
-    <p class="article-assessment-meta">${count} · ${reviewLabel} · <time datetime="${escape(record.review.reviewedAt)}">${escape(record.review.reviewedAt.slice(0,10))} UTC</time> · <a href="${escape(base)}/${lang}/method/#article-assessments">${t(lang,'How we assess articles','लेखों के आकलन की विधि')}</a></p>
+    ${renderAssessmentBar('tone', `${t(lang,'Tone toward','प्रस्तुति का रुख:')} ${escape(record.subject[lang])}`, tones, counts, lang,
+      `${count} · ${reviewLabel} · <time datetime="${escape(record.review.reviewedAt)}">${escape(record.review.reviewedAt.slice(0,10))} UTC</time> · <a href="${escape(base)}/${lang}/method/#article-assessments">${t(lang,'How we assess articles','लेखों के आकलन की विधि')}</a>`)}
+    ${renderAssessmentBar('vagueness', t(lang,'Vagueness','अस्पष्टता'), vagueness, clarityCounts, lang,
+      t(lang,`${reports.size} reports assessed`,`${reports.size} रिपोर्टों का आकलन`))}
+    ${renderAssessmentBar('factual-support', t(lang,'Factual support','दावों के सबूत'), claimStatus, evidenceCounts, lang,
+      t(lang,`${checkedClaims} claim checks across ${reports.size} reports. The same claim can appear in several reports.`,
+        `${reports.size} रिपोर्टों में दावों की ${checkedClaims} जाँचें। एक ही दावा कई रिपोर्टों में हो सकता है।`))}
     <p class="article-tone-takeaway"><strong>${t(lang,'What stands out','क्या अलग दिखता है')}</strong> ${escape(record.takeaway.note[lang])} <span>${sources}</span></p>
   </section>`;
 }
@@ -104,6 +124,6 @@ export function renderArticleAssessmentMethod(lang) {
     <h2>${t(lang,'How we assess articles','लेखों के आकलन की विधि')}</h2>
     <p>${t(lang,'Tone describes how a report presents a named subject. We separate the reporter’s framing from praise or criticism in attributed remarks. The bar counts one assessed article per publisher group and lists groups awaiting assessment. Political categories describe publishers.','रुख बताता है कि रिपोर्ट किसी तय विषय को कैसे पेश करती है। हम रिपोर्ट की अपनी प्रस्तुति और किसी के नाम से दिए गए प्रशंसा या आलोचना वाले बयानों को अलग देखते हैं। पट्टी में हर प्रकाशक समूह का एक आकलित लेख गिना जाता है और बाकी समूह भी बताए जाते हैं। राजनीतिक श्रेणियाँ प्रकाशकों के लिए हैं।')}</p>
     <p>${t(lang,'Vagueness looks at whether the main claims identify the relevant people, actions, timing and quantities. Clearly stated uncertainty helps readers understand what is known.','अस्पष्टता के आकलन में देखते हैं कि मुख्य दावों में संबंधित लोग, काम, समय और संख्याएँ कितनी साफ़ हैं। अनिश्चितता को साफ़ बताने से पता चलता है कि अभी क्या मालूम है।')}</p>
-    <p>${t(lang,'Factual support covers up to three central claims. We link to evidence and distinguish fully supported, partly supported, unverified and contradicted claims. Several reports may rely on the same release. Counts describe the claims we checked.','दावों के सबूत के लिए हम अधिकतम तीन मुख्य दावे देखते हैं। सबूत के लिंक के साथ बताते हैं कि कौन-से दावे पुष्ट, आंशिक रूप से पुष्ट, अपुष्ट या सबूत से खंडित हैं। कई रिपोर्टें एक ही मूल विज्ञप्ति पर आधारित हो सकती हैं। गिनती सिर्फ़ जाँचे गए दावों की है।')}</p>
+    <p>${t(lang,'Factual support covers up to three central claims. We link to evidence and distinguish fully supported, partly supported, unverified and contradicted claims. Several reports may rely on the same release. The factual support bar counts every check of a claim in a report, including checks of the same claim in different reports.','दावों के सबूत के लिए हम अधिकतम तीन मुख्य दावे देखते हैं। सबूत के लिंक के साथ बताते हैं कि कौन-से दावे पुष्ट, आंशिक रूप से पुष्ट, अपुष्ट या सबूत से खंडित हैं। कई रिपोर्टें एक ही मूल विज्ञप्ति पर आधारित हो सकती हैं। पट्टी में हर रिपोर्ट के दावों की जाँच गिनी जाती है। अलग-अलग रिपोर्टों में एक ही दावा भी गिना जा सकता है।')}</p>
   </section>`;
 }
