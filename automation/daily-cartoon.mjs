@@ -1,3 +1,4 @@
+import { cartoonDeskLinks } from './cartoon-desk.mjs';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -65,13 +66,13 @@ export function renderCartoon(edition, lang, base = '', featured = false) {
   <div class="cartoon-feature-copy"><p class="editorial-kicker">${hi?'व्यंग्य चित्र':'Editorial cartoon'}</p>
   <h2 id="cartoon-feature-title"><a href="${base}/${lang}/cartoons/#${edition.slug}">${title}</a></h2>
   <a class="cartoon-feature-link" href="${base}/${lang}/cartoons/">${hi?'सभी कार्टून':'All cartoons'} <span aria-hidden="true">↗</span></a></div>
-  <figure>${image}${caption}</figure>
+  <figure class="cartoon-art"><div class="cartoon-material" data-paper="paper" data-grain="fine">${image}</div>${caption}</figure>
 </section>`;
   }
   const sources = edition.sources.map(source => `<li><a href="${escape(source.url)}">${escape(source[lang].label)}</a></li>`).join('');
   return `<article class="cartoon-entry" id="${edition.slug}">
   <p class="cartoon-date"><time datetime="${edition.date}">${escape(new Intl.DateTimeFormat(hi?'hi-IN':'en-IN',{dateStyle:'long',timeZone:'UTC'}).format(new Date(edition.date)))}</time></p>
-  <h2>${title}</h2><figure>${image}${caption}</figure>
+  <h2>${title}</h2><figure class="cartoon-art"><div class="cartoon-material" data-paper="paper" data-grain="fine">${image}</div>${caption}</figure>
   <details><summary>${hi?'इसके पीछे की खबर':'The news behind the cartoon'}</summary>
   <p>${escape(local.context)}</p><ul>${sources}<li><a href="${story}">${hi?'हमारी रिपोर्ट पढ़ें':'Read our reporting'}</a></li></ul></details>
   <p class="cartoon-credit">${hi?'मूल एआई-सहायित संपादकीय व्यंग्य। संवाद काल्पनिक है।':'Original AI-assisted editorial satire. The dialogue is fictional.'}</p>
@@ -83,7 +84,8 @@ export function renderCartoonPage(editions, lang, base = '') {
   return `<section class="cartoon-desk" data-cartoon-desk>
   <header class="page-head"><p class="editorial-kicker">${hi?'संपादकीय व्यंग्य':'Editorial satire'}</p>
   <h1>${hi?'रोज़ का कार्टून':'The Daily Cartoon'}</h1>
-  <p class="lead">${hi?'मीरा ख़बरों में छूटे छोटे मगर ज़रूरी सवाल पूछती है।':'Meera asks the small question that makes the news look different.'}</p></header>
+  <p class="lead">${hi?'मीरा ख़बरों में छूटे छोटे मगर ज़रूरी सवाल पूछती है।':'Meera asks the small question that makes the news look different.'}</p>
+  ${cartoonDeskLinks(lang,base)}</header>
   ${editions.map(edition => renderCartoon(edition, lang, base)).join('')}
 </section>`;
 }
