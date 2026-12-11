@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-11T12:00:18.894Z",
-  "collectionCheckedAt": "2026-12-11T12:00:18.894Z",
-  "windowStart": "2026-12-05",
-  "windowEnd": "2026-12-11",
+  "checkedAt": "2026-12-11T18:42:08.505Z",
+  "collectionCheckedAt": "2026-12-11T18:42:08.505Z",
+  "windowStart": "2026-12-06",
+  "windowEnd": "2026-12-12",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 1309,
+  "capturedLinks": 1197,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -46,7 +46,7 @@
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-11T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 892,
+      "capturedLinks": 806,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -79,9 +79,9 @@
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
-      "newestPublishedAt": "2026-12-10T16:38:49.000Z",
+      "newestPublishedAt": "2026-12-11T14:58:00.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 13,
+      "capturedLinks": 15,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -104,16 +104,15 @@
       ],
       "official": false,
       "healthy": true,
-      "active": false,
+      "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
-      "newestPublishedAt": null,
+      "newestPublishedAt": "2026-12-11T18:29:32.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 0,
+      "capturedLinks": 1,
       "eligible": false,
       "leaning": null,
       "reasons": [
-        "no_recent_observations",
         "editorial_approval_pending",
         "political_position_unassessed",
         "assessment_rationale_unsupported",
@@ -141,7 +140,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-12-11T12:00:18.894Z",
+      "continuousFrom": "2026-12-11T18:42:08.505Z",
       "newestPublishedAt": "2026-12-11T06:00:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 10,
@@ -165,7 +164,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-12-11T12:00:18.894Z",
+      "continuousFrom": "2026-12-11T18:42:08.505Z",
       "newestPublishedAt": "2026-12-11T07:27:30.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 2,
@@ -194,7 +193,7 @@
         "en"
       ],
       "official": false,
-      "healthy": false,
+      "healthy": true,
       "active": false,
       "assessmentLeaning": null,
       "continuousFrom": null,
@@ -204,7 +203,6 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
-        "feed_unavailable",
         "no_recent_observations",
         "editorial_approval_pending",
         "political_position_unassessed",
@@ -232,9 +230,9 @@
       "active": true,
       "assessmentLeaning": "right",
       "continuousFrom": null,
-      "newestPublishedAt": "2026-12-11T11:50:15.000Z",
+      "newestPublishedAt": "2026-12-11T18:00:00.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 157,
+      "capturedLinks": 135,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -253,10 +251,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-11T12:00:18.894Z",
-      "newestPublishedAt": "2026-12-11T08:39:56.000Z",
+      "continuousFrom": "2026-12-11T18:42:08.505Z",
+      "newestPublishedAt": "2026-12-11T15:52:25.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 37,
+      "capturedLinks": 36,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -275,10 +273,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-11T12:00:18.894Z",
-      "newestPublishedAt": "2026-12-11T10:56:40.000Z",
+      "continuousFrom": "2026-12-11T18:42:08.505Z",
+      "newestPublishedAt": "2026-12-11T14:21:09.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 26,
+      "capturedLinks": 29,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -297,10 +295,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-11T12:00:18.894Z",
-      "newestPublishedAt": "2026-12-11T11:05:44.000Z",
+      "continuousFrom": "2026-12-11T18:42:08.505Z",
+      "newestPublishedAt": "2026-12-11T16:30:00.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 144,
+      "capturedLinks": 136,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -341,10 +339,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-11T12:00:18.894Z",
-      "newestPublishedAt": "2026-12-11T08:07:06.000Z",
+      "continuousFrom": "2026-12-11T18:42:08.505Z",
+      "newestPublishedAt": "2026-12-11T12:23:26.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 18,
+      "capturedLinks": 17,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -363,7 +361,7 @@
       "healthy": true,
       "active": false,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-11T12:00:18.894Z",
+      "continuousFrom": "2026-12-11T18:42:08.505Z",
       "newestPublishedAt": null,
       "newestDatePrecision": "timestamp",
       "capturedLinks": 0,
@@ -531,6 +529,11 @@
       },
       "unreviewedMatches": [
         {
+          "url": "https://www.opindia.com/2026/12/supreme-court-sikandar-badushah-dargah-thiruparankundram-hill-asi-report/",
+          "title": "Supreme Court seeks ASI’s report on the nature of the Sikandar Badushah Dargah on Thiruparankundram hill: Here is what the court said",
+          "publisherGroup": "opindia"
+        },
+        {
           "url": "https://organiser.org/2026/12/11/431936/bharat/tamil-nadu/thiruparankundram-hill-row-12-key-observations-by-supreme-court-on-dargah-dispute-flag-hoisting-crpf-protection/",
           "title": "Thiruparankundram Hill Row: 12 key observations by Supreme Court on Dargah dispute, flag-hoisting & CRPF protection",
           "publisherGroup": "organiser"
@@ -569,16 +572,6 @@
           "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2346154",
           "title": "Prime Minister shares an informative article on Thirupparankundram ahead of his visit; expresses anticipation for the divine experience",
           "publisherGroup": "pib"
-        },
-        {
-          "url": "https://organiser.org/2026/12/05/430913/bharat/thiruparankundram-deepathoon-row-the-sickular-defiance/",
-          "title": "Thiruparankundram Deepathoon Row: The ‘Sickular’ defiance by Tamil Nadu Government",
-          "publisherGroup": "organiser"
-        },
-        {
-          "url": "https://organiser.org/2026/12/05/430696/bharat/thirupparankundram-deepam-burnt-fear-mongering-ghost-stories-on-the-deepathoon/",
-          "title": "Thirupparankundram deepam burnt fear-mongering ghost stories on the Deepathoon",
-          "publisherGroup": "organiser"
         }
       ],
       "unmonitoredReferenceUrls": [
@@ -592,7 +585,6 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
-        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "unreviewed_event_matches",
         "covering_publishers_insufficient"
@@ -671,7 +663,6 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
-        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "wire_origin_review_pending",
