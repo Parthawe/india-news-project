@@ -1,0 +1,70 @@
+{
+  "slug": "madurai-dargah-urs-court",
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "indian-express-court-reporting",
+      "name": "The Indian Express, court reporting",
+      "url": "https://indianexpress.com/article/legal-news/supreme-court-allows-urs-ritual-at-madurai-hill-dargah-amid-lamp-row-10999606/lite/"
+    },
+    {
+      "id": "tnm",
+      "origin": "news-minute-tamil-nadu-reporting",
+      "name": "The News Minute, Tamil Nadu reporting",
+      "url": "https://www.thenewsminute.com/tamil-nadu/supreme-court-allows-thiruparankundram-dargah-urus-bars-flag-hoisting"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Supreme Court allows Madurai dargah’s Urs and restricts flag-hoisting site",
+    "dek": "On December 10, the court allowed the festival and directed the committee to keep the flag-hoisting within the dargah premises.",
+    "sections": [
+      {
+        "heading": "What the court decided",
+        "text": "The Supreme Court allowed the annual Urs at the Thiruparankundram dargah. The Indian Express and The News Minute reported that the flag may be hoisted within the premises. The court barred hoisting it at the disputed site on the hill.",
+        "sources": [
+          "express",
+          "tnm"
+        ]
+      },
+      {
+        "heading": "Scope of the ruling",
+        "text": "The court dealt with arrangements for the observance and the location of this year’s flag-hoisting. The decision does not settle wider disputed claims over the hill.",
+        "sources": [
+          "express",
+          "tnm"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "सुप्रीम कोर्ट ने मदुरै दरगाह के उर्स की अनुमति दी, झंडे की जगह तय की",
+    "dek": "10 दिसंबर को अदालत ने आयोजन की अनुमति दी और समिति से झंडा दरगाह परिसर के भीतर फहराने को कहा।",
+    "sections": [
+      {
+        "heading": "अदालत का फैसला",
+        "text": "सुप्रीम कोर्ट ने तिरुप्परनकुंड्रम दरगाह में सालाना उर्स की अनुमति दी। इंडियन एक्सप्रेस और द न्यूज मिनट के अनुसार झंडा परिसर के भीतर फहराया जा सकता है। अदालत ने पहाड़ी पर विवादित स्थान पर झंडा फहराने की अनुमति नहीं दी।",
+        "sources": [
+          "express",
+          "tnm"
+        ]
+      },
+      {
+        "heading": "फैसले का दायरा",
+        "text": "अदालत ने आयोजन की व्यवस्था और इस साल झंडा फहराने की जगह पर फैसला दिया। पहाड़ी पर विवादित अधिकारों का व्यापक सवाल इस फैसले से तय नहीं हुआ।",
+        "sources": [
+          "express",
+          "tnm"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-11T03:03:59.246Z",
+    "note": "Checked and revised both editions for a substantive new development. The article retains its existing URL.",
+    "revision": "865063086f01bda3b93c6de17cc80faede8b04918b2ecc41078b3e48456d2ac9"
+  }
+}
