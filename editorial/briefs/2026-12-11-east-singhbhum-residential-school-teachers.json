@@ -1,0 +1,68 @@
+{
+  "slug": "east-singhbhum-residential-school-teachers",
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "times-india-jamshedpur-reporting",
+      "name": "The Times of India, Jamshedpur reporting",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/83-school-students-leave-hostel-at-midnight-over-teacher-shortage/articleshow/136603400.cms"
+    },
+    {
+      "id": "pti",
+      "origin": "press-trust-india-district-reporting",
+      "name": "Press Trust of India via The Telegraph",
+      "url": "https://www.telegraphindia.com/india/jharkhand-students-midnight-march-for-education-83-sneak-out-to-tell-official-about-teacher-crisis/cid/2193709"
+    }
+  ],
+  "en": {
+    "topic": "Education",
+    "title": "Jharkhand students bring teacher shortage to district officials",
+    "dek": "Eighty-three residential school students raised staffing concerns in East Singhbhum.",
+    "sections": [
+      {
+        "heading": "The students’ complaint",
+        "text": "The Times of India and Press Trust of India reported that students at Kantashol Eklavya Residential School raised shortages in subjects including mathematics, science and Sanskrit. Local officials heard their complaints and the students returned to school.",
+        "sources": [
+          "toi",
+          "pti"
+        ]
+      },
+      {
+        "heading": "The district response",
+        "text": "Officials told Press Trust of India that teachers had been arranged on deputation. The report establishes the administration’s account of its response. Whether all the classes are staffed over time remains to be seen.",
+        "sources": [
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "शिक्षा",
+    "title": "झारखंड के छात्रों ने शिक्षकों की कमी जिला अधिकारियों के सामने रखी",
+    "dek": "पूर्वी सिंहभूम में आवासीय विद्यालय के 83 छात्रों ने शिक्षकों की कमी की शिकायत की।",
+    "sections": [
+      {
+        "heading": "छात्रों की शिकायत",
+        "text": "टाइम्स ऑफ इंडिया और प्रेस ट्रस्ट ऑफ इंडिया के अनुसार कांटाशोल एकलव्य आवासीय विद्यालय के छात्रों ने गणित, विज्ञान और संस्कृत जैसे विषयों के लिए शिक्षकों की कमी बताई। स्थानीय अधिकारियों ने उनकी शिकायतें सुनीं और छात्र स्कूल लौट गए।",
+        "sources": [
+          "toi",
+          "pti"
+        ]
+      },
+      {
+        "heading": "जिला प्रशासन की कार्रवाई",
+        "text": "अधिकारियों ने प्रेस ट्रस्ट ऑफ इंडिया को बताया कि प्रतिनियुक्ति पर शिक्षकों की व्यवस्था की गई है। रिपोर्ट में प्रशासन का पक्ष दर्ज है। आगे यह देखना होगा कि सभी कक्षाओं में शिक्षक नियमित रूप से उपलब्ध हैं या नहीं।",
+        "sources": [
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-11T03:03:59.246Z",
+    "note": "Compared separately originating evidence and reviewed both language versions against their cited scope.",
+    "revision": "d934f64549672c02b58a966db1472941ed77c499e5f467480818a8e20a0fdf5d"
+  }
+}

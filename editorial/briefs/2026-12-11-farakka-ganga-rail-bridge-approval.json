@@ -1,0 +1,68 @@
+{
+  "slug": "farakka-ganga-rail-bridge-approval",
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "id": "cabinet",
+      "origin": "cabinet-gumani-malda-approval",
+      "name": "Cabinet Committee on Economic Affairs",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347441&lang=1&reg=48"
+    },
+    {
+      "id": "telegraph",
+      "origin": "telegraph-farakka-local-reporting",
+      "name": "The Telegraph, Farakka reporting",
+      "url": "https://www.telegraphindia.com/west-bengal/funds-for-four-lane-rail-bridge-at-farakka-two-extra-tracks-to-malda-approved-prnt/cid/2193634"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Cabinet approves new Ganga rail bridge and extra tracks to Malda",
+    "dek": "The approximately ₹5,451 crore plan covers the Gumani–Malda Town corridor in Jharkhand and West Bengal.",
+    "sections": [
+      {
+        "heading": "What was approved",
+        "text": "The Cabinet Committee on Economic Affairs approved adding two tracks on the route and building a new four-track bridge across the Ganga. It estimates the project at about ₹5,451 crore and lists completion by 2029–30 as the plan.",
+        "sources": [
+          "cabinet"
+        ]
+      },
+      {
+        "heading": "The existing crossing",
+        "text": "The Telegraph reported that Farakka’s existing rail bridge carries two tracks and that a separate road bridge opened in November. The latest rail decision is an approval. The timetable for delivering the new railway crossing remains a project target.",
+        "sources": [
+          "telegraph",
+          "cabinet"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "गंगा पर नए रेल पुल और मालदा तक अतिरिक्त पटरियों को कैबिनेट की मंजूरी",
+    "dek": "करीब ₹5,451 करोड़ की योजना झारखंड और पश्चिम बंगाल के गुमानी–मालदा टाउन मार्ग की है।",
+    "sections": [
+      {
+        "heading": "क्या मंजूर हुआ",
+        "text": "आर्थिक मामलों की मंत्रिमंडलीय समिति ने मार्ग पर दो अतिरिक्त पटरियां और गंगा पर चार पटरियों वाला नया पुल मंजूर किया। समिति के मुताबिक अनुमानित लागत करीब ₹5,451 करोड़ है और 2029–30 तक काम पूरा करने की योजना है।",
+        "sources": [
+          "cabinet"
+        ]
+      },
+      {
+        "heading": "मौजूदा पुल",
+        "text": "द टेलीग्राफ के अनुसार फरक्का के मौजूदा रेल पुल पर दो पटरियां हैं और एक अलग सड़क पुल नवंबर में खुला था। ताजा फैसला रेल परियोजना की मंजूरी है। नया रेल पुल तैयार होने का समय अभी परियोजना का लक्ष्य है।",
+        "sources": [
+          "telegraph",
+          "cabinet"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-11T03:03:59.246Z",
+    "note": "Compared separately originating evidence and reviewed both language versions against their cited scope.",
+    "revision": "b8630602033ae4cfd1cebb400f2b1f52b53f154d65fe46665104cda4b14bcc1d"
+  }
+}

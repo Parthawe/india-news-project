@@ -1,0 +1,78 @@
+{
+  "slug": "india-czech-strategic-partnership-prague",
+  "date": "2026-12-11",
+  "sources": [
+    {
+      "id": "india",
+      "origin": "india-prague-meeting-readout",
+      "name": "Indian Prime Minister’s Office",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PMO=3&PRID=2348115&lang=1&reg=3"
+    },
+    {
+      "id": "czech",
+      "origin": "czech-government-prague-readout",
+      "name": "Czech government’s meeting readout",
+      "url": "https://vlada.gov.cz/cz/premier-andrej-babis-prijal-indickeho-premiera-narendru-modiho-pri-jeho-historicky-prvni-navsteve-ceske-republiky-230580/"
+    },
+    {
+      "id": "joint",
+      "origin": "india-czech-joint-statement",
+      "name": "India–Czech joint statement",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348114&lang=1&reg=3"
+    }
+  ],
+  "en": {
+    "topic": "Diplomacy",
+    "title": "India and Czechia broaden their partnership after talks in Prague",
+    "dek": "Narendra Modi and Andrej Babiš agreed to put a wider range of issues under a strategic partnership.",
+    "sections": [
+      {
+        "heading": "The decision",
+        "text": "India and Czechia announced the decision after the two prime ministers met in Prague on December 10. It builds on the two countries’ earlier partnership on innovation.",
+        "sources": [
+          "india",
+          "czech",
+          "joint"
+        ]
+      },
+      {
+        "heading": "What the statement sets out",
+        "text": "The joint statement identifies trade, investment, science and education as areas of cooperation. India’s readout says it also provides for working groups on mining and education. These are commitments to organise cooperation, with results to be assessed as projects are implemented.",
+        "sources": [
+          "joint",
+          "india"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कूटनीति",
+    "title": "प्राग में बातचीत के बाद भारत और चेकिया ने साझेदारी का दायरा बढ़ाया",
+    "dek": "नरेंद्र मोदी और आंद्रेज बाबिश रणनीतिक साझेदारी में अधिक विषय शामिल करने पर सहमत हुए।",
+    "sections": [
+      {
+        "heading": "क्या तय हुआ",
+        "text": "भारत और चेकिया ने 10 दिसंबर को प्राग में दोनों प्रधानमंत्रियों की मुलाकात के बाद फैसले की घोषणा की। यह नवाचार पर दोनों देशों की पिछली साझेदारी को आगे बढ़ाता है।",
+        "sources": [
+          "india",
+          "czech",
+          "joint"
+        ]
+      },
+      {
+        "heading": "बयान में क्या है",
+        "text": "संयुक्त बयान में व्यापार, निवेश, विज्ञान और शिक्षा को सहयोग के क्षेत्र बताया गया है। भारत के बयान के मुताबिक खनन और शिक्षा के लिए कार्य समूह भी बनाए जाएंगे। इन प्रतिबद्धताओं का असर परियोजनाओं के अमल में आने पर मापा जा सकेगा।",
+        "sources": [
+          "joint",
+          "india"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-11T03:03:59.246Z",
+    "note": "Compared separately originating evidence and reviewed both language versions against their cited scope.",
+    "revision": "a72ac5bf4d8d749b3a81a1ee06d6dd90fa3f2be3de59e4294b4b59e5e2fa5afa"
+  }
+}
