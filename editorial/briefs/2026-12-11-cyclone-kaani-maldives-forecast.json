@@ -23,8 +23,8 @@
   ],
   "en": {
     "topic": "Weather",
-    "title": "Maldives declares a disaster as Cyclone Kaani reaches the islands",
-    "dek": "India’s weather agency reported that the severe cyclonic storm crossed the Maldives’ east coast late on December 10 UTC.",
+    "title": "Cyclone Kaani hits the Maldives",
+    "dek": "The Maldives declared a national disaster. India’s weather agency reported that the storm crossed the east coast late on December 10 UTC.",
     "sections": [
       {
         "heading": "The crossing",
@@ -45,8 +45,8 @@
   },
   "hi": {
     "topic": "मौसम",
-    "title": "चक्रवात कानी के द्वीपों तक पहुंचने पर मालदीव ने राष्ट्रीय आपदा घोषित की",
-    "dek": "भारतीय मौसम विभाग ने बताया कि 10 दिसंबर की देर रात यूटीसी में गंभीर चक्रवाती तूफान मालदीव के पूर्वी तट को पार कर गया।",
+    "title": "चक्रवात कानी मालदीव से टकराया",
+    "dek": "मालदीव ने राष्ट्रीय आपदा घोषित की। भारतीय मौसम विभाग के मुताबिक तूफान ने 10 दिसंबर की देर रात यूटीसी में पूर्वी तट पार किया।",
     "sections": [
       {
         "heading": "तट कब पार किया",
@@ -67,8 +67,8 @@
   },
   "review": {
     "decision": "publish",
-    "at": "2026-12-11T03:03:59.246Z",
+    "at": "2026-12-11T03:07:24.860Z",
     "note": "Checked and revised both editions for a substantive new development. The article retains its existing URL.",
-    "revision": "200438f869d54b4db8b77d63cfa0c587648fb7f4fb01e96afad1451f8ed92d78"
+    "revision": "ee05d96908a41eaf95662665dffd116cc2d1c62a4fe912a7fd31580adea63f9e"
   }
 }
