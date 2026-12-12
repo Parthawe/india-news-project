@@ -1,0 +1,68 @@
+{
+  "slug": "bihar-food-technology-institute-land",
+  "date": "2026-12-12",
+  "sources": [
+    {
+      "id": "ministry",
+      "origin": "union-food-processing-land-handover",
+      "name": "Ministry of Food Processing Industries",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346661&lang=1&reg=1"
+    },
+    {
+      "id": "jagran",
+      "origin": "dainik-jagran-bihar-cabinet-report",
+      "name": "Dainik Jagran, Vaishali reporting",
+      "url": "https://www.jagran.com/bihar/vaishali-hajipur-niftem-bihar-approves-100-acres-for-third-institute-40238716.html"
+    }
+  ],
+  "en": {
+    "topic": "Education",
+    "title": "Bihar hands over land for a food technology institute",
+    "dek": "The transfer marks a step toward the proposed campus in Vaishali district.",
+    "sections": [
+      {
+        "heading": "What changed",
+        "text": "The Union food processing ministry said it took possession of 99.94 acres at Jafarpatti in Vaishali district on December 4 for the proposed National Institute of Food Technology Entrepreneurship and Management.",
+        "sources": [
+          "ministry"
+        ]
+      },
+      {
+        "heading": "How it follows the state decision",
+        "text": "Dainik Jagran reported in May that Bihar’s cabinet had approved about 100 acres for the institute. The December handover advances the site plan. The ministry’s announcement does not set a date for classes to begin.",
+        "sources": [
+          "jagran",
+          "ministry"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "शिक्षा",
+    "title": "बिहार ने खाद्य प्रौद्योगिकी संस्थान के लिए जमीन सौंपी",
+    "dek": "हस्तांतरण वैशाली जिले में प्रस्तावित परिसर की दिशा में एक कदम है।",
+    "sections": [
+      {
+        "heading": "क्या बदला",
+        "text": "केंद्रीय खाद्य प्रसंस्करण मंत्रालय ने कहा कि उसने 4 दिसंबर को वैशाली जिले के जफरपट्टी में 99.94 एकड़ जमीन का कब्जा लिया। यहां राष्ट्रीय खाद्य प्रौद्योगिकी उद्यमिता एवं प्रबंधन संस्थान का परिसर प्रस्तावित है।",
+        "sources": [
+          "ministry"
+        ]
+      },
+      {
+        "heading": "राज्य के फैसले के बाद अगला कदम",
+        "text": "दैनिक जागरण ने मई में खबर दी थी कि बिहार मंत्रिमंडल ने संस्थान के लिए करीब 100 एकड़ जमीन मंजूर की है। दिसंबर में जमीन सौंपे जाने से परिसर की योजना आगे बढ़ी। मंत्रालय की घोषणा में कक्षाएं शुरू होने की तारीख नहीं दी गई।",
+        "sources": [
+          "jagran",
+          "ministry"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-12T03:04:11.586Z",
+    "note": "Checked the dated state approval against the separately documented land handover. Reviewed both language editions.",
+    "revision": "f672409c2809792dd7f4191fc1bf65be1a6552d4e2a2df90064332da1ebb61ad"
+  }
+}
