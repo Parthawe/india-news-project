@@ -1,0 +1,80 @@
+{
+  "slug": "modi-canada-december-visit",
+  "date": "2026-12-12",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap-toronto-arrival-reporting",
+      "name": "Associated Press, Toronto reporting",
+      "url": "https://apnews.com/article/04764c626bb9d83a1aa1f2711492f429"
+    },
+    {
+      "id": "canada",
+      "origin": "canadian-prime-minister-visit-agenda",
+      "name": "Prime Minister of Canada",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi"
+    },
+    {
+      "id": "reuters",
+      "origin": "reuters-ottawa-trade-reporting",
+      "name": "Reuters, Ottawa reporting",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/modi-to-seek-trade-deal-in-canada-as-carney-skips-rally-and-sikhs-plan-protests"
+    }
+  ],
+  "en": {
+    "topic": "Diplomacy",
+    "title": "Modi arrives in Canada ahead of trade talks",
+    "dek": "His Toronto stop precedes a planned meeting with Mark Carney in Ottawa on December 12.",
+    "sections": [
+      {
+        "heading": "The visit begins",
+        "text": "Associated Press reported that Narendra Modi arrived in Canada on December 11. The official Canadian schedule has a Toronto stop followed by a meeting in Ottawa. Reuters reported that both governments were seeking to conclude trade negotiations.",
+        "sources": [
+          "ap",
+          "canada",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "What to look for in Ottawa",
+        "text": "Canada describes the proposed agreement as a comprehensive economic partnership. The reports available on December 11 described expectations for the meeting. The meeting itself will establish whether negotiations concluded and what the two governments agreed to announce.",
+        "sources": [
+          "canada",
+          "ap",
+          "reuters"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कूटनीति",
+    "title": "व्यापार वार्ता से पहले मोदी कनाडा पहुंचे",
+    "dek": "टोरंटो के बाद 12 दिसंबर को ओटावा में मार्क कार्नी से मुलाकात प्रस्तावित है।",
+    "sections": [
+      {
+        "heading": "दौरे की शुरुआत",
+        "text": "एसोसिएटेड प्रेस के मुताबिक नरेंद्र मोदी 11 दिसंबर को कनाडा पहुंचे। कनाडा के आधिकारिक कार्यक्रम में पहले टोरंटो और फिर ओटावा में बैठक है। रॉयटर्स के अनुसार दोनों सरकारें व्यापार वार्ता पूरी करने की कोशिश कर रही थीं।",
+        "sources": [
+          "ap",
+          "canada",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "ओटावा में किस पर नजर रहेगी",
+        "text": "कनाडा प्रस्तावित समझौते को व्यापक आर्थिक साझेदारी कहता है। 11 दिसंबर तक की रिपोर्टों में बैठक से जुड़ी उम्मीदें बताई गई थीं। बैठक के बाद पता चलेगा कि वार्ता पूरी हुई या नहीं और दोनों सरकारें किन बातों की घोषणा करती हैं।",
+        "sources": [
+          "canada",
+          "ap",
+          "reuters"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-12T03:02:37.702Z",
+    "note": "Checked the updated copy against the December 11 reporting in both languages. Existing URL retained.",
+    "revision": "d9694e30f2a0032a765aecc8597547e57726ca9fafe70aac5209594167bb11a0"
+  }
+}

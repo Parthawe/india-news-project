@@ -1,0 +1,74 @@
+{
+  "slug": "cyclone-kaani-maldives-forecast",
+  "date": "2026-12-12",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap-maldives-ground-reporting",
+      "name": "Associated Press, Maldives reporting",
+      "url": "https://abcnews.com/International/wireStory/cyclone-kaani-makes-rare-landfall-maldives-significant-damage-138839896"
+    },
+    {
+      "id": "imd",
+      "origin": "imd-december-11-cyclone-advisory",
+      "name": "India Meteorological Department, December 11 advisory",
+      "url": "https://mausam.imd.gov.in/backend/assets/cyclone_pdf/Tropical_cyclone_advisory_No_26_based_on_1500_UTC_of_11_12_2026.pdf#page=6"
+    },
+    {
+      "id": "presidency",
+      "origin": "maldives-disaster-declaration",
+      "name": "President’s Office of the Maldives",
+      "url": "https://presidency.gov.mv/Press/Article/37854"
+    }
+  ],
+  "en": {
+    "topic": "Weather",
+    "title": "Cyclone Kaani weakens after crossing the Maldives",
+    "dek": "Initial reporting on December 11 found no significant damage. Assessments may change as reports arrive from more islands.",
+    "sections": [
+      {
+        "heading": "The storm’s track",
+        "text": "Cyclone Kaani crossed the Maldives after the president declared a national disaster on December 10. By the India Meteorological Department’s 15:00 UTC advisory on December 11, the system had weakened to a deep depression west of the Maldives.",
+        "sources": [
+          "imd",
+          "presidency"
+        ]
+      },
+      {
+        "heading": "What was reported after landfall",
+        "text": "Associated Press reported that no significant damage had been reported at the time of its initial coverage. That was an early account rather than a complete assessment.",
+        "sources": [
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "मौसम",
+    "title": "मालदीव पार करने के बाद कमजोर पड़ा चक्रवात कानी",
+    "dek": "11 दिसंबर की शुरुआती रिपोर्टों में बड़े नुकसान की खबर नहीं थी। और द्वीपों से जानकारी आने पर आकलन बदल सकता है।",
+    "sections": [
+      {
+        "heading": "तूफान का रास्ता",
+        "text": "राष्ट्रपति ने 10 दिसंबर को राष्ट्रीय आपदा घोषित की। इसके बाद चक्रवात कानी मालदीव से गुजरा। भारतीय मौसम विभाग की 11 दिसंबर की 15:00 यूटीसी की सूचना तक यह कमजोर होकर मालदीव के पश्चिम में गहरे अवदाब में बदल चुका था।",
+        "sources": [
+          "imd",
+          "presidency"
+        ]
+      },
+      {
+        "heading": "तट पार करने के बाद की खबरें",
+        "text": "एसोसिएटेड प्रेस के मुताबिक शुरुआती खबर के समय बड़े नुकसान की सूचना नहीं थी। यह पहला आकलन था। पूरे नुकसान के आकलन में और समय लग सकता है।",
+        "sources": [
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-12T03:02:37.702Z",
+    "note": "Checked the updated copy against the December 11 reporting in both languages. Existing URL retained.",
+    "revision": "1ff1eef99c2d3019a9304a7e5cc96d1d27a6a0a3de9ee9f067920d38705a30eb"
+  }
+}

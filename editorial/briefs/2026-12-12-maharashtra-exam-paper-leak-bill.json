@@ -1,0 +1,68 @@
+{
+  "slug": "maharashtra-exam-paper-leak-bill",
+  "date": "2026-12-12",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti-nagpur-assembly-report",
+      "name": "Press Trust of India via ThePrint",
+      "url": "https://theprint.in/india/maharashtra-assembly-passes-bill-to-enhance-punishment-for-paper-leaks-in-competitive-exams/3123187/"
+    },
+    {
+      "id": "toi",
+      "origin": "toi-nagpur-assembly-reporting",
+      "name": "The Times of India, Nagpur reporting",
+      "url": "https://timesofindia.indiatimes.com/city/nagpur/maha-clears-bill-to-curb-exam-paper-leaks-with-poll-style-execution/amp_articleshow/136635500.cms"
+    }
+  ],
+  "en": {
+    "topic": "Education",
+    "title": "Maharashtra Assembly passes exam paper-leak bill",
+    "dek": "The measure proposes tougher penalties and deadlines for investigations and trials.",
+    "sections": [
+      {
+        "heading": "What passed",
+        "text": "The Maharashtra Assembly approved an amendment on December 10 aimed at cheating in competitive examinations, including organised paper leaks. Press Trust of India and The Times of India reported that it raises potential penalties and sets deadlines for investigations.",
+        "sources": [
+          "pti",
+          "toi"
+        ]
+      },
+      {
+        "heading": "What remains",
+        "text": "PTI reported that the measure provides for special fast-track courts and proposes completing trials within three months of the charge sheet. Its report said the Legislative Council had yet to pass the bill. The Assembly vote is one step in the legislative process.",
+        "sources": [
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "शिक्षा",
+    "title": "महाराष्ट्र विधानसभा ने पेपर लीक पर विधेयक पारित किया",
+    "dek": "विधेयक में सख्त सजा और जांच व सुनवाई के लिए समय सीमा का प्रस्ताव है।",
+    "sections": [
+      {
+        "heading": "क्या पारित हुआ",
+        "text": "महाराष्ट्र विधानसभा ने 10 दिसंबर को प्रतियोगी परीक्षाओं में गड़बड़ी, खासकर संगठित पेपर लीक, पर रोक लगाने के लिए संशोधन मंजूर किया। प्रेस ट्रस्ट ऑफ इंडिया और टाइम्स ऑफ इंडिया के मुताबिक इसमें सजा बढ़ाने और जांच के लिए समय सीमा तय करने का प्रस्ताव है।",
+        "sources": [
+          "pti",
+          "toi"
+        ]
+      },
+      {
+        "heading": "आगे की प्रक्रिया",
+        "text": "प्रेस ट्रस्ट ऑफ इंडिया के मुताबिक विधेयक विशेष त्वरित अदालतों का प्रावधान करता है और आरोपपत्र दाखिल होने के तीन महीने के भीतर सुनवाई पूरी करने का प्रस्ताव देता है। उसकी रिपोर्ट के अनुसार विधान परिषद की मंजूरी बाकी थी। विधानसभा की मंजूरी विधायी प्रक्रिया का एक चरण है।",
+        "sources": [
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-12T03:02:37.702Z",
+    "note": "Checked independent reporting origins and reviewed both language editions.",
+    "revision": "53cf681b392ad130a9afd18d242bc3f83565bf3bbd1d61d5e78527be6d61b85a"
+  }
+}

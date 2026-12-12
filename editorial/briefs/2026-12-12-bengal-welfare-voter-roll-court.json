@@ -1,0 +1,70 @@
+{
+  "slug": "bengal-welfare-voter-roll-court",
+  "date": "2026-12-12",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "ht-bengal-hearing-reporting",
+      "name": "Hindustan Times court reporting",
+      "url": "https://www.hindustantimes.com/india-news/sc-seeks-bengal-government-s-response-over-welfare-benefits-denied-to-voters-deleted-in-sir-101796920731860-amp.html"
+    },
+    {
+      "id": "telegraph",
+      "origin": "telegraph-bengal-court-reporting",
+      "name": "The Telegraph court reporting",
+      "url": "https://www.telegraphindia.com/west-bengal/supreme-court-poser-to-bengal-on-order-denying-social-welfare-benefits-to-sir-deleted-prnt/cid/2193789"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Court seeks Bengal’s reply on welfare access",
+    "dek": "A petition challenges the use of revised voter rolls to check eligibility for benefits.",
+    "sections": [
+      {
+        "heading": "What the court asked",
+        "text": "The Supreme Court asked West Bengal to respond to a petition alleging that people removed from electoral rolls during the special intensive revision had lost access to welfare benefits. The court listed the matter for December 18.",
+        "sources": [
+          "ht",
+          "telegraph"
+        ]
+      },
+      {
+        "heading": "What is disputed",
+        "text": "The petition cites state orders that it says tie benefit checks to electoral-roll status. The state’s lawyer denied that people were being denied benefits as alleged. The hearing sought a formal response and did not decide the claims.",
+        "sources": [
+          "ht",
+          "telegraph"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "कल्याणकारी लाभों पर अदालत ने बंगाल से जवाब मांगा",
+    "dek": "याचिका में लाभ की पात्रता जांचने के लिए संशोधित मतदाता सूची के इस्तेमाल को चुनौती दी गई है।",
+    "sections": [
+      {
+        "heading": "अदालत ने क्या पूछा",
+        "text": "सुप्रीम कोर्ट ने पश्चिम बंगाल से उस याचिका पर जवाब मांगा जिसमें आरोप है कि विशेष गहन पुनरीक्षण में मतदाता सूची से हटाए गए लोगों को कल्याणकारी योजनाओं का लाभ नहीं मिल रहा है। अगली सुनवाई 18 दिसंबर के लिए रखी गई है।",
+        "sources": [
+          "ht",
+          "telegraph"
+        ]
+      },
+      {
+        "heading": "विवाद क्या है",
+        "text": "याचिका में राज्य के उन आदेशों का हवाला दिया गया है जो उसके अनुसार पात्रता की जांच को मतदाता सूची की स्थिति से जोड़ते हैं। राज्य के वकील ने आरोपों से इनकार किया। अदालत ने औपचारिक जवाब मांगा है। उसने दावों पर फैसला नहीं दिया।",
+        "sources": [
+          "ht",
+          "telegraph"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-12T03:02:37.702Z",
+    "note": "Checked independent reporting origins and reviewed both language editions.",
+    "revision": "0cfad09060123a3b21085fae23d4cc973998be6b9fabd05a9d98470c9937c997"
+  }
+}

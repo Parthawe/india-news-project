@@ -1,0 +1,68 @@
+{
+  "slug": "telangana-jagtial-health-response",
+  "date": "2026-12-12",
+  "sources": [
+    {
+      "id": "review",
+      "origin": "pti-telangana-health-briefing",
+      "name": "Press Trust of India, December 11 reporting",
+      "url": "https://theprint.in/india/no-new-nipah-cases-in-telangana-outbreak-confined-to-jagtial-karimnagar/3124344/"
+    },
+    {
+      "id": "toi",
+      "origin": "times-india-telangana-reporting",
+      "name": "The Times of India, earlier case reporting",
+      "url": "https://timesofindia.indiatimes.com/city/hyderabad/t-reports-5th-nipah-death-total-cases-6/articleshow/136603574.cms"
+    }
+  ],
+  "en": {
+    "topic": "Public health",
+    "title": "No new Nipah cases reported in Telangana",
+    "dek": "December 11 reporting said the confirmed outbreak remained confined to Jagtial and Karimnagar.",
+    "sections": [
+      {
+        "heading": "The latest report",
+        "text": "Press Trust of India reported on December 11 that Telangana had found no new cases at the time of its latest update. The findings covered the outbreak in Jagtial and Karimnagar, with monitoring continuing.",
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "heading": "The earlier confirmed count",
+        "text": "The Times of India had reported six confirmed cases and five deaths based on the earlier bulletin. The latest report added no new cases. The reporting is a snapshot of surveillance at the time.",
+        "sources": [
+          "review",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन स्वास्थ्य",
+    "title": "तेलंगाना में निपाह का कोई नया मामला सामने नहीं आया",
+    "dek": "11 दिसंबर की रिपोर्ट के मुताबिक पुष्ट मामले जगतियाल और करीमनगर तक सीमित थे।",
+    "sections": [
+      {
+        "heading": "ताजा जानकारी",
+        "text": "प्रेस ट्रस्ट ऑफ इंडिया के मुताबिक 11 दिसंबर की ताजा जानकारी तक तेलंगाना में कोई नया मामला नहीं मिला था। जगतियाल और करीमनगर में निगरानी जारी थी।",
+        "sources": [
+          "review"
+        ]
+      },
+      {
+        "heading": "पहले के पुष्ट आंकड़े",
+        "text": "टाइम्स ऑफ इंडिया ने पुराने बुलेटिन के आधार पर छह पुष्ट मामले और पांच मौतें बताई थीं। ताजा रिपोर्ट में कोई नया मामला नहीं जुड़ा। ये आंकड़े उस समय तक की निगरानी पर आधारित हैं।",
+        "sources": [
+          "review",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-12T03:02:37.702Z",
+    "note": "Checked the updated copy against the December 11 reporting in both languages. Existing URL retained.",
+    "revision": "f06d8546200e7258f930ac969be862f047b98e7529f3db7587813a284c8ae6fd"
+  }
+}
