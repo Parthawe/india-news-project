@@ -62,20 +62,21 @@ export function pendingArticleAssessments(lang) {
   return `<p class="article-assessments-pending" data-article-assessments-pending>${t(lang,'Article assessments pending','लेखों का आकलन बाकी है')}</p>`;
 }
 
-function renderAssessmentBar(metric, title, categories, counts, lang, caption = '') {
+function renderAssessmentBar(metric, title, categories, counts, lang, caption, heading) {
   const legend = Object.entries(categories).map(([key,label]) =>
     `<li data-category="${key}" data-count="${counts[key]}"><span class="article-tone-swatch ${key}" aria-hidden="true"></span>${label[lang]} ${counts[key]}</li>`).join('');
   const segments = Object.entries(counts).filter(([,count]) => count).map(([key,count]) =>
     `<span class="${key}" style="flex-grow:${count}"></span>`).join('');
   return `<div class="article-assessment-bar" data-assessment-metric="${metric}">
-    <h3>${title}</h3>
+    <${heading}>${title}</${heading}>
     <div class="article-tone-track" aria-hidden="true">${segments}</div>
     <ul class="article-tone-legend">${legend}</ul>
     ${caption ? `<p class="article-assessment-meta">${caption}</p>` : ''}
   </div>`;
 }
 
-export function renderArticleTone(assessment, lang, base) {
+export function renderArticleTone(assessment, lang, base, {compact=false}={}) {
+  const heading=compact?'h4':'h3';
   const {counts,record,reports,total,sourceReports} = assessment;
   const clarityCounts = Object.fromEntries(Object.keys(vagueness).map(key => [key, 0]));
   const evidenceCounts = Object.fromEntries(Object.keys(claimStatus).map(key => [key, 0]));
@@ -94,13 +95,13 @@ export function renderArticleTone(assessment, lang, base) {
     : t(lang,'AI editorial review','एआई संपादकीय समीक्षा');
   return `<section class="article-tone" data-article-tone data-review-current>
     ${renderAssessmentBar('tone', `${t(lang,'Tone toward','प्रस्तुति का रुख:')} ${escape(record.subject[lang])}`, tones, counts, lang,
-      `${count} · ${reviewLabel} · <time datetime="${escape(record.review.reviewedAt)}">${escape(record.review.reviewedAt.slice(0,10))} UTC</time> · <a href="${escape(base)}/${lang}/method/#article-assessments">${t(lang,'How we assess articles','लेखों के आकलन की विधि')}</a>`)}
+      `${count} · ${reviewLabel} · <time datetime="${escape(record.review.reviewedAt)}">${escape(record.review.reviewedAt.slice(0,10))} UTC</time> · <a href="${escape(base)}/${lang}/method/#article-assessments">${t(lang,'How we assess articles','लेखों के आकलन की विधि')}</a>`, heading)}
     ${renderAssessmentBar('vagueness', t(lang,'Vagueness','अस्पष्टता'), vagueness, clarityCounts, lang,
-      t(lang,`${reports.size} reports assessed`,`${reports.size} रिपोर्टों का आकलन`))}
+      t(lang,`${reports.size} reports assessed`,`${reports.size} रिपोर्टों का आकलन`), heading)}
     ${renderAssessmentBar('factual-support', t(lang,'Factual support','दावों के सबूत'), claimStatus, evidenceCounts, lang,
       t(lang,`${checkedClaims} claim checks across ${reports.size} reports. The same claim can appear in several reports.`,
-        `${reports.size} रिपोर्टों में दावों की ${checkedClaims} जाँचें। एक ही दावा कई रिपोर्टों में हो सकता है।`))}
-    <p class="article-tone-takeaway"><strong>${t(lang,'What stands out','क्या अलग दिखता है')}</strong> ${escape(record.takeaway.note[lang])} <span>${sources}</span></p>
+        `${reports.size} रिपोर्टों में दावों की ${checkedClaims} जाँचें। एक ही दावा कई रिपोर्टों में हो सकता है।`), heading)}
+    ${compact?'':`<p class="article-tone-takeaway"><strong>${t(lang,'What stands out','क्या अलग दिखता है')}</strong> ${escape(record.takeaway.note[lang])} <span>${sources}</span></p>`}
   </section>`;
 }
 
