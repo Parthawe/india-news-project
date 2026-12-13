@@ -810,3 +810,26 @@ html[data-uin-journal] .site-header:has(.publication-wordmark) .topbar {
   .article-assessment dl { grid-template-columns: 1fr; gap: .1rem; }
   .article-assessment dd { margin-block-end: .45rem; }
 }
+
+[data-story-coverage] .story-emphasis-list,
+[data-story-coverage] .story-assessment-reports {
+  margin: .5rem 0;
+  padding: 0;
+  list-style: none;
+}
+.story-emphasis-list {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: .35rem 1rem;
+}
+.story-emphasis-list > li,
+.story-assessment-reports > li {
+  padding-block: .45rem;
+  border-block-start: 1px solid var(--line);
+  font: 400 .9rem/1.45 var(--sans,system-ui);
+  overflow-wrap: anywhere;
+}
+[data-story-coverage] .story-emphasis-list p { margin-block: .2rem 0; }
+@media (max-width: 540px) {
+  .story-emphasis-list { grid-template-columns: 1fr; }
+}
