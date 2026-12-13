@@ -119,7 +119,7 @@ function energyEntry(lang) {
     topic: lang === 'hi' ? 'ऊर्जा' : 'Energy', date: '2026-12-08', brief: { slug: templateSlug } };
 }
 
-function appendEmphasisPreview($, target, event, assessment, lang, base) {
+function appendEmphasisPreview($, target, event, assessment, lang, base, {showBars=true}={}) {
   const t = (en, hi) => lang === 'hi' ? hi : en;
   const sourceNotes = new Map();
   const reports = event.comparison.filter(report => report.framing?.[lang]);
@@ -138,8 +138,10 @@ function appendEmphasisPreview($, target, event, assessment, lang, base) {
     $('<p></p>').text(report.framing[lang]).appendTo(item);
   }
   if (!list.children().length) $('<p></p>').text(t('Emphasis review pending', 'रिपोर्ट के ज़ोर की समीक्षा बाकी है')).appendTo(notes);
-  if (assessment) preview.append(renderArticleTone(assessment,lang,base,{compact:true}));
-  else notes.append(pendingArticleAssessments(lang));
+  if (showBars) {
+    if (assessment) preview.append(renderArticleTone(assessment,lang,base,{compact:true}));
+    else notes.append(pendingArticleAssessments(lang));
+  }
   $('<p data-review-unavailable hidden></p>').text(t('Comparison pending', 'तुलना बाकी')).appendTo(preview);
 }
 
@@ -168,7 +170,7 @@ function insertEditionHero($, front, briefs, reviews, lang, base, now) {
   $('<p class="editorial-row-topic"></p>').text(brief[lang].topic).appendTo(card);
   const title = reviews.get(brief.slug)?.title[lang] ?? brief[lang].title;
   $('<h3></h3>').append($('<a></a>').attr('href', url).text(title)).appendTo(card);
-  if (event) appendEmphasisPreview($, card, event, assessment, lang, base);
+  if (event) appendEmphasisPreview($, card, event, assessment, lang, base,{showBars:false});
   $('<a class="edition-hero-comparison"></a>').attr('href', event ? url + '#story-coverage' : url)
     .text(event ? t('Compare the reports', 'रिपोर्टों की तुलना करें') : t('Read the story', 'पूरी खबर पढ़ें')).appendTo(card);
   $('[data-edition-hero]').remove();
