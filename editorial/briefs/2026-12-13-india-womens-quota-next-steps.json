@@ -1,0 +1,80 @@
+{
+  "slug": "india-womens-quota-next-steps",
+  "date": "2026-12-13",
+  "sources": [
+    {
+      "id": "gazette",
+      "origin": "gazette",
+      "name": "Gazette of India, constitutional amendment",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278682.pdf#page=1"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express, parliamentary reporting",
+      "url": "https://indianexpress.com/article/india/president-murmu-gives-assent-delimitation-bills-linked-womens-quota-11003005/lite/"
+    },
+    {
+      "id": "legal",
+      "origin": "legal",
+      "name": "LiveLaw, legal reporting",
+      "url": "https://www.livelaw.in/amp/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316"
+    }
+  ],
+  "en": {
+    "topic": "Elections",
+    "title": "Murmu signs women’s quota laws",
+    "dek": "India has brought three linked laws into force. The new reserved seats will take effect after constituencies are redrawn.",
+    "sections": [
+      {
+        "heading": "What became law",
+        "text": "President Droupadi Murmu gave assent on December 12 to the Constitution (107th Amendment) Act, the Delimitation Act and the Union Territories Laws (Amendment) Act. The Indian Express reported that ministries notified December 12 as the start date for the three laws.",
+        "sources": [
+          "gazette",
+          "express",
+          "legal"
+        ]
+      },
+      {
+        "heading": "What comes next",
+        "text": "The package links one-third reservation for women to the first delimitation exercise under the new law. It provides for a 50% increase in Lok Sabha and assembly seats, with the reservation extending to women from Scheduled Castes and Scheduled Tribes within their reserved seats. Voters will see the new boundaries and reserved constituencies only after the delimitation process.",
+        "sources": [
+          "gazette",
+          "express",
+          "legal"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "चुनाव",
+    "title": "महिला आरक्षण से जुड़े कानूनों को मंजूरी",
+    "dek": "तीन संबंधित कानून लागू हो गए हैं। निर्वाचन क्षेत्रों के नए परिसीमन के बाद महिलाओं के लिए आरक्षित सीटें प्रभावी होंगी।",
+    "sections": [
+      {
+        "heading": "किन कानूनों को मंजूरी मिली",
+        "text": "राष्ट्रपति द्रौपदी मुर्मू ने 12 दिसंबर को संविधान (107वां संशोधन) अधिनियम, परिसीमन अधिनियम और केंद्रशासित प्रदेश कानून (संशोधन) अधिनियम को मंजूरी दी। द इंडियन एक्सप्रेस के मुताबिक, मंत्रालयों ने तीनों कानूनों के लागू होने की तारीख 12 दिसंबर अधिसूचित की।",
+        "sources": [
+          "gazette",
+          "express",
+          "legal"
+        ]
+      },
+      {
+        "heading": "आगे क्या होगा",
+        "text": "इन कानूनों के तहत महिलाओं के लिए एक तिहाई सीटों का आरक्षण पहले परिसीमन के बाद लागू होगा। लोकसभा और विधानसभाओं की सीटें 50% बढ़ाने का प्रावधान है। अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित सीटों में भी इन समुदायों की महिलाओं को आरक्षण मिलेगा। नई सीमाएं और आरक्षित निर्वाचन क्षेत्र परिसीमन के बाद तय होंगे।",
+        "sources": [
+          "gazette",
+          "express",
+          "legal"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-13T03:01:57.560Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e187a7541343ebd6ede6ee1d82c9c9dc11756be69761a47a62a20f7b2977b0f1"
+  }
+}

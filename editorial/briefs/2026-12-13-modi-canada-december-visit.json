@@ -1,0 +1,70 @@
+{
+  "slug": "modi-canada-december-visit",
+  "date": "2026-12-13",
+  "sources": [
+    {
+      "id": "joint",
+      "origin": "joint",
+      "name": "Canada and India, joint statement published by PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952&lang=2&reg=48"
+    },
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press, Ottawa reporting",
+      "url": "https://apnews.com/article/0c29d2d0c4c480d482257a476b321ade"
+    }
+  ],
+  "en": {
+    "topic": "Trade",
+    "title": "India and Canada finish trade talks",
+    "dek": "The two governments aim to sign the agreement in 2027.",
+    "sections": [
+      {
+        "heading": "What was agreed",
+        "text": "India and Canada announced that negotiations on a Comprehensive Economic Partnership Agreement had concluded after seven rounds. The joint statement lists goods, services and digital trade among the areas covered. It says India will protect sensitive areas in dairy and agriculture and Canada will protect its supply-management system.",
+        "sources": [
+          "joint",
+          "ap"
+        ]
+      },
+      {
+        "heading": "What follows",
+        "text": "The governments say they will work toward signing in 2027. The announcement concludes the talks. Entry into force and the start of any tariff changes remain separate steps.",
+        "sources": [
+          "joint",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "व्यापार",
+    "title": "भारत और कनाडा की व्यापार वार्ता पूरी",
+    "dek": "दोनों सरकारों का लक्ष्य 2027 में समझौते पर हस्ताक्षर करना है।",
+    "sections": [
+      {
+        "heading": "किस पर सहमति बनी",
+        "text": "भारत और कनाडा ने घोषणा की कि व्यापक आर्थिक साझेदारी समझौते पर सात दौर की बातचीत पूरी हो गई है। संयुक्त बयान में वस्तुओं, सेवाओं और डिजिटल व्यापार को समझौते के दायरे में बताया गया है। इसमें भारत के डेयरी और कृषि क्षेत्रों के संवेदनशील हितों तथा कनाडा की आपूर्ति प्रबंधन व्यवस्था की सुरक्षा की बात है।",
+        "sources": [
+          "joint",
+          "ap"
+        ]
+      },
+      {
+        "heading": "अब आगे क्या",
+        "text": "सरकारों ने कहा कि वे 2027 में हस्ताक्षर करने की दिशा में काम करेंगी। इस घोषणा के साथ वार्ता पूरी हुई है। समझौते का लागू होना और शुल्क में बदलाव शुरू होना आगे के अलग चरण हैं।",
+        "sources": [
+          "joint",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-13T03:01:57.566Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "62988dc5092e4a63a9ee8a12d6635993c273f9f941f77d918c42ac83b3c1324d"
+  }
+}

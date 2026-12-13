@@ -1,0 +1,76 @@
+{
+  "slug": "spicejet-flights-trading-appeal",
+  "date": "2026-12-13",
+  "sources": [
+    {
+      "id": "hearing",
+      "origin": "hearing",
+      "name": "LiveLaw, tribunal hearing reporting",
+      "url": "https://www.livelawbiz.com/securities-law/sat/securities-appellate-tribunal-reserves-order-spicejet-seeks-restoration-share-trading-suspension-bombay-stock-exchange-562135"
+    },
+    {
+      "id": "wire",
+      "origin": "wire",
+      "name": "Press Trust of India, via The Week",
+      "url": "https://www.theweek.in/wire-updates/business/2026/12/11/sat-reserves-order-in-spicejet-appeal-against-bse-suspending-trading-in-company-s-shares1.amp.html"
+    },
+    {
+      "id": "aviation",
+      "origin": "aviation",
+      "name": "Business Today, aviation reporting",
+      "url": "https://www.businesstoday.in/latest/corporate/story/spicejet-extends-flight-suspension-till-dec-17-as-cash-crunch-dgca-probe-threaten-revival-plans-572329-2026-12-10"
+    }
+  ],
+  "en": {
+    "topic": "Aviation",
+    "title": "SpiceJet waits for tribunal ruling",
+    "dek": "The airline’s challenge concerns share trading. Scheduled passenger flights remain suspended through December 17.",
+    "sections": [
+      {
+        "heading": "The appeal",
+        "text": "The Securities Appellate Tribunal heard SpiceJet’s challenge to the BSE trading suspension on December 11 and reserved its order. The exchange imposed the suspension over delayed financial filings.",
+        "sources": [
+          "hearing",
+          "wire"
+        ]
+      },
+      {
+        "heading": "The flight schedule",
+        "text": "SpiceJet extended the pause in scheduled flights through December 17 after earlier planning to resume on December 11. Business Today reported that a restart depends on regulatory clearance of its flight schedule and assurances that it can keep operating.",
+        "sources": [
+          "aviation",
+          "wire"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "विमानन",
+    "title": "स्पाइसजेट को अपीलीय न्यायाधिकरण के आदेश का इंतजार",
+    "dek": "एयरलाइन की अपील शेयर कारोबार पर रोक से जुड़ी है। उसकी नियमित यात्री उड़ानें 17 दिसंबर तक स्थगित हैं।",
+    "sections": [
+      {
+        "heading": "अपील में क्या हुआ",
+        "text": "प्रतिभूति अपीलीय न्यायाधिकरण ने 11 दिसंबर को बीएसई की रोक के खिलाफ स्पाइसजेट की अपील सुनी और आदेश सुरक्षित रखा। बीएसई ने वित्तीय नतीजे दाखिल करने में देरी के कारण शेयर कारोबार पर रोक लगाई थी।",
+        "sources": [
+          "hearing",
+          "wire"
+        ]
+      },
+      {
+        "heading": "उड़ानें कब शुरू होंगी",
+        "text": "स्पाइसजेट की नियमित उड़ानें पहले 11 दिसंबर से शुरू होनी थीं। कंपनी ने उड़ानों का स्थगन 17 दिसंबर तक बढ़ाया। बिजनेस टुडे के मुताबिक, उड़ानें दोबारा शुरू करने के लिए नियामक से उड़ान कार्यक्रम की मंजूरी और परिचालन जारी रखने की क्षमता का भरोसा देना होगा।",
+        "sources": [
+          "aviation",
+          "wire"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-13T03:01:57.562Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "8440173c4a0bbbd4be2f004efb418f7d8513558d663379df4790823ee0cf7e62"
+  }
+}
