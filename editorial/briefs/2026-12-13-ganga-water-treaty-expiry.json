@@ -1,0 +1,78 @@
+{
+  "slug": "ganga-water-treaty-expiry",
+  "date": "2026-12-13",
+  "sources": [
+    {
+      "id": "india",
+      "origin": "india",
+      "name": "Hindustan Times, diplomatic reporting from India",
+      "url": "https://www.hindustantimes.com/india-news/ganga-water-treaty-expires-as-no-consensus-between-india-bangladesh-101797036923421.html"
+    },
+    {
+      "id": "dhaka",
+      "origin": "dhaka",
+      "name": "The Daily Star, reporting and interviews in Bangladesh",
+      "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/talks-fresh-ganges-treaty-dhaka-hopes-delhis-positive-response-soon-4358596"
+    },
+    {
+      "id": "parliament",
+      "origin": "parliament",
+      "name": "Lok Sabha, Ministry of Jal Shakti answer",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU2405_vLo0xd.pdf#page=1"
+    }
+  ],
+  "en": {
+    "topic": "Water",
+    "title": "Ganga water treaty expires",
+    "dek": "The 30-year pact lapsed without a replacement. The next dry season will test whether India and Bangladesh reach a new arrangement.",
+    "sections": [
+      {
+        "heading": "What ended",
+        "text": "The 1996 treaty set a formula for sharing water at the Farakka Barrage from January 1 to May 31. The pact expired in December 2026, and reporting in India and Bangladesh over the weekend found no successor agreement.",
+        "sources": [
+          "india",
+          "dhaka",
+          "parliament"
+        ]
+      },
+      {
+        "heading": "What remains open",
+        "text": "Bangladesh’s water resources minister told The Daily Star that Dhaka proposed a new agreement with a guarantee clause. Hindustan Times reported that India wants talks to consider changing river flows and rising demands in its own states. Any terms for the coming dry season still have to be agreed.",
+        "sources": [
+          "india",
+          "dhaka"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जल",
+    "title": "गंगा जल बंटवारा संधि की अवधि खत्म",
+    "dek": "तीस साल पुरानी संधि की जगह अब तक कोई नया समझौता नहीं हुआ है। अगले शुष्क मौसम के लिए भारत और बांग्लादेश को नई व्यवस्था तय करनी है।",
+    "sections": [
+      {
+        "heading": "कौन सी व्यवस्था खत्म हुई",
+        "text": "1996 की संधि में फरक्का बैराज पर 1 जनवरी से 31 मई तक पानी बांटने का तय तरीका था। संधि की अवधि दिसंबर 2026 में पूरी हुई। सप्ताहांत में भारत और बांग्लादेश में प्रकाशित खबरों के मुताबिक, उसकी जगह अब तक कोई नया समझौता नहीं हुआ है।",
+        "sources": [
+          "india",
+          "dhaka",
+          "parliament"
+        ]
+      },
+      {
+        "heading": "बातचीत में क्या बाकी है",
+        "text": "बांग्लादेश के जल संसाधन मंत्री ने द डेली स्टार को बताया कि ढाका ने गारंटी की शर्त वाला नया समझौता प्रस्तावित किया है। हिंदुस्तान टाइम्स के मुताबिक, भारत चाहता है कि बातचीत में नदी के बदलते बहाव और भारतीय राज्यों की बढ़ती जरूरतों पर विचार हो। अगले शुष्क मौसम की शर्तें अभी तय होनी हैं।",
+        "sources": [
+          "india",
+          "dhaka"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-13T03:01:57.561Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "a47b1984e7a7e47ecb4c20969c8899e46434f32d9a6a9232fb9734452670aab9"
+  }
+}

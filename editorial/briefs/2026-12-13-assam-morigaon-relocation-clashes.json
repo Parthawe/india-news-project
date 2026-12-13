@@ -1,0 +1,70 @@
+{
+  "slug": "assam-morigaon-relocation-clashes",
+  "date": "2026-12-13",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express, Guwahati reporting",
+      "url": "https://indianexpress.com/article/india/assam-morigaon-violence-eviction-drive-11002114/lite/"
+    },
+    {
+      "id": "telegraph",
+      "origin": "telegraph",
+      "name": "The Telegraph, Northeast reporting",
+      "url": "https://www.telegraphindia.com/north-east/18-held-53-detained-for-attack-on-assam-cops-during-defence-park-talks-in-morigaon-prnt/cid/2193971"
+    }
+  ],
+  "en": {
+    "topic": "Assam",
+    "title": "Arrests follow clashes in Assam’s Morigaon",
+    "dek": "Talks over relocating families for a proposed defence park turned violent on December 8.",
+    "sections": [
+      {
+        "heading": "The investigation",
+        "text": "Police made arrests after officials and residents clashed in the Nellie area of Morigaon district. The Telegraph reported that police had arrested at least 18 people and detained 53 others for questioning by Friday. Arrest and detention are separate figures.",
+        "sources": [
+          "express",
+          "telegraph"
+        ]
+      },
+      {
+        "heading": "What families face",
+        "text": "The discussions concerned families affected by the proposed park. The Indian Express reported that Assam’s cabinet had approved land for the project in November. The accounts examined establish that relocation was under discussion, with the terms for affected households still to be established.",
+        "sources": [
+          "express",
+          "telegraph"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "असम",
+    "title": "असम के मोरीगांव में झड़प के बाद गिरफ्तारियां",
+    "dek": "प्रस्तावित रक्षा औद्योगिक पार्क के लिए परिवारों को दूसरी जगह बसाने पर 8 दिसंबर की बातचीत के दौरान हिंसा हुई।",
+    "sections": [
+      {
+        "heading": "जांच की स्थिति",
+        "text": "मोरीगांव जिले के नेल्ली इलाके में अधिकारियों और निवासियों के बीच झड़प के बाद पुलिस ने गिरफ्तारियां कीं। द टेलीग्राफ के मुताबिक, शुक्रवार तक पुलिस ने कम से कम 18 लोगों को गिरफ्तार किया और 53 अन्य को पूछताछ के लिए हिरासत में लिया। ये अलग-अलग आंकड़े हैं।",
+        "sources": [
+          "express",
+          "telegraph"
+        ]
+      },
+      {
+        "heading": "परिवारों के सामने क्या सवाल हैं",
+        "text": "बातचीत प्रस्तावित पार्क से प्रभावित परिवारों के बारे में थी। द इंडियन एक्सप्रेस के मुताबिक, असम मंत्रिमंडल ने नवंबर में परियोजना के लिए जमीन आवंटित करने को मंजूरी दी थी। परिवारों को दूसरी जगह बसाने की शर्तें अभी स्पष्ट नहीं हैं।",
+        "sources": [
+          "express",
+          "telegraph"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-13T03:01:57.564Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "ce48c3efb7d219ad945cb0efc903e67b97670d918d64ba1a6133eb84f4c43ba4"
+  }
+}

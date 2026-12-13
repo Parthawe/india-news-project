@@ -1,0 +1,78 @@
+{
+  "slug": "india-high-seas-treaty-ratification",
+  "date": "2026-12-13",
+  "sources": [
+    {
+      "id": "un",
+      "origin": "un",
+      "name": "United Nations depositary notification",
+      "url": "https://treaties.un.org/doc/Publication/CN/2026/CN.550.2026-Eng.pdf#page=1"
+    },
+    {
+      "id": "india",
+      "origin": "india",
+      "name": "Press Information Bureau, Cabinet implementation note",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347874&lang=1&reg=3"
+    },
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press, reporting on the treaty",
+      "url": "https://apnews.com/article/052f310eadaacf0bc1c48b8956e6eacb"
+    }
+  ],
+  "en": {
+    "topic": "Environment",
+    "title": "High Seas Treaty takes effect for India in January",
+    "dek": "A United Nations notice sets January 3 as the date the marine biodiversity agreement will bind India.",
+    "sections": [
+      {
+        "heading": "India’s ratification",
+        "text": "The United Nations depositary notice records India’s ratification and sets January 3, 2027 as the date the treaty takes effect for the country. India’s accompanying declaration says it applies beyond national jurisdiction and preserves India’s rights under the UN Convention on the Law of the Sea.",
+        "sources": [
+          "un",
+          "india"
+        ]
+      },
+      {
+        "heading": "What the treaty covers",
+        "text": "The agreement provides a framework for protecting marine biodiversity in international waters. It covers marine protected areas, environmental impact assessments and cooperation on ocean science. It entered into force internationally in January 2026.",
+        "sources": [
+          "un",
+          "india",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "पर्यावरण",
+    "title": "भारत के लिए जनवरी में लागू होगी उच्च समुद्र संधि",
+    "dek": "संयुक्त राष्ट्र की अधिसूचना के अनुसार, समुद्री जैव विविधता संबंधी समझौता भारत के लिए 3 जनवरी से लागू होगा।",
+    "sections": [
+      {
+        "heading": "भारत की पुष्टि",
+        "text": "संयुक्त राष्ट्र ने भारत के अनुमोदन को दर्ज किया और देश के लिए संधि लागू होने की तारीख 3 जनवरी 2027 तय की। भारत की घोषणा में कहा गया है कि संधि राष्ट्रीय अधिकार क्षेत्र के बाहर लागू होती है और समुद्री कानून पर संयुक्त राष्ट्र अभिसमय के तहत भारत के अधिकार बने रहेंगे।",
+        "sources": [
+          "un",
+          "india"
+        ]
+      },
+      {
+        "heading": "संधि में क्या है",
+        "text": "यह समझौता अंतरराष्ट्रीय जलक्षेत्र में समुद्री जैव विविधता की रक्षा का ढांचा देता है। इसमें समुद्री संरक्षित क्षेत्र, पर्यावरणीय प्रभाव का आकलन और समुद्र विज्ञान में सहयोग शामिल हैं। संधि अंतरराष्ट्रीय स्तर पर जनवरी 2026 में लागू हुई थी।",
+        "sources": [
+          "un",
+          "india",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-13T03:01:57.563Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "b3cc590dca2ef7fcd72f7afaaf649877c516fb8e7c8195fc94e8284f8c73dade"
+  }
+}
