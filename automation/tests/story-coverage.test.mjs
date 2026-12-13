@@ -22,8 +22,8 @@ test('only the selected approved event can contribute reports, and expired sampl
     assert.equal($('[data-story-emphasis]').parents('details').length,0);
     if(count){
       assert.match($('[data-report-emphasis]').first().text(),/Emphasis from one/);
-      assert.equal($('[data-story-coverage] > details[open]').length,0);
-      assert.equal($('[data-story-coverage] > details [data-story-assessment-reports] > li').length,count);
+      assert.equal($('[data-report-emphasis] h3 a').length,count);
+      assert.equal($('[data-report-emphasis] details').length,0);
       assert.equal($('[data-story-coverage] > [data-review-unavailable][hidden] > p:first-child').length,1);
     }
   }

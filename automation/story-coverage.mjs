@@ -3,7 +3,7 @@ import {comparisonSamples} from './comparison-samples.mjs';
 import samples from './coverage-samples.json' with {type:'json'};
 import {newsCoverageInfo} from './news-labels.mjs';
 
-import {articleAssessmentFor,pendingArticleAssessments,renderArticleAssessment,renderArticleTone} from './article-assessments.mjs';
+import {articleAssessmentFor,pendingArticleAssessments,renderArticleAssessment,renderArticleTakeaway,renderArticleTone} from './article-assessments.mjs';
 
 const escape = text => String(text).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
@@ -37,7 +37,7 @@ function reportLink(report, label) {
   return `<a href="${escape(url)}" target="_blank" rel="noreferrer">${escape(label)}</a>`;
 }
 
-export function renderStoryCoverage(slug, lang='en', base='', now=Date.now(), catalogue, {barOnly=false,compact=false}={}) {
+export function renderStoryCoverage(slug, lang='en', base='', now=Date.now(), catalogue, {compact=false}={}) {
   const t=(en,hi)=>copy(lang,en,hi);
   const title=t('What each report emphasizes','हर रिपोर्ट किस बात पर ज़ोर देती है');
   const unavailable=t('A reviewed comparison of these reports is currently unavailable.','इन रिपोर्टों की समीक्षित तुलना अभी उपलब्ध नहीं है।');
@@ -55,23 +55,25 @@ export function renderStoryCoverage(slug, lang='en', base='', now=Date.now(), ca
     return `<section id="story-coverage" data-story-coverage data-review-expires="${expiry}"><p data-review-current><a href="${link}">${label} (${mix.articles})</a></p>${fallback}</section>`;
   }
 
+  const assessment=articleAssessmentFor(sample,now);
+  const takeaway=assessment?renderArticleTakeaway(assessment,lang):'';
   const emphasis=sample.comparison.map(report=>{
     const note=report.framing?.[lang] || t('Emphasis review pending','रिपोर्ट के ज़ोर की समीक्षा बाकी है');
-    return `<li data-report-emphasis><strong>${reportLink(report,report.publisher)}</strong><p>${escape(note)}</p></li>`;
+    const headline=reportLink(report,report.title||report.publisher);
+    const evidence=assessment?.reports.has(report.url)
+      ? `<details class="story-report-evidence"><summary>${t('Review and evidence','समीक्षा और सबूत')}</summary>${renderArticleAssessment(assessment,report.url,lang)}</details>`
+      : assessment?renderArticleAssessment(assessment,report.url,lang):'';
+    return `<li data-report-emphasis><p class="story-report-publisher">${escape(report.publisher)}</p>
+      <h3 dir="auto">${headline}</h3><p class="story-report-framing">${escape(note)}</p>${evidence}</li>`;
   }).join('');
-  const context=sample.scope?.[lang]?`<p>${escape(sample.scope[lang])}</p>`:'';
-  const origin=sample.originNotes?.[lang]?`<p>${escape(sample.originNotes[lang])}</p>`:'';
-  const assessment=articleAssessmentFor(sample,now);
+  const context=sample.scope?.[lang]?`<p class="story-comparison-scope">${escape(sample.scope[lang])}</p>`:'';
+  const origin=sample.originNotes?.[lang]
+    ? `<p class="story-comparison-origin"><strong>${t('How the reports are connected','रिपोर्टें कैसे जुड़ी हैं')}</strong> ${escape(sample.originNotes[lang])}</p>`:'';
   const measures=assessment?renderArticleTone(assessment,lang,base):pending&&`<div data-review-current>${pending}</div>`;
-  const records=sample.comparison.map(report=>`<li><strong>${reportLink(report,report.publisher)}</strong>
-    <p dir="auto">${escape(report.title||report.publisher)}</p>
-    ${assessment?renderArticleAssessment(assessment,report.url,lang):''}</li>`).join('');
-  const details=barOnly&&!assessment?'':`<details data-review-current><summary>${label} (${mix.articles})</summary>
-    ${origin}<ul class="story-assessment-reports" data-story-assessment-reports>${records}</ul></details>`;
   const reviewLabel=sample.review.humanReviewed?t('Human editorial review','मानव संपादकीय समीक्षा'):t('AI editorial review','एआई संपादकीय समीक्षा');
   const reviewedAt=escape(sample.review.reviewedAt);
   return `<section id="story-coverage" data-story-coverage data-review-expires="${expiry}">${heading}
-    <div data-review-current data-story-emphasis>${context}<ul class="story-emphasis-list">${emphasis}</ul>
+    <div data-review-current data-story-emphasis>${context}${takeaway}<ul class="story-emphasis-list">${emphasis}</ul>${origin}
     <p class="article-assessment-meta">${reviewLabel} · <time datetime="${reviewedAt}">${reviewedAt.slice(0,10)} UTC</time></p></div>
-    ${measures}${fallback}${details}</section>`;
+    ${measures}${fallback}</section>`;
 }
