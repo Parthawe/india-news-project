@@ -80,57 +80,57 @@
   {
     "id": "india-womens-quota-next-steps",
     "title": {
-      "en": "Rajya Sabha vote on the women’s quota package",
-      "hi": "महिला आरक्षण से जुड़े विधेयकों पर राज्यसभा का वोट"
+      "en": "Murmu signs the women’s quota and delimitation laws",
+      "hi": "मुर्मू ने महिला आरक्षण और परिसीमन कानूनों को मंज़ूरी दी"
     },
     "scope": {
-      "en": "The December 3 Rajya Sabha vote on the constitutional amendment and companion bills.",
-      "hi": "3 दिसंबर को संविधान संशोधन और संबंधित विधेयकों पर राज्यसभा का मतदान।"
+      "en": "Coverage of the President’s December 12 assent to three linked laws on women’s reservation and delimitation.",
+      "hi": "महिला आरक्षण और परिसीमन से जुड़े तीन कानूनों पर 12 दिसंबर को राष्ट्रपति की मंज़ूरी की कवरेज।"
     },
     "originNotes": {
-      "en": "The recorded division and the speeches were common sources. The 177–65 division concerned the constitutional amendment.",
-      "hi": "सदन की मतगणना और भाषण साझा स्रोत थे। 177–65 का मतविभाजन संविधान संशोधन पर हुआ था।"
+      "en": "All three reports describe the same assent. They draw on the Gazette and the ratification record. The assent and commencement dates are distinct from the first delimitation that triggers the reservation.",
+      "hi": "तीनों रिपोर्टें एक ही मंज़ूरी पर हैं और राजपत्र व राज्य विधानमंडलों के अनुमोदन के रिकॉर्ड पर आधारित हैं। मंज़ूरी और कानून लागू होने की तारीख उस पहले परिसीमन से अलग है जिसके बाद आरक्षण लागू होगा।"
     },
     "editorialStatus": "approved",
     "wireReview": "completed",
     "sameEventApproved": true,
     "urls": [
-      "https://scroll.in/latest/1097499/delimitation-updates-rajya-sabha-continues-debate-on-bill",
-      "https://www.opindia.com/news-updates/delimitation-bills-clear-rajya-sabha-with-177-votes-parliament-approves-three-landmark-legislations/",
-      "https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/"
+      "https://indianexpress.com/article/india/president-murmu-gives-assent-delimitation-bills-linked-womens-quota-11003005/lite/",
+      "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316",
+      "https://www.telegraphindia.com/india/president-murmu-clears-three-bills-paving-way-for-33-womens-quota-in-legislatures-prnt/cid/2194098"
     ],
     "comparison": [
       {
-        "publisher": "Scroll English",
-        "publisherGroup": "scroll",
-        "title": "Updates: Rajya Sabha passes delimitation bill",
-        "url": "https://scroll.in/latest/1097499/delimitation-updates-rajya-sabha-continues-debate-on-bill",
-        "publishedAt": "2026-12-03T11:14:00+05:30",
-        "framing": {
-          "en": "Tracks the debate and the vote as they happened, including opposition objections.",
-          "hi": "बहस, विपक्ष की आपत्तियों और मतदान का घटनाक्रम दर्ज करता है।"
-        }
-      },
-      {
-        "publisher": "OpIndia English",
-        "publisherGroup": "opindia",
-        "title": "Delimitation Bills clear Rajya Sabha with 177 votes, Parliament approves three landmark legislations",
-        "url": "https://www.opindia.com/news-updates/delimitation-bills-clear-rajya-sabha-with-177-votes-parliament-approves-three-landmark-legislations/",
-        "publishedAt": "2026-12-03T18:44:33+05:30",
-        "framing": {
-          "en": "Emphasises parliamentary passage, the government’s assurances and the remaining ratification steps.",
-          "hi": "संसदीय मंज़ूरी, सरकार के आश्वासन और राज्यों से अनुमोदन के अगले चरण बताता है।"
-        }
-      },
-      {
         "publisher": "The Indian Express",
         "publisherGroup": "indian-express",
-        "title": "A sea(t) change: 50% more MPs, 33% women, India’s political map to be redrawn",
-        "url": "https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/",
-        "publishedAt": "2026-12-03T15:56:42+05:30",
+        "title": "President Murmu clears three laws to redraw India’s electoral map",
+        "url": "https://indianexpress.com/article/india/president-murmu-gives-assent-delimitation-bills-linked-womens-quota-11003005/lite/",
+        "publishedAt": "2026-12-12",
         "framing": {
-          "en": "Explains the change in seats and distinguishes the recorded division from the two voice votes.",
-          "hi": "सीटों का बदलाव समझाता है और दर्ज मतविभाजन तथा दो ध्वनिमतों का अंतर बताता है।"
+          "en": "Leads with the electoral map and explains the Delimitation Commission’s next steps and the census basis.",
+          "hi": "निर्वाचन नक्शे को प्रमुखता देता है और परिसीमन आयोग के अगले कदम व जनगणना का आधार बताता है।"
+        }
+      },
+      {
+        "publisher": "LiveLaw",
+        "publisherGroup": "livelaw",
+        "title": "Delimitation Law & Constitution 107th Amendment Take Effect From Today",
+        "url": "https://www.livelaw.in/top-stories/president-gives-assent-to-constitution-107th-amendment-delimitation-acts-562316",
+        "publishedAt": "2026-12-12T18:31:00+05:30",
+        "framing": {
+          "en": "Leads with the commencement notifications and distinguishes the laws taking effect from reserved seats taking effect.",
+          "hi": "कानून लागू होने की अधिसूचनाओं को प्रमुखता देता है और उनके लागू होने को आरक्षित सीटों के लागू होने से अलग बताता है।"
+        }
+      },
+      {
+        "publisher": "The Telegraph",
+        "publisherGroup": "telegraph-india",
+        "title": "President Murmu clears three bills paving way for 33% women’s quota in legislatures",
+        "url": "https://www.telegraphindia.com/india/president-murmu-clears-three-bills-paving-way-for-33-womens-quota-in-legislatures-prnt/cid/2194098",
+        "publishedAt": "2026-12-13T05:06:00+05:30",
+        "framing": {
+          "en": "Leads with the quota and outlines how the Lok Sabha and assemblies could grow, alongside the state ratification context.",
+          "hi": "आरक्षण को प्रमुखता देता है और राज्यों के अनुमोदन के संदर्भ के साथ लोकसभा व विधानसभाओं की संभावित बढ़ोतरी बताता है।"
         }
       }
     ],
@@ -138,9 +138,9 @@
       "type": "ai_editorial",
       "humanReviewed": false,
       "reviewer": "UIN AI editorial review",
-      "reviewedAt": "2026-12-09T02:34:36.376Z",
-      "expiresAt": "2026-12-16T02:34:36.376Z",
-      "evidenceHash": "ed622179aa3e85b9bf964425fc3f10a7e7b52f379ea2f7840f9c3518c0d6eceb"
+      "reviewedAt": "2026-12-13T21:20:14.392Z",
+      "expiresAt": "2026-12-20T21:20:14.392Z",
+      "evidenceHash": "e23750b46907a9378779c953ede93a6f0bc738d77093a02a61db90c4dbcdc04e"
     }
   },
   {
@@ -1004,6 +1004,126 @@
       "reviewedAt": "2026-12-10T20:36:39.907Z",
       "expiresAt": "2026-12-17T20:36:39.907Z",
       "evidenceHash": "943bc34180cdf16b523ddcfbb5e76dc99dd6fbf4fb574d05f27b85e7b43fbd13"
+    }
+  },
+  {
+    "id": "modi-canada-december-visit",
+    "title": {
+      "en": "India and Canada conclude trade negotiations",
+      "hi": "भारत और कनाडा की व्यापार समझौते पर वार्ता पूरी"
+    },
+    "scope": {
+      "en": "Coverage of the December 12 conclusion of India–Canada trade negotiations during the Ottawa visit.",
+      "hi": "ओटावा दौरे के दौरान 12 दिसंबर को भारत–कनाडा व्यापार वार्ता पूरी होने की कवरेज।"
+    },
+    "originNotes": {
+      "en": "All three reports cover the same announcement. Their headline figures draw on government statements. Reuters also cites an interview with Canada’s trade minister on farm concessions.",
+      "hi": "तीनों रिपोर्टें एक ही घोषणा पर हैं। प्रमुख आँकड़े सरकारी बयानों से आते हैं। रॉयटर्स ने कृषि रियायतों पर कनाडा के व्यापार मंत्री के साक्षात्कार का भी हवाला दिया है।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://apnews.com/article/0c29d2d0c4c480d482257a476b321ade",
+      "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
+      "https://indianexpress.com/article/india/india-canada-trade-deal-rs-4-66-lakh-crore-bilateral-2030-modi-carney-11003536/lite/"
+    ],
+    "comparison": [
+      {
+        "publisher": "Associated Press",
+        "publisherGroup": "ap",
+        "title": "Canada and India reach free trade deal as Modi echoes Carney’s Davos message",
+        "url": "https://apnews.com/article/0c29d2d0c4c480d482257a476b321ade",
+        "publishedAt": "2026-12-12",
+        "framing": {
+          "en": "Frames the conclusion of talks as a turn in relations and connects it with the leaders’ calls for countries to diversify their partnerships.",
+          "hi": "वार्ता पूरी होने को रिश्तों में बदलाव बताता है और इसे साझेदारियाँ बढ़ाने की दोनों नेताओं की अपील से जोड़ता है।"
+        }
+      },
+      {
+        "publisher": "Reuters via Investing.com",
+        "publisherGroup": "reuters",
+        "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+        "url": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
+        "publishedAt": "2026-12-12T20:05:00-05:00",
+        "framing": {
+          "en": "Leads with reported tariff concessions for lentils and yellow peas and describes Canadian investment as part of the trade-off.",
+          "hi": "मसूर और पीली मटर पर बताई गई शुल्क रियायतों को प्रमुखता देता है और कनाडाई निवेश को लेन-देन का हिस्सा बताता है।"
+        }
+      },
+      {
+        "publisher": "The Indian Express",
+        "publisherGroup": "indian-express",
+        "title": "India, Canada wrap up CEPA talks in 9 months amid US tariff push: Key takeaways",
+        "url": "https://indianexpress.com/article/india/india-canada-trade-deal-rs-4-66-lakh-crore-bilateral-2030-modi-carney-11003536/lite/",
+        "publishedAt": "2026-12-13T14:50:00+05:30",
+        "framing": {
+          "en": "Highlights the seven rounds of talks and US tariff pressure, then lists where Indian exporters could gain access.",
+          "hi": "सात दौर की वार्ता और अमेरिकी शुल्क के दबाव पर ज़ोर देता है, फिर उन क्षेत्रों को गिनाता है जहाँ भारतीय निर्यातकों को पहुँच मिल सकती है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-13T21:20:14.392Z",
+      "expiresAt": "2026-12-20T21:20:14.392Z",
+      "evidenceHash": "1922957229947974e2637db575e857aae7b34d21b9d3c2048ff813c17979845f"
+    }
+  },
+  {
+    "id": "india-high-seas-treaty-ratification",
+    "title": {
+      "en": "India ratifies the High Seas Treaty",
+      "hi": "भारत ने हाई सीज़ संधि का अनुमोदन किया"
+    },
+    "scope": {
+      "en": "Coverage of India’s ratification of the high seas biodiversity agreement, announced by the government on December 10.",
+      "hi": "खुले समुद्र की जैव विविधता पर समझौते के भारत के अनुमोदन की कवरेज। सरकार ने 10 दिसंबर को इसकी घोषणा की।"
+    },
+    "originNotes": {
+      "en": "Both accounts use the Ministry of Earth Sciences statement. DD India credits PIB for its report. The Indian Express also cites the UN filing. These accounts do not provide two independent confirmations of the ministry’s claims.",
+      "hi": "दोनों रिपोर्टें पृथ्वी विज्ञान मंत्रालय के बयान का उपयोग करती हैं। डीडी इंडिया ने पीआईबी को श्रेय दिया है। इंडियन एक्सप्रेस संयुक्त राष्ट्र के रिकॉर्ड का भी हवाला देता है। मंत्रालय के दावों की ये दो स्वतंत्र पुष्टियाँ नहीं हैं।"
+    },
+    "editorialStatus": "approved",
+    "wireReview": "completed",
+    "sameEventApproved": true,
+    "urls": [
+      "https://indianexpress.com/article/india/india-ratifies-un-high-seas-treaty-month-before-first-new-york-cop1-meet-11000498/",
+      "https://ddindia.co.in/2026/12/cabinet-approves-indias-ratification-of-un-high-seas-treaty-on-marine-biodiversity-conservation/"
+    ],
+    "comparison": [
+      {
+        "publisher": "The Indian Express",
+        "publisherGroup": "indian-express",
+        "title": "India ratifies UN High Seas Treaty month before first New York COP1 meet",
+        "url": "https://indianexpress.com/article/india/india-ratifies-un-high-seas-treaty-month-before-first-new-york-cop1-meet-11000498/",
+        "publishedAt": "2026-12-11T04:41:00+05:30",
+        "framing": {
+          "en": "Reads the timing against the first conference and discusses what joining could mean for research and ocean governance.",
+          "hi": "पहले सम्मेलन के संदर्भ में समय की अहमियत बताता है और शोध तथा समुद्री शासन पर भारत के जुड़ने का असर समझाता है।"
+        }
+      },
+      {
+        "publisher": "DD India",
+        "publisherGroup": "dd-india",
+        "title": "Cabinet Approves India’s Ratification of UN High Seas Treaty on Marine Biodiversity Conservation",
+        "url": "https://ddindia.co.in/2026/12/cabinet-approves-indias-ratification-of-un-high-seas-treaty-on-marine-biodiversity-conservation/",
+        "publishedAt": "2026-12-10T22:43:00+05:30",
+        "framing": {
+          "en": "Presents the ministry’s account of protected areas, genetic resources, technology sharing and responsibility for implementation.",
+          "hi": "संरक्षित क्षेत्रों, आनुवंशिक संसाधनों, तकनीक साझा करने और अमल की ज़िम्मेदारी पर मंत्रालय का ब्यौरा देता है।"
+        }
+      }
+    ],
+    "review": {
+      "type": "ai_editorial",
+      "humanReviewed": false,
+      "reviewer": "UIN AI editorial review",
+      "reviewedAt": "2026-12-13T21:20:14.392Z",
+      "expiresAt": "2026-12-20T21:20:14.392Z",
+      "evidenceHash": "664ab1c894f1d44f6ae4098964c79967460c801547c6720e94b45f702690f02b"
     }
   }
 ]
