@@ -833,3 +833,7 @@ html[data-uin-journal] .site-header:has(.publication-wordmark) .topbar {
 .edition-emphasis-preview li > a { font-weight: 650; overflow-wrap: anywhere; }
 .edition-emphasis-preview li p { margin: .15rem 0; }
 .edition-emphasis-preview .article-tone { margin-block-end: .35rem; }
+@media (max-width: 700px) {
+  .edition-hero-intro > p:not(.edition-hero-kicker),
+  .edition-hero .edition-emphasis-preview li + li { display: none; }
+}
