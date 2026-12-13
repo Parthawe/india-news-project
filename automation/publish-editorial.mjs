@@ -5,7 +5,7 @@ import { articleIllustration } from './article-illustrations.mjs';
 import { illustrationHTML } from './illustrations.mjs';
 import {applyStoryCoverage} from './apply-story-coverage.mjs';
 import {renderStoryCoverageSummary,reviewedStorySamples} from './story-coverage.mjs';
-import {newsCoverageInfo,renderNewsCoverage} from './news-labels.mjs';
+import {articleAssessmentFor,pendingArticleAssessments,renderArticleTone} from './article-assessments.mjs';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
@@ -119,17 +119,38 @@ function energyEntry(lang) {
     topic: lang === 'hi' ? 'ऊर्जा' : 'Energy', date: '2026-12-08', brief: { slug: templateSlug } };
 }
 
+function appendEmphasisPreview($, target, event, assessment, lang, base) {
+  const t = (en, hi) => lang === 'hi' ? hi : en;
+  const sourceNotes = new Map();
+  const reports = event.comparison.filter(report => report.framing?.[lang]);
+  const featured = assessment?.record.takeaway.urls ?? [];
+  for (const report of [...featured.map(url => reports.find(item => item.url === url)), ...reports]) {
+    if (report && !sourceNotes.has(report.publisherGroup)) sourceNotes.set(report.publisherGroup, report);
+  }
+  const preview = $('<div class="edition-emphasis-preview" data-story-emphasis-preview></div>')
+    .attr('data-review-expires', event.review.expiresAt).appendTo(target);
+  const notes = $('<div data-review-current></div>').appendTo(preview);
+  $('<h4></h4>').text(t('What reports emphasize', 'रिपोर्टें किस बात पर ज़ोर देती हैं')).appendTo(notes);
+  const list = $('<ul></ul>').appendTo(notes);
+  for (const report of [...sourceNotes.values()].slice(0, 2)) {
+    const item = $('<li></li>').appendTo(list);
+    $('<a rel="noreferrer" target="_blank"></a>').attr('href', report.url).text(report.publisher).appendTo(item);
+    $('<p></p>').text(report.framing[lang]).appendTo(item);
+  }
+  if (!list.children().length) $('<p></p>').text(t('Emphasis review pending', 'रिपोर्ट के ज़ोर की समीक्षा बाकी है')).appendTo(notes);
+  if (assessment) preview.append(renderArticleTone(assessment,lang,base,{compact:true}));
+  else notes.append(pendingArticleAssessments(lang));
+  $('<p data-review-unavailable hidden></p>').text(t('Comparison pending', 'तुलना बाकी')).appendTo(preview);
+}
+
 function insertEditionHero($, front, briefs, reviews, lang, base, now) {
   const hi = lang === 'hi';
   const t = (en, hindi) => hi ? hindi : en;
   const candidates = briefs.filter(brief => reviews.has(brief.slug)).map(brief => {
     const event = reviews.get(brief.slug);
-    const mix = newsCoverageInfo(event.comparison[0], +now, undefined, [event]);
-    return { brief, mix };
+    return { brief, event, assessment: articleAssessmentFor(event, +now) };
   });
-  const distinctRatings = ({ mix }) => ['left','centre','right'].filter(key => mix.counts[key] > 0).length;
-  const { brief, mix } = candidates.find(candidate => distinctRatings(candidate) > 1)
-    ?? candidates.find(candidate => distinctRatings(candidate) > 0)
+  const { brief, event, assessment } = candidates.find(candidate => candidate.assessment)
     ?? candidates[0] ?? { brief: briefs[0] };
   const hero = $('<section class="edition-hero" data-edition-hero data-feed-top-only aria-labelledby="edition-hero-title"></section>');
   const intro = $('<div class="edition-hero-intro"></div>').appendTo(hero);
@@ -147,14 +168,9 @@ function insertEditionHero($, front, briefs, reviews, lang, base, now) {
   $('<p class="editorial-row-topic"></p>').text(brief[lang].topic).appendTo(card);
   const title = reviews.get(brief.slug)?.title[lang] ?? brief[lang].title;
   $('<h3></h3>').append($('<a></a>').attr('href', url).text(title)).appendTo(card);
-  if (mix?.scope === 'comparison') {
-    const coverage = $('<div class="edition-hero-coverage news-labels"></div>')
-      .attr('data-review-expires', new Date(mix.expiresAt).toISOString()).appendTo(card);
-    $('<div data-review-current></div>').append(renderNewsCoverage(mix, 'unassessed', lang)).appendTo(coverage);
-    $('<p data-review-unavailable hidden></p>').text(t('Comparison pending', 'तुलना बाकी')).appendTo(coverage);
-  }
-  $('<a class="edition-hero-comparison"></a>').attr('href', mix ? url + '#story-coverage' : url)
-    .text(mix ? t('Compare the reports', 'रिपोर्टों की तुलना करें') : t('Read the story', 'पूरी खबर पढ़ें')).appendTo(card);
+  if (event) appendEmphasisPreview($, card, event, assessment, lang, base);
+  $('<a class="edition-hero-comparison"></a>').attr('href', event ? url + '#story-coverage' : url)
+    .text(event ? t('Compare the reports', 'रिपोर्टों की तुलना करें') : t('Read the story', 'पूरी खबर पढ़ें')).appendTo(card);
   $('[data-edition-hero]').remove();
   front.attr('id', 'today-stories');
   const feed = front.closest('[data-news-feed]');
@@ -177,54 +193,38 @@ async function coveragePair(root, briefs, reviews, now) {
       ));
       if (editionsExist.includes(false)) return null;
     }
-    const mix = newsCoverageInfo(event.comparison[0], +now, undefined, [event]);
-    if (mix.scope !== 'comparison') return null;
-    const latest = Math.max(...event.comparison.map(article => Date.parse(article.publishedAt)));
-    const both = Boolean(mix.counts.left && mix.counts.right);
-    return { event, mix, latest, both, brief: slugs.get(event.id) };
+    const assessment = articleAssessmentFor(event, +now);
+    const latest = Math.max(0, ...event.comparison.map(article => Date.parse(article.publishedAt)).filter(Number.isFinite));
+    return { event, assessment, latest, brief: slugs.get(event.id) };
   }));
-  const ranked = candidates.filter(Boolean).sort((a, b) => Number(b.both) - Number(a.both) || b.latest - a.latest);
-  return ['left','right'].map(side => {
-    const opposite = side === 'left' ? 'right' : 'left';
-    const story = ranked.find(({ mix: { counts } }) => counts[side] > Math.max(counts[opposite], counts.centre));
-    return { side, story };
-  });
+  return candidates.filter(Boolean)
+    .sort((a, b) => Number(Boolean(b.assessment)) - Number(Boolean(a.assessment)) || b.latest - a.latest)
+    .slice(0, 2);
 }
 
 function insertCoveragePair($, readingList, pair, lang, base) {
   $('[data-edition-coverage-pair]').remove();
-  if (!pair.some(item => item.story)) return;
+  if (!pair.length) return;
   const t = (en, hi) => lang === 'hi' ? hi : en;
   const section = $('<section class="edition-coverage-pair" data-edition-coverage-pair data-feed-top-only aria-labelledby="edition-coverage-pair-title"></section>');
   const header = $('<header></header>').appendTo(section);
-  $('<h2 id="edition-coverage-pair-title"></h2>').text(t('Uneven coverage', 'कवरेज में अंतर')).appendTo(header);
-  $('<p></p>').text(t('Compare the mix of publishers in each reviewed sample. Shares include publishers without a current rating.', 'हर समीक्षित नमूने में प्रकाशकों का वितरण देखें। हिस्सेदारी में बिना मौजूदा रेटिंग वाले प्रकाशक भी शामिल हैं।')).appendTo(header);
+  $('<h2 id="edition-coverage-pair-title"></h2>').text(t('Compare how stories are reported', 'देखें कि खबरें कैसे पेश की गईं')).appendTo(header);
   const grid = $('<div class="edition-coverage-pair-grid"></div>').appendTo(section);
-  for (const { side, story } of pair) {
-    const label = side === 'left' ? t('More Left-rated publishers', 'वाम रेटिंग वाले प्रकाशक ज़्यादा') : t('More Right-rated publishers', 'दक्षिण रेटिंग वाले प्रकाशक ज़्यादा');
-    const card = $('<article class="edition-coverage-pair-card"></article>').attr('data-pair-side', side).appendTo(grid);
-    if (!story) {
-      $('<h3></h3>').text(label).appendTo(card);
-      $('<p></p>').text(t('A current comparison for this side is pending.', 'इस पक्ष के लिए मौजूदा तुलना की प्रतीक्षा है।')).appendTo(card);
-      continue;
-    }
-    const { event, mix, brief } = story;
+  for (const { event, assessment, brief } of pair) {
+    const card = $('<article class="edition-coverage-pair-card"></article>').appendTo(grid);
     const art = brief ? briefImage($, brief, lang, base) : $(illustrationHTML({id:event.id==='cop31-outcome'?'heat':event.id,title:event.title.en},lang,base));
     if (art) {
       art.find('img').attr('sizes', '(max-width: 600px) 90vw, 420px');
       card.append(art);
     }
     const copy = $('<div class="edition-coverage-pair-copy"></div>').appendTo(card);
-    $('<p class="edition-pair-category" data-review-current></p>').text(label).appendTo(copy);
     $('<h3></h3>').append($('<a></a>').attr('href', `${base}/${lang}/stories/${event.id}/#story-coverage`).text(event.title[lang])).appendTo(copy);
     $('<p class="edition-pair-scope"></p>').text(event.scope[lang]).appendTo(copy);
-    copy.attr('data-review-expires', new Date(mix.expiresAt).toISOString());
-    $('<div class="edition-pair-mix news-labels" data-review-current></div>').append(renderNewsCoverage(mix, 'unassessed', lang)).appendTo(copy);
-    $('<p class="edition-pair-scope" data-review-unavailable hidden></p>').text(t('This comparison is due for review.', 'इस तुलना की फिर से समीक्षा होनी है।')).appendTo(copy);
+    appendEmphasisPreview($, copy, event, assessment, lang, base);
   }
   const links = $('<div class="edition-coverage-pair-links"></div>').appendTo(section);
-  $('<a></a>').attr('href', `${base}/${lang}/coverage-gaps/`).text(t('Explore uneven coverage', 'कवरेज के अंतर देखें')).appendTo(links);
-  $('<a></a>').attr('href', `${base}/${lang}/method/#coverage-gaps`).text(t('How we compare', 'तुलना की विधि')).appendTo(links);
+  $('<a></a>').attr('href', `${base}/${lang}/comparisons/`).text(t('Browse story comparisons', 'खबरों की तुलनाएँ देखें')).appendTo(links);
+  $('<a></a>').attr('href', `${base}/${lang}/method/#article-assessments`).text(t('How we compare', 'तुलना की विधि')).appendTo(links);
   readingList.after(section);
 }
 
