@@ -77,7 +77,7 @@ function renderAssessmentBar(metric, title, categories, counts, lang, caption, h
 
 export function renderArticleTone(assessment, lang, base, {compact=false}={}) {
   const heading=compact?'h4':'h3';
-  const {counts,record,reports,total,sourceReports} = assessment;
+  const {counts,record,reports,total} = assessment;
   const clarityCounts = Object.fromEntries(Object.keys(vagueness).map(key => [key, 0]));
   const evidenceCounts = Object.fromEntries(Object.keys(claimStatus).map(key => [key, 0]));
   let checkedClaims = 0;
@@ -86,8 +86,6 @@ export function renderArticleTone(assessment, lang, base, {compact=false}={}) {
     checkedClaims += report.claims.length;
     for (const claim of report.claims) evidenceCounts[claim.status]++;
   }
-  const sources = record.takeaway.urls.map(url =>
-    `<a href="${escape(url)}" target="_blank" rel="noreferrer">${escape(sourceReports.get(url).publisher)}</a>`).join(' · ');
   const count = t(lang,`${reports.size} of ${total} publisher groups assessed · ${total-reports.size} unassessed`,
     `${total} प्रकाशक समूहों में से ${reports.size} का आकलन · ${total-reports.size} का आकलन बाकी`);
   const reviewLabel = record.review.humanReviewed
@@ -101,8 +99,18 @@ export function renderArticleTone(assessment, lang, base, {compact=false}={}) {
     ${renderAssessmentBar('factual-support', t(lang,'Factual support','दावों के सबूत'), claimStatus, evidenceCounts, lang,
       t(lang,`${checkedClaims} claim checks across ${reports.size} reports. The same claim can appear in several reports.`,
         `${reports.size} रिपोर्टों में दावों की ${checkedClaims} जाँचें। एक ही दावा कई रिपोर्टों में हो सकता है।`), heading)}
-    ${compact?'':`<p class="article-tone-takeaway"><strong>${t(lang,'What stands out','क्या अलग दिखता है')}</strong> ${escape(record.takeaway.note[lang])} <span>${sources}</span></p>`}
   </section>`;
+}
+
+export function renderArticleTakeaway(assessment, lang) {
+  const {record,sourceReports}=assessment;
+  const sources = record.takeaway.urls.map(url =>
+    `<a href="${escape(url)}" target="_blank" rel="noreferrer">${escape(sourceReports.get(url).publisher)}</a>`).join(' · ');
+  return `<aside class="article-tone-takeaway" data-comparison-takeaway>
+    <h3>${t(lang,'What stands out','क्या अलग दिखता है')}</h3>
+    <p>${escape(record.takeaway.note[lang])}</p>
+    <p class="article-takeaway-sources">${sources}</p>
+  </aside>`;
 }
 
 export function renderArticleAssessment(assessment, url, lang) {

@@ -15,7 +15,7 @@ test('two story pages render the tone bar and evidence beside report groups in b
     for(const [id,assessed,unassessed] of [['india-gdp-july-september-2026',4,0],['cop31-outcome',5,1]]){
       const $=load(renderStoryCoverage(id,lang,'/news',now));
       assert.equal($('[data-story-emphasis] + [data-article-tone]').length,1);
-      assert.equal($('[data-report-emphasis] a').length,assessed+unassessed);
+      assert.equal($('[data-report-emphasis] h3 a').length,assessed+unassessed);
       assert.equal($('[data-story-coverage] [data-news-coverage], [data-story-coverage] [data-perspective]').length,0);
       assert.equal($('[data-article-tone] a[href$="/method/#article-assessments"]').length,1);
       const counts=metric=>$('[data-assessment-metric="'+metric+'"] [data-category]').map((_,item)=>Number($(item).attr('data-count'))).get();
@@ -24,9 +24,11 @@ test('two story pages render the tone bar and evidence beside report groups in b
       assert.deepEqual(counts('factual-support'),id==='cop31-outcome'?[9,0,1,0]:[7,2,0,0]);
       assert.equal($('[data-assessment-metric="vagueness"] .article-tone-track span').length,2);
       assert.equal($('[data-assessment-metric="factual-support"] .article-tone-track span').length,2);
-      assert.equal($('.article-tone-takeaway a').length>=2,true);
-      assert.equal($('[data-story-assessment-reports] [data-article-assessment]').length,assessed);
-      assert.equal($('[data-story-assessment-reports] .article-assessments-pending').length,unassessed);
+      assert.ok($('[data-story-emphasis] [data-comparison-takeaway] a').length>=2);
+      assert.equal($('[data-report-emphasis] details:not([open])').length,assessed);
+      assert.equal($('[data-report-emphasis] h3 a').length,assessed+unassessed);
+      assert.equal($('[data-report-emphasis] details [data-article-assessment]').length,assessed);
+      assert.equal($('[data-report-emphasis] .article-assessments-pending').length,unassessed);
       assert.ok($('[data-claim-status="supported"] a[href^="https:"]').length>=assessed);
     }
   }

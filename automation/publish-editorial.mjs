@@ -134,7 +134,9 @@ function appendEmphasisPreview($, target, event, assessment, lang, base, {showBa
   const list = $('<ul></ul>').appendTo(notes);
   for (const report of [...sourceNotes.values()].slice(0, 2)) {
     const item = $('<li></li>').appendTo(list);
-    $('<a rel="noreferrer" target="_blank"></a>').attr('href', report.url).text(report.publisher).appendTo(item);
+    if (showBars && report.title) $('<span class="story-report-publisher"></span>').text(report.publisher).appendTo(item);
+    const label = showBars && report.title ? report.title : report.publisher;
+    $('<a rel="noreferrer" target="_blank" dir="auto"></a>').attr('href', report.url).text(label).appendTo(item);
     $('<p></p>').text(report.framing[lang]).appendTo(item);
   }
   if (!list.children().length) $('<p></p>').text(t('Emphasis review pending', 'रिपोर्ट के ज़ोर की समीक्षा बाकी है')).appendTo(notes);
