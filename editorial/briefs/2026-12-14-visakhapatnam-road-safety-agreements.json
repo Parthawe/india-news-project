@@ -1,0 +1,80 @@
+{
+  "slug": "visakhapatnam-road-safety-agreements",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "institute",
+      "origin": "institute",
+      "name": "Central Road Research Institute, signed agreements",
+      "url": "https://crridom.gov.in/en/node/2857"
+    },
+    {
+      "id": "pib",
+      "origin": "institute",
+      "name": "Press Information Bureau, agreement scope",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346746&lang=1&reg=1"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Deccan Chronicle, reporting from the agreement signing",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/crri-signs-mous-with-gvmc-vmrda-to-improve-vizag-road-quality-safety-2011671"
+    }
+  ],
+  "en": {
+    "topic": "Andhra Pradesh",
+    "title": "Visakhapatnam signs road safety pacts",
+    "dek": "Two local authorities will get technical support on road works and safety audits.",
+    "sections": [
+      {
+        "heading": "What the authorities signed",
+        "text": "The Greater Visakhapatnam Municipal Corporation and the Visakhapatnam Metropolitan Region Development Authority signed separate agreements with the Central Road Research Institute on December 7. Local reporting from the signing described concerns about potholes, rough road surfaces and maintenance.",
+        "sources": [
+          "institute",
+          "pib",
+          "local"
+        ]
+      },
+      {
+        "heading": "What the agreements cover",
+        "text": "The municipal agreement provides technical support for an ongoing upgrade of about 228 km of roads. The listed work includes reviewing specifications, checking quality and auditing road safety. The agreements describe assistance. Completed improvements and their effect on safety will need to be measured later.",
+        "sources": [
+          "institute",
+          "pib",
+          "local"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "आंध्र प्रदेश",
+    "title": "विशाखापत्तनम में सड़क सुरक्षा के लिए समझौते",
+    "dek": "दो स्थानीय निकायों को सड़क कार्यों और सड़क सुरक्षा की जांच में तकनीकी मदद मिलेगी।",
+    "sections": [
+      {
+        "heading": "किसने समझौते किए",
+        "text": "ग्रेटर विशाखापत्तनम नगर निगम और विशाखापत्तनम महानगर क्षेत्र विकास प्राधिकरण ने 7 दिसंबर को केंद्रीय सड़क अनुसंधान संस्थान से अलग-अलग समझौते किए। कार्यक्रम की स्थानीय रिपोर्ट में गड्ढों, असमतल सड़कों और रखरखाव की समस्याओं का जिक्र था।",
+        "sources": [
+          "institute",
+          "pib",
+          "local"
+        ]
+      },
+      {
+        "heading": "समझौतों का दायरा",
+        "text": "नगर निगम का समझौता करीब 228 किलोमीटर सड़कों में पहले से चल रहे सुधार कार्यों के लिए तकनीकी मदद देता है। इसमें मानकों की समीक्षा, गुणवत्ता की जांच और सड़क सुरक्षा का आकलन शामिल है। सुधार पूरे होने और सुरक्षा पर उनके असर का आकलन बाद में होगा।",
+        "sources": [
+          "institute",
+          "pib",
+          "local"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-14T03:01:36.650Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "867f7723320d3b0358b2ec2937978f200eafe5162935eb914d52acbc8ecf2339"
+  }
+}
