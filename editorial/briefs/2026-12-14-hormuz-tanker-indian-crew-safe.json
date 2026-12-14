@@ -1,0 +1,70 @@
+{
+  "slug": "hormuz-tanker-indian-crew-safe",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "india",
+      "origin": "india",
+      "name": "The New Indian Express, Indian shipping minister’s account",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/12/oil-tanker-carrying-19-indian-seafarers-targeted-in-strait-of-hormuz-attack-all-crew-safe-sonowal"
+    },
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press, UK maritime notice reporting",
+      "url": "https://apnews.com/article/605b5a05d0d54e8ab7e312193ff87972"
+    }
+  ],
+  "en": {
+    "topic": "Maritime",
+    "title": "Indian crew safe after tanker strike",
+    "dek": "India’s shipping minister said the tanker was carrying 19 Indian seafarers.",
+    "sections": [
+      {
+        "heading": "What was reported",
+        "text": "The shipping minister said the Indian seafarers were safe after a tanker was struck while crossing the Strait of Hormuz. The Associated Press separately reported a British maritime notice that said the crew was safe.",
+        "sources": [
+          "india",
+          "ap"
+        ]
+      },
+      {
+        "heading": "What is known about the response",
+        "text": "India’s shipping minister said officials were in contact with the ship manager and authorities. The records examined did not identify who was responsible for the strike.",
+        "sources": [
+          "india",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "समुद्री सुरक्षा",
+    "title": "टैंकर पर हमले के बाद भारतीय नाविक सुरक्षित",
+    "dek": "भारत के पोत परिवहन मंत्री के मुताबिक, टैंकर पर 19 भारतीय नाविक सवार थे।",
+    "sections": [
+      {
+        "heading": "क्या जानकारी मिली",
+        "text": "पोत परिवहन मंत्री ने कहा कि होर्मुज जलडमरूमध्य से गुजर रहे टैंकर पर हमले के बाद भारतीय नाविक सुरक्षित हैं। एसोसिएटेड प्रेस ने अलग से एक ब्रिटिश समुद्री सूचना का हवाला दिया जिसमें चालक दल को सुरक्षित बताया गया।",
+        "sources": [
+          "india",
+          "ap"
+        ]
+      },
+      {
+        "heading": "अधिकारियों की कार्रवाई",
+        "text": "भारत के पोत परिवहन मंत्री ने कहा कि अधिकारी जहाज के प्रबंधक और संबंधित प्राधिकारियों के संपर्क में हैं। देखे गए रिकॉर्ड से हमले की जिम्मेदारी तय नहीं हुई है।",
+        "sources": [
+          "india",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-14T03:00:46.781Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f2964240c354db6235d1f3b32b487670230f7222a0fa1e9f38f32333847f8fa0"
+  }
+}

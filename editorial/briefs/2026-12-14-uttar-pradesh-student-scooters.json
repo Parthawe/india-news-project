@@ -1,0 +1,70 @@
+{
+  "slug": "uttar-pradesh-student-scooters",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express, Lucknow launch reporting",
+      "url": "https://indianexpress.com/article/cities/lucknow/yogi-adityanath-rani-lakshmibai-scooty-scheme-women-empowerment-up-polls-2027-11004298/"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times, launch reporting",
+      "url": "https://www.hindustantimes.com/cities/lucknow-news/rani-laxmibai-yojana-over-3-500-girl-students-get-scooters-cm-says-move-will-boost-mobility-access-to-education-101797174715525-amp.html"
+    }
+  ],
+  "en": {
+    "topic": "Uttar Pradesh",
+    "title": "UP begins handing out scooters to students",
+    "dek": "The first distribution took place in Lucknow. The state plans events in other divisions.",
+    "sections": [
+      {
+        "heading": "Who received scooters",
+        "text": "Uttar Pradesh launched the Rani Lakshmibai Scooty Yojana on December 13 in Lucknow. More than 3,500 women students from the Lucknow division received scooters at the launch, Hindustan Times reported.",
+        "sources": [
+          "express",
+          "ht"
+        ]
+      },
+      {
+        "heading": "What happens next",
+        "text": "The state says it plans to hold distribution events in other administrative divisions. The Lucknow handout shows the programme has begun. Statewide totals will depend on what is delivered in those later rounds.",
+        "sources": [
+          "express",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "उत्तर प्रदेश",
+    "title": "उत्तर प्रदेश में छात्राओं को स्कूटी वितरण शुरू",
+    "dek": "पहला वितरण लखनऊ में हुआ। राज्य अन्य मंडलों में भी कार्यक्रम आयोजित करने की योजना बना रहा है।",
+    "sections": [
+      {
+        "heading": "किसे स्कूटी मिली",
+        "text": "उत्तर प्रदेश ने 13 दिसंबर को लखनऊ में रानी लक्ष्मीबाई स्कूटी योजना शुरू की। हिंदुस्तान टाइम्स के मुताबिक, शुरुआत के कार्यक्रम में लखनऊ मंडल की 3,500 से अधिक छात्राओं को स्कूटी मिली।",
+        "sources": [
+          "express",
+          "ht"
+        ]
+      },
+      {
+        "heading": "आगे का वितरण",
+        "text": "राज्य सरकार के मुताबिक, अन्य मंडलों में भी वितरण कार्यक्रम होंगे। लखनऊ में वितरण शुरू हो चुका है। पूरे राज्य का आंकड़ा आगे के कार्यक्रमों में वास्तव में बांटी गई स्कूटियों पर निर्भर करेगा।",
+        "sources": [
+          "express",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-14T03:00:46.779Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "6be0c8a64333f8d3404fb83b52497af93b1c13f45e6d47c91eb49e804ad08762"
+  }
+}

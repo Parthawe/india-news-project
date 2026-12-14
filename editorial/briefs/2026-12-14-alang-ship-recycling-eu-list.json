@@ -1,0 +1,78 @@
+{
+  "slug": "alang-ship-recycling-eu-list",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "eu",
+      "origin": "eu",
+      "name": "European Commission draft list, Alang entries",
+      "url": "https://ec.europa.eu/transparency/comitology-register/core/api/integration/ers/544053/117805/1/attachment#page=14"
+    },
+    {
+      "id": "parliament",
+      "origin": "parliament",
+      "name": "European Parliament resolution",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1925397"
+    },
+    {
+      "id": "report",
+      "origin": "report",
+      "name": "2EU Brussels, committee and Commission reporting",
+      "url": "https://2eu.brussels/index.php/en/news/eu-member-states-back-adding-two-indian-ship-recycling-facilities-to-european-list-despite-parliaments-opposition"
+    }
+  ],
+  "en": {
+    "topic": "Trade",
+    "title": "EU states back listing two Alang yards",
+    "dek": "Formal adoption is still pending for the two Gujarat ship-recycling facilities.",
+    "sections": [
+      {
+        "heading": "The committee vote",
+        "text": "EU member states backed adding Shree Ram Vessel Scrap and YSI Recyclers to a list of approved ship-recycling facilities. The European Parliament previously objected, citing worker safety and waste-management requirements.",
+        "sources": [
+          "report",
+          "eu",
+          "parliament"
+        ]
+      },
+      {
+        "heading": "What the listing would do",
+        "text": "Listing would make the yards eligible under the EU ship-recycling regime for covered vessels flying EU member-state flags. The Commission still has to adopt the update and publish it in the EU’s Official Journal.",
+        "sources": [
+          "report",
+          "eu"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "व्यापार",
+    "title": "अलंग के दो यार्डों को सूची में जोड़ने का समर्थन",
+    "dek": "गुजरात के दो जहाज पुनर्चक्रण यार्डों को यूरोपीय सूची में जोड़ने की औपचारिक मंजूरी अभी बाकी है।",
+    "sections": [
+      {
+        "heading": "समिति का फैसला",
+        "text": "यूरोपीय संघ के सदस्य देशों ने श्री राम वेसल स्क्रैप और वाईएसआई रिसाइक्लर्स को मान्य जहाज पुनर्चक्रण केंद्रों की सूची में जोड़ने का समर्थन किया। यूरोपीय संसद ने पहले श्रमिक सुरक्षा और कचरा प्रबंधन के नियमों का हवाला देकर आपत्ति जताई थी।",
+        "sources": [
+          "report",
+          "eu",
+          "parliament"
+        ]
+      },
+      {
+        "heading": "सूची में आने का असर",
+        "text": "सूची में शामिल होने पर इन यार्डों में यूरोपीय संघ के सदस्य देशों के झंडे वाले उन जहाजों का पुनर्चक्रण हो सकेगा जिन पर संबंधित नियम लागू होते हैं। यूरोपीय आयोग को अभी बदलाव औपचारिक रूप से अपनाकर आधिकारिक पत्रिका में प्रकाशित करना है।",
+        "sources": [
+          "report",
+          "eu"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-14T03:00:46.777Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "6d42a92f7afbbdab207dfb66435da296e8085769109d11f54aa5a143c908218e"
+  }
+}

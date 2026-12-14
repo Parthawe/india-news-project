@@ -1,0 +1,78 @@
+{
+  "slug": "reliance-kg-d6-gas-settlement",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "company",
+      "origin": "company",
+      "name": "Reliance’s settlement announcement",
+      "url": "https://www.ril.com/sites/default/files/2026-12/11122026_MEDIA_RELEASE.pdf#page=1"
+    },
+    {
+      "id": "court",
+      "origin": "court",
+      "name": "Bar and Bench, Supreme Court reporting",
+      "url": "https://www.barandbench.com/news/litigation/kg-basin-dispute-reliance-and-central-government-arrive-at-settlement-after-mediation-by-justice-ranjana-desai-succeeds"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India, court reporting",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/reliance-industries-to-pay-16k-crore-settle-kg-basin-dispute/articleshow/136669259.cms"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "Reliance settles KG Basin gas dispute",
+    "dek": "The company agreed to pay the Union government ₹16,371 crore in two instalments.",
+    "sections": [
+      {
+        "heading": "What was settled",
+        "text": "Reliance Industries and the Union government reached a mediated settlement over a claim that gas migrated from an ONGC block into the Reliance-operated block in the Krishna-Godavari Basin. The payment covers the claim as it relates to Reliance.",
+        "sources": [
+          "company",
+          "court",
+          "toi"
+        ]
+      },
+      {
+        "heading": "Payment and scope",
+        "text": "Reliance says it will pay in two equal instalments, due in December 2026 and April 2027. The settlement records no admission of liability by the company. The agreement addresses Reliance’s share of the dispute.",
+        "sources": [
+          "company",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "केजी बेसिन गैस विवाद में रिलायंस का समझौता",
+    "dek": "कंपनी केंद्र सरकार को दो किस्तों में ₹16,371 करोड़ देने पर सहमत हुई।",
+    "sections": [
+      {
+        "heading": "किस दावे पर समझौता हुआ",
+        "text": "कृष्णा-गोदावरी बेसिन में ओएनजीसी के ब्लॉक से रिलायंस के संचालन वाले ब्लॉक में गैस जाने के दावे पर रिलायंस इंडस्ट्रीज और केंद्र सरकार के बीच मध्यस्थता से समझौता हुआ। तय भुगतान दावे में रिलायंस से जुड़े हिस्से के लिए है।",
+        "sources": [
+          "company",
+          "court",
+          "toi"
+        ]
+      },
+      {
+        "heading": "भुगतान और समझौते का दायरा",
+        "text": "रिलायंस के मुताबिक, भुगतान दिसंबर 2026 और अप्रैल 2027 में दो बराबर किस्तों में होगा। समझौते में कंपनी ने कानूनी जिम्मेदारी स्वीकार नहीं की है। यह समझौता विवाद में रिलायंस के हिस्से पर लागू होता है।",
+        "sources": [
+          "company",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-14T03:00:46.778Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d3d967e34be7daa6cf3fe931fc99c2e17ed5e8e1bf90f0fb177b193d160968f5"
+  }
+}
