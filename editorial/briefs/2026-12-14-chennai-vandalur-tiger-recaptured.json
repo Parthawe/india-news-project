@@ -1,0 +1,76 @@
+{
+  "slug": "chennai-vandalur-tiger-recaptured",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press, capture reporting",
+      "url": "https://apnews.com/article/151bcb19cb197e6d9104fa2b73c25c8e"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "DT Next, Chennai reporting",
+      "url": "https://www.dtnext.in/videos/dt-next-news-recap-what-are-the-top-headlines-of-today-december-13-2026"
+    },
+    {
+      "id": "inquiry",
+      "origin": "inquiry",
+      "name": "Hindustan Times, forest department reporting",
+      "url": "https://www.hindustantimes.com/india-news/vandalur-tiger-escape-probe-ordered-after-animal-recaptured-following-8-day-search-101797156656971.html"
+    }
+  ],
+  "en": {
+    "topic": "Tamil Nadu",
+    "title": "Escaped Chennai tiger captured alive",
+    "dek": "The recapture ends an eight-day search. The forest department will investigate how the animal escaped.",
+    "sections": [
+      {
+        "heading": "The rescue",
+        "text": "Rescuers captured the male tiger alive in Vandalur on December 13, after it escaped from a rescue and rehabilitation centre at Arignar Anna Zoological Park on December 5. The tiger was identified as T37.",
+        "sources": [
+          "ap",
+          "local"
+        ]
+      },
+      {
+        "heading": "The inquiry",
+        "text": "A senior forest department official told Hindustan Times that the department will investigate the escape. The immediate search is over. The inquiry will address what happened at the enclosure.",
+        "sources": [
+          "inquiry",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "तमिलनाडु",
+    "title": "चेन्नई में भागा बाघ जीवित पकड़ा गया",
+    "dek": "आठ दिनों की तलाश खत्म हुई। वन विभाग जांच करेगा कि बाघ बाड़े से कैसे निकला।",
+    "sections": [
+      {
+        "heading": "बचाव अभियान",
+        "text": "अरिग्नार अन्ना प्राणी उद्यान के बचाव और पुनर्वास केंद्र से 5 दिसंबर को निकले नर बाघ को बचाव दल ने 13 दिसंबर को वंडलूर में जीवित पकड़ लिया। बाघ की पहचान टी37 के रूप में हुई।",
+        "sources": [
+          "ap",
+          "local"
+        ]
+      },
+      {
+        "heading": "अब जांच होगी",
+        "text": "वन विभाग के एक वरिष्ठ अधिकारी ने हिंदुस्तान टाइम्स को बताया कि बाघ के निकलने की जांच होगी। तलाश खत्म हो गई है। जांच में पता लगाया जाएगा कि बाड़े में क्या हुआ था।",
+        "sources": [
+          "inquiry",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-14T03:00:46.776Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "b0c46239714e588fad6c636c56fcedf85edaed79adbee75fcb35832a56780a56"
+  }
+}

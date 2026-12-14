@@ -1,0 +1,80 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "coal",
+      "origin": "coal",
+      "name": "Union Coal Ministry, overnight rescue update",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349197&lang=2&reg=48"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "The Times of India, Asansol reporting",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/1-killed-at-least-48-trapped-as-blast-tears-through-kulti-mine-four-injured-miners-hospitalised/articleshow/136709764.cms"
+    },
+    {
+      "id": "families",
+      "origin": "families",
+      "name": "Hindustan Times, reporting from the colliery",
+      "url": "https://www.hindustantimes.com/cities/others/sleepless-night-anxious-wait-families-keep-vigil-as-48-workers-remain-trapped-in-bengal-mine-101797213932603.html"
+    }
+  ],
+  "en": {
+    "topic": "West Bengal",
+    "title": "Rescue follows Bengal mine blast",
+    "dek": "Dozens of workers were believed to be underground at Chinakuri. Early estimates differed.",
+    "sections": [
+      {
+        "heading": "The explosion",
+        "text": "An explosion struck Chinakuri No. 3 Colliery in Kulti, near Asansol, on December 13. The Union Coal Ministry’s overnight update gave a preliminary estimate of about 40 workers underground. Reports from the area put the number feared trapped at 48 or more.",
+        "sources": [
+          "coal",
+          "local",
+          "families"
+        ]
+      },
+      {
+        "heading": "The response",
+        "text": "Rescue teams were deployed and families waited outside the colliery for word. The early figures are estimates. A confirmed count and an official finding on the cause were still outstanding at the time of review.",
+        "sources": [
+          "coal",
+          "local",
+          "families"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "पश्चिम बंगाल",
+    "title": "बंगाल की खदान में धमाके के बाद बचाव अभियान",
+    "dek": "चिनाकुड़ी खदान में दर्जनों मजदूरों के भूमिगत होने की आशंका है। शुरुआती अनुमानों में अंतर है।",
+    "sections": [
+      {
+        "heading": "धमाका कहां हुआ",
+        "text": "13 दिसंबर को आसनसोल के पास कुल्टी में चिनाकुड़ी नंबर 3 कोयला खदान में धमाका हुआ। केंद्रीय कोयला मंत्रालय ने रात की जानकारी में करीब 40 मजदूरों के भूमिगत होने का शुरुआती अनुमान दिया। घटनास्थल से आई खबरों में 48 या उससे अधिक मजदूरों के फंसे होने की आशंका जताई गई।",
+        "sources": [
+          "coal",
+          "local",
+          "families"
+        ]
+      },
+      {
+        "heading": "बचाव की स्थिति",
+        "text": "बचाव दल तैनात किए गए। परिजन खदान के बाहर खबर का इंतजार कर रहे थे। शुरुआती आंकड़े अनुमान हैं। समीक्षा के समय कुल संख्या की पुष्टि और धमाके के कारण पर आधिकारिक निष्कर्ष बाकी थे।",
+        "sources": [
+          "coal",
+          "local",
+          "families"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-14T03:00:46.782Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d910763442f44408e27acdca223a9d2538510e85016b8a7c43fb0df1d69c5d67"
+  }
+}

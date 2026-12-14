@@ -1,0 +1,78 @@
+{
+  "slug": "chamoli-pagna-road-crash",
+  "date": "2026-12-14",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times, police and SDRF reporting",
+      "url": "https://www.hindustantimes.com/india-news/6-killed-6-injured-as-vehicle-plunges-into-gorge-in-uttarakhand-s-chamoli-police-101797134812270.html"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "HimbuMail, Gopeshwar reporting",
+      "url": "https://www.himbumail.com/latest/groom-among-six-dead%2C-bridge-injured"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India, Dehradun reporting",
+      "url": "https://timesofindia.indiatimes.com/city/dehradun/just-2-days-after-wedding-groom-among-6-killed-as-bolero-carrying-family-plunges-into-deep-gorge-in-uttarakhand/amp_articleshow/136684954.cms"
+    }
+  ],
+  "en": {
+    "topic": "Uttarakhand",
+    "title": "Six killed in Chamoli road crash",
+    "dek": "A vehicle carrying a wedding party fell into a gorge near Pagna village. Six passengers were injured.",
+    "sections": [
+      {
+        "heading": "The toll",
+        "text": "Police told Hindustan Times the vehicle was carrying 12 people when it went off the road in Uttarakhand’s Chamoli district on Saturday evening. Six people died and six were injured.",
+        "sources": [
+          "ht",
+          "local",
+          "toi"
+        ]
+      },
+      {
+        "heading": "The rescue",
+        "text": "The State Disaster Response Force sent two teams from Joshimath after the district control room received word of the crash. Local reporting also recorded help from villagers. The reports examined did not establish the cause.",
+        "sources": [
+          "ht",
+          "local"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "उत्तराखंड",
+    "title": "चमोली सड़क हादसे में छह लोगों की मौत",
+    "dek": "पगना गांव के पास शादी से लौट रहे लोगों का वाहन खाई में गिरा। छह यात्री घायल हुए।",
+    "sections": [
+      {
+        "heading": "हादसे में कितने लोग थे",
+        "text": "पुलिस ने हिंदुस्तान टाइम्स को बताया कि शनिवार शाम उत्तराखंड के चमोली जिले में वाहन सड़क से उतरा तो उसमें 12 लोग सवार थे। छह लोगों की मौत हुई और छह घायल हुए।",
+        "sources": [
+          "ht",
+          "local",
+          "toi"
+        ]
+      },
+      {
+        "heading": "बचाव अभियान",
+        "text": "जिला नियंत्रण कक्ष को हादसे की सूचना मिलने पर राज्य आपदा प्रतिक्रिया बल ने जोशीमठ से दो दल भेजे। स्थानीय रिपोर्ट के मुताबिक, ग्रामीणों ने भी मदद की। हादसे की वजह अभी स्पष्ट नहीं है।",
+        "sources": [
+          "ht",
+          "local"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-14T03:00:46.780Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5102ffbc80e4d99c831338ea9df106795df27855cace5db785c60cfeb23ca7cd"
+  }
+}
