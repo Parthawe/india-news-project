@@ -23,7 +23,7 @@
   ],
   "en": {
     "topic": "West Bengal",
-    "title": "Rescue follows Bengal mine blast",
+    "title": "Bengal mine rescue underway",
     "dek": "Dozens of workers were believed to be underground at Chinakuri. Early estimates differed.",
     "sections": [
       {
@@ -48,7 +48,7 @@
   },
   "hi": {
     "topic": "पश्चिम बंगाल",
-    "title": "बंगाल की खदान में धमाके के बाद बचाव अभियान",
+    "title": "बंगाल की खदान में बचाव जारी",
     "dek": "चिनाकुड़ी खदान में दर्जनों मजदूरों के भूमिगत होने की आशंका है। शुरुआती अनुमानों में अंतर है।",
     "sections": [
       {
@@ -73,8 +73,8 @@
   },
   "review": {
     "decision": "publish",
-    "at": "2026-12-14T03:00:46.782Z",
+    "at": "2026-12-14T03:04:38.616Z",
     "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
-    "revision": "d910763442f44408e27acdca223a9d2538510e85016b8a7c43fb0df1d69c5d67"
+    "revision": "17a38fee881222460301d8e0680834e4d055156312590c3aa12fe7507af2f9e7"
   }
 }
