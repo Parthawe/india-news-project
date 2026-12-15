@@ -1,0 +1,76 @@
+{
+  "slug": "india-november-retail-inflation-2026",
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "id": "statistics",
+      "origin": "statistics",
+      "name": "Ministry of Statistics and Programme Implementation, November CPI release",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349348&lang=2&reg=48"
+    },
+    {
+      "id": "reuters",
+      "origin": "reuters",
+      "name": "Reuters, inflation reporting and analysis",
+      "url": "https://in.marketscreener.com/news/india-s-november-retail-inflation-at-6-17-on-year-ce7850d9d08cf123"
+    },
+    {
+      "id": "mint",
+      "origin": "mint",
+      "name": "Mint, independent economist poll",
+      "url": "https://www.livemint.com/economy/india-retail-inflation-november-economy-growth-11797226880583.html?openSearch=true"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "India’s retail inflation rises to 6.17%",
+    "dek": "November was the second consecutive month above the central bank’s 6% upper tolerance limit.",
+    "sections": [
+      {
+        "heading": "The November figures",
+        "text": "The statistics ministry put provisional annual retail inflation at 6.17% in November, up from October’s final reading of 6.09%. Annual food inflation rose to 9.04% from 8.94%.",
+        "sources": [
+          "statistics",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "What the figures measure",
+        "text": "The headline compares consumer prices with November 2025, using the 2024-base index. Mint’s separate economist poll had forecast 6.3%, above the provisional figure.",
+        "sources": [
+          "statistics",
+          "mint"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "भारत की खुदरा महंगाई 6.17% पर पहुंची",
+    "dek": "नवंबर लगातार दूसरा महीना था जब महंगाई केंद्रीय बैंक की 6% की ऊपरी सीमा से ज्यादा रही।",
+    "sections": [
+      {
+        "heading": "नवंबर के आंकड़े",
+        "text": "सांख्यिकी मंत्रालय ने नवंबर की सालाना खुदरा महंगाई का शुरुआती आंकड़ा 6.17% बताया। अक्टूबर का अंतिम आंकड़ा 6.09% था। सालाना खाद्य महंगाई 8.94% से बढ़कर 9.04% हो गई।",
+        "sources": [
+          "statistics",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "आंकड़ों का मतलब",
+        "text": "यह दर 2024 को आधार मानने वाले सूचकांक में कीमतों की तुलना नवंबर 2025 से करती है। मिंट के अलग सर्वेक्षण में अर्थशास्त्रियों ने 6.3% का अनुमान लगाया था, जो शुरुआती आंकड़े से ज्यादा है।",
+        "sources": [
+          "statistics",
+          "mint"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-15T02:59:34.188Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "af477ad34b33361cb6bcf97912ebb2c0ea7532e756a7a32c92c10fcb26aecf07"
+  }
+}

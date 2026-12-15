@@ -1,0 +1,78 @@
+{
+  "slug": "rajasthan-assembly-uniform-civil-code-bill",
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "id": "prs",
+      "origin": "prs",
+      "name": "PRS Legislative Research, bill analysis",
+      "url": "https://prsindia.org/files/bills_acts/bills_states/rajasthan/2026/Brief_RJ_UCC_Bill_2026.pdf#page=1"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express, Jaipur Assembly reporting",
+      "url": "https://indianexpress.com/article/india/rajasthan-assembly-uniform-civil-code-bill-passed-bjp-bhajan-lal-sharma-11005799/"
+    },
+    {
+      "id": "law",
+      "origin": "law",
+      "name": "LiveLaw, Assembly passage reporting",
+      "url": "https://www.livelaw.in/news-updates/rajasthan-legislative-assembly-passes-uniform-civil-code-bill-562458"
+    }
+  ],
+  "en": {
+    "topic": "Rajasthan",
+    "title": "Rajasthan Assembly passes civil code bill",
+    "dek": "The bill addresses marriage, divorce and registration of live-in relationships.",
+    "sections": [
+      {
+        "heading": "What passed",
+        "text": "The Rajasthan Assembly passed the Uniform Civil Code Bill on December 14. The proposal sets rules in areas including marriage, divorce and maintenance. It also provides for registration of live-in relationships.",
+        "sources": [
+          "prs",
+          "express",
+          "law"
+        ]
+      },
+      {
+        "heading": "Where the process stands",
+        "text": "Congress members walked out after pressing for a separate discussion on law and order, The Indian Express reported. The Assembly vote establishes passage of the bill. The records examined did not establish assent or an effective date.",
+        "sources": [
+          "express",
+          "law"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "राजस्थान",
+    "title": "राजस्थान विधानसभा ने समान नागरिक संहिता विधेयक पारित किया",
+    "dek": "विधेयक में विवाह, तलाक और साथ रहने वाले अविवाहित जोड़ों के पंजीकरण से जुड़े प्रावधान हैं।",
+    "sections": [
+      {
+        "heading": "क्या पारित हुआ",
+        "text": "राजस्थान विधानसभा ने 14 दिसंबर को समान नागरिक संहिता विधेयक पारित किया। इसमें विवाह, तलाक और भरण-पोषण सहित कई मामलों के लिए नियम हैं। साथ रहने वाले अविवाहित जोड़ों के पंजीकरण का भी प्रावधान है।",
+        "sources": [
+          "prs",
+          "express",
+          "law"
+        ]
+      },
+      {
+        "heading": "अब प्रक्रिया कहां है",
+        "text": "द इंडियन एक्सप्रेस के मुताबिक, कानून-व्यवस्था पर अलग चर्चा की मांग के बाद कांग्रेस सदस्यों ने सदन से बहिर्गमन किया। विधानसभा से विधेयक पारित हो गया है। उपलब्ध रिकॉर्ड में मंजूरी या लागू होने की तारीख की पुष्टि नहीं हुई है।",
+        "sources": [
+          "express",
+          "law"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-15T02:59:34.189Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "905e7aa24f1863d09c0b17856917fe08221ae15bfa9b5e9746afa9358e6c7837"
+  }
+}

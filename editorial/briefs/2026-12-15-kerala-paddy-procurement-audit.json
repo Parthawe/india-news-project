@@ -1,0 +1,76 @@
+{
+  "slug": "kerala-paddy-procurement-audit",
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "id": "audit",
+      "origin": "audit",
+      "name": "Comptroller and Auditor General, Kerala performance audit",
+      "url": "https://www.cag.gov.in/en/audit-report/details/125866"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Onmanorama, Kerala Assembly and audit reporting",
+      "url": "https://www.onmanorama.com/news/kerala/2026/12/11/cag-flags-grave-discrepancies-in-paddy-procurement.html"
+    },
+    {
+      "id": "state",
+      "origin": "state",
+      "name": "Kerala State Planning Board, procurement background",
+      "url": "https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf#page=210"
+    }
+  ],
+  "en": {
+    "topic": "Kerala",
+    "title": "Audit flags gaps in Kerala paddy purchases",
+    "dek": "The state’s rice distribution chain came under scrutiny in a CAG report tabled in the Kerala Assembly.",
+    "sections": [
+      {
+        "heading": "What auditors examined",
+        "text": "The Comptroller and Auditor General examined how Kerala procures paddy and supplies rice through the public distribution system. The state planning board identifies the Kerala State Civil Supplies Corporation, known as Supplyco, as the implementing agency.",
+        "sources": [
+          "audit",
+          "state"
+        ]
+      },
+      {
+        "heading": "Where the audit found gaps",
+        "text": "The report flagged discrepancies in farmer registrations and stock at rice mills. Onmanorama reported that auditors identified a shortage in the 14 mills they inspected. Those findings concern the records and sites examined. They do not determine the total shortage across Kerala.",
+        "sources": [
+          "audit",
+          "local"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "केरल",
+    "title": "केरल में धान खरीद की जांच में गड़बड़ियां",
+    "dek": "केरल विधानसभा में पेश नियंत्रक एवं महालेखा परीक्षक की रिपोर्ट में चावल वितरण की व्यवस्था की जांच की गई है।",
+    "sections": [
+      {
+        "heading": "जांच का दायरा",
+        "text": "नियंत्रक एवं महालेखा परीक्षक ने देखा कि केरल धान कैसे खरीदता है और सार्वजनिक वितरण प्रणाली से चावल कैसे पहुंचाता है। राज्य योजना बोर्ड के मुताबिक, इस काम की जिम्मेदारी केरल राज्य नागरिक आपूर्ति निगम यानी सप्लाईको के पास है।",
+        "sources": [
+          "audit",
+          "state"
+        ]
+      },
+      {
+        "heading": "कहां गड़बड़ियां मिलीं",
+        "text": "रिपोर्ट में किसानों के पंजीकरण और चावल मिलों के भंडार में गड़बड़ियां दर्ज की गईं। ऑनमनोरमा के मुताबिक, जांचकर्ताओं को निरीक्षण की गई 14 मिलों में धान की कमी मिली। ये निष्कर्ष जांचे गए रिकॉर्ड और मिलों के हैं। इनसे पूरे राज्य की कुल कमी तय नहीं होती।",
+        "sources": [
+          "audit",
+          "local"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-15T02:59:34.187Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "c07af30fe2b4e9ff2087fc4f005cfbfaa144c4b251e0b9c6f13d6fa39e3b767f"
+  }
+}
