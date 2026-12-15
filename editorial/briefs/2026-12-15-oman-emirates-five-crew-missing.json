@@ -1,0 +1,80 @@
+{
+  "slug": "oman-emirates-five-crew-missing",
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "id": "britain",
+      "origin": "britain",
+      "name": "UK Maritime Trade Operations, incident notice",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/20261214-ukmto_warning_243-26.pdf?rev=1a8116899822447db32c2829faf0f6ba#page=1"
+    },
+    {
+      "id": "india",
+      "origin": "india",
+      "name": "The Indian Express, Indian foreign ministry statement",
+      "url": "https://indianexpress.com/article/world/indian-crew-missing-injured-uae-vessel-msv-emirates-attack-strait-of-hormuz-oman-mea-11005599/"
+    },
+    {
+      "id": "gulf",
+      "origin": "india",
+      "name": "Gulf News, Indian embassy briefing",
+      "url": "https://gulfnews.com/world/gulf/oman/two-indian-sailors-missing-after-incident-involving-dubai-registered-vessel-off-oman-1.500783342"
+    }
+  ],
+  "en": {
+    "topic": "Maritime",
+    "title": "Two Indian sailors missing off Oman",
+    "dek": "Three crew members were injured in a December 13 incident involving the MSV Emirates 5.",
+    "sections": [
+      {
+        "heading": "Crew status",
+        "text": "India’s embassy said 11 Indian crew members were aboard. Six were rescued safely, three injured sailors were receiving treatment, and two were missing. UK Maritime Trade Operations separately reported three people injured and two missing after the incident.",
+        "sources": [
+          "britain",
+          "india",
+          "gulf"
+        ]
+      },
+      {
+        "heading": "What authorities said",
+        "text": "India’s mission said it was working with Omani authorities and assisting the crew. The reports reviewed did not establish who was responsible. This case concerns the MSV Emirates 5, a different vessel from the tanker involved in the December 11 incident.",
+        "sources": [
+          "britain",
+          "india",
+          "gulf"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "समुद्री सुरक्षा",
+    "title": "ओमान के पास दो भारतीय नाविक लापता",
+    "dek": "एमएसवी एमिरेट्स 5 से जुड़ी 13 दिसंबर की घटना में चालक दल के तीन सदस्य घायल हुए।",
+    "sections": [
+      {
+        "heading": "चालक दल की स्थिति",
+        "text": "भारतीय दूतावास ने बताया कि जहाज पर 11 भारतीय नाविक थे। छह को सुरक्षित बचाया गया, तीन घायलों का इलाज चल रहा था और दो लापता थे। ब्रिटेन की समुद्री व्यापार संचालन संस्था ने भी अलग से तीन लोगों के घायल और दो के लापता होने की जानकारी दी।",
+        "sources": [
+          "britain",
+          "india",
+          "gulf"
+        ]
+      },
+      {
+        "heading": "अधिकारियों ने क्या कहा",
+        "text": "भारतीय दूतावास ने कहा कि वह ओमान के अधिकारियों के साथ काम कर रहा है और चालक दल की मदद कर रहा है। उपलब्ध रिपोर्टों से जिम्मेदारी तय नहीं हुई। यह मामला एमएसवी एमिरेट्स 5 का है। 11 दिसंबर की घटना में एक अलग टैंकर शामिल था।",
+        "sources": [
+          "britain",
+          "india",
+          "gulf"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-15T02:59:34.191Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e9c1b56b44a5c7138d10ffed08e7929d26753c54bbc9b8271460f46193e4aaa6"
+  }
+}
