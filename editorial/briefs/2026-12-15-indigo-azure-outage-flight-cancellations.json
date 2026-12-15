@@ -1,0 +1,76 @@
+{
+  "slug": "indigo-azure-outage-flight-cancellations",
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "id": "ministry",
+      "origin": "ministry",
+      "name": "Civil Aviation Ministry, disruption update",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349270&lang=2&reg=48"
+    },
+    {
+      "id": "reuters",
+      "origin": "reuters",
+      "name": "Reuters, FlightAware tracking and airline reporting",
+      "url": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308"
+    },
+    {
+      "id": "passengers",
+      "origin": "passengers",
+      "name": "The New Indian Express, passenger and ministry reporting",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/14/51000-passengers-affected-by-indigo-disruption-airline-says-operations-to-normalise-by-late-evening"
+    }
+  ],
+  "en": {
+    "topic": "Aviation",
+    "title": "Azure outage disrupts IndiGo flights",
+    "dek": "Hundreds of flights were cancelled after reservation and check-in systems went down.",
+    "sections": [
+      {
+        "heading": "How travel was affected",
+        "text": "The Civil Aviation Ministry said a global Microsoft Azure outage affected IndiGo’s reservation and check-in systems early on December 14. A ministry update listed 287 cancellations, while Reuters separately reported hundreds of disruptions using FlightAware tracking.",
+        "sources": [
+          "ministry",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "What passengers faced",
+        "text": "The aviation minister said around 51,000 passengers were affected, The New Indian Express reported. That estimate covers passengers affected by the disruption. Cancellation and rebooking figures were reported at different times as services resumed.",
+        "sources": [
+          "ministry",
+          "passengers"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "विमानन",
+    "title": "एज़्योर ठप होने से इंडिगो की उड़ानें बाधित",
+    "dek": "बुकिंग और चेक-इन प्रणाली ठप होने के बाद सैकड़ों उड़ानें रद्द हुईं।",
+    "sections": [
+      {
+        "heading": "यात्रा पर असर",
+        "text": "नागरिक उड्डयन मंत्रालय ने कहा कि 14 दिसंबर की सुबह माइक्रोसॉफ्ट एज़्योर की वैश्विक सेवा बाधित होने से इंडिगो की बुकिंग और चेक-इन प्रणाली प्रभावित हुई। मंत्रालय की एक सूचना में 287 उड़ानें रद्द होने की बात कही गई। रॉयटर्स ने फ्लाइटअवेयर के आंकड़ों से अलग से सैकड़ों उड़ानों में बाधा की जानकारी दी।",
+        "sources": [
+          "ministry",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "यात्रियों को क्या झेलना पड़ा",
+        "text": "द न्यू इंडियन एक्सप्रेस के मुताबिक, उड्डयन मंत्री ने कहा कि करीब 51,000 यात्री प्रभावित हुए। यह बाधा से प्रभावित यात्रियों का अनुमान है। सेवाएं बहाल होने के दौरान रद्द उड़ानों और दोबारा बुकिंग के आंकड़े अलग-अलग समय पर जारी हुए।",
+        "sources": [
+          "ministry",
+          "passengers"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-15T02:59:34.190Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5a9ce0a87e422f37ced6a2ef7c9307c77ce51bec7ea4b59e48d1fe77f27932aa"
+  }
+}

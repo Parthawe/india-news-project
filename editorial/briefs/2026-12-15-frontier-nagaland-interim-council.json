@@ -1,0 +1,78 @@
+{
+  "slug": "frontier-nagaland-interim-council",
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Nagaland.News, notification and regional reporting",
+      "url": "https://nagaland.news/fnta-interim-council-members/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "Press Trust of India, Kohima reporting via ThePrint",
+      "url": "https://theprint.in/india/nagaland-constitutes-13-member-interim-council-for-frontier-nagaland-territorial-authority/3124984/?amp="
+    },
+    {
+      "id": "enpo",
+      "origin": "enpo",
+      "name": "Eastern Mirror, reporting on the eastern Nagaland organisation’s request",
+      "url": "https://www.easternmirrornagaland.com/enpo-sets-december-15-deadline-for-fnta-interim-council"
+    }
+  ],
+  "en": {
+    "topic": "Nagaland",
+    "title": "Nagaland names interim Frontier council",
+    "dek": "The 13-member body will oversee the territorial authority until an elected council takes office.",
+    "sections": [
+      {
+        "heading": "What changed",
+        "text": "Nagaland constituted the interim council on December 12. The state notification named 13 members, whose nominations followed recommendations from the Eastern Nagaland Peoples’ Organisation after consultation with tribal councils.",
+        "sources": [
+          "local",
+          "pti"
+        ]
+      },
+      {
+        "heading": "What comes next",
+        "text": "The organisation had asked the state to form the council by December 15. The new body is an interim arrangement under the Frontier Nagaland Territorial Authority Act. The reports examined did not give a date for the first election.",
+        "sources": [
+          "enpo",
+          "local",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "नगालैंड",
+    "title": "नगालैंड ने अंतरिम फ्रंटियर परिषद बनाई",
+    "dek": "13 सदस्यीय परिषद चुनी हुई परिषद के पद संभालने तक क्षेत्रीय प्राधिकरण का काम देखेगी।",
+    "sections": [
+      {
+        "heading": "क्या बदला",
+        "text": "नगालैंड ने 12 दिसंबर को अंतरिम परिषद बनाई। राज्य की अधिसूचना में 13 सदस्यों के नाम हैं। उनके नाम पूर्वी नगालैंड पीपुल्स ऑर्गनाइजेशन ने जनजातीय परिषदों से परामर्श के बाद सुझाए थे।",
+        "sources": [
+          "local",
+          "pti"
+        ]
+      },
+      {
+        "heading": "आगे क्या होगा",
+        "text": "संगठन ने राज्य से 15 दिसंबर तक परिषद बनाने को कहा था। नई परिषद फ्रंटियर नगालैंड क्षेत्रीय प्राधिकरण अधिनियम के तहत एक अंतरिम व्यवस्था है। उपलब्ध रिपोर्टों में पहले चुनाव की तारीख नहीं दी गई है।",
+        "sources": [
+          "enpo",
+          "local",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-15T02:59:34.186Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "813108f635c4d219998f57e616c2780962bcee598f73da71127ce6ab07708bd5"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-15",
+  "sources": [
+    {
+      "id": "coal",
+      "origin": "coal",
+      "name": "Union Coal Ministry, initial rescue update",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349197&lang=2&reg=48"
+    },
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press, mine rescue reporting",
+      "url": "https://apnews.com/article/304b8e98350fbb9a80dd95726b3e0b69"
+    },
+    {
+      "id": "guardian",
+      "origin": "guardian",
+      "name": "Reuters reporting via The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "The New Indian Express, reporting from West Bengal",
+      "url": "https://www.newindianexpress.com/states/west-bengal/2026/Dec/14/bengal-coal-mine-blast-toxic-gases-delay-rescue-as-teams-need-up-to-14-hours-to-reach-trapped-workers"
+    }
+  ],
+  "en": {
+    "topic": "West Bengal",
+    "title": "Chinakuri mine rescue continues",
+    "dek": "Rescuers struggled to reach dozens of workers feared trapped after the West Bengal blast.",
+    "sections": [
+      {
+        "heading": "Rescue slowed",
+        "text": "After the December 13 explosion at Chinakuri No. 3 Colliery near Asansol, rescue teams struggled to reach the affected area. West Bengal’s chief minister said hazardous gases hampered access on Monday, The New Indian Express reported. Reuters reported that at least 50 workers were feared trapped.",
+        "sources": [
+          "coal",
+          "local",
+          "guardian"
+        ]
+      },
+      {
+        "heading": "What remained uncertain",
+        "text": "The Associated Press reported two deaths, citing officials. Accounts differed on the number of workers underground. The reports reviewed had yet to establish a reconciled count or a final finding on the cause of the explosion.",
+        "sources": [
+          "ap",
+          "guardian",
+          "local"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "पश्चिम बंगाल",
+    "title": "चिनाकुड़ी खदान में बचाव जारी",
+    "dek": "पश्चिम बंगाल में धमाके के बाद दर्जनों मजदूरों के फंसे होने की आशंका है। बचाव दलों को उन तक पहुंचने में दिक्कत हुई।",
+    "sections": [
+      {
+        "heading": "बचाव में देरी",
+        "text": "आसनसोल के पास चिनाकुड़ी नंबर 3 खदान में 13 दिसंबर को धमाके के बाद बचाव दलों को प्रभावित हिस्से तक पहुंचने में दिक्कत हुई। द न्यू इंडियन एक्सप्रेस के मुताबिक, पश्चिम बंगाल के मुख्यमंत्री ने कहा कि सोमवार को खतरनाक गैसों से बचाव में बाधा आई। रॉयटर्स ने कम से कम 50 मजदूरों के फंसे होने की आशंका जताई।",
+        "sources": [
+          "coal",
+          "local",
+          "guardian"
+        ]
+      },
+      {
+        "heading": "किसकी पुष्टि बाकी है",
+        "text": "एसोसिएटेड प्रेस ने अधिकारियों के हवाले से दो मौतों की खबर दी। भूमिगत मजदूरों की संख्या पर अलग-अलग आंकड़े सामने आए। उपलब्ध रिपोर्टों में अभी एक पुष्ट संख्या या धमाके के कारण पर अंतिम निष्कर्ष नहीं था।",
+        "sources": [
+          "ap",
+          "guardian",
+          "local"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-15T02:59:34.191Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "55a6b0be6a2f84dd7e0f284db84571b0fe4cb1dba2c079c1730337920916f9fa"
+  }
+}
