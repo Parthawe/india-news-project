@@ -1,0 +1,78 @@
+{
+  "slug": "bihar-congress-rjd-alliance-resolution",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "expr",
+      "origin": "expr",
+      "name": "The Indian Express, Bihar Congress reporting",
+      "url": "https://indianexpress.com/article/india/india-news-updates-15-december-2026-breaking-news-delhi-mumbai-weather-congress-india-us-trade-deal-g20-modi-11006053/lite/"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times, state party leadership reporting",
+      "url": "https://www.hindustantimes.com/india-news/bihar-congress-unanimously-calls-to-end-alliance-with-rjd-decision-communicated-to-central-leadership-says-party-state-chief-101797343987734-amp.html"
+    },
+    {
+      "id": "patna",
+      "origin": "patna",
+      "name": "The Times of India, Patna reporting",
+      "url": "https://timesofindia.indiatimes.com/city/patna/bihar-congress-proposes-end-to-three-decade-alliance-with-rjd/articleshow/136765078.cms"
+    }
+  ],
+  "en": {
+    "topic": "Bihar",
+    "title": "Bihar Congress seeks break with RJD",
+    "dek": "The state unit passed a resolution recommending an end to the alliance. The national leadership will decide.",
+    "sections": [
+      {
+        "heading": "What the state unit decided",
+        "text": "Bihar Congress leaders passed a resolution on December 15 recommending that the party end its alliance with the Rashtriya Janata Dal. Party leaders cited the votes of three RJD MPs in favour of the government’s delimitation legislation.",
+        "sources": [
+          "expr",
+          "ht",
+          "patna"
+        ]
+      },
+      {
+        "heading": "What follows",
+        "text": "The state Congress president said the recommendation would go to the party’s central leadership. The state resolution records its preference. A final decision from the national leadership was still outstanding.",
+        "sources": [
+          "expr",
+          "patna"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "बिहार",
+    "title": "बिहार कांग्रेस ने राजद से गठबंधन तोड़ने की सिफारिश की",
+    "dek": "प्रदेश इकाई ने गठबंधन खत्म करने का प्रस्ताव पारित किया। अंतिम फैसला राष्ट्रीय नेतृत्व करेगा।",
+    "sections": [
+      {
+        "heading": "प्रदेश इकाई का फैसला",
+        "text": "बिहार कांग्रेस के नेताओं ने 15 दिसंबर को राष्ट्रीय जनता दल के साथ गठबंधन खत्म करने की सिफारिश वाला प्रस्ताव पारित किया। कांग्रेस नेताओं ने परिसीमन से जुड़े सरकारी विधेयक के पक्ष में राजद के तीन सांसदों के मतदान का हवाला दिया।",
+        "sources": [
+          "expr",
+          "ht",
+          "patna"
+        ]
+      },
+      {
+        "heading": "आगे की प्रक्रिया",
+        "text": "प्रदेश कांग्रेस अध्यक्ष ने कहा कि सिफारिश पार्टी के केंद्रीय नेतृत्व को भेजी जाएगी। प्रस्ताव में प्रदेश इकाई की राय दर्ज है। राष्ट्रीय नेतृत्व का अंतिम फैसला अभी बाकी था।",
+        "sources": [
+          "expr",
+          "patna"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.321Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "0abc7506cf3c2906803955995053b15707c7059b862d14cb533b2401edf2ba62"
+  }
+}

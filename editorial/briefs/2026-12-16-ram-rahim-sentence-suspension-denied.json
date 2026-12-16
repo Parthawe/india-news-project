@@ -1,0 +1,78 @@
+{
+  "slug": "ram-rahim-sentence-suspension-denied",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "order",
+      "origin": "order",
+      "name": "Punjab and Haryana High Court order, via Bar and Bench",
+      "url": "https://images.assettype.com/barandbench/2026-12-15/w37aqc58/Baba_Gurmeet_Singh___Maharaj_Gurmeet_Singh___Gurmeet_Ram_Rahim_Singh_v_Central_Bureau_of_Investigati.pdf#page=1"
+    },
+    {
+      "id": "law",
+      "origin": "law",
+      "name": "LiveLaw, High Court reporting",
+      "url": "https://www.livelaw.in/high-court/punjab-and-haryana-high-court/punjab-haryana-high-court-rejects-gurmeet-ram-rahims-plea-to-suspend-sentences-in-2-rape-cases-562636"
+    },
+    {
+      "id": "tribune",
+      "origin": "tribune",
+      "name": "The Tribune, Chandigarh reporting",
+      "url": "https://www.tribuneindia.com/news/news-legal/gurmeet-ram-rahim-to-remain-in-jail-as-hc-rejects-plea-for-sentence-suspension/"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "High court refuses to suspend Ram Rahim’s sentence",
+    "dek": "The Punjab and Haryana High Court rejected the request for release while his conviction appeal is pending.",
+    "sections": [
+      {
+        "heading": "What the court decided",
+        "text": "The High Court rejected Gurmeet Ram Rahim Singh’s request to suspend his prison sentence in two rape cases. He was sentenced in 2017 to two consecutive terms of ten years each.",
+        "sources": [
+          "order",
+          "law",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "What remains pending",
+        "text": "The order concerns whether he can be released while his appeal is pending. The appeal against the convictions remains before the court.",
+        "sources": [
+          "order",
+          "law"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "हाई कोर्ट ने राम रहीम की सजा निलंबित करने से इनकार किया",
+    "dek": "पंजाब और हरियाणा हाई कोर्ट ने दोषसिद्धि के खिलाफ अपील लंबित रहने के दौरान रिहाई की मांग खारिज की।",
+    "sections": [
+      {
+        "heading": "अदालत का फैसला",
+        "text": "हाई कोर्ट ने बलात्कार के दो मामलों में गुरमीत राम रहीम सिंह की जेल की सजा निलंबित करने की मांग खारिज कर दी। उन्हें 2017 में लगातार भुगतने के लिए दस-दस साल की दो सजाएं सुनाई गई थीं।",
+        "sources": [
+          "order",
+          "law",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "किस पर फैसला बाकी है",
+        "text": "आदेश अपील लंबित रहने के दौरान रिहाई के अनुरोध पर है। दोषसिद्धि के खिलाफ अपील अब भी अदालत में लंबित है।",
+        "sources": [
+          "order",
+          "law"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.324Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "72756b70325b3e6cd15c8e213609bcc0bd501468611463130fc2e5870cb6d916"
+  }
+}

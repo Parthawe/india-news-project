@@ -1,0 +1,86 @@
+{
+  "slug": "india-us-interim-trade-talks",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "joint",
+      "origin": "joint",
+      "name": "USTR, joint statement on interim negotiations",
+      "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf#page=1"
+    },
+    {
+      "id": "india",
+      "origin": "india",
+      "name": "Indian Commerce Ministry, proposed terms",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2349658&lang=2&reg=48"
+    },
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press, trade reporting",
+      "url": "https://apnews.com/article/3a551a6e7372d857076c2a4fe44fa081"
+    },
+    {
+      "id": "terms",
+      "origin": "terms",
+      "name": "India Today, analysis of proposed terms",
+      "url": "https://www.indiatoday.in/diu/story/india-us-trade-deal-17-percent-tariff-500-billion-purchases-farm-access-3061762-2026-12-15"
+    }
+  ],
+  "en": {
+    "topic": "Trade",
+    "title": "India outlines proposed US tariff terms",
+    "dek": "India described a proposed 17% US tariff on eligible goods. The final interim text still awaits signature.",
+    "sections": [
+      {
+        "heading": "What was signed",
+        "text": "Indian Commerce Minister Piyush Goyal and US Trade Representative Jamieson Greer signed a joint statement at the G20 summit in Florida. It records that negotiations on an interim agreement had largely concluded. Both governments say domestic procedures and signature of the final text remain ahead.",
+        "sources": [
+          "joint",
+          "india",
+          "ap"
+        ]
+      },
+      {
+        "heading": "What India disclosed",
+        "text": "India’s commerce ministry said eligible Indian goods would face a proposed 17% US tariff under the arrangement. Separate terms would apply for some products. The two governments have yet to publish the final product schedules and effective date.",
+        "sources": [
+          "india",
+          "terms",
+          "joint"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "व्यापार",
+    "title": "भारत ने प्रस्तावित अमेरिकी शुल्क की शर्तें बताईं",
+    "dek": "भारत के मुताबिक, पात्र वस्तुओं पर 17% अमेरिकी शुल्क प्रस्तावित है। अंतरिम समझौते के अंतिम पाठ पर हस्ताक्षर बाकी हैं।",
+    "sections": [
+      {
+        "heading": "किस पर हस्ताक्षर हुए",
+        "text": "वाणिज्य मंत्री पीयूष गोयल और अमेरिकी व्यापार प्रतिनिधि जैमीसन ग्रीयर ने फ्लोरिडा में जी20 शिखर सम्मेलन में संयुक्त बयान पर हस्ताक्षर किए। बयान के मुताबिक, अंतरिम समझौते पर वार्ता काफी हद तक पूरी हो चुकी है। दोनों सरकारों के अनुसार, घरेलू प्रक्रियाएं और अंतिम पाठ पर हस्ताक्षर अभी बाकी हैं।",
+        "sources": [
+          "joint",
+          "india",
+          "ap"
+        ]
+      },
+      {
+        "heading": "भारत ने क्या बताया",
+        "text": "भारत के वाणिज्य मंत्रालय ने कहा कि प्रस्तावित व्यवस्था के तहत पात्र भारतीय वस्तुओं पर 17% अमेरिकी शुल्क लगेगा। कुछ उत्पादों पर अलग शर्तें लागू होंगी। दोनों सरकारों ने उत्पादवार अंतिम शुल्क सूची और उसे लागू करने की तारीख अभी जारी नहीं की है।",
+        "sources": [
+          "india",
+          "terms",
+          "joint"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.316Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f1eff1d0a0a5fb5d7c7763a44acc63e5e15d427defc97016d068fa605403e257"
+  }
+}

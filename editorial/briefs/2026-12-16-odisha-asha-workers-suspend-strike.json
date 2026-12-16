@@ -1,0 +1,78 @@
+{
+  "slug": "odisha-asha-workers-suspend-strike",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Odisha Ray, union announcement and talks",
+      "url": "https://odisharay.com/asha-workers-protest-put-on-hold-after-positive-talks-with-odisha-government/"
+    },
+    {
+      "id": "wire",
+      "origin": "wire",
+      "name": "Press Trust of India, Bhubaneswar reporting via ThePrint",
+      "url": "https://theprint.in/india/odisha-asha-workers-call-off-week-long-strike-after-talks-with-health-minister/3127699/?amp="
+    },
+    {
+      "id": "ground",
+      "origin": "ground",
+      "name": "Ommcom News, reporting on workers’ demands",
+      "url": "https://ommcomnews.com/odisha-news/asha-workers-indefinite-strike-enters-day-2-in-bhubaneswar/"
+    }
+  ],
+  "en": {
+    "topic": "Odisha",
+    "title": "Odisha ASHA workers pause strike",
+    "dek": "The union suspended its action after talks with the state health minister.",
+    "sections": [
+      {
+        "heading": "What happened",
+        "text": "Odisha’s Accredited Social Health Activist workers suspended their strike on December 15 after talks with Health Minister Mukesh Mahaling. The union said it was putting its agitation on hold.",
+        "sources": [
+          "local",
+          "wire"
+        ]
+      },
+      {
+        "heading": "What workers asked for",
+        "text": "The demands included better pay, social security and government employee status. The suspension follows talks on those demands. The sources examined did not establish a government order granting them.",
+        "sources": [
+          "ground",
+          "local",
+          "wire"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "ओडिशा",
+    "title": "ओडिशा की आशा कार्यकर्ताओं ने हड़ताल रोकी",
+    "dek": "राज्य के स्वास्थ्य मंत्री से बातचीत के बाद संघ ने आंदोलन स्थगित किया।",
+    "sections": [
+      {
+        "heading": "क्या हुआ",
+        "text": "ओडिशा की मान्यता प्राप्त सामाजिक स्वास्थ्य कार्यकर्ताओं यानी आशा कार्यकर्ताओं ने 15 दिसंबर को स्वास्थ्य मंत्री मुकेश महालिंग से बातचीत के बाद हड़ताल स्थगित की। संघ ने कहा कि फिलहाल आंदोलन रोक दिया गया है।",
+        "sources": [
+          "local",
+          "wire"
+        ]
+      },
+      {
+        "heading": "कार्यकर्ताओं की मांगें",
+        "text": "मांगों में बेहतर मानदेय, सामाजिक सुरक्षा और सरकारी कर्मचारी का दर्जा शामिल था। इन मांगों पर बातचीत के बाद हड़ताल रोकी गई। उपलब्ध स्रोतों में इन्हें मंजूर करने वाले सरकारी आदेश की पुष्टि नहीं हुई है।",
+        "sources": [
+          "ground",
+          "local",
+          "wire"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.319Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "252beadea530e61ea4abfab73c051a3b487426ef33c0c456f56ed4e53ef59ad2"
+  }
+}
