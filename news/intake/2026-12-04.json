@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-04",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-17T12:55:25.664Z",
+  "checkedAt": "2026-12-17T18:23:56.033Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -1676,7 +1676,7 @@
       "kind": "reporting",
       "publishedAt": "2026-12-04T03:10:52.000Z",
       "firstSeenAt": "2026-12-04T03:35:50.438Z",
-      "lastSeenAt": "2026-12-17T12:55:25.664Z",
+      "lastSeenAt": "2026-12-17T18:23:56.033Z",
       "headlineSha256": "e22597d610f82899a0ebc6f9fcd26877d1295cd5eb21fbcef8aaeff31bf0f7d3",
       "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
       "licenseUrl": "https://behanbox.com/feed/",
