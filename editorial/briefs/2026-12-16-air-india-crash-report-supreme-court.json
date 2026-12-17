@@ -1,0 +1,78 @@
+{
+  "slug": "air-india-crash-report-supreme-court",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "bar",
+      "origin": "bar",
+      "name": "Bar and Bench, Supreme Court reporting",
+      "url": "https://www.barandbench.com/amp/story/news/air-india-crash-supreme-court-directs-centre-to-submit-probe-report-in-sealed-cover"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India, hearing reporting",
+      "url": "https://timesofindia.indiatimes.com/india/air-india-crash-sc-directs-centre-to-submit-probe-report-in-sealed-cover/articleshow/136750208.cms"
+    },
+    {
+      "id": "parliament",
+      "origin": "parliament",
+      "name": "Rajya Sabha, investigation status answer",
+      "url": "https://sansad.in/getFile/annex/271/AU8_bB2lo9.pdf?source=pqars#page=1"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Court seeks Air India crash report",
+    "dek": "The Supreme Court directed the Centre to submit the investigation report in a sealed cover.",
+    "sections": [
+      {
+        "heading": "What the court asked for",
+        "text": "On December 15 the Supreme Court directed the central government to submit the investigation report into the June 2025 Air India crash in Ahmedabad in a sealed cover. The bench said it would determine how the report would be made public.",
+        "sources": [
+          "bar",
+          "toi"
+        ]
+      },
+      {
+        "heading": "The stage of the investigation",
+        "text": "The government told the court that the Aircraft Accident Investigation Bureau was in the final stage of its work. An earlier parliamentary answer documented a preliminary report and an interim statement. The December hearing did not announce a finding about the cause.",
+        "sources": [
+          "bar",
+          "toi",
+          "parliament"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "अदालत ने एयर इंडिया हादसे की रिपोर्ट मांगी",
+    "dek": "सुप्रीम कोर्ट ने केंद्र से जांच रिपोर्ट सीलबंद लिफाफे में देने को कहा।",
+    "sections": [
+      {
+        "heading": "अदालत का निर्देश",
+        "text": "सुप्रीम कोर्ट ने 15 दिसंबर को केंद्र सरकार से अहमदाबाद में जून 2025 के एयर इंडिया विमान हादसे की जांच रिपोर्ट सीलबंद लिफाफे में देने को कहा। पीठ ने कहा कि रिपोर्ट सार्वजनिक करने का तरीका वह तय करेगी।",
+        "sources": [
+          "bar",
+          "toi"
+        ]
+      },
+      {
+        "heading": "जांच किस चरण में है",
+        "text": "सरकार ने अदालत को बताया कि विमान दुर्घटना जांच ब्यूरो का काम अंतिम चरण में है। संसद में दिए गए पहले के जवाब में प्रारंभिक रिपोर्ट और अंतरिम बयान का उल्लेख था। दिसंबर की सुनवाई में हादसे के कारण पर निष्कर्ष घोषित नहीं किया गया।",
+        "sources": [
+          "bar",
+          "toi",
+          "parliament"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.320Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "7d24398e1cdcc76735135c7fefe6ba0ceadcba6c96566866f30bc39640e69b7e"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "india-henna-unesco-list",
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "id": "unesco",
+      "origin": "unesco-committee",
+      "name": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/henna-now-indias-17th-element-unescos-representative-list-intangible-cultural-heritage-humanity"
+    },
+    {
+      "id": "india",
+      "origin": "indian-culture-ministry",
+      "name": "India’s Ministry of Culture",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345493&lang=1&reg=48"
+    }
+  ],
+  "en": {
+    "topic": "Culture",
+    "title": "India joins UNESCO’s henna listing",
+    "dek": "The decision adds India to a shared listing for the social, ceremonial and artistic uses of henna.",
+    "sections": [
+      {
+        "heading": "An existing listing expands",
+        "text": "UNESCO’s heritage committee agreed in Xiamen on December 3 to extend its multinational listing of henna practices to India. India’s Ministry of Culture said the United Arab Emirates led the extension. The decision takes the number of Indian elements on the representative list to 17.",
+        "sources": [
+          "unesco",
+          "india"
+        ]
+      },
+      {
+        "heading": "A practice shared across borders",
+        "text": "The listing recognises the knowledge and customs around henna, including its use in celebrations and designs passed down within communities. It is a shared heritage recognition. UNESCO’s decision does not assign ownership of the practice to one country.",
+        "sources": [
+          "unesco",
+          "india"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संस्कृति",
+    "title": "यूनेस्को की मेहंदी सूची में भारत शामिल",
+    "dek": "इस फैसले से मेहंदी के सामाजिक, रस्मी और कलात्मक इस्तेमाल की साझा विरासत सूची में भारत जुड़ गया है।",
+    "sections": [
+      {
+        "heading": "पहले से मौजूद सूची का विस्तार",
+        "text": "यूनेस्को की विरासत समिति ने 3 दिसंबर को श्यामेन में मेहंदी की परंपराओं की बहुदेशीय सूची में भारत को शामिल करने का फैसला किया। भारत के संस्कृति मंत्रालय के अनुसार, संयुक्त अरब अमीरात ने इस विस्तार की पहल की। इसके साथ प्रतिनिधि सूची में भारत से जुड़े तत्वों की संख्या 17 हो गई।",
+        "sources": [
+          "unesco",
+          "india"
+        ]
+      },
+      {
+        "heading": "सीमाओं के पार साझा परंपरा",
+        "text": "सूची में मेहंदी से जुड़े ज्ञान और रीति-रिवाज़ों को मान्यता मिली है। इनमें उत्सवों में उसका इस्तेमाल और समुदायों के भीतर पीढ़ी दर पीढ़ी चली आ रही डिज़ाइन की परंपराएँ शामिल हैं। यह साझा विरासत की मान्यता है और किसी एक देश को इस पर स्वामित्व नहीं देती।",
+        "sources": [
+          "unesco",
+          "india"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-17T02:57:46.107Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "0b48a31dc29d4e7533d4d18ca2aed59a3b65caa6f455a9edf58ce6b1954b4d9b"
+  }
+}

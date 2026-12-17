@@ -1,0 +1,70 @@
+{
+  "slug": "lasalgaon-onion-prices-december",
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "times-of-india-nashik",
+      "name": "The Times of India’s Nashik reporting",
+      "url": "https://timesofindia.indiatimes.com/city/nashik/onion-prices-plunge-48-at-lasalgaon-apmc-over-three-weeks-as-arrivals-surge-demand-weakens/amp_articleshow/136632549.cms"
+    },
+    {
+      "id": "fpj",
+      "origin": "free-press-journal-nashik",
+      "name": "The Free Press Journal",
+      "url": "https://www.freepressjournal.in/amp/pune/nashik-onion-arrivals-rise-over-fivefold-at-lasalgaon-prices-drop-sharply"
+    }
+  ],
+  "en": {
+    "topic": "Agriculture",
+    "title": "Onion prices fall at Lasalgaon",
+    "dek": "A wave of fresh arrivals pushed down wholesale prices at the major Nashik market. Local reports also pointed to weaker demand.",
+    "sections": [
+      {
+        "heading": "What two local reports found",
+        "text": "The Free Press Journal reported on December 8 that the average price for red onions at the Lasalgaon market had fallen to ₹2,900 a quintal. The Times of India put the market’s December 10 average at ₹2,300, down from ₹4,400 on November 23. The reports refer to specific market observations and do not establish the same rate for every grade of onion.",
+        "sources": [
+          "fpj",
+          "toi"
+        ]
+      },
+      {
+        "heading": "Why the market moved",
+        "text": "Both reports described increased supplies. An exporters’ association representative told The Times of India that softer overseas demand also contributed. The figures describe local wholesale transactions. Shop prices and the proceeds farmers get for individual lots can differ.",
+        "sources": [
+          "toi",
+          "fpj"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कृषि",
+    "title": "लासलगाँव में प्याज़ के थोक भाव गिरे",
+    "dek": "नई फसल की आवक बढ़ने से नाशिक की प्रमुख मंडी में थोक भाव घटे। स्थानीय रिपोर्टों में मांग कम रहने की बात भी सामने आई।",
+    "sections": [
+      {
+        "heading": "दो स्थानीय रिपोर्टों के आंकड़े",
+        "text": "फ्री प्रेस जर्नल ने 8 दिसंबर को बताया कि लासलगाँव मंडी में लाल प्याज़ का औसत भाव घटकर ₹2,900 प्रति क्विंटल हो गया। टाइम्स ऑफ इंडिया के मुताबिक, मंडी का औसत भाव 23 नवंबर के ₹4,400 से घटकर 10 दिसंबर को ₹2,300 प्रति क्विंटल रहा। ये आंकड़े मंडी के खास दिनों के हैं। प्याज़ की हर किस्म और गुणवत्ता का भाव एक जैसा नहीं था।",
+        "sources": [
+          "fpj",
+          "toi"
+        ]
+      },
+      {
+        "heading": "भाव पर किस बात का असर पड़ा",
+        "text": "दोनों रिपोर्टों में आवक बढ़ने की बात कही गई। निर्यातकों के एक संगठन के प्रतिनिधि ने टाइम्स ऑफ इंडिया को बताया कि विदेशों में कम मांग का भी असर पड़ा। ये स्थानीय थोक सौदों के आंकड़े हैं। दुकानों के दाम और किसानों को अलग-अलग खेप पर मिलने वाला भाव अलग हो सकता है।",
+        "sources": [
+          "toi",
+          "fpj"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-17T02:58:43.911Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "1ae667e148d32aacb118a5675208811ff2a1bd08ed5ef088b6832f9d0801aa75"
+  }
+}

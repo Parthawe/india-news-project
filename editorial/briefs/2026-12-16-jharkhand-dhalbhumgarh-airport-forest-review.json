@@ -1,0 +1,70 @@
+{
+  "slug": "jharkhand-dhalbhumgarh-airport-forest-review",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "record",
+      "origin": "record",
+      "name": "Environment Ministry regional office, site inspection",
+      "url": "https://forestsclearance.nic.in/writereaddata/SIR/1110202651816SIR_Final_FP_JH_Others_41404_2019.pdf#page=1"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express, forest clearance reporting",
+      "url": "https://indianexpress.com/article/india/jharkhand-airport-forest-land-elephant-reserve-11005789/"
+    }
+  ],
+  "en": {
+    "topic": "Jharkhand",
+    "title": "Forest panel defers Jharkhand airport decision",
+    "dek": "The Dhalbhumgarh plan would use nearly 100 hectares of forest land in the Singhbhum Elephant Reserve.",
+    "sections": [
+      {
+        "heading": "The decision",
+        "text": "The Union environment ministry’s Forest Advisory Committee deferred a decision on the proposed use of forest land for the Dhalbhumgarh airport, The Indian Express reported. The regional office’s site report identifies 99.256 hectares sought for the project in East Singhbhum.",
+        "sources": [
+          "record",
+          "express"
+        ]
+      },
+      {
+        "heading": "Why the site matters",
+        "text": "The proposal would redevelop an existing airstrip for commercial use. The site lies within the Singhbhum Elephant Reserve. The deferral leaves the forest clearance request open.",
+        "sources": [
+          "record",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "झारखंड",
+    "title": "झारखंड के हवाई अड्डे पर वन समिति का फैसला टला",
+    "dek": "धालभूमगढ़ योजना के लिए सिंहभूम हाथी रिज़र्व में करीब 100 हेक्टेयर वन भूमि मांगी गई है।",
+    "sections": [
+      {
+        "heading": "समिति का फैसला",
+        "text": "द इंडियन एक्सप्रेस के मुताबिक, केंद्रीय पर्यावरण मंत्रालय की वन सलाहकार समिति ने धालभूमगढ़ हवाई अड्डे के लिए वन भूमि के इस्तेमाल पर फैसला टाल दिया। क्षेत्रीय कार्यालय की निरीक्षण रिपोर्ट में पूर्वी सिंहभूम में परियोजना के लिए 99.256 हेक्टेयर भूमि मांगे जाने का जिक्र है।",
+        "sources": [
+          "record",
+          "express"
+        ]
+      },
+      {
+        "heading": "इस जगह का महत्व",
+        "text": "मौजूदा हवाई पट्टी को वाणिज्यिक उपयोग के लिए विकसित करने का प्रस्ताव है। यह जगह सिंहभूम हाथी रिज़र्व में है। वन मंजूरी पर फैसला अभी बाकी है।",
+        "sources": [
+          "record",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.322Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "6ec72a7e1a3e6469da3fdad5c49d1f1776806988ce7e0b5c391838f3e494d568"
+  }
+}

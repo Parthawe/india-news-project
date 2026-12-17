@@ -37,7 +37,7 @@ function reportLink(report, label) {
   return `<a href="${escape(url)}" target="_blank" rel="noreferrer">${escape(label)}</a>`;
 }
 
-export function renderStoryCoverage(slug, lang='en', base='', now=Date.now(), catalogue, {compact=false}={}) {
+export function renderStoryCoverage(slug, lang='en', base='', now=Date.now(), catalogue, {compact=false,comparisonPage=false}={}) {
   const t=(en,hi)=>copy(lang,en,hi);
   const title=t('What each report emphasizes','हर रिपोर्ट किस बात पर ज़ोर देती है');
   const unavailable=t('A reviewed comparison of these reports is currently unavailable.','इन रिपोर्टों की समीक्षित तुलना अभी उपलब्ध नहीं है।');
@@ -45,7 +45,9 @@ export function renderStoryCoverage(slug, lang='en', base='', now=Date.now(), ca
   const pending=slug&&!compact?pendingArticleAssessments(lang):'';
   const heading=compact?'':`<h2>${title}</h2>`;
   if(mix?.scope!=='comparison'){
-    return `<section id="story-coverage" data-story-coverage>${heading}<p>${unavailable}</p>${pending}</section>`;
+    const notice = `<p>${unavailable}</p>${pending}`;
+    const fallback = comparisonPage ? `<div data-review-unavailable>${notice}</div>` : notice;
+    return `<section id="story-coverage" data-story-coverage>${heading}${fallback}</section>`;
   }
   const label=t('Compare the reports','रिपोर्टों की तुलना करें');
   const expiry=escape(sample.review.expiresAt);

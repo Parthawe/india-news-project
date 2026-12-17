@@ -1,0 +1,80 @@
+{
+  "slug": "india-womens-quota-next-steps",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "gazette",
+      "origin": "gazette",
+      "name": "Gazette of India, constitutional amendment",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278682.pdf#page=1"
+    },
+    {
+      "id": "court",
+      "origin": "court",
+      "name": "LiveLaw, Supreme Court hearing",
+      "url": "https://www.livelaw.in/amp/top-stories/supreme-court-to-hear-plea-challenging-delimitation-law-on-jan-6-says-judicial-review-over-constitution-amendment-is-limited-562581"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times, courtroom reporting",
+      "url": "https://www.hindustantimes.com/india-news/we-are-not-the-third-chamber-of-parliament-sc-on-plea-against-delimitation-law-101797314665021.html"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Court to hear delimitation challenge",
+    "dek": "The Supreme Court set January 6 for a hearing on the challenge to the seat expansion tied to women’s reservation.",
+    "sections": [
+      {
+        "heading": "What the petition challenges",
+        "text": "The Supreme Court on December 15 agreed to hear a petition challenging the 50% increase in Lok Sabha and state assembly seats under the constitutional amendment and delimitation law. The laws link the first delimitation exercise to implementation of one-third reservation for women.",
+        "sources": [
+          "gazette",
+          "court",
+          "ht"
+        ]
+      },
+      {
+        "heading": "What comes next",
+        "text": "The court set January 6 for the hearing. The December 15 hearing did not decide whether the provisions are valid. The constitutional amendment received presidential assent on December 12.",
+        "sources": [
+          "gazette",
+          "court",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "परिसीमन की चुनौती पर अदालत में सुनवाई होगी",
+    "dek": "महिला आरक्षण से जुड़ी सीटों की बढ़ोतरी को चुनौती देने वाली याचिका पर सुप्रीम कोर्ट 6 जनवरी को सुनवाई करेगा।",
+    "sections": [
+      {
+        "heading": "याचिका में क्या चुनौती दी गई",
+        "text": "सुप्रीम कोर्ट ने 15 दिसंबर को संविधान संशोधन और परिसीमन कानून के तहत लोकसभा और राज्य विधानसभाओं की सीटें 50% बढ़ाने को चुनौती देने वाली याचिका सुनने पर सहमति दी। कानूनों के तहत पहले परिसीमन के बाद महिलाओं के लिए एक तिहाई सीटों का आरक्षण लागू होगा।",
+        "sources": [
+          "gazette",
+          "court",
+          "ht"
+        ]
+      },
+      {
+        "heading": "अब क्या होगा",
+        "text": "अदालत ने सुनवाई के लिए 6 जनवरी तय की। 15 दिसंबर की सुनवाई में प्रावधानों की वैधता पर फैसला नहीं हुआ। संविधान संशोधन को 12 दिसंबर को राष्ट्रपति की मंजूरी मिली थी।",
+        "sources": [
+          "gazette",
+          "court",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.317Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "7cf77d70c92b1b7cb4c2e1629c1ea38351438c67bacd75a6f849accc29d9949d"
+  }
+}

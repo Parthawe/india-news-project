@@ -1,0 +1,80 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap-reporting",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/d84f7a5dd935c0384e12f6d0768e6b57"
+    },
+    {
+      "id": "toi",
+      "origin": "times-of-india-on-scene",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/chinakuri-mine-spews-17-more-bodies-toll-climbs-to-18-rescue-attempt-hobbled-by-soaring-heat-and-toxic-gas/articleshow/136802749.cms"
+    },
+    {
+      "id": "et",
+      "origin": "state-and-operator-updates",
+      "name": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/news/india/18-dead-in-chinakuri-mine-blast-39-still-trapped-dna-tests-to-identify-victims/articleshow/136800609.cms"
+    }
+  ],
+  "en": {
+    "topic": "West Bengal",
+    "title": "Chinakuri mine toll rises to 18",
+    "dek": "Rescuers recovered more bodies on December 16 after the blast near Asansol. Dozens of workers remained unaccounted for.",
+    "sections": [
+      {
+        "heading": "What rescuers recovered",
+        "text": "The death toll from the December 13 explosion at the Chinakuri No. 3 coal mine in West Bengal rose to 18 on Wednesday. The Times of India reported that crews brought up 17 bodies that day. One body had been recovered on the night of the blast.",
+        "sources": [
+          "ap",
+          "toi",
+          "et"
+        ]
+      },
+      {
+        "heading": "The search remains open",
+        "text": "Heat, toxic gases and damage to ventilation complicated the rescue, according to reporting from the site. Published estimates of the people still underground differed. With rescue and identification continuing, the reports do not establish a final count of missing workers.",
+        "sources": [
+          "toi",
+          "et",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "पश्चिम बंगाल",
+    "title": "चिनाकुड़ी खदान हादसे में मृतक संख्या 18 हुई",
+    "dek": "आसनसोल के पास हुए विस्फोट के बाद 16 दिसंबर को बचावकर्मियों ने और शव निकाले। दर्जनों श्रमिकों का पता अभी नहीं चला है।",
+    "sections": [
+      {
+        "heading": "बचाव दल ने कितने शव निकाले",
+        "text": "पश्चिम बंगाल की चिनाकुड़ी नंबर 3 कोयला खदान में 13 दिसंबर को हुए विस्फोट में बुधवार को मृतकों की संख्या बढ़कर 18 हो गई। टाइम्स ऑफ इंडिया के अनुसार, बचाव दल ने बुधवार को 17 शव बाहर निकाले। एक शव विस्फोट की रात मिला था।",
+        "sources": [
+          "ap",
+          "toi",
+          "et"
+        ]
+      },
+      {
+        "heading": "तलाश जारी है",
+        "text": "घटनास्थल की रिपोर्टिंग के अनुसार, गर्मी, ज़हरीली गैसों और वायु संचार व्यवस्था को हुए नुकसान ने बचाव को मुश्किल बनाया। खदान में अब भी फँसे लोगों की संख्या के अनुमान अलग-अलग थे। बचाव और पहचान का काम जारी है, इसलिए लापता श्रमिकों की अंतिम संख्या अभी तय नहीं है।",
+        "sources": [
+          "toi",
+          "et",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-17T02:58:43.912Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "b3200d056d273c8d3eed79ad1cce386a28bcfaa7e66e8afe7d5dd3b897009510"
+  }
+}

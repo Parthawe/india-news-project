@@ -1,0 +1,76 @@
+{
+  "slug": "india-eu-free-trade-agreement",
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "id": "council",
+      "origin": "eu-india-leaders",
+      "name": "European Council joint statement",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/pdf/"
+    },
+    {
+      "id": "ap",
+      "origin": "ap-reporting",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/6e79f355bb60a90d8f9b063a723c5b0c"
+    },
+    {
+      "id": "process",
+      "origin": "eu-council-decision",
+      "name": "Council of the European Union",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/"
+    }
+  ],
+  "en": {
+    "topic": "Trade",
+    "title": "India and EU sign trade pact",
+    "dek": "The agreement was signed in Brussels on December 16. European Parliament consent and further formal steps are still due.",
+    "sections": [
+      {
+        "heading": "Two decades of negotiations",
+        "text": "India and the European Union signed their free trade agreement in Brussels on Wednesday. Negotiators had concluded the talks in New Delhi on January 27. The agreement covers goods and services. Associated Press reported that tariff changes would affect products including textiles, medicines, wine and cars.",
+        "sources": [
+          "council",
+          "ap"
+        ]
+      },
+      {
+        "heading": "When the rules change",
+        "text": "The EU Council says the agreement goes to the European Parliament for consent before the Council takes its decision on conclusion. The Council has also authorised provisional application. The signing itself did not start the new tariff schedules.",
+        "sources": [
+          "process",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "व्यापार",
+    "title": "भारत और ईयू ने व्यापार समझौते पर हस्ताक्षर किए",
+    "dek": "ब्रसेल्स में 16 दिसंबर को समझौते पर हस्ताक्षर हुए। यूरोपीय संसद की सहमति और आगे की औपचारिक प्रक्रिया अभी बाकी है।",
+    "sections": [
+      {
+        "heading": "दो दशक की बातचीत",
+        "text": "भारत और यूरोपीय संघ ने बुधवार को ब्रसेल्स में मुक्त व्यापार समझौते पर हस्ताक्षर किए। वार्ता 27 जनवरी को नई दिल्ली में पूरी हुई थी। समझौते में वस्तुएँ और सेवाएँ शामिल हैं। एसोसिएटेड प्रेस के मुताबिक शुल्क में बदलाव का असर कपड़े, दवाओं, वाइन और कारों जैसे उत्पादों पर पड़ेगा।",
+        "sources": [
+          "council",
+          "ap"
+        ]
+      },
+      {
+        "heading": "नए नियम कब लागू होंगे",
+        "text": "ईयू की परिषद के अनुसार, समझौते को औपचारिक रूप से मंजूर करने पर परिषद के फैसले से पहले उसे सहमति के लिए यूरोपीय संसद भेजा जाएगा। परिषद ने इसे अस्थायी तौर पर लागू करने की अनुमति भी दी है। हस्ताक्षर के साथ ही नई शुल्क दरें लागू नहीं हुई हैं।",
+        "sources": [
+          "process",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-17T02:57:46.104Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "06aea32ceba4767544d5d8317bdc561f23e392df1521b6982aebaeebf5771cb2"
+  }
+}

@@ -75,7 +75,7 @@ export async function applyStoryCoverage(root,base) {
       }
       const headline=$('main h1').first();
       if(!headline.length)throw Error('Story heading missing: '+path);
-      const html=renderStoryCoverage(section!=='compare'?entry.name:'',lang,base,undefined,undefined,{barOnly:dedicated.length>0});
+      const html=renderStoryCoverage(section!=='compare'?entry.name:'',lang,base,undefined,undefined,{comparisonPage:dedicated.length>0});
       $('[data-story-coverage]').remove();
       headline.after(html);
       const next=$.html();

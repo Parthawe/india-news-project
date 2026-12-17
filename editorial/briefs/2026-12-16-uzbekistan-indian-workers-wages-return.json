@@ -1,0 +1,84 @@
+{
+  "slug": "uzbekistan-indian-workers-wages-return",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "nhrc",
+      "origin": "nhrc",
+      "name": "National Human Rights Commission notice",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2345955&lang=2&reg=48"
+    },
+    {
+      "id": "workers",
+      "origin": "workers",
+      "name": "The New Indian Express, workers’ accounts",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/02/71-indian-migrant-workers-stranded-in-uzbekistan-seek-help-to-return-home"
+    },
+    {
+      "id": "uzbek",
+      "origin": "uzbek",
+      "name": "Tafs.uz, reporting from Uzbekistan",
+      "url": "https://tafs.uz/en/2026/12/09/indian-workers-in-uzbekistan-receive-withheld-wages-and-begin-returning-home"
+    },
+    {
+      "id": "return",
+      "origin": "return",
+      "name": "India Today, Jharkhand return reporting",
+      "url": "https://www.indiatoday.in/india/story/jharkhand-workers-return-from-uzbekistan-months-after-being-stranded-over-unpaid-wages-27-await-flights-ptag-3058311-2026-12-10"
+    }
+  ],
+  "en": {
+    "topic": "Labour",
+    "title": "First Jharkhand workers return from Uzbekistan",
+    "dek": "Wages were cleared for 42 workers from Jharkhand. The first group of 15 reached their home districts.",
+    "sections": [
+      {
+        "heading": "Why authorities intervened",
+        "text": "The National Human Rights Commission sought a response from the foreign ministry over reports of 71 Indian workers stranded in Uzbekistan. Workers told The New Indian Express they had gone unpaid for three months.",
+        "sources": [
+          "nhrc",
+          "workers"
+        ]
+      },
+      {
+        "heading": "Who returned",
+        "text": "Uzbekistan-based Tafs.uz reported that wages had been paid to 42 workers. India Today reported that the first 15 from Jharkhand had reached their home districts on December 10. The records examined did not establish that all 71 had returned.",
+        "sources": [
+          "uzbek",
+          "return",
+          "nhrc"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "श्रम",
+    "title": "उज़्बेकिस्तान से झारखंड के मजदूरों का पहला दल लौटा",
+    "dek": "झारखंड के 42 मजदूरों की बकाया मजदूरी चुकाई गई। 15 मजदूरों का पहला दल अपने जिलों में पहुंचा।",
+    "sections": [
+      {
+        "heading": "अधिकारियों ने दखल क्यों दिया",
+        "text": "उज़्बेकिस्तान में 71 भारतीय मजदूरों के फंसे होने की खबरों पर राष्ट्रीय मानवाधिकार आयोग ने विदेश मंत्रालय से जवाब मांगा। मजदूरों ने द न्यू इंडियन एक्सप्रेस को बताया था कि तीन महीने से उन्हें मजदूरी नहीं मिली थी।",
+        "sources": [
+          "nhrc",
+          "workers"
+        ]
+      },
+      {
+        "heading": "कौन लौटे",
+        "text": "उज़्बेकिस्तान के तफ़्स.उज़ ने 42 मजदूरों की बकाया मजदूरी चुकाए जाने की खबर दी। इंडिया टुडे के मुताबिक, झारखंड के 15 मजदूरों का पहला दल 10 दिसंबर को अपने जिलों में पहुंचा। उपलब्ध रिकॉर्ड में सभी 71 मजदूरों की वापसी की पुष्टि नहीं हुई।",
+        "sources": [
+          "uzbek",
+          "return",
+          "nhrc"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.323Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "38ef7a08f6a6b60c774aade5a98344d2372dc97e69d1dc9a9b16ba0bac08cf8e"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "india-november-goods-trade-deficit",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "commerce",
+      "origin": "commerce",
+      "name": "Commerce Ministry, November trade release",
+      "url": "https://www.commerce.gov.in/files/d-m-y/PIB%20Release_14.12.2026.pdf#page=1"
+    },
+    {
+      "id": "reuters",
+      "origin": "reuters",
+      "name": "Reuters, merchandise balance calculation",
+      "url": "https://in.marketscreener.com/news/india-s-november-merchandise-trade-deficit-widens-to-49-63-billion-ce7850d9d08bf521"
+    },
+    {
+      "id": "icis",
+      "origin": "icis",
+      "name": "ICIS, trade reporting",
+      "url": "https://www.icis.com/explore/resources/news/2026/12/15/11245733/indias-trade-deficit-widens-to-49-6bn-in-november-as-imports-surge-46/"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "India’s goods trade deficit widens",
+    "dek": "November’s goods deficit was $49.63 billion, compared with $39.88 billion in October.",
+    "sections": [
+      {
+        "heading": "What the figures show",
+        "text": "India exported goods worth $42.08 billion and imported goods worth $91.71 billion in November. Reuters calculated the gap from the ministry figures. Compared with October, goods exports fell and imports rose.",
+        "sources": [
+          "commerce",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "Two ways to compare",
+        "text": "Compared with November a year earlier, goods exports rose about 11% and imports rose about 46%, ICIS reported. The goods deficit measures merchandise trade. The ministry also publishes a separate balance that includes estimated services trade.",
+        "sources": [
+          "commerce",
+          "icis"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "भारत का वस्तु व्यापार घाटा बढ़ा",
+    "dek": "नवंबर में वस्तु व्यापार घाटा 49.63 अरब डॉलर रहा। अक्टूबर में यह 39.88 अरब डॉलर था।",
+    "sections": [
+      {
+        "heading": "आंकड़े क्या बताते हैं",
+        "text": "भारत ने नवंबर में 42.08 अरब डॉलर की वस्तुओं का निर्यात और 91.71 अरब डॉलर की वस्तुओं का आयात किया। रॉयटर्स ने मंत्रालय के आंकड़ों से अंतर निकाला। अक्टूबर की तुलना में वस्तु निर्यात घटा और आयात बढ़ा।",
+        "sources": [
+          "commerce",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "तुलना के दो तरीके",
+        "text": "आईसीआईएस के मुताबिक, पिछले साल के नवंबर से तुलना करने पर वस्तु निर्यात करीब 11% और आयात करीब 46% बढ़ा। वस्तु व्यापार घाटा केवल माल के कारोबार को मापता है। मंत्रालय सेवाओं के अनुमान सहित अलग व्यापार संतुलन भी प्रकाशित करता है।",
+        "sources": [
+          "commerce",
+          "icis"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-16T03:02:42.318Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e6728e9468af7418f688292b550c7e5bf98bfded29fce7764fb15edb59b1fda0"
+  }
+}
