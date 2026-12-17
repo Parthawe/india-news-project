@@ -1,0 +1,76 @@
+{
+  "slug": "india-november-unemployment-2026",
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "id": "survey",
+      "origin": "national-statistical-office-survey",
+      "name": "Ministry of Statistics and Programme Implementation",
+      "url": "https://www.mospi.gov.in/uploads/publications_reports/publications_reports1797330065513_2b33cfec-5b9e-4518-8091-9a50c8b04506_Monthly_Bulletin_Nov_2026.pdf"
+    },
+    {
+      "id": "it",
+      "origin": "india-today-analysis",
+      "name": "India Today analysis",
+      "url": "https://www.indiatoday.in/jobs/deep-dive/story/india-unemployment-rate-4-7-percent-november-2026-employment-rise-plfs-educ-3061888-2026-12-15"
+    },
+    {
+      "id": "ht",
+      "origin": "hindustan-times-reporting",
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/indias-unemployment-rate-eases-to-4-7-per-cent-in-november-government-data-101797336961569.html"
+    }
+  ],
+  "en": {
+    "topic": "Jobs",
+    "title": "India’s jobless rate eases to 4.7%",
+    "dek": "The November labour survey recorded a lower unemployment rate than in October. The rate matched the reading a year earlier.",
+    "sections": [
+      {
+        "heading": "Rural and urban rates fell",
+        "text": "The Periodic Labour Force Survey put the national unemployment rate for people aged 15 and older at 4.7% in November, compared with 4.9% in October. The rural rate fell from 4.2% to 3.9% and the urban rate from 6.7% to 6.3%.",
+        "sources": [
+          "survey",
+          "ht"
+        ]
+      },
+      {
+        "heading": "What the number measures",
+        "text": "The survey uses activity during the previous seven days. Its unemployment rate is the share of the labour force that was unemployed, so it does not measure the share of all adults without work or say whether a job offers steady earnings. India Today’s comparison found that the national rate was also 4.7% in November 2025.",
+        "sources": [
+          "survey",
+          "it"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "रोज़गार",
+    "title": "भारत में बेरोज़गारी दर घटकर 4.7% हुई",
+    "dek": "नवंबर के श्रम सर्वेक्षण में बेरोज़गारी दर अक्टूबर से कम रही। एक साल पहले भी यह दर इतनी ही थी।",
+    "sections": [
+      {
+        "heading": "ग्रामीण और शहरी दरें घटीं",
+        "text": "आवधिक श्रम बल सर्वेक्षण के अनुसार, 15 वर्ष या उससे अधिक उम्र के लोगों की राष्ट्रीय बेरोज़गारी दर अक्टूबर के 4.9% से घटकर नवंबर में 4.7% रही। ग्रामीण दर 4.2% से 3.9% और शहरी दर 6.7% से 6.3% पर आ गई।",
+        "sources": [
+          "survey",
+          "ht"
+        ]
+      },
+      {
+        "heading": "यह आंकड़ा क्या बताता है",
+        "text": "सर्वेक्षण पिछले सात दिनों की गतिविधि को देखता है। बेरोज़गारी दर श्रम बल में बेरोज़गार लोगों की हिस्सेदारी है। इससे सभी वयस्कों में काम न करने वालों का अनुपात या किसी काम में आमदनी की स्थिरता पता नहीं चलती। इंडिया टुडे की तुलना के अनुसार नवंबर 2025 में भी राष्ट्रीय दर 4.7% थी।",
+        "sources": [
+          "survey",
+          "it"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-17T02:57:46.106Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "826ed9c35c18d00ff7ce4e7af08a33e614ce11b285e27dd622464b288710fd9f"
+  }
+}

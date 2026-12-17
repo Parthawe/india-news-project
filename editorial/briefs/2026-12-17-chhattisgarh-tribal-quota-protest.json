@@ -1,0 +1,76 @@
+{
+  "slug": "chhattisgarh-tribal-quota-protest",
+  "date": "2026-12-17",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "indian-express-reporting",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/chhattisgarh-assembly-stormed-sarva-adivasi-samaj-15-day-warning-security-lapse-transfers-11008905/lite/"
+    },
+    {
+      "id": "nie",
+      "origin": "new-indian-express-reporting",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/15/thousands-storm-chhattisgarh-assembly-over-tribal-rights-enter-house-and-damage-property"
+    },
+    {
+      "id": "dc",
+      "origin": "deccan-chronicle-reporting",
+      "name": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/nation/tribal-protesters-storm-chhattisgarh-assembly-sai-sets-up-panel-2014221"
+    }
+  ],
+  "en": {
+    "topic": "Chhattisgarh",
+    "title": "Tribal quota protest reaches Chhattisgarh Assembly",
+    "dek": "A march demanding 32% reservation for Scheduled Tribes and action on forest rights ended with demonstrators entering the legislature in Nava Raipur.",
+    "sections": [
+      {
+        "heading": "The protest and its demands",
+        "text": "Protesters organised by the Sarva Adivasi Samaj entered the Chhattisgarh Assembly on December 15. The winter session ended early after demonstrators broke through barricades and damaged property. Their demands included 32% reservation for Scheduled Tribes in public jobs and education and stronger implementation of forest rights.",
+        "sources": [
+          "nie",
+          "dc"
+        ]
+      },
+      {
+        "heading": "The next decision rests with the state",
+        "text": "The Indian Express reported that the organisers had informed the authorities of a planned march to the Assembly. They are seeking a lasting legal basis for the quota. The protest and the end of the session did not settle what reservation policy the state will ultimately adopt.",
+        "sources": [
+          "express",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "छत्तीसगढ़",
+    "title": "आदिवासी आरक्षण की मांग छत्तीसगढ़ विधानसभा तक पहुँची",
+    "dek": "अनुसूचित जनजातियों के लिए 32% आरक्षण और वन अधिकारों पर कार्रवाई की मांग कर रहे प्रदर्शनकारी नवा रायपुर में विधानसभा के भीतर पहुँचे।",
+    "sections": [
+      {
+        "heading": "प्रदर्शन और उसकी मांगें",
+        "text": "सर्व आदिवासी समाज के प्रदर्शनकारी 15 दिसंबर को छत्तीसगढ़ विधानसभा में घुसे। प्रदर्शनकारियों ने अवरोध पार किए और संपत्ति को नुकसान पहुँचाया, जिसके बाद शीतकालीन सत्र समय से पहले समाप्त हुआ। उनकी मांगों में सरकारी नौकरियों और शिक्षा में अनुसूचित जनजातियों के लिए 32% आरक्षण और वन अधिकारों का बेहतर क्रियान्वयन शामिल था।",
+        "sources": [
+          "nie",
+          "dc"
+        ]
+      },
+      {
+        "heading": "आगे का फैसला राज्य के हाथ में",
+        "text": "इंडियन एक्सप्रेस ने बताया कि आयोजकों ने विधानसभा तक मार्च की योजना की जानकारी प्रशासन को पहले दी थी। आयोजक आरक्षण के लिए स्थायी कानूनी आधार चाहते हैं। प्रदर्शन और सत्र के समापन के बाद भी राज्य की अंतिम आरक्षण नीति का सवाल खुला है।",
+        "sources": [
+          "express",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-17T02:57:46.105Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "be7849b00397c3861cc0d933e03e4ddbcdef11bd588244932c67f2a698ba3888"
+  }
+}
