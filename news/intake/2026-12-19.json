@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-19",
+  "timeZone": "Asia/Kolkata",
+  "checkedAt": "2026-12-18T19:16:10.720Z",
+  "target": {
+    "links": 100,
+    "unit": "article_or_video_links",
+    "basis": "publication_day",
+    "ranking": "none"
+  },
+  "counts": {
+    "links": 1,
+    "shortfall": 99,
+    "publishers": 1,
+    "languages": [
+      "en"
+    ],
+    "fullTextAnalyses": 0,
+    "transcriptAnalyses": 0
+  },
+  "analysisStatus": "metadata_only",
+  "articles": [
+    {
+      "id": "report-395ff7a76cd4470dec51037a",
+      "url": "https://organiser.org/2026/12/19/433346/bharat/the-forgotten-connections-between-languages-of-bharat-world-hindu-congress-challenges-divisive-narratives/",
+      "title": "The forgotten connections between languages of Bharat: World Hindu Congress challenges divisive narratives",
+      "author": "Subhi Vishwakarma",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-18T18:45:49.000Z",
+      "firstSeenAt": "2026-12-18T19:16:10.720Z",
+      "lastSeenAt": "2026-12-18T19:16:10.720Z",
+      "headlineSha256": "bad8d91d0dbf028aaffbea2c30cb82efc52a53a914c75f3988668e5b65e9d76a",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    }
+  ],
+  "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
+}
