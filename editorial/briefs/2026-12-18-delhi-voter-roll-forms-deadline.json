@@ -1,0 +1,70 @@
+{
+  "slug": "delhi-voter-roll-forms-deadline",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "iex",
+      "origin": "express-court",
+      "name": "The Indian Express court reporting",
+      "url": "https://indianexpress.com/article/legal-news/delhi-sir-supreme-court-extends-enumeration-deadline-final-voter-roll-january-31-11008789/"
+    },
+    {
+      "id": "sco",
+      "origin": "sco-court",
+      "name": "Supreme Court Observer",
+      "url": "https://www.scobserver.in/reports/delhi-sir-sc-extends-deadline-for-enumeration-forms-to-31-december/amp/"
+    }
+  ],
+  "en": {
+    "topic": "Elections",
+    "title": "Delhi voter forms due December 31",
+    "dek": "Eligible voters left out of Delhi’s draft roll have more time to submit enumeration forms. The final roll is due January 31.",
+    "sections": [
+      {
+        "heading": "The revised dates",
+        "text": "The Election Commission agreed to extend the window in the Supreme Court on December 16. The court recorded that claims and objections are to be decided by January 15 and the final roll published by January 31, 2027.",
+        "sources": [
+          "iex",
+          "sco"
+        ]
+      },
+      {
+        "heading": "Who the change affects",
+        "text": "The hearing focused on voters missing from Delhi’s draft roll after the revision. The extension gives them more time to submit forms. Their applications still have to be processed.",
+        "sources": [
+          "sco",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "चुनाव",
+    "title": "दिल्ली में मतदाता फ़ॉर्म की समयसीमा 31 दिसंबर",
+    "dek": "दिल्ली की मसौदा मतदाता सूची से छूटे पात्र मतदाताओं को गणना फ़ॉर्म जमा करने के लिए और समय मिला है। अंतिम सूची 31 जनवरी को आनी है।",
+    "sections": [
+      {
+        "heading": "नई तारीखें",
+        "text": "निर्वाचन आयोग ने 16 दिसंबर को सुप्रीम कोर्ट में समयसीमा बढ़ाने पर सहमति दी। अदालत ने दर्ज किया कि दावों और आपत्तियों का निपटारा 15 जनवरी तक और अंतिम सूची का प्रकाशन 31 जनवरी 2027 तक होना है।",
+        "sources": [
+          "iex",
+          "sco"
+        ]
+      },
+      {
+        "heading": "किसे मिलेगा अतिरिक्त समय",
+        "text": "सुनवाई में उन मतदाताओं पर ध्यान दिया गया जिनके नाम पुनरीक्षण के बाद दिल्ली की मसौदा सूची में नहीं थे। उन्हें फ़ॉर्म जमा करने का अतिरिक्त समय मिला है। उनके आवेदनों पर अभी फैसला होना है।",
+        "sources": [
+          "sco",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:06:21.571Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "2a121904bdf8ccc352977b1f4a249173a983312ef4b4f7cc72f508bd7d26a1a1"
+  }
+}

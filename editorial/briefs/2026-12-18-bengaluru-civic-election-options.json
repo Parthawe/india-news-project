@@ -1,0 +1,78 @@
+{
+  "slug": "bengaluru-civic-election-options",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "iex",
+      "origin": "express-affidavit",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/bangalore/gba-civic-polls-february-22-march-12-supreme-court-11010340/"
+    },
+    {
+      "id": "hindu",
+      "origin": "hindu-court",
+      "name": "The Hindu court reporting",
+      "url": "https://allpress.in/article/7a9a67c93ff7.html"
+    },
+    {
+      "id": "nie",
+      "origin": "nie-interview",
+      "name": "The New Indian Express interview",
+      "url": "https://www.newindianexpress.com/amp/story/cities/bengaluru/2026/Dec/15/sec-prepares-for-gba-polls-using-revised-voters-list-plans-ballot-paper-voting"
+    }
+  ],
+  "en": {
+    "topic": "Karnataka",
+    "title": "Bengaluru civic poll dates proposed",
+    "dek": "Karnataka’s election commission offered the Supreme Court two possible polling dates. The schedule is still open.",
+    "sections": [
+      {
+        "heading": "The options before the court",
+        "text": "The state election commission said it could hold voting on February 22 or March 12, 2027, for five corporations under the Greater Bengaluru Authority. It told the court it could not complete the process by February 15.",
+        "sources": [
+          "iex",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "Why the roll matters",
+        "text": "The commission told the court it needs time to organise voters by ward, publish draft rolls and receive claims and objections before issuing the final rolls. The court has yet to settle which timetable will apply.",
+        "sources": [
+          "iex",
+          "hindu",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कर्नाटक",
+    "title": "बेंगलुरु नगर चुनाव के लिए दो तारीखें प्रस्तावित",
+    "dek": "कर्नाटक के राज्य निर्वाचन आयोग ने सुप्रीम कोर्ट को मतदान की दो संभावित तारीखें दी हैं। कार्यक्रम अभी तय होना है।",
+    "sections": [
+      {
+        "heading": "अदालत के सामने विकल्प",
+        "text": "राज्य निर्वाचन आयोग ने कहा कि ग्रेटर बेंगलुरु प्राधिकरण के तहत पाँच नगर निगमों के लिए 22 फ़रवरी या 12 मार्च 2027 को मतदान हो सकता है। उसने अदालत को बताया कि पूरी प्रक्रिया 15 फ़रवरी तक समाप्त नहीं हो सकेगी।",
+        "sources": [
+          "iex",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "मतदाता सूची क्यों अहम है",
+        "text": "आयोग ने कहा कि मतदाताओं को वार्ड के अनुसार बाँटने, मसौदा सूची जारी करने और अंतिम सूची से पहले दावे तथा आपत्तियाँ लेने में समय लगेगा। कौन-सा कार्यक्रम लागू होगा, इस पर अदालत का फैसला बाकी है।",
+        "sources": [
+          "iex",
+          "hindu",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:06:21.575Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "12636deb4164eb2b318d044ae2ffe32ca4c40d23a3c74ba880f99623d0c2cae1"
+  }
+}

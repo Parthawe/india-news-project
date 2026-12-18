@@ -1,0 +1,76 @@
+{
+  "slug": "andhra-tribal-school-inquiry",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "toi-local",
+      "name": "The Times of India’s Visakhapatnam reporting",
+      "url": "https://timesofindia.indiatimes.com/city/visakhapatnam/video-itda-officer-canes-teacher-in-front-of-students-at-andhra-tribal-school-after-teacher-beats-class-7-boy/articleshow/136779828.cms"
+    },
+    {
+      "id": "pti",
+      "origin": "pti-official-release",
+      "name": "Press Trust of India via ThePrint",
+      "url": "https://theprint.in/india/andhra-govt-orders-inquiry-into-itda-project-officer-for-caning-teacher/3128065/?amp="
+    },
+    {
+      "id": "hindu",
+      "origin": "hindu-local",
+      "name": "The Hindu’s regional reporting",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/outrage-over-itda-officers-cane-attack-on-teacher-in-ap-school/article71823833.ece"
+    }
+  ],
+  "en": {
+    "topic": "Andhra Pradesh",
+    "title": "Andhra orders tribal school inquiry",
+    "dek": "The state ordered an inquiry after allegations involving a teacher and an official at a residential school in Polavaram district.",
+    "sections": [
+      {
+        "heading": "What the government did",
+        "text": "Andhra Pradesh ordered an inquiry into an allegation that a tribal development agency officer struck a teacher with a cane at an Adima Gurukul school in Chinturu. The government directed the officer to report to the General Administration Department.",
+        "sources": [
+          "pti",
+          "toi"
+        ]
+      },
+      {
+        "heading": "What needs to be established",
+        "text": "Regional reports said there was a separate allegation that the teacher had physically punished a student. The inquiry concerns the allegations and the circumstances in which they arose. Its findings were still awaited.",
+        "sources": [
+          "toi",
+          "hindu"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "आंध्र प्रदेश",
+    "title": "आंध्र प्रदेश में आदिवासी आवासीय स्कूल की जाँच",
+    "dek": "पोलवरम ज़िले के एक आवासीय स्कूल में शिक्षक और अधिकारी से जुड़े आरोपों के बाद राज्य ने जाँच के आदेश दिए हैं।",
+    "sections": [
+      {
+        "heading": "सरकार ने क्या किया",
+        "text": "आंध्र प्रदेश सरकार ने चिंतूर के आदिमा गुरुकुल स्कूल में आदिवासी विकास एजेंसी के एक अधिकारी पर शिक्षक को छड़ी से मारने के आरोप की जाँच का आदेश दिया। सरकार ने अधिकारी को सामान्य प्रशासन विभाग में रिपोर्ट करने को कहा।",
+        "sources": [
+          "pti",
+          "toi"
+        ]
+      },
+      {
+        "heading": "किन सवालों के जवाब बाकी हैं",
+        "text": "स्थानीय रिपोर्टों में शिक्षक पर भी एक छात्र को शारीरिक दंड देने का अलग आरोप सामने आया। जाँच में आरोपों और घटना की परिस्थितियों की पड़ताल होनी है। उसके निष्कर्ष अभी नहीं आए हैं।",
+        "sources": [
+          "toi",
+          "hindu"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:06:21.576Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "7aeda84370e2cc231ec11022bdc70b048f38ecf2a28b34702b47fd07521ec303"
+  }
+}

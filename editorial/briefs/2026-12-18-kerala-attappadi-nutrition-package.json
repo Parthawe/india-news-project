@@ -1,0 +1,70 @@
+{
+  "slug": "kerala-attappadi-nutrition-package",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "toi-kerala",
+      "name": "The Times of India’s Kerala reporting",
+      "url": "https://timesofindia.indiatimes.com/city/thiruvananthapuram/govt-announces-special-package-to-address-attappadis-woes/articleshow/136801995.cms"
+    },
+    {
+      "id": "manorama",
+      "origin": "manorama-kerala",
+      "name": "Onmanorama",
+      "url": "https://www.onmanorama.com/news/kerala/2026/12/16/keralam-announces-comprehensive-attappadi-package-amid-pinarayi-attack-on-udf-government.html"
+    }
+  ],
+  "en": {
+    "topic": "Kerala",
+    "title": "Kerala plans Attappadi nutrition drive",
+    "dek": "The state announced a package that includes extra nutrition support for pregnant women and children in Attappadi.",
+    "sections": [
+      {
+        "heading": "What the state announced",
+        "text": "Chief Minister V. D. Satheesan said departments would work together to address malnutrition in the tribal areas of Attappadi. The Times of India reported plans to strengthen supplementary nutrition through 177 anganwadis.",
+        "sources": [
+          "toi",
+          "manorama"
+        ]
+      },
+      {
+        "heading": "From announcement to delivery",
+        "text": "The state plans to appoint a coordinating officer. It also outlined measures to strengthen care during pregnancy. The announcement does not establish when each service will reach families or how outcomes will be measured.",
+        "sources": [
+          "manorama",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "केरल",
+    "title": "केरल ने अट्टपाडी में पोषण अभियान की योजना बनाई",
+    "dek": "राज्य ने अट्टपाडी में गर्भवती महिलाओं और बच्चों के लिए अतिरिक्त पोषण सहायता वाला पैकेज घोषित किया है।",
+    "sections": [
+      {
+        "heading": "राज्य ने क्या घोषणा की",
+        "text": "मुख्यमंत्री वी. डी. सतीशन ने कहा कि विभाग अट्टपाडी के आदिवासी क्षेत्रों में कुपोषण दूर करने के लिए मिलकर काम करेंगे। टाइम्स ऑफ इंडिया के अनुसार, 177 आंगनवाड़ियों के ज़रिए पूरक पोषण बढ़ाने की योजना है।",
+        "sources": [
+          "toi",
+          "manorama"
+        ]
+      },
+      {
+        "heading": "योजना से सेवा तक",
+        "text": "राज्य विभागों के बीच तालमेल के लिए एक अधिकारी नियुक्त करने की योजना बना रहा है। गर्भावस्था के दौरान देखभाल बेहतर करने के उपाय भी बताए गए हैं। परिवारों तक हर सेवा कब पहुँचेगी और उसके परिणाम कैसे मापे जाएंगे, यह अभी स्पष्ट नहीं है।",
+        "sources": [
+          "manorama",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:06:21.574Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "61423cfa68e9b281ee42bc7dcdd57cff983ab2603c1a1acc89f9f0c5147ffc59"
+  }
+}

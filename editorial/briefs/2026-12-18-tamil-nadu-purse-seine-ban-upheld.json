@@ -1,0 +1,76 @@
+{
+  "slug": "tamil-nadu-purse-seine-ban-upheld",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "dt",
+      "origin": "dt-court",
+      "name": "DT Next",
+      "url": "https://www.dtnext.in/amp/story/news/chennai/madras-high-court-upholds-ban-on-purse-seine-fishing-in-tamil-nadu"
+    },
+    {
+      "id": "law",
+      "origin": "lawlens-judgment",
+      "name": "LawLens court reporting",
+      "url": "https://lawlens.in/stories/ban-on-purse-seine-nets-in-tamil-nadu-waters-upheld-as-madurai-bench-rejects-livelihood-ch-2ee85b42d5e048ebbe13a563c4c08a1e/"
+    },
+    {
+      "id": "nie",
+      "origin": "nie-court",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/03/enforce-ban-on-purse-seine-nets-pair-trawling-till-rules-amended-hc-to-tn-2"
+    }
+  ],
+  "en": {
+    "topic": "Fisheries",
+    "title": "Court upholds Tamil Nadu net ban",
+    "dek": "The Madurai Bench dismissed a challenge to a rule barring purse-seine fishing along the state’s coast.",
+    "sections": [
+      {
+        "heading": "The rule remains in force",
+        "text": "A fisherman from Uvari challenged Rule 17(7) of the Tamil Nadu Marine Fishing Regulation Rules, 2020. The rule bars purse-seine fishing and pair trawling in the state’s coastal waters and applies to both traditional and mechanised boats.",
+        "sources": [
+          "dt",
+          "law"
+        ]
+      },
+      {
+        "heading": "What the bench considered",
+        "text": "The bench cited the risk to juvenile fish and marine stocks when it dismissed the challenge. A separate earlier order had directed the state to enforce the existing restrictions until it changes the rules. The decision leaves that coastal rule in place.",
+        "sources": [
+          "dt",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "मत्स्य पालन",
+    "title": "तमिलनाडु में पर्स-सीन जाल पर रोक कायम",
+    "dek": "मद्रास हाई कोर्ट की मदुरै पीठ ने राज्य के तट पर पर्स-सीन जाल से मछली पकड़ने पर रोक को चुनौती देने वाली याचिका खारिज कर दी।",
+    "sections": [
+      {
+        "heading": "मौजूदा नियम लागू रहेगा",
+        "text": "उवरी के एक मछुआरे ने तमिलनाडु समुद्री मत्स्य विनियमन नियम, 2020 के नियम 17(7) को चुनौती दी थी। यह राज्य के तटीय जल में पर्स-सीन जाल और दो नावों से जाल खींचकर मछली पकड़ने पर रोक लगाता है। यह पारंपरिक और मोटर चालित दोनों तरह की नावों पर लागू है।",
+        "sources": [
+          "dt",
+          "law"
+        ]
+      },
+      {
+        "heading": "पीठ ने क्या देखा",
+        "text": "याचिका खारिज करते हुए पीठ ने छोटी मछलियों और समुद्री मछली भंडार पर पड़ने वाले असर का ज़िक्र किया। एक पहले के आदेश में राज्य को नियम बदलने तक मौजूदा रोक लागू करने को कहा गया था। इस फैसले के बाद तटीय रोक जारी है।",
+        "sources": [
+          "dt",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:06:21.573Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "3c9dc3a75a0c40e153520ea7fdba99f0ff7724f58954cb76bcb87724c1f8fe6d"
+  }
+}
