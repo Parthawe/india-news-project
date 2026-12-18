@@ -1,0 +1,78 @@
+{
+  "slug": "indian-seafarers-djibouti-tanker",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "reuters",
+      "origin": "reuters-djibouti-india",
+      "name": "Reuters via ThePrint",
+      "url": "https://theprint.in/world/djibouti-says-19-rescued-7-missing-after-oil-tanker-catches-fire/3129461/"
+    },
+    {
+      "id": "ap",
+      "origin": "ap-ukmto-reporting",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/c2cf5500fe2f465c4c482bcc134e4cfc"
+    },
+    {
+      "id": "aa",
+      "origin": "mea-statement",
+      "name": "Anadolu reporting on India’s response",
+      "url": "https://mobile.aa.com.tr/en/africa/india-condemns-oil-tanker-attack-as-7-seafarers-remain-missing/4162233"
+    }
+  ],
+  "en": {
+    "topic": "Maritime safety",
+    "title": "Two Indians missing off Djibouti",
+    "dek": "India said two of its nationals were feared missing after the MT Lilac sank in the Gulf of Aden. Search efforts continued on December 17.",
+    "sections": [
+      {
+        "heading": "What authorities reported",
+        "text": "The MT Lilac sank off Djibouti after it was struck on December 16. Djibouti reported 19 people rescued and seven missing. India’s shipping minister said two Indian nationals were missing. India’s foreign ministry said 12 Indian nationals had been aboard.",
+        "sources": [
+          "reuters",
+          "ap",
+          "aa"
+        ]
+      },
+      {
+        "heading": "What remains uncertain",
+        "text": "Djibouti’s navy and coast guard were searching for the missing, with assistance from French forces based in the country, the Associated Press reported. Accounts differed on the total number missing. Maritime authorities described the projectile as unidentified.",
+        "sources": [
+          "ap",
+          "reuters"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "समुद्री सुरक्षा",
+    "title": "जिबूती के पास दो भारतीय नाविक लापता",
+    "dek": "भारत के मुताबिक अदन की खाड़ी में एमटी लाइलैक के डूबने के बाद उसके दो नागरिकों के लापता होने की आशंका है। तलाश 17 दिसंबर को भी जारी रही।",
+    "sections": [
+      {
+        "heading": "अधिकारियों ने क्या बताया",
+        "text": "16 दिसंबर को प्रहार के बाद एमटी लाइलैक जिबूती के तट के पास डूब गया। जिबूती ने बताया कि 19 लोगों को बचाया गया और सात लापता हैं। भारत के पत्तन, पोत परिवहन और जलमार्ग मंत्री के अनुसार, लापता लोगों में दो भारतीय नागरिक हैं। विदेश मंत्रालय ने बताया कि जहाज़ पर 12 भारतीय नागरिक सवार थे।",
+        "sources": [
+          "reuters",
+          "ap",
+          "aa"
+        ]
+      },
+      {
+        "heading": "कौन-से सवाल बाकी हैं",
+        "text": "एसोसिएटेड प्रेस के अनुसार, जिबूती की नौसेना और तटरक्षक बल ने वहाँ तैनात फ़्रांसीसी बलों की मदद से लापता लोगों की तलाश की। लापता लोगों की कुल संख्या पर अलग-अलग आंकड़े सामने आए। समुद्री अधिकारियों ने कहा कि जहाज़ से टकराने वाली वस्तु की पहचान नहीं हुई है।",
+        "sources": [
+          "ap",
+          "reuters"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:12:05.836Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e83cbb68978725fbf720b49c6f98df964e92966ad7dac0851635fd1d3e5f4412"
+  }
+}
