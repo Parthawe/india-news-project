@@ -1,0 +1,68 @@
+{
+  "slug": "north-india-december-fog-advisory",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "imd",
+      "origin": "imd-observations",
+      "name": "India Meteorological Department",
+      "url": "https://internal.imd.gov.in/press_release/20261217_pr_5588.pdf"
+    },
+    {
+      "id": "iex",
+      "origin": "express-airport",
+      "name": "The Indian Express airport reporting",
+      "url": "https://indianexpress.com/article/weather/fog-today-haze-delhi-igi-airport-flights-delay-cancelled-imd-forecast-visibility-11009251/lite/"
+    }
+  ],
+  "en": {
+    "topic": "Weather",
+    "title": "Dense fog forecast for northern plains",
+    "dek": "The weather department expects low visibility in several states. Delhi airport reported some early delays on December 17.",
+    "sections": [
+      {
+        "heading": "Where fog was recorded",
+        "text": "The India Meteorological Department reported very dense fog in parts of Uttar Pradesh and isolated pockets of Punjab, Haryana, Bihar and northwestern Madhya Pradesh on December 17. The department defines very dense fog as visibility below 50 metres.",
+        "sources": [
+          "imd"
+        ]
+      },
+      {
+        "heading": "What the forecast means for travellers",
+        "text": "The December 17 bulletin projects more periods of dense fog across parts of the north and northeast over the following days. The Indian Express reported several early delays at Delhi airport on Thursday, with most flights operating. Travellers can check the current status with their operator before leaving.",
+        "sources": [
+          "imd",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "मौसम",
+    "title": "उत्तरी मैदानी इलाकों में घने कोहरे का अनुमान",
+    "dek": "मौसम विभाग ने कई राज्यों में कम दृश्यता का अनुमान दिया है। दिल्ली हवाई अड्डे पर 17 दिसंबर की सुबह कुछ उड़ानें देर से चलीं।",
+    "sections": [
+      {
+        "heading": "कहाँ दर्ज हुआ घना कोहरा",
+        "text": "भारत मौसम विज्ञान विभाग ने 17 दिसंबर को उत्तर प्रदेश के कुछ हिस्सों तथा पंजाब, हरियाणा, बिहार और उत्तर-पश्चिमी मध्य प्रदेश के कुछ स्थानों पर बहुत घना कोहरा दर्ज किया। विभाग के अनुसार, इस श्रेणी में दृश्यता 50 मीटर से कम रहती है।",
+        "sources": [
+          "imd"
+        ]
+      },
+      {
+        "heading": "यात्रियों के लिए क्या मायने हैं",
+        "text": "17 दिसंबर के बुलेटिन के अनुसार, अगले कुछ दिनों में उत्तर और पूर्वोत्तर के कुछ हिस्सों में घना कोहरा जारी रह सकता है। इंडियन एक्सप्रेस ने बताया कि गुरुवार सुबह दिल्ली हवाई अड्डे पर कुछ उड़ानें देर से चलीं और ज़्यादातर उड़ानें संचालित हुईं। यात्री निकलने से पहले अपने सेवा प्रदाता से ताज़ा स्थिति देख सकते हैं।",
+        "sources": [
+          "imd",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:06:21.572Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "ce25dc06cfdb07bc5de765c996dc1de8e81d4607564d1f0a0f97883bd9c358ec"
+  }
+}
