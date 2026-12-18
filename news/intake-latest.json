@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-19",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-18T19:44:25.587Z",
+  "checkedAt": "2026-12-18T23:39:52.101Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -10,8 +10,8 @@
     "ranking": "none"
   },
   "counts": {
-    "links": 2,
-    "shortfall": 98,
+    "links": 3,
+    "shortfall": 97,
     "publishers": 1,
     "languages": [
       "en"
@@ -21,6 +21,29 @@
   },
   "analysisStatus": "metadata_only",
   "articles": [
+    {
+      "id": "report-f4ccd605e1411484bf4359b0",
+      "url": "https://organiser.org/2026/12/19/433367/bharat/bharat-will-lead-the-world-again-tv-mohandas-pai-outlines-roadmap-for-viksit-bharat-2047-at-world-hindu-congress/",
+      "title": "‘Bharat will lead the world again’: TV Mohandas Pai outlines roadmap for Viksit Bharat 2047 at World Hindu Congress",
+      "author": "Subhi Vishwakarma",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-18T19:50:24.000Z",
+      "firstSeenAt": "2026-12-18T23:39:52.101Z",
+      "lastSeenAt": "2026-12-18T23:39:52.101Z",
+      "headlineSha256": "7949b1f6519db5ce31b7727c1b804a92d3aa79ce22e995fa5fee6d3cd3bb5541",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    },
     {
       "id": "report-36e6a3434a104e7faa6a0883",
       "url": "https://organiser.org/2026/12/19/433354/bharat/think-a-little-less-act-a-little-more-dattatreya-hosabale-ji-calls-for-hindu-unity-collective-action-at-whc-2026/",
@@ -33,7 +56,7 @@
       "kind": "reporting",
       "publishedAt": "2026-12-18T19:20:20.000Z",
       "firstSeenAt": "2026-12-18T19:44:25.587Z",
-      "lastSeenAt": "2026-12-18T19:44:25.587Z",
+      "lastSeenAt": "2026-12-18T23:39:52.101Z",
       "headlineSha256": "314ff2106a1aee9bf9acd1e6493baf82570ce97fe7ce701f0435361efa2cf442",
       "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
       "licenseUrl": "https://organiser.org/feed/",
@@ -56,7 +79,7 @@
       "kind": "reporting",
       "publishedAt": "2026-12-18T18:45:49.000Z",
       "firstSeenAt": "2026-12-18T19:16:10.720Z",
-      "lastSeenAt": "2026-12-18T19:44:25.587Z",
+      "lastSeenAt": "2026-12-18T23:39:52.101Z",
       "headlineSha256": "bad8d91d0dbf028aaffbea2c30cb82efc52a53a914c75f3988668e5b65e9d76a",
       "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
       "licenseUrl": "https://organiser.org/feed/",
