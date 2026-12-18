@@ -1,0 +1,78 @@
+{
+  "slug": "godavari-cauvery-link-telangana-share",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "nie",
+      "origin": "nie-meeting-report",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/17/telangana-gives-in-principle-consent-to-godavari-cauvery-link-project"
+    },
+    {
+      "id": "tt",
+      "origin": "telangana-today-regional",
+      "name": "Telangana Today",
+      "url": "https://telanganatoday.com/telangana-seeks-half-share-in-godavari-cauvery-link"
+    },
+    {
+      "id": "tel",
+      "origin": "telangana-state-review",
+      "name": "Telangana government’s position",
+      "url": "https://www.telangana.gov.in/news/press-releases/2026/12/%E0%B0%AC%E0%B1%8B%E0%B0%A7%E0%B0%BF-%E0%B0%AA%E0%B1%86%E0%B0%B5%E0%B0%BF%E0%B0%B2%E0%B0%BF%E0%B0%AF%E0%B0%A8%E0%B1%8D%E0%B0%B2%E0%B1%8B-%E0%B0%A8%E0%B1%80%E0%B0%9F%E0%B0%BF%E0%B0%AA%E0%B0%BE/"
+    }
+  ],
+  "en": {
+    "topic": "Water",
+    "title": "Telangana seeks half of river-link water",
+    "dek": "The state conveyed in-principle support for the proposed Godavari–Cauvery route while asking for a larger water share.",
+    "sections": [
+      {
+        "heading": "The state’s position",
+        "text": "At a national meeting on December 16, Telangana conveyed support in principle for drawing water from Ichampally through Nagarjunasagar. It requested 74 thousand million cubic feet, half of the proposed 148 thousand million cubic feet diversion.",
+        "sources": [
+          "nie",
+          "tt",
+          "tel"
+        ]
+      },
+      {
+        "heading": "What remains open",
+        "text": "The state’s request exceeds the 43.65 thousand million cubic feet proposed for Telangana in the first phase, according to reporting on the meeting. The request and consent in principle leave the final allocation and the project’s delivery timetable unresolved.",
+        "sources": [
+          "nie",
+          "tt"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जल",
+    "title": "तेलंगाना ने नदी जोड़ परियोजना में आधा पानी माँगा",
+    "dek": "राज्य ने प्रस्तावित गोदावरी–कावेरी मार्ग को सैद्धांतिक समर्थन देते हुए पानी में बड़ी हिस्सेदारी माँगी है।",
+    "sections": [
+      {
+        "heading": "राज्य का पक्ष",
+        "text": "तेलंगाना ने 16 दिसंबर की राष्ट्रीय बैठक में इचमपल्ली से नागार्जुनसागर के रास्ते पानी ले जाने का सैद्धांतिक समर्थन किया। उसने प्रस्तावित 148 अरब घन फ़ुट पानी में से 74 अरब घन फ़ुट, यानी आधा हिस्सा माँगा।",
+        "sources": [
+          "nie",
+          "tt",
+          "tel"
+        ]
+      },
+      {
+        "heading": "कौन-से फैसले बाकी हैं",
+        "text": "बैठक की रिपोर्टिंग के मुताबिक, पहले चरण में तेलंगाना के लिए 43.65 अरब घन फ़ुट का प्रस्ताव है। राज्य की मांग इससे अधिक है। सैद्धांतिक सहमति और मांग के बाद भी अंतिम बँटवारा और परियोजना का कार्यक्रम तय होना बाकी है।",
+        "sources": [
+          "nie",
+          "tt"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:07:47.624Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "c4e6b0e7a5304d7f6d192474842df88c136383c5c333da7b37db63ff508c1fec"
+  }
+}

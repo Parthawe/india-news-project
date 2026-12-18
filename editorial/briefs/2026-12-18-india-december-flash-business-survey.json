@@ -1,0 +1,70 @@
+{
+  "slug": "india-december-flash-business-survey",
+  "date": "2026-12-18",
+  "sources": [
+    {
+      "id": "bs",
+      "origin": "hsbc-sp-survey",
+      "name": "Business Standard on the HSBC survey",
+      "url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
+    },
+    {
+      "id": "reuters",
+      "origin": "reuters-economist-poll",
+      "name": "Reuters reporting and forecasts survey",
+      "url": "https://hk.marketscreener.com/news/india-business-growth-hits-7-month-high-but-confidence-dips-pmi-shows-ce7850dfdf89f721"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "India’s business survey rises in December",
+    "dek": "The preliminary index rose to 58.2 as surveyed manufacturers and service providers reported stronger activity.",
+    "sections": [
+      {
+        "heading": "Orders lift the reading",
+        "text": "The HSBC flash composite purchasing managers’ index, compiled by S&P Global, rose from 56.6 in November to 58.2 in December. Business Standard reported gains in orders and a stronger contribution from manufacturing. The reading exceeded the median forecast of 56.5 in a separate Reuters poll.",
+        "sources": [
+          "bs",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "A faster expansion in the survey",
+        "text": "Readings above 50 signal expansion among surveyed companies compared with the previous month. Reuters reported that hiring remained modest and confidence weakened. The preliminary index measures business responses rather than the percentage change in output across the whole economy.",
+        "sources": [
+          "bs",
+          "reuters"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "भारत का कारोबारी सर्वेक्षण दिसंबर में ऊपर गया",
+    "dek": "विनिर्माण और सेवा क्षेत्र की सर्वेक्षण में शामिल कंपनियों ने तेज़ गतिविधि दर्ज की। प्रारंभिक सूचकांक बढ़कर 58.2 हुआ।",
+    "sections": [
+      {
+        "heading": "नए ऑर्डर से सूचकांक बढ़ा",
+        "text": "एसएंडपी ग्लोबल का तैयार किया हुआ एचएसबीसी का प्रारंभिक संयुक्त खरीद प्रबंधक सूचकांक नवंबर के 56.6 से बढ़कर दिसंबर में 58.2 हुआ। बिज़नेस स्टैंडर्ड ने नए ऑर्डर और विनिर्माण के बढ़े योगदान की जानकारी दी। रॉयटर्स के अलग सर्वेक्षण में अनुमानों का मध्य मान 56.5 था।",
+        "sources": [
+          "bs",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "सर्वेक्षण में तेज़ विस्तार का संकेत",
+        "text": "50 से ऊपर का स्तर सर्वेक्षण में शामिल कंपनियों में पिछले महीने की तुलना में विस्तार का संकेत देता है। रॉयटर्स के अनुसार, भर्ती की रफ़्तार सीमित रही और कारोबारी भरोसा कम हुआ। यह प्रारंभिक सूचकांक कंपनियों की प्रतिक्रियाएँ मापता है। पूरी अर्थव्यवस्था के उत्पादन में कितने प्रतिशत बदलाव हुआ, इसका यह माप नहीं है।",
+        "sources": [
+          "bs",
+          "reuters"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-18T03:07:47.625Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "81ca0c149f5f043b8d1c2d97fecc2f512527c06f760a11d4a713abdc1a9a31a5"
+  }
+}
