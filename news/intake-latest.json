@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-19",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-18T19:16:10.720Z",
+  "checkedAt": "2026-12-18T19:44:25.587Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -10,8 +10,8 @@
     "ranking": "none"
   },
   "counts": {
-    "links": 1,
-    "shortfall": 99,
+    "links": 2,
+    "shortfall": 98,
     "publishers": 1,
     "languages": [
       "en"
@@ -21,6 +21,29 @@
   },
   "analysisStatus": "metadata_only",
   "articles": [
+    {
+      "id": "report-36e6a3434a104e7faa6a0883",
+      "url": "https://organiser.org/2026/12/19/433354/bharat/think-a-little-less-act-a-little-more-dattatreya-hosabale-ji-calls-for-hindu-unity-collective-action-at-whc-2026/",
+      "title": "‘Think a little less, act a little more’: Dattatreya Hosabale Ji calls for Hindu unity & collective action at WHC 2026",
+      "author": "Subhi Vishwakarma",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-18T19:20:20.000Z",
+      "firstSeenAt": "2026-12-18T19:44:25.587Z",
+      "lastSeenAt": "2026-12-18T19:44:25.587Z",
+      "headlineSha256": "314ff2106a1aee9bf9acd1e6493baf82570ce97fe7ce701f0435361efa2cf442",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    },
     {
       "id": "report-395ff7a76cd4470dec51037a",
       "url": "https://organiser.org/2026/12/19/433346/bharat/the-forgotten-connections-between-languages-of-bharat-world-hindu-congress-challenges-divisive-narratives/",
@@ -33,7 +56,7 @@
       "kind": "reporting",
       "publishedAt": "2026-12-18T18:45:49.000Z",
       "firstSeenAt": "2026-12-18T19:16:10.720Z",
-      "lastSeenAt": "2026-12-18T19:16:10.720Z",
+      "lastSeenAt": "2026-12-18T19:44:25.587Z",
       "headlineSha256": "bad8d91d0dbf028aaffbea2c30cb82efc52a53a914c75f3988668e5b65e9d76a",
       "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
       "licenseUrl": "https://organiser.org/feed/",
