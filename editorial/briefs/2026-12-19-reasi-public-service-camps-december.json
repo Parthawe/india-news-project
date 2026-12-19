@@ -1,0 +1,78 @@
+{
+  "slug": "reasi-public-service-camps-december",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "aj",
+      "origin": "amar-ujala-local",
+      "name": "Amar Ujala’s Jammu and Kashmir bureau",
+      "url": "https://www.amarujala.com/amp/jammu-and-kashmir/udhampur/jammu-kashmir-news-udhampur-news-c-202-1-sjam1001-144237-2026-12-19"
+    },
+    {
+      "id": "jk",
+      "origin": "district-service-returns",
+      "name": "JK Monitor district reporting",
+      "url": "https://jkmonitor.org/j-k-launches-week-long-prashasan-gaon-ki-ore-drive-clearing-221-applications-in-reasi-as-outreach-spreads-across-districts"
+    },
+    {
+      "id": "guides",
+      "origin": "national-programme-guidelines",
+      "name": "National campaign guidelines",
+      "url": "https://darpgapps.nic.in/GGW26/Documents/Guidelines2026.pdf"
+    }
+  ],
+  "en": {
+    "topic": "Jammu and Kashmir",
+    "title": "Reasi opens public-service camps",
+    "dek": "Nine sites opened on the first day as Jammu and Kashmir districts began a week of outreach through December 25.",
+    "sections": [
+      {
+        "heading": "Services closer to home",
+        "text": "On December 18, Reasi district opened nine camps where residents could bring requests to officials handling revenue, rural development, utility and other services. Amar Ujala reported the start of the camps, which form part of the national Prashasan Gaon Ki Ore campaign.",
+        "sources": [
+          "aj",
+          "jk",
+          "guides"
+        ]
+      },
+      {
+        "heading": "What the first-day tally covers",
+        "text": "The district reported disposing of 221 applications. Local accounts describe certificate applications and some changes to land records among the matters handled. This administrative tally counts cases processed and does not establish longer-term service outcomes.",
+        "sources": [
+          "jk",
+          "aj"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जम्मू और कश्मीर",
+    "title": "रियासी में जनसेवा शिविर शुरू",
+    "dek": "जम्मू और कश्मीर के ज़िलों में 25 दिसंबर तक चलने वाले अभियान के पहले दिन रियासी में नौ स्थानों पर शिविर लगे।",
+    "sections": [
+      {
+        "heading": "घर के पास सरकारी सेवाएँ",
+        "text": "रियासी ज़िले ने 18 दिसंबर को नौ शिविर शुरू किए, जहाँ लोग राजस्व, ग्रामीण विकास, बिजली-पानी और दूसरी सेवाओं से जुड़ी अर्ज़ियाँ अधिकारियों के सामने रख सकते थे। अमर उजाला ने इन शिविरों के शुरू होने की खबर दी। ये राष्ट्रीय प्रशासन गाँव की ओर अभियान का हिस्सा हैं।",
+        "sources": [
+          "aj",
+          "jk",
+          "guides"
+        ]
+      },
+      {
+        "heading": "पहले दिन की गिनती में क्या है",
+        "text": "ज़िला प्रशासन ने 221 अर्ज़ियों के निपटारे की सूचना दी। स्थानीय रिपोर्टों के अनुसार इनमें प्रमाणपत्रों की अर्ज़ियाँ और भूमि अभिलेखों में कुछ बदलाव शामिल थे। प्रशासन की यह गिनती निपटाई गई अर्ज़ियों की है। इससे सेवाओं के दीर्घकालीन नतीजे तय नहीं होते।",
+        "sources": [
+          "jk",
+          "aj"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:03:47.152Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d3ff8e593d744e568dc8baf7a16112680c7cf98a5980eec7f5b27630e3262f8a"
+  }
+}

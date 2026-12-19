@@ -1,0 +1,76 @@
+{
+  "slug": "karnataka-drought-rural-job-days",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "central-approval-reported-by-pti",
+      "name": "Press Trust of India via ET Government",
+      "url": "https://government.economictimes.indiatimes.com/amp/news/governance/centre-approves-175-days-of-vb-g-ram-g-work-in-226-drought-hit-karnataka-taluks/136841760"
+    },
+    {
+      "id": "local",
+      "origin": "kalaburagi-field-report",
+      "name": "City Hilights field reporting from Kalaburagi",
+      "url": "https://www.ibcworldnews.com/news/kalaburagi-drought-drives-demand-for-work"
+    },
+    {
+      "id": "toi",
+      "origin": "toi-state-interview",
+      "name": "The Times of India on Karnataka’s request",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/as-severe-drought-drives-112-rise-in-demand-for-rural-employment-karnataka-urges-central-govt-to-increase-person-days-under-vb-g-ram-g-scheme-to-protect-livelihoods/articleshow/136768690.cms"
+    }
+  ],
+  "en": {
+    "topic": "Rural jobs",
+    "title": "More job days for drought-hit Karnataka",
+    "dek": "Eligible households across 226 taluks can receive up to 175 days of work under the rural employment scheme.",
+    "sections": [
+      {
+        "heading": "What the Centre approved",
+        "text": "A December 17 central communication allows eligible households in the drought-hit taluks 50 additional days of employment, lifting the limit from 125 to 175. The central government said the extra days would have to be funded from Karnataka’s existing interim allocation.",
+        "sources": [
+          "pti",
+          "toi"
+        ]
+      },
+      {
+        "heading": "Why the change matters",
+        "text": "Separate reporting from Kalaburagi describes farm work drying up and households turning to the scheme. The higher ceiling gives eligible families room to request more work. How much work they receive will depend on implementation.",
+        "sources": [
+          "local",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "ग्रामीण रोज़गार",
+    "title": "सूखा प्रभावित कर्नाटक में रोज़गार के अधिक दिन",
+    "dek": "ग्रामीण रोज़गार योजना में 226 तालुकों के पात्र परिवारों को अधिकतम 175 दिन काम मिल सकता है।",
+    "sections": [
+      {
+        "heading": "केंद्र ने क्या मंजूर किया",
+        "text": "केंद्र की 17 दिसंबर की सूचना के अनुसार, सूखा प्रभावित तालुकों के पात्र परिवारों के लिए 50 अतिरिक्त कार्य दिवस मंजूर हुए हैं। इससे सीमा 125 से बढ़कर 175 दिन हो गई है। केंद्र ने कहा कि अतिरिक्त दिनों का खर्च कर्नाटक को पहले से मिले अंतरिम आवंटन से उठाना होगा।",
+        "sources": [
+          "pti",
+          "toi"
+        ]
+      },
+      {
+        "heading": "बदलाव क्यों अहम है",
+        "text": "कलबुर्गी से अलग रिपोर्टिंग में खेती का काम कम होने और परिवारों के योजना की ओर आने की बात सामने आई। बढ़ी हुई सीमा से पात्र परिवार अधिक काम माँग सकेंगे। उन्हें कितना काम मिलेगा, यह योजना के क्रियान्वयन पर निर्भर है।",
+        "sources": [
+          "local",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:05:33.451Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "66fa90b5be6ec3d3bf65ce02245872f1ba4bdc462cb6df9e30cb386c44996c32"
+  }
+}

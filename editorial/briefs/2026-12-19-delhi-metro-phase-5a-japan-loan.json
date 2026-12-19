@@ -1,0 +1,80 @@
+{
+  "slug": "delhi-metro-phase-5a-japan-loan",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "jica",
+      "origin": "jica-lender-record",
+      "name": "Japan International Cooperation Agency",
+      "url": "https://www.jica.go.jp/english/overseas/india/information/press/2026/1588372_70871.html"
+    },
+    {
+      "id": "pib",
+      "origin": "india-borrower-record",
+      "name": "Indian Finance Ministry announcement",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351689&lang=1&reg=1"
+    },
+    {
+      "id": "bs",
+      "origin": "business-standard-dmrc-reporting",
+      "name": "Business Standard on the Delhi Metro statement",
+      "url": "https://www.business-standard.com/amp/economy/news/india-jica-sign-6-624-crore-first-loan-pact-for-delhi-metro-phase-5a-126121801190_1.html"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Japan signs Delhi Metro loan",
+    "dek": "The signed first tranche of funding supports the planned Phase 5A expansion across three corridors.",
+    "sections": [
+      {
+        "heading": "Financing for the expansion",
+        "text": "India and the Japan International Cooperation Agency signed an agreement on December 18 for a loan of 111.949 billion yen. The Indian Finance Ministry estimates the Phase 5A project cost at about ₹12,015 crore.",
+        "sources": [
+          "jica",
+          "pib",
+          "bs"
+        ]
+      },
+      {
+        "heading": "What the project covers",
+        "text": "The ministry lists about 16 kilometres and 13 stations across the three corridors. The Delhi Metro Rail Corporation will execute the project. The agreement is a financing milestone. Passenger services depend on completing the works.",
+        "sources": [
+          "pib",
+          "jica",
+          "bs"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "दिल्ली मेट्रो के लिए जापान से ऋण समझौता",
+    "dek": "ऋण की पहली किस्त का समझौता तीन गलियारों वाले प्रस्तावित चरण 5ए के विस्तार के लिए है।",
+    "sections": [
+      {
+        "heading": "विस्तार के लिए वित्तपोषण",
+        "text": "भारत और जापान अंतरराष्ट्रीय सहयोग एजेंसी ने 18 दिसंबर को 111.949 अरब येन के ऋण पर समझौता किया। भारत के वित्त मंत्रालय ने चरण 5ए की अनुमानित लागत करीब ₹12,015 करोड़ बताई है।",
+        "sources": [
+          "jica",
+          "pib",
+          "bs"
+        ]
+      },
+      {
+        "heading": "परियोजना का दायरा",
+        "text": "मंत्रालय ने तीन गलियारों में करीब 16 किलोमीटर और 13 स्टेशनों का उल्लेख किया है। दिल्ली मेट्रो रेल निगम परियोजना पूरी करेगा। समझौते से वित्तपोषण में प्रगति हुई है। यात्री सेवाएँ निर्माण पूरा होने पर निर्भर हैं।",
+        "sources": [
+          "pib",
+          "jica",
+          "bs"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.616Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "804966c8287ed2595c2f65bb857f59cfc657bffa91810cacfaa556e4e2ff5bcc"
+  }
+}

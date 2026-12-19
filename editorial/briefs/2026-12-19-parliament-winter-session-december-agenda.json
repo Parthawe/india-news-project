@@ -1,0 +1,76 @@
+{
+  "slug": "parliament-winter-session-december-agenda",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "prs",
+      "origin": "prs-analysis",
+      "name": "PRS Legislative Research session alert",
+      "url": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+    },
+    {
+      "id": "nie",
+      "origin": "nie-parliament",
+      "name": "The New Indian Express parliamentary reporting",
+      "url": "https://pages.newindianexpress.com/18-12-2026/CUB_TNIE_CHENNAI_18-12-2026.pdf#page=10"
+    },
+    {
+      "id": "gaz",
+      "origin": "gazette-summons",
+      "name": "Gazette of India summons",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278501.pdf"
+    }
+  ],
+  "en": {
+    "topic": "Parliament",
+    "title": "Winter Session lists six new bills",
+    "dek": "Parliament is scheduled to sit from December 21 to 30. Banking governance, GST and anti-doping are among the items listed.",
+    "sections": [
+      {
+        "heading": "A seven-sitting window",
+        "text": "PRS Legislative Research lists seven sittings and six new bills proposed for introduction, consideration and passage. The first batch of supplementary spending demands is due for discussion and a vote.",
+        "sources": [
+          "prs",
+          "gaz"
+        ]
+      },
+      {
+        "heading": "What is on the list",
+        "text": "The proposed measures include three GST amendment bills, reforms to public-sector bank governance, changes to anti-doping law, and an extension of specific legal provisions for Delhi. The final business of either House can change during the session.",
+        "sources": [
+          "prs",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संसद",
+    "title": "शीतकालीन सत्र की सूची में छह नए विधेयक",
+    "dek": "संसद का सत्र 21 से 30 दिसंबर तक प्रस्तावित है। सूची में बैंकिंग प्रशासन, जीएसटी और डोपिंग रोधी कानून से जुड़े विधेयक हैं।",
+    "sections": [
+      {
+        "heading": "सात बैठकों का कार्यक्रम",
+        "text": "पीआरएस लेजिस्लेटिव रिसर्च के अनुसार, सात बैठकों का कार्यक्रम है और छह नए विधेयक पेश करने, उन पर विचार करने और उन्हें पारित करने के लिए सूचीबद्ध हैं। अनुपूरक अनुदान माँगों की पहली खेप पर चर्चा और मतदान होना है।",
+        "sources": [
+          "prs",
+          "gaz"
+        ]
+      },
+      {
+        "heading": "सूची में क्या है",
+        "text": "प्रस्तावों में जीएसटी के तीन संशोधन विधेयक, सार्वजनिक क्षेत्र के बैंकों के प्रशासन में बदलाव, डोपिंग रोधी कानून में संशोधन और दिल्ली से जुड़े कुछ कानूनी प्रावधानों की अवधि बढ़ाना शामिल है। सत्र के दौरान दोनों सदनों का कामकाज बदल सकता है।",
+        "sources": [
+          "prs",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.611Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5f14fa3812cfb9f340cc857214a0b5801f6a32e76c97dbfa99ee94edb6cbab0f"
+  }
+}

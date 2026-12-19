@@ -1,0 +1,76 @@
+{
+  "slug": "vantara-wildlife-inquiry-commission",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "order",
+      "origin": "supreme-court-order",
+      "name": "Supreme Court order via LiveLaw",
+      "url": "https://www.livelaw.in/pdf_upload/2026/12/18/vantar-commission-718247.pdf"
+    },
+    {
+      "id": "law",
+      "origin": "lawlens-court",
+      "name": "LawLens court reporting",
+      "url": "https://lawlens.in/stories/ex-judge-chelameswar-to-lead-nine-member-commission-probing-animal-imports-welfare-and-dea-3b10a03278ec470c85625d133c3f1726/"
+    },
+    {
+      "id": "ll",
+      "origin": "livelaw-court",
+      "name": "LiveLaw courtroom reporting",
+      "url": "https://www.livelaw.in/supreme-court/supreme-court-forms-9-member-commission-to-probe-vantaras-animal-acquisitions-since-sept-2025-welfare-of-animals-563222"
+    }
+  ],
+  "en": {
+    "topic": "Wildlife",
+    "title": "Court orders Vantara wildlife inquiry",
+    "dek": "A nine-member commission will look at animal acquisitions and care at the Jamnagar facilities.",
+    "sections": [
+      {
+        "heading": "The commission’s remit",
+        "text": "The Supreme Court appointed a commission headed by retired Justice Jasti Chelameswar on December 18. It will examine animal acquisitions after September 15, 2025, and welfare and living conditions for animals housed at the facilities.",
+        "sources": [
+          "order",
+          "law"
+        ]
+      },
+      {
+        "heading": "The records it will examine",
+        "text": "The commission’s remit includes animal imports and domestic transfers, quarantine arrangements, veterinary care and mortality records. The court has asked the commission to investigate. Findings on those matters are still to come.",
+        "sources": [
+          "order",
+          "ll"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "वन्यजीव",
+    "title": "सुप्रीम कोर्ट ने वनतारा में जाँच का आदेश दिया",
+    "dek": "नौ सदस्यीय आयोग जामनगर के केंद्रों में जानवरों को लाने और उनकी देखभाल की जाँच करेगा।",
+    "sections": [
+      {
+        "heading": "आयोग का दायरा",
+        "text": "सुप्रीम कोर्ट ने 18 दिसंबर को पूर्व न्यायाधीश जस्ती चेलमेश्वर की अगुवाई में आयोग बनाया। आयोग 15 सितंबर 2025 के बाद केंद्रों में लाए गए जानवरों तथा वहाँ रह रहे जानवरों की देखभाल और रहने की परिस्थितियों की जाँच करेगा।",
+        "sources": [
+          "order",
+          "law"
+        ]
+      },
+      {
+        "heading": "किन अभिलेखों की जाँच होगी",
+        "text": "आयोग के दायरे में जानवरों का आयात और देश के भीतर स्थानांतरण, पृथकवास की व्यवस्था, पशु चिकित्सा और मौतों के रिकॉर्ड शामिल हैं। अदालत ने आयोग को जाँच सौंपी है। उसके निष्कर्ष अभी आने हैं।",
+        "sources": [
+          "order",
+          "ll"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.613Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d45abb85dcfbf97b819fb1f4b3ec5b8294bbebffe98cc3508f1da6782b28634c"
+  }
+}

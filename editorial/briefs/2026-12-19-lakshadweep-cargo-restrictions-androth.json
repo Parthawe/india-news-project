@@ -1,0 +1,76 @@
+{
+  "slug": "lakshadweep-cargo-restrictions-androth",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "on",
+      "origin": "onmanorama-order",
+      "name": "Onmanorama on the Androth order",
+      "url": "https://www.onmanorama.com/news/kerala/2026/12/18/prohibitory-orders-imposed-on-androth-island-after-protest-turns-violent-amid-lakshadweep-cargo-crisis.html"
+    },
+    {
+      "id": "an",
+      "origin": "asianet-malayalam",
+      "name": "Asianet News Malayalam",
+      "url": "https://www.asianetnews.com/local-news/prohibitory-order-in-lakshadweep-androth-island-lakshadweep-food-shortage-crisis-articleshow-hmy7rd7"
+    },
+    {
+      "id": "toi",
+      "origin": "toi-islanders-and-operators",
+      "name": "The Times of India interviews with residents and operators",
+      "url": "https://timesofindia.indiatimes.com/city/kochi/cargo-transport-curbs-trigger-food-shortage-in-lakshadweep/articleshow/136866947.cms"
+    }
+  ],
+  "en": {
+    "topic": "Lakshadweep",
+    "title": "Cargo curbs strain Lakshadweep supplies",
+    "dek": "Residents and vessel operators described supply disruptions. Androth imposed restrictions on public gatherings after a protest.",
+    "sections": [
+      {
+        "heading": "What islanders report",
+        "text": "Lakshadweep residents reported difficulty obtaining groceries and other essentials. Vessel operators told local reporters that shipping restrictions on construction materials also disrupted supplies carried on the same boats. The scale of shortages across the islands has yet to be independently measured.",
+        "sources": [
+          "toi",
+          "on"
+        ]
+      },
+      {
+        "heading": "What changed on Androth",
+        "text": "The executive magistrate’s December 18 order requires prior permission for public gatherings and protests on Androth for 90 days, according to regional reporting. The order followed a protest over the cargo dispute.",
+        "sources": [
+          "on",
+          "an"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "लक्षद्वीप",
+    "title": "माल ढुलाई पर रोक से लक्षद्वीप में आपूर्ति प्रभावित",
+    "dek": "निवासियों और पोत संचालकों ने आपूर्ति में रुकावट की बात कही। एक प्रदर्शन के बाद अंद्रोत में सार्वजनिक जमावड़े पर पाबंदियाँ लगाई गईं।",
+    "sections": [
+      {
+        "heading": "द्वीप के लोग क्या बता रहे हैं",
+        "text": "लक्षद्वीप के निवासियों ने किराने और दूसरी ज़रूरी चीज़ें मिलने में कठिनाई बताई। पोत संचालकों ने स्थानीय पत्रकारों को बताया कि निर्माण सामग्री की ढुलाई पर पाबंदियों का असर उन्हीं नावों पर आने वाले दूसरे सामान पर भी पड़ा। सभी द्वीपों में कमी का स्तर स्वतंत्र रूप से मापा जाना बाकी है।",
+        "sources": [
+          "toi",
+          "on"
+        ]
+      },
+      {
+        "heading": "अंद्रोत में क्या बदला",
+        "text": "क्षेत्रीय रिपोर्टों के अनुसार, कार्यकारी मजिस्ट्रेट के 18 दिसंबर के आदेश में अंद्रोत में 90 दिनों तक सार्वजनिक जमावड़े और प्रदर्शन के लिए पहले से अनुमति लेना ज़रूरी है। माल ढुलाई विवाद को लेकर हुए प्रदर्शन के बाद यह आदेश आया।",
+        "sources": [
+          "on",
+          "an"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:05:33.452Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "708fd3dd60901f006a7846125d4eab2098149589616ba5438253851d660f648b"
+  }
+}
