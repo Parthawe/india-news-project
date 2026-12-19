@@ -1,8 +1,8 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-19T18:50:40.530Z",
-  "collectionCheckedAt": "2026-12-19T18:50:40.530Z",
+  "checkedAt": "2026-12-19T19:48:39.359Z",
+  "collectionCheckedAt": "2026-12-19T19:48:39.359Z",
   "windowStart": "2026-12-14",
   "windowEnd": "2026-12-20",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
@@ -45,7 +45,7 @@
       "assessmentLeaning": null,
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-19T00:00:00.000Z",
-      "newestDatePrecision": "day",
+      "newestDatePrecision": "timestamp",
       "capturedLinks": 860,
       "eligible": false,
       "leaning": null,
@@ -103,7 +103,7 @@
         "bn"
       ],
       "official": false,
-      "healthy": false,
+      "healthy": true,
       "active": false,
       "assessmentLeaning": null,
       "continuousFrom": null,
@@ -113,7 +113,6 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
-        "feed_unavailable",
         "no_recent_observations",
         "editorial_approval_pending",
         "political_position_unassessed",
@@ -249,18 +248,16 @@
         "en"
       ],
       "official": false,
-      "healthy": false,
+      "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
+      "continuousFrom": "2026-12-19T19:48:39.359Z",
       "newestPublishedAt": "2026-12-19T13:08:29.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 47,
-      "eligible": false,
-      "leaning": null,
-      "reasons": [
-        "feed_unavailable"
-      ]
+      "eligible": true,
+      "leaning": "right",
+      "reasons": []
     },
     {
       "publisherGroup": "opindia",
@@ -373,11 +370,11 @@
       "reasons": []
     }
   ],
-  "classified": 6,
+  "classified": 7,
   "cohorts": {
     "left": 4,
     "centre": 0,
-    "right": 2
+    "right": 3
   },
   "evaluations": [
     {
@@ -516,6 +513,7 @@
       "excludedForOpportunity": [],
       "excludedForMonitoring": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -540,7 +538,6 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
-        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "covering_publishers_insufficient"
@@ -591,6 +588,7 @@
       ],
       "excludedForOpportunity": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -599,6 +597,7 @@
       ],
       "excludedForMonitoring": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -619,7 +618,6 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
-        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "wire_origin_review_pending",
