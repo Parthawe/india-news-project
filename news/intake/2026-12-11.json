@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-11",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-19T05:02:13.005Z",
+  "checkedAt": "2026-12-19T08:36:53.437Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -1170,7 +1170,7 @@
       "kind": "reporting",
       "publishedAt": "2026-12-11T07:27:30.000Z",
       "firstSeenAt": "2026-12-11T12:00:18.894Z",
-      "lastSeenAt": "2026-12-19T05:02:13.005Z",
+      "lastSeenAt": "2026-12-19T08:36:53.437Z",
       "headlineSha256": "f914eef18784489b31bd4df5c23a8f077fa64d668683b28cf485bd7a4094084b",
       "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
       "licenseUrl": "https://www.isignal.in/feeds.xml",

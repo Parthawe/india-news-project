@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-11-19",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-19T05:02:13.005Z",
+  "checkedAt": "2026-12-19T08:36:53.437Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -10,12 +10,11 @@
     "ranking": "none"
   },
   "counts": {
-    "links": 6,
-    "shortfall": 94,
-    "publishers": 3,
+    "links": 4,
+    "shortfall": 96,
+    "publishers": 2,
     "languages": [
-      "en",
-      "hi"
+      "en"
     ],
     "fullTextAnalyses": 0,
     "transcriptAnalyses": 0
@@ -113,52 +112,6 @@
       "bodyRetrieved": false,
       "reviewStatus": "unreviewed",
       "sourceFeed": "https://www.isignal.in/feeds.xml"
-    },
-    {
-      "id": "report-773c5abb961c3039e909fdd2",
-      "url": "https://hindi.mongabay.com/2026/11/19/artificial-light-at-night-alters-foraging-behaviour-in-kites/",
-      "title": "कृत्रिम रोशनी बदल रही है चीलों के भोजन तलाशने की आदतें",
-      "author": "Nikhil Sreekandan",
-      "sourceId": "mongabay-hi",
-      "publisher": "Mongabay हिन्दी",
-      "publisherGroup": "mongabay",
-      "language": "hi",
-      "kind": "reporting",
-      "publishedAt": "2026-11-19T08:00:06.000Z",
-      "firstSeenAt": "2026-12-19T05:02:13.005Z",
-      "lastSeenAt": "2026-12-19T05:02:13.005Z",
-      "headlineSha256": "fd2e6a9dc4ea8e0bb1018a6daa49d56655bd96fb8b39cf332409c22e3dfc9256",
-      "license": "CC BY-ND 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
-      "permissionUrl": "https://india.mongabay.com/about/",
-      "datePrecision": "timestamp",
-      "materialExamined": "feed_headline_and_publication_metadata",
-      "bodyRetrieved": false,
-      "reviewStatus": "unreviewed",
-      "sourceFeed": "https://hindi.mongabay.com/feed/"
-    },
-    {
-      "id": "report-e80248e669db0ed655479b93",
-      "url": "https://idronline.org/article/perspectives/someone-always-asks-why-are-you-saving-animals-while-humans-are-suffering/",
-      "title": "‘Someone always asks, why are you saving animals while humans are suffering?’",
-      "author": "Jasmine Bal",
-      "sourceId": "idr-en",
-      "publisher": "India Development Review",
-      "publisherGroup": "idr",
-      "language": "en",
-      "kind": "reporting",
-      "publishedAt": "2026-11-19T06:00:00.000Z",
-      "firstSeenAt": "2026-11-26T16:32:14.081Z",
-      "lastSeenAt": "2026-11-29T21:43:41.986Z",
-      "headlineSha256": "dafd3d8b0c8cb61b8334b32c3f76d13df6cc6df33398fc8eff6bf6b538e8db0d",
-      "license": "CC BY-SA 4.0; publisher guidelines apply",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "permissionUrl": "https://idronline.org/republishing-guidelines/",
-      "datePrecision": "timestamp",
-      "materialExamined": "feed_headline_and_publication_metadata",
-      "bodyRetrieved": false,
-      "reviewStatus": "unreviewed",
-      "sourceFeed": "https://idronline.org/feed/"
     }
   ],
   "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
