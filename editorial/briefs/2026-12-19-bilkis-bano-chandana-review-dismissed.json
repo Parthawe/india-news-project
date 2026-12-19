@@ -1,0 +1,70 @@
+{
+  "slug": "bilkis-bano-chandana-review-dismissed",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti-court",
+      "name": "Press Trust of India via The Week",
+      "url": "https://www.theweek.in/wire-updates/national/2026/12/18/sc-dismisses-convict-chandana-s-review-petition-in-bilkis-bano-case.amp.html"
+    },
+    {
+      "id": "ndtv",
+      "origin": "ndtv-court",
+      "name": "NDTV India’s court reporting",
+      "url": "https://ndtv.in/india/supreme-court-dismisses-plea-by-bilkis-bano-case-convict-ramesh-chandana-refuses-urgent-hearing-12481925"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Court rejects Bilkis case review plea",
+    "dek": "The Supreme Court dismissed Ramesh Chandana’s request to reconsider its earlier refusal to interfere with his conviction.",
+    "sections": [
+      {
+        "heading": "What the order says",
+        "text": "The court rejected the review petition in an order dated December 9 and reported on December 18. It found that Chandana had offered no satisfactory explanation for a delay of 1,431 days. It also found no ground to reopen its earlier decision on the merits.",
+        "sources": [
+          "pti",
+          "ndtv"
+        ]
+      },
+      {
+        "heading": "The scope of the decision",
+        "text": "Chandana sought review of the Supreme Court’s January 2022 order declining to interfere with the Bombay High Court judgment upholding his conviction. The dismissal leaves that decision in place.",
+        "sources": [
+          "pti",
+          "ndtv"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "बिलकिस बानो मामले में पुनर्विचार याचिका खारिज",
+    "dek": "सुप्रीम कोर्ट ने रमेश चंदाना की उस याचिका को खारिज किया जिसमें दोषसिद्धि में दखल न देने के पुराने फैसले पर पुनर्विचार माँगा गया था।",
+    "sections": [
+      {
+        "heading": "आदेश में क्या कहा गया",
+        "text": "अदालत ने 9 दिसंबर के आदेश में पुनर्विचार याचिका खारिज की। आदेश की खबर 18 दिसंबर को आई। अदालत ने कहा कि चंदाना ने 1,431 दिनों की देरी की संतोषजनक वजह नहीं बताई। अदालत को मामले के गुण-दोष पर भी पुराना फैसला फिर खोलने का आधार नहीं मिला।",
+        "sources": [
+          "pti",
+          "ndtv"
+        ]
+      },
+      {
+        "heading": "फैसले का दायरा",
+        "text": "चंदाना ने सुप्रीम कोर्ट के जनवरी 2022 के आदेश पर पुनर्विचार माँगा था। उस आदेश में अदालत ने दोषसिद्धि कायम रखने के बॉम्बे हाई कोर्ट के फैसले में दखल देने से इनकार किया था। याचिका खारिज होने से पुराना फैसला कायम है।",
+        "sources": [
+          "pti",
+          "ndtv"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.614Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "ead808fea197b809ddd0973f690950d0f036ec68acf0a2e8646383531f48eff5"
+  }
+}

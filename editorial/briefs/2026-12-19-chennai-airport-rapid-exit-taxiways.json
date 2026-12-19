@@ -1,0 +1,70 @@
+{
+  "slug": "chennai-airport-rapid-exit-taxiways",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "dt",
+      "origin": "dt-airport-reporting",
+      "name": "DT Next’s Chennai reporting",
+      "url": "https://www.dtnext.in/news/chennai/chennai-airport-to-add-11-new-taxiways-at-rs-480-crore-423-acres-of-kolapakkam-land-being-cleared"
+    },
+    {
+      "id": "toi",
+      "origin": "toi-site-reporting",
+      "name": "The Times of India from Chennai",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/chennai-airport-steps-up-work-on-rets-to-raise-aircraft-movement-to-45-an-hour/amp_articleshow/136708466.cms"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Chennai airport plans 11 taxiways",
+    "dek": "The ₹480-crore project is intended to let aircraft clear the runways faster. Local reports agree on the scope and differ on timing.",
+    "sections": [
+      {
+        "heading": "Where the work will happen",
+        "text": "Chennai Airport is adding eight rapid-exit taxiways along the main runway and three along the second runway. DT Next reported that construction had begun on two of them. The Times of India separately reported activity at Kolapakkam to support construction.",
+        "sources": [
+          "dt",
+          "toi"
+        ]
+      },
+      {
+        "heading": "How the changes could help",
+        "text": "Rapid exits let a landed aircraft leave the runway sooner. That can free space for the next arrival or departure. A completion date and actual capacity gains still depend on construction and operations.",
+        "sources": [
+          "dt",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "चेन्नई हवाई अड्डे पर 11 टैक्सीवे की योजना",
+    "dek": "₹480 करोड़ की परियोजना का उद्देश्य विमानों को रनवे से जल्दी बाहर निकलने देना है। स्थानीय रिपोर्टों में काम का दायरा एक जैसा है और समयसीमा अलग बताई गई है।",
+    "sections": [
+      {
+        "heading": "काम कहाँ होगा",
+        "text": "चेन्नई हवाई अड्डे पर मुख्य रनवे के लिए आठ और दूसरे रनवे के लिए तीन तेज़ निकास टैक्सीवे जोड़े जा रहे हैं। डीटी नेक्स्ट के मुताबिक, दो पर निर्माण शुरू हो चुका है। टाइम्स ऑफ इंडिया ने निर्माण की तैयारी के लिए कोलपक्कम में चल रहे काम की अलग से रिपोर्ट दी।",
+        "sources": [
+          "dt",
+          "toi"
+        ]
+      },
+      {
+        "heading": "बदलाव से क्या मदद मिल सकती है",
+        "text": "तेज़ निकास से उतर चुका विमान रनवे जल्दी छोड़ सकता है। इससे अगली उड़ान के उतरने या रवाना होने के लिए जगह मिलती है। काम पूरा होने की तारीख और क्षमता में वास्तविक बढ़ोतरी निर्माण और संचालन पर निर्भर है।",
+        "sources": [
+          "dt",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.612Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "ed9f63a26a661170fd2d946c90a36ec9a1b67cc3f5eae1eac01112247bd0a08d"
+  }
+}

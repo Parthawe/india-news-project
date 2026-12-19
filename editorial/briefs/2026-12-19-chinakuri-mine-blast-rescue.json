@@ -1,0 +1,76 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap-site",
+      "name": "Associated Press from Chinakuri",
+      "url": "https://apnews.com/article/ac731228e358c4618576d9e6d4d056ce"
+    },
+    {
+      "id": "iex",
+      "origin": "express-site",
+      "name": "The Indian Express from Asansol",
+      "url": "https://indianexpress.com/article/cities/kolkata/asansol-mine-blast-ventilation-fan-glitch-toxic-gas-stall-rescue-ops-11012054/"
+    },
+    {
+      "id": "bs",
+      "origin": "ecl-evening-bulletin",
+      "name": "Business Standard on the Eastern Coalfields bulletin",
+      "url": "https://www.business-standard.com/amp/india-news/chinakuri-mine-rescue-resumes-after-ventilation-repairs-toll-rises-to-42-126121801298_1.html?isa=yes"
+    }
+  ],
+  "en": {
+    "topic": "West Bengal",
+    "title": "Chinakuri mine toll rises to 42",
+    "dek": "Rescue teams resumed work on December 18 after a ventilation repair. The search continued for workers still unaccounted for.",
+    "sections": [
+      {
+        "heading": "What mine officials reported",
+        "text": "Eastern Coalfields said on Friday that teams had brought 23 bodies to the surface and identified the locations of 19 others still underground. That brought the reported death toll after the December 13 blast near Asansol to 42.",
+        "sources": [
+          "ap",
+          "bs"
+        ]
+      },
+      {
+        "heading": "Rescue resumed Friday evening",
+        "text": "The Indian Express reported that a ventilation fan malfunction had interrupted rescue operations for nearly 12 hours. The teams returned after repairs. Published estimates of workers still missing varied as the search continued.",
+        "sources": [
+          "iex",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "पश्चिम बंगाल",
+    "title": "चिनाकुड़ी खदान हादसे में मृतक संख्या 42 हुई",
+    "dek": "हवा पहुँचाने वाली व्यवस्था की मरम्मत के बाद 18 दिसंबर को बचाव कार्य फिर शुरू हुआ। लापता श्रमिकों की तलाश जारी रही।",
+    "sections": [
+      {
+        "heading": "खदान अधिकारियों ने क्या बताया",
+        "text": "ईस्टर्न कोलफील्ड्स ने शुक्रवार को बताया कि बचाव दल 23 शव बाहर ला चुके हैं और खदान के अंदर 19 अन्य शवों की जगह का पता लगा चुके हैं। आसनसोल के पास 13 दिसंबर के विस्फोट में मृतकों की बताई गई संख्या इस तरह 42 हो गई।",
+        "sources": [
+          "ap",
+          "bs"
+        ]
+      },
+      {
+        "heading": "शुक्रवार शाम को बचाव फिर शुरू हुआ",
+        "text": "इंडियन एक्सप्रेस के अनुसार, हवा पहुँचाने वाला पंखा खराब होने से बचाव कार्य करीब 12 घंटे रुका रहा। मरम्मत के बाद दल वापस गए। तलाश के दौरान लापता श्रमिकों की संख्या के अलग-अलग अनुमान सामने आए।",
+        "sources": [
+          "iex",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.617Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "68169837d3b39d8284681c7e86beca43175b94b9db6ee4f41fd4c7f86c967dfe"
+  }
+}

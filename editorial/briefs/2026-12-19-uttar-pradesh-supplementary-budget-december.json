@@ -1,0 +1,70 @@
+{
+  "slug": "uttar-pradesh-supplementary-budget-december",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "nie",
+      "origin": "nie-assembly",
+      "name": "The New Indian Express Assembly reporting",
+      "url": "https://www.newindianexpress.com/amp/story/states/uttar-pradesh/2026/Dec/18/cm-yogi-presents-rs-80k-crore-supplementary-budget"
+    },
+    {
+      "id": "jagran",
+      "origin": "jagran-lucknow",
+      "name": "Dainik Jagran’s Lucknow reporting",
+      "url": "https://www.jagran.com/uttar-pradesh/lucknow-city-up-supplementary-budget-60325-cr-for-cm-kamal-yojana-40471841.html"
+    }
+  ],
+  "en": {
+    "topic": "State budget",
+    "title": "Uttar Pradesh passes extra spending",
+    "dek": "The Assembly passed supplementary demands of about ₹80,447 crore. The largest allocation is for the state’s new women’s assistance scheme.",
+    "sections": [
+      {
+        "heading": "What was approved",
+        "text": "The Uttar Pradesh Assembly passed the second supplementary demands for 2026–27 by voice vote on December 17. The package earmarks ₹60,325 crore for the CM Kamal Yojana, according to Assembly and regional reporting.",
+        "sources": [
+          "nie",
+          "jagran"
+        ]
+      },
+      {
+        "heading": "From allocation to payment",
+        "text": "A supplementary budget adds spending authority during the financial year. The allocation identifies how much the state has set aside. Individual eligibility, enrolment and payment dates depend on how the scheme is administered.",
+        "sources": [
+          "nie",
+          "jagran"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "राज्य बजट",
+    "title": "उत्तर प्रदेश विधानसभा ने अतिरिक्त खर्च मंजूर किया",
+    "dek": "विधानसभा ने करीब ₹80,447 करोड़ की अनुपूरक माँगें पारित कीं। सबसे बड़ा आवंटन महिलाओं के लिए राज्य की नई सहायता योजना को मिला है।",
+    "sections": [
+      {
+        "heading": "क्या मंजूर हुआ",
+        "text": "उत्तर प्रदेश विधानसभा ने 17 दिसंबर को 2026–27 की दूसरी अनुपूरक माँगें ध्वनिमत से पारित कीं। विधानसभा और स्थानीय रिपोर्टिंग के मुताबिक, इसमें सीएम कमल योजना के लिए ₹60,325 करोड़ रखे गए हैं।",
+        "sources": [
+          "nie",
+          "jagran"
+        ]
+      },
+      {
+        "heading": "आवंटन से भुगतान तक",
+        "text": "अनुपूरक बजट वित्त वर्ष के दौरान अतिरिक्त खर्च की अनुमति देता है। आवंटन से पता चलता है कि राज्य ने कितनी रकम रखी है। व्यक्तिगत पात्रता, पंजीकरण और भुगतान की तारीखें योजना के क्रियान्वयन पर निर्भर हैं।",
+        "sources": [
+          "nie",
+          "jagran"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.610Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "df3606d7681ef7b96b7479d4dc572e91f4bab4658f2e7fe45e13271e927f7ce3"
+  }
+}

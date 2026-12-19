@@ -1,0 +1,70 @@
+{
+  "slug": "special-educators-general-tet-ruling",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "sc",
+      "origin": "supreme-court-judgment",
+      "name": "Supreme Court judgment",
+      "url": "https://api.sci.gov.in/supremecourt/2016/6641/6641_2016_7_1501_77231_Judgement_16-Dec-2026.pdf"
+    },
+    {
+      "id": "news",
+      "origin": "aglasem-reporting",
+      "name": "AglaSem education reporting",
+      "url": "https://news.aglasem.com/supreme-court-tet-not-mandatory-special-educators-rci/"
+    }
+  ],
+  "en": {
+    "topic": "Education",
+    "title": "Court clarifies special educator hiring",
+    "dek": "The Supreme Court held that the general Teacher Eligibility Test is unnecessary as an additional condition for eligible special educators.",
+    "sections": [
+      {
+        "heading": "Which qualifications apply",
+        "text": "In a December 16 judgment, the court dealt with recruitment of special educators for children with disabilities. It held that candidates with the required Rehabilitation Council of India qualification and registration need no general Teacher Eligibility Test as a further condition for these roles.",
+        "sources": [
+          "sc",
+          "news"
+        ]
+      },
+      {
+        "heading": "A ruling with national scope",
+        "text": "The issue arose from recruitment in Madhya Pradesh. The court said the legal position applies across states and union territories. It separately discussed the Rehabilitation Council’s work on a specialised assessment. Applicants still need to meet the applicable requirements for the post.",
+        "sources": [
+          "sc",
+          "news"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "शिक्षा",
+    "title": "विशेष शिक्षकों की भर्ती पर सुप्रीम कोर्ट का फैसला",
+    "dek": "सुप्रीम कोर्ट ने कहा कि पात्र विशेष शिक्षकों के लिए सामान्य शिक्षक पात्रता परीक्षा अतिरिक्त शर्त के तौर पर ज़रूरी नहीं है।",
+    "sections": [
+      {
+        "heading": "कौन-सी योग्यता लागू है",
+        "text": "16 दिसंबर के फैसले में अदालत ने दिव्यांग बच्चों के विशेष शिक्षकों की भर्ती पर विचार किया। उसने कहा कि इन पदों के लिए भारतीय पुनर्वास परिषद की ज़रूरी योग्यता और पंजीकरण वाले उम्मीदवारों से सामान्य शिक्षक पात्रता परीक्षा अतिरिक्त शर्त के तौर पर नहीं माँगी जा सकती।",
+        "sources": [
+          "sc",
+          "news"
+        ]
+      },
+      {
+        "heading": "देश भर में लागू फैसला",
+        "text": "सवाल मध्य प्रदेश की भर्ती से उठा था। अदालत ने कहा कि उसकी कानूनी व्याख्या राज्यों और केंद्रशासित प्रदेशों में लागू है। उसने पुनर्वास परिषद की अलग विशेष परीक्षा पर चल रहे काम का भी ज़िक्र किया। आवेदकों को पद की लागू शर्तें अब भी पूरी करनी होंगी।",
+        "sources": [
+          "sc",
+          "news"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.615Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e4a48d784edbb12666a63152644f15c7a7c7c3179e7ecc3dd8e2fc2d432d1e55"
+  }
+}

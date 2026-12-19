@@ -1,0 +1,70 @@
+{
+  "slug": "sambhal-mosque-survey-objections",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "ll",
+      "origin": "livelaw-court",
+      "name": "LiveLaw court reporting",
+      "url": "https://www.livelaw.in/amp/top-stories/sambhal-mosque-dispute-supreme-court-asks-trial-court-to-hear-objections-to-commissioners-report-decide-plaint-rejection-plea-563137"
+    },
+    {
+      "id": "ht",
+      "origin": "ht-court",
+      "name": "Hindustan Times court reporting",
+      "url": "https://www.hindustantimes.com/india-news/sc-asks-sambhal-court-to-decide-objections-to-mosque-survey-maintainability-of-hindu-suit-shahi-jama-masjid-101797572341110.html"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Sambhal court to hear survey objections",
+    "dek": "The Supreme Court left the survey appointment in place and instructed the trial court to hear the parties before acting on the report.",
+    "sections": [
+      {
+        "heading": "What the court directed",
+        "text": "On December 18 the Supreme Court disposed of appeals by the Shahi Jama Masjid management committee challenging the appointment of a survey commissioner. The survey had been ordered in November 2024 without notice to the committee. The trial court must give both sides an opportunity to object to the report.",
+        "sources": [
+          "ll",
+          "ht"
+        ]
+      },
+      {
+        "heading": "The civil suit is still before the trial court",
+        "text": "The trial court must also decide the committee’s application to reject the suit on its own merits. The Supreme Court’s directions deal with procedure. The underlying claims about the site have yet to be decided in the suit.",
+        "sources": [
+          "ll",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "संभल की अदालत सर्वे पर आपत्तियाँ सुनेगी",
+    "dek": "सुप्रीम कोर्ट ने सर्वे आयुक्त की नियुक्ति कायम रखी और निचली अदालत को रिपोर्ट पर कार्रवाई से पहले पक्षों को सुनने का निर्देश दिया।",
+    "sections": [
+      {
+        "heading": "अदालत ने क्या निर्देश दिया",
+        "text": "सुप्रीम कोर्ट ने 18 दिसंबर को सर्वे आयुक्त की नियुक्ति के खिलाफ शाही जामा मस्जिद प्रबंधन समिति की अपीलों का निपटारा किया। नवंबर 2024 में समिति को सूचना दिए बिना सर्वे का आदेश हुआ था। निचली अदालत को रिपोर्ट पर दोनों पक्षों को आपत्ति दर्ज करने का मौका देना होगा।",
+        "sources": [
+          "ll",
+          "ht"
+        ]
+      },
+      {
+        "heading": "दीवानी मुकदमा निचली अदालत में है",
+        "text": "निचली अदालत को मुकदमा खारिज करने की समिति की अर्जी पर भी उसके गुण-दोष के आधार पर फैसला करना है। सुप्रीम कोर्ट के निर्देश प्रक्रिया से जुड़े हैं। स्थल के बारे में मूल दावों पर मुकदमे में फैसला होना बाकी है।",
+        "sources": [
+          "ll",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.609Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "7fa4856a320dd9914d951bb3e92dd5613b32287f2b619a5103f520545ddaede5"
+  }
+}

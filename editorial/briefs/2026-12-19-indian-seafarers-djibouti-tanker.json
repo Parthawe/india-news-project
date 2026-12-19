@@ -1,0 +1,78 @@
+{
+  "slug": "indian-seafarers-djibouti-tanker",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "uk",
+      "origin": "maritime-advisory",
+      "name": "UK Maritime Trade Operations revised advisory",
+      "url": "https://www.ukmto.org/-/media/ukmto/products/jmic_advisory_update_123_final_17-dec-2026.pdf?rev=e11b71789b504eff8a04b20eba691455"
+    },
+    {
+      "id": "ap",
+      "origin": "ap-djibouti-reporting",
+      "name": "Associated Press follow-up",
+      "url": "https://apnews.com/article/fade43a9ffd568495b5039172e8136f8"
+    },
+    {
+      "id": "dd",
+      "origin": "india-mea-statement",
+      "name": "DD India reporting on the foreign ministry statement",
+      "url": "https://ddindia.co.in/2026/12/two-indians-feared-missing-after-attack-on-commercial-vessel-off-djibouti-coast-mea/"
+    }
+  ],
+  "en": {
+    "topic": "Maritime safety",
+    "title": "Tanker afloat off Djibouti",
+    "dek": "A revised maritime advisory says the MT Lilac remained afloat and on fire. India said two nationals aboard were feared missing.",
+    "sections": [
+      {
+        "heading": "Correction and revised status",
+        "text": "An earlier version of this article said the MT Lilac had sunk. UK Maritime Trade Operations revised its account after receiving a report that the vessel remained afloat. The Associated Press reported the revision on December 18. The tanker was still on fire.",
+        "sources": [
+          "uk",
+          "ap"
+        ]
+      },
+      {
+        "heading": "The search",
+        "text": "India’s foreign ministry said two of the 12 Indian nationals aboard were feared missing. Djibouti reported 19 people rescued and seven missing among those aboard. The maritime advisory put the number of crew members missing at four. The reports may count people aboard differently.",
+        "sources": [
+          "dd",
+          "ap",
+          "uk"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "समुद्री सुरक्षा",
+    "title": "जिबूती के पास टैंकर अब भी समुद्र में तैर रहा है",
+    "dek": "संशोधित समुद्री सूचना में एमटी लाइलैक के पानी पर बने रहने और उसमें आग लगे होने की बात कही गई। भारत ने अपने दो नागरिकों के लापता होने की आशंका जताई।",
+    "sections": [
+      {
+        "heading": "सुधार और नई जानकारी",
+        "text": "इस लेख के पिछले संस्करण में कहा गया था कि एमटी लाइलैक डूब गया था। जहाज़ के अब भी पानी पर बने रहने की सूचना मिलने के बाद यूके मैरीटाइम ट्रेड ऑपरेशंस ने अपनी जानकारी संशोधित की। एसोसिएटेड प्रेस ने 18 दिसंबर को इस बदलाव की रिपोर्ट दी। टैंकर में आग अब भी लगी थी।",
+        "sources": [
+          "uk",
+          "ap"
+        ]
+      },
+      {
+        "heading": "तलाश",
+        "text": "भारत के विदेश मंत्रालय ने कहा कि जहाज़ पर सवार 12 भारतीय नागरिकों में से दो के लापता होने की आशंका है। जिबूती के अनुसार, सवार लोगों में से 19 को बचाया गया और सात लापता हैं। समुद्री सूचना में चालक दल के चार सदस्य लापता बताए गए। दोनों सूचनाओं में सवार लोगों की गिनती का आधार अलग हो सकता है।",
+        "sources": [
+          "dd",
+          "ap",
+          "uk"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:02:26.607Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "073724176e009f0795cd43148f5eeb592813113b8da195b17125dc27de958a76"
+  }
+}
