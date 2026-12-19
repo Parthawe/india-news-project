@@ -1,0 +1,70 @@
+{
+  "slug": "tenkasi-bird-flu-advisory",
+  "date": "2026-12-19",
+  "sources": [
+    {
+      "id": "abp",
+      "origin": "abp-tenkasi-reporting",
+      "name": "ABP Nadu local reporting",
+      "url": "https://tamil.abplive.com/news/tamil-nadu/tenkasi-bird-flu-collector-warning-influenza-type-a-virus-h5n1-282196/amp"
+    },
+    {
+      "id": "ians",
+      "origin": "district-advisory",
+      "name": "IANS via DT Next on the district advisory",
+      "url": "https://www.dtnext.in/amp/story/news/tamilnadu/bird-flu-alert-in-tenkasi-public-urged-to-follow-precautionary-measures"
+    }
+  ],
+  "en": {
+    "topic": "Public health",
+    "title": "Tenkasi issues bird flu advisory",
+    "dek": "The Tamil Nadu district asked residents to report unusual bird deaths and avoid handling sick or dead birds.",
+    "sections": [
+      {
+        "heading": "Why the district issued advice",
+        "text": "Local Tamil reporting noted dead crows in Sambavar Vadakarai. District Collector Monika Rana asked residents to tell health, animal husbandry or local officials about unusual bird deaths. The district said its teams were monitoring the situation.",
+        "sources": [
+          "abp",
+          "ians"
+        ]
+      },
+      {
+        "heading": "What the reports establish",
+        "text": "The advisory describes precautions and tells people with health concerns to seek care at a government health facility. The available reports of the advisory identify no confirmed infection in people or birds in the district.",
+        "sources": [
+          "ians",
+          "abp"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन स्वास्थ्य",
+    "title": "तेनकाशी ने बर्ड फ्लू पर सतर्कता सूचना जारी की",
+    "dek": "तमिलनाडु के इस ज़िले ने लोगों से पक्षियों की असामान्य मौतों की सूचना देने और बीमार या मरे पक्षियों को छूने से बचने को कहा है।",
+    "sections": [
+      {
+        "heading": "ज़िले ने सूचना क्यों जारी की",
+        "text": "स्थानीय तमिल रिपोर्टिंग के मुताबिक, सांबवर वडकरै में कुछ कौवे मरे पाए गए। ज़िलाधिकारी मोनिका राणा ने लोगों से कहा कि पक्षियों की असामान्य मौत की सूचना स्वास्थ्य विभाग, पशुपालन विभाग या स्थानीय अधिकारियों को दें। ज़िला प्रशासन ने कहा कि उसकी टीमें स्थिति पर नज़र रख रही हैं।",
+        "sources": [
+          "abp",
+          "ians"
+        ]
+      },
+      {
+        "heading": "रिपोर्टों से क्या पता चलता है",
+        "text": "सूचना में सावधानियाँ बताई गई हैं और स्वास्थ्य संबंधी चिंता होने पर सरकारी स्वास्थ्य केंद्र जाने को कहा गया है। इस सूचना पर उपलब्ध रिपोर्टों में ज़िले में किसी व्यक्ति या पक्षी में संक्रमण की पुष्टि का ज़िक्र नहीं है।",
+        "sources": [
+          "ians",
+          "abp"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-19T03:03:47.153Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f26ddd8aac545ae2d19305c969b2c01f1e475c106880c680ec5854036ee540f1"
+  }
+}
