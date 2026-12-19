@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-19T14:39:56.048Z",
-  "collectionCheckedAt": "2026-12-19T14:39:56.048Z",
+  "checkedAt": "2026-12-19T15:52:58.453Z",
+  "collectionCheckedAt": "2026-12-19T15:52:58.453Z",
   "windowStart": "2026-12-13",
   "windowEnd": "2026-12-19",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 1419,
+  "capturedLinks": 1440,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -46,7 +46,7 @@
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-19T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 970,
+      "capturedLinks": 985,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -229,10 +229,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
-      "newestPublishedAt": "2026-12-19T14:30:02.000Z",
+      "continuousFrom": "2026-12-19T15:52:58.453Z",
+      "newestPublishedAt": "2026-12-19T15:50:43.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 140,
+      "capturedLinks": 144,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -274,9 +274,9 @@
       "active": true,
       "assessmentLeaning": "right",
       "continuousFrom": "2026-12-19T14:39:56.048Z",
-      "newestPublishedAt": "2026-12-19T11:46:49.000Z",
+      "newestPublishedAt": "2026-12-19T15:01:51.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 35,
+      "capturedLinks": 36,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -296,9 +296,9 @@
       "active": true,
       "assessmentLeaning": "left",
       "continuousFrom": "2026-12-19T14:39:56.048Z",
-      "newestPublishedAt": "2026-12-19T14:01:49.000Z",
+      "newestPublishedAt": "2026-12-19T15:00:01.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 149,
+      "capturedLinks": 150,
       "eligible": true,
       "leaning": "left",
       "reasons": []
