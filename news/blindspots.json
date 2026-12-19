@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-19T15:52:58.453Z",
-  "collectionCheckedAt": "2026-12-19T15:52:58.453Z",
-  "windowStart": "2026-12-13",
-  "windowEnd": "2026-12-19",
+  "checkedAt": "2026-12-19T18:50:40.530Z",
+  "collectionCheckedAt": "2026-12-19T18:50:40.530Z",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2026-12-20",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 1440,
+  "capturedLinks": 1275,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -46,7 +46,7 @@
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-19T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 985,
+      "capturedLinks": 860,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -103,7 +103,7 @@
         "bn"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": false,
       "assessmentLeaning": null,
       "continuousFrom": null,
@@ -113,6 +113,7 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "feed_unavailable",
         "no_recent_observations",
         "editorial_approval_pending",
         "political_position_unassessed",
@@ -141,7 +142,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-12-19T14:39:56.048Z",
+      "continuousFrom": "2026-12-19T18:50:40.530Z",
       "newestPublishedAt": "2026-12-18T09:30:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 10,
@@ -165,7 +166,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": null,
-      "continuousFrom": "2026-12-19T14:39:56.048Z",
+      "continuousFrom": "2026-12-19T18:50:40.530Z",
       "newestPublishedAt": "2026-12-17T00:30:01.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 1,
@@ -229,10 +230,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-19T15:52:58.453Z",
-      "newestPublishedAt": "2026-12-19T15:50:43.000Z",
+      "continuousFrom": "2026-12-19T18:50:40.530Z",
+      "newestPublishedAt": "2026-12-19T18:10:11.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 144,
+      "capturedLinks": 128,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -248,16 +249,18 @@
         "en"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-19T14:39:56.048Z",
+      "continuousFrom": null,
       "newestPublishedAt": "2026-12-19T13:08:29.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 50,
-      "eligible": true,
-      "leaning": "right",
-      "reasons": []
+      "capturedLinks": 47,
+      "eligible": false,
+      "leaning": null,
+      "reasons": [
+        "feed_unavailable"
+      ]
     },
     {
       "publisherGroup": "opindia",
@@ -273,10 +276,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": "2026-12-19T14:39:56.048Z",
+      "continuousFrom": "2026-12-19T18:50:40.530Z",
       "newestPublishedAt": "2026-12-19T15:01:51.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 36,
+      "capturedLinks": 32,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -295,10 +298,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-19T14:39:56.048Z",
-      "newestPublishedAt": "2026-12-19T15:00:01.000Z",
+      "continuousFrom": "2026-12-19T18:50:40.530Z",
+      "newestPublishedAt": "2026-12-19T16:30:00.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 150,
+      "capturedLinks": 133,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -318,7 +321,7 @@
       "active": true,
       "assessmentLeaning": "left",
       "continuousFrom": null,
-      "newestPublishedAt": "2026-12-12T18:30:00.000Z",
+      "newestPublishedAt": "2026-12-19T18:30:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 9,
       "eligible": true,
@@ -339,7 +342,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-19T14:39:56.048Z",
+      "continuousFrom": "2026-12-19T18:50:40.530Z",
       "newestPublishedAt": "2026-12-18T11:27:32.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 13,
@@ -361,7 +364,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "left",
-      "continuousFrom": "2026-12-19T14:39:56.048Z",
+      "continuousFrom": "2026-12-19T18:50:40.530Z",
       "newestPublishedAt": "2026-12-14T09:25:00.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 25,
@@ -370,11 +373,11 @@
       "reasons": []
     }
   ],
-  "classified": 7,
+  "classified": 6,
   "cohorts": {
     "left": 4,
     "centre": 0,
-    "right": 3
+    "right": 2
   },
   "evaluations": [
     {
@@ -513,7 +516,6 @@
       "excludedForOpportunity": [],
       "excludedForMonitoring": [
         "organiser",
-        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -526,18 +528,7 @@
         "right": 0,
         "unassessed": 0
       },
-      "unreviewedMatches": [
-        {
-          "url": "https://tfipost.com/2026/12/supreme-court-restricts-flag-hoisting-near-sacred-deepathoon-pillar-in-tamil-nadu-temple-dargah-dispute/",
-          "title": "Supreme Court Restricts Flag Hoisting Near Sacred Deepathoon Pillar in Tamil Nadu Temple-Dargah Dispute",
-          "publisherGroup": "tfipost"
-        },
-        {
-          "url": "https://peoplesdemocracy.in/2026/1213_pd/lamp-flag-after-modi%E2%80%99s-visit-thiruparankundram-being-readied-another-ayodhya",
-          "title": "From Lamp to Flag: After Modi’s Visit, Thiruparankundram Being Readied as \"Another Ayodhya\"",
-          "publisherGroup": "peoples-democracy"
-        }
-      ],
+      "unreviewedMatches": [],
       "unmonitoredReferenceUrls": [
         "https://organiser.org/2026/11/26/429162/politics/rss-urges-tamil-nadu-govt-to-respect-peoples-legitimate-wishes-recognised-by-sc-in-thiruparankundram-deepam-issue/",
         "https://organiser.org/2026/11/26/429062/bharat/tamil-nadu/apology-cannot-undo-court-contempt-hindu-munnani-seeks-action-against-madurai-collector-thiruparankundram-deepam/",
@@ -549,9 +540,9 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
+        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
-        "unreviewed_event_matches",
         "covering_publishers_insufficient"
       ],
       "coverage": {
@@ -600,7 +591,6 @@
       ],
       "excludedForOpportunity": [
         "organiser",
-        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -609,7 +599,6 @@
       ],
       "excludedForMonitoring": [
         "organiser",
-        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -630,6 +619,7 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
+        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "wire_origin_review_pending",
