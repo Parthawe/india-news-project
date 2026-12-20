@@ -1,0 +1,76 @@
+{
+  "slug": "denmark-court-holck-extradition",
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "id": "court",
+      "origin": "danish-court",
+      "name": "Eastern High Court of Denmark",
+      "url": "https://domstoldk.euwest01.umbraco.io/oestrelandsret/aktuelt/2026/12/ikke-udlevering-til-strafforfoelgning-i-indien/"
+    },
+    {
+      "id": "ritz",
+      "origin": "ritzau-court",
+      "name": "Ritzau court reporting",
+      "url": "https://ni.dk/ni-news/id/55b32314-dd1b-483a-922c-bfe5387f4996/Danske-Niels-Holck-udleveres-ikke-til-Indien"
+    },
+    {
+      "id": "local",
+      "origin": "the-local-court",
+      "name": "The Local Denmark",
+      "url": "https://www.thelocal.dk/20261218/india-fails-in-new-bid-to-extradite-arms-trafficker-from-denmark"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Danish court refuses Holck extradition",
+    "dek": "The appeal court rejected extradition to India in a case arising from the 1995 Purulia arms drop.",
+    "sections": [
+      {
+        "heading": "What the judges decided",
+        "text": "Denmark’s Eastern High Court ruled on December 18 that Niels Holck could not be extradited to face prosecution in India. It cited a risk of treatment contrary to Article 3 of the European Convention on Human Rights, which bars torture and inhuman or degrading treatment.",
+        "sources": [
+          "court",
+          "local"
+        ]
+      },
+      {
+        "heading": "What the decision concerns",
+        "text": "India sought Holck over his involvement in the 1995 case in West Bengal. Danish prosecutors asked for extradition subject to diplomatic assurances. The ruling addresses the conditions for extradition and leaves questions of criminal liability outside its scope.",
+        "sources": [
+          "court",
+          "ritz"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "डेनमार्क की अदालत ने हॉल्क का प्रत्यर्पण रोका",
+    "dek": "अपील अदालत ने 1995 के पुरुलिया हथियार गिराने के मामले में भारत के प्रत्यर्पण अनुरोध को खारिज किया।",
+    "sections": [
+      {
+        "heading": "न्यायाधीशों का फैसला",
+        "text": "डेनमार्क की पूर्वी उच्च अदालत ने 18 दिसंबर को कहा कि नील्स हॉल्क को अभियोजन के लिए भारत प्रत्यर्पित नहीं किया जा सकता। अदालत ने यूरोपीय मानवाधिकार संधि के अनुच्छेद 3 के विपरीत व्यवहार का जोखिम बताया। यह अनुच्छेद यातना और अमानवीय या अपमानजनक व्यवहार पर रोक लगाता है।",
+        "sources": [
+          "court",
+          "local"
+        ]
+      },
+      {
+        "heading": "फैसले का दायरा",
+        "text": "भारत ने पश्चिम बंगाल के 1995 के मामले में हॉल्क की भूमिका को लेकर प्रत्यर्पण माँगा था। डेनमार्क के अभियोजकों ने राजनयिक आश्वासनों की शर्त पर प्रत्यर्पण का अनुरोध किया। अदालत ने प्रत्यर्पण की शर्तों पर फैसला दिया। आपराधिक दोष उसके दायरे से बाहर था।",
+        "sources": [
+          "court",
+          "ritz"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-20T03:00:41.562Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f4b4dbc3b8daf9a5f2a0e251230edd7e3934822f2870a79372053263729daaac"
+  }
+}

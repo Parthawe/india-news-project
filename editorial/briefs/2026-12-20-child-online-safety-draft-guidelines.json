@@ -1,0 +1,76 @@
+{
+  "slug": "child-online-safety-draft-guidelines",
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "id": "draft",
+      "origin": "ncpcr-draft",
+      "name": "National Commission for Protection of Child Rights draft",
+      "url": "https://ncpcr.gov.in/public/viewPdf/17975890186b25081ac891f_draft-guidelines-social-media-gaming.pdf"
+    },
+    {
+      "id": "pib",
+      "origin": "ncpcr-consultation",
+      "name": "Child rights commission consultation notice",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351929&lang=2&reg=48"
+    },
+    {
+      "id": "iex",
+      "origin": "express-policy-reporting",
+      "name": "The Indian Express on the proposals",
+      "url": "https://indianexpress.com/article/explained/explained-law/ncpcr-social-media-guidelines-children-age-restrictions-explained-11012812/"
+    }
+  ],
+  "en": {
+    "topic": "Digital policy",
+    "title": "India seeks input on child online safety",
+    "dek": "A draft proposes different protections by age on social media and gaming platforms. Comments are open through January 20.",
+    "sections": [
+      {
+        "heading": "What the commission proposes",
+        "text": "The National Commission for Protection of Child Rights proposes switching off algorithmic feeds and autoplay for users under 18. The draft would also switch off AI chatbots and companions for children aged 13 to 15.",
+        "sources": [
+          "draft",
+          "iex"
+        ]
+      },
+      {
+        "heading": "What happens next",
+        "text": "The commission put the draft out for consultation on December 18 and invited comments through January 20, 2027. The final scope and timetable depend on the outcome of the consultation.",
+        "sources": [
+          "pib",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "डिजिटल नीति",
+    "title": "बच्चों की ऑनलाइन सुरक्षा पर सुझाव माँगे गए",
+    "dek": "सोशल मीडिया और गेमिंग मंचों के मसौदे में उम्र के हिसाब से सुरक्षा उपाय प्रस्तावित हैं। 20 जनवरी तक सुझाव दिए जा सकते हैं।",
+    "sections": [
+      {
+        "heading": "आयोग के प्रस्ताव",
+        "text": "राष्ट्रीय बाल अधिकार संरक्षण आयोग ने 18 साल से कम उम्र के उपयोगकर्ताओं के लिए एल्गोरिदम से चुनी गई फ़ीड और अपने आप चलने वाले वीडियो बंद करने का प्रस्ताव दिया है। मसौदे में 13 से 15 साल के बच्चों के लिए एआई चैटबॉट और एआई साथी बंद रखने की बात भी है।",
+        "sources": [
+          "draft",
+          "iex"
+        ]
+      },
+      {
+        "heading": "आगे क्या होगा",
+        "text": "आयोग ने 18 दिसंबर को मसौदा सार्वजनिक परामर्श के लिए जारी किया और 20 जनवरी 2027 तक सुझाव माँगे। अंतिम दायरा और समयसीमा परामर्श के बाद तय होगी।",
+        "sources": [
+          "pib",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-20T03:00:41.557Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "7153edf1ad3719082be9ba5f7fdc647889c7bb80dd66d0447dad5e3cdf56b3b5"
+  }
+}

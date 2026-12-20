@@ -1,0 +1,76 @@
+{
+  "slug": "bangladesh-clashes-hasina-return",
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "id": "pa",
+      "origin": "prothom-alo-hospital-reporting",
+      "name": "Prothom Alo local reporting",
+      "url": "https://en.prothomalo.com/bangladesh/local-news/e80c0ic6nn"
+    },
+    {
+      "id": "ds",
+      "origin": "daily-star-reporting",
+      "name": "The Daily Star local reporting",
+      "url": "https://www.thedailystar.net/news/news/clashes-between-al-activists-and-police-bgb-madaripur-4364636"
+    },
+    {
+      "id": "ap",
+      "origin": "ap-hasina-return-context",
+      "name": "Associated Press reporting from Dhaka",
+      "url": "https://apnews.com/article/db8cfa6577cbd3b181e208b493a5ccf2"
+    }
+  ],
+  "en": {
+    "topic": "South Asia",
+    "title": "Deadly clashes in two Bangladesh districts",
+    "dek": "Security forces clashed with Awami League supporters rallying around former prime minister Sheikh Hasina’s proposed return from India.",
+    "sections": [
+      {
+        "heading": "What happened on Saturday",
+        "text": "Clashes occurred in Gopalganj and Madaripur on December 19. Prothom Alo reported seven deaths in its later count, while The Daily Star reported six. Both outlets reported injuries. The figures remained provisional.",
+        "sources": [
+          "pa",
+          "ds"
+        ]
+      },
+      {
+        "heading": "The link to India",
+        "text": "Hasina has been living in India since leaving Bangladesh in 2024. The Associated Press reported that demonstrators expressed support for her announced intention to return and that Bangladesh’s government seeks her extradition. A return date had not been independently confirmed.",
+        "sources": [
+          "ap",
+          "ds"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "दक्षिण एशिया",
+    "title": "बांग्लादेश के दो ज़िलों में घातक झड़पें",
+    "dek": "भारत से पूर्व प्रधानमंत्री शेख़ हसीना की प्रस्तावित वापसी के समर्थन में जुटे अवामी लीग समर्थकों और सुरक्षाबलों के बीच झड़पें हुईं।",
+    "sections": [
+      {
+        "heading": "शनिवार को क्या हुआ",
+        "text": "19 दिसंबर को गोपालगंज और मदारीपुर में झड़पें हुईं। प्रोथोम आलो की बाद की गिनती में सात लोगों की मौत बताई गई, जबकि द डेली स्टार ने छह मौतों की खबर दी। दोनों ने लोगों के घायल होने की भी सूचना दी। ये आंकड़े अभी प्रारंभिक थे।",
+        "sources": [
+          "pa",
+          "ds"
+        ]
+      },
+      {
+        "heading": "भारत से संबंध",
+        "text": "हसीना 2024 में बांग्लादेश छोड़ने के बाद से भारत में रह रही हैं। एसोसिएटेड प्रेस ने बताया कि प्रदर्शनकारियों ने उनकी वापसी की घोषणा का समर्थन किया और बांग्लादेश की सरकार ने उनके प्रत्यर्पण की मांग की है। वापसी की किसी तारीख की स्वतंत्र पुष्टि नहीं हुई थी।",
+        "sources": [
+          "ap",
+          "ds"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-20T03:00:41.559Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "b525c353eec930515423fc419395e771581895e21e263ff3d1027b663abde022"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "rbi-december-rate-decision-minutes",
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "id": "rbi",
+      "origin": "rbi-minutes",
+      "name": "Reserve Bank of India December minutes",
+      "url": "https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64220"
+    },
+    {
+      "id": "rt",
+      "origin": "reuters-economy-reporting",
+      "name": "Reuters on the minutes",
+      "url": "https://au.investing.com/news/economy-news/india-rate-panel-favoured-forceful-hike-to-anchor-inflation-expectations-minutes-show-4843806"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "RBI minutes explain December rate rise",
+    "dek": "The central bank released the discussion behind its decision to raise the repo rate to 6%.",
+    "sections": [
+      {
+        "heading": "How the committee voted",
+        "text": "At its December 2–4 meeting, the Monetary Policy Committee raised the repo rate by half a percentage point to 6%. The minutes released December 18 show that Nagesh Kumar preferred a quarter-point increase while the other members supported the larger move.",
+        "sources": [
+          "rbi",
+          "rt"
+        ]
+      },
+      {
+        "heading": "Why members backed a rise",
+        "text": "The minutes describe concerns about price pressures and expectations for future inflation. Reuters reported that most members favoured a larger rise to reinforce the effort to contain inflation. The minutes explain the December decision. Future rates will depend on subsequent decisions.",
+        "sources": [
+          "rbi",
+          "rt"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "आरबीआई की कार्यवाही में दिसंबर की दर वृद्धि की वजह",
+    "dek": "केंद्रीय बैंक ने रेपो दर 6% करने के फैसले के पीछे हुई चर्चा जारी की।",
+    "sections": [
+      {
+        "heading": "समिति ने कैसे मतदान किया",
+        "text": "मौद्रिक नीति समिति ने 2 से 4 दिसंबर की बैठक में रेपो दर आधा प्रतिशत अंक बढ़ाकर 6% कर दी। 18 दिसंबर को जारी कार्यवाही के मुताबिक, नागेश कुमार ने चौथाई प्रतिशत अंक की बढ़ोतरी का समर्थन किया। बाकी सदस्य अधिक बढ़ोतरी के पक्ष में थे।",
+        "sources": [
+          "rbi",
+          "rt"
+        ]
+      },
+      {
+        "heading": "सदस्य बढ़ोतरी के पक्ष में क्यों थे",
+        "text": "कार्यवाही में कीमतों के दबाव और आगे की महँगाई को लेकर चिंताएँ दर्ज हैं। रॉयटर्स के अनुसार, ज़्यादातर सदस्यों ने महँगाई रोकने के प्रयास को मज़बूत करने के लिए बड़ी बढ़ोतरी का समर्थन किया। कार्यवाही दिसंबर के फैसले की वजह बताती है। आगे की दरें अगली बैठकों के फैसलों पर निर्भर होंगी।",
+        "sources": [
+          "rbi",
+          "rt"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-20T03:00:41.560Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f7f5c112632724d817c1e922711d7a12ae4318c30b67f1fa84e756cc95f6148c"
+  }
+}
