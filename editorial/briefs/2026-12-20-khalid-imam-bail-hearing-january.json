@@ -1,0 +1,76 @@
+{
+  "slug": "khalid-imam-bail-hearing-january",
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "id": "it",
+      "origin": "pti-trial-court",
+      "name": "Press Trust of India via India Today",
+      "url": "https://www.indiatoday.in/india/story/umar-khalid-interim-bail-mother-heart-procedure-delhi-court-ptag-3064788-2026-12-19"
+    },
+    {
+      "id": "toi",
+      "origin": "toi-trial-court",
+      "name": "The Times of India court reporting",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/umar-khalid-gets-4-day-interim-bail-to-meet-ailing-mother/amp_articleshow/136882874.cms"
+    },
+    {
+      "id": "bb",
+      "origin": "barbench-supreme-court",
+      "name": "Bar and Bench on the Supreme Court hearing",
+      "url": "https://www.barandbench.com/news/will-hear-and-try-to-pass-order-on-umar-khalid-sharjeel-imam-bail-pleas-on-january-11-supreme-court"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Umar Khalid gets four days of interim bail",
+    "dek": "A Delhi court granted temporary release on family medical grounds. A separate Supreme Court bail proceeding remains pending.",
+    "sections": [
+      {
+        "heading": "The local court order",
+        "text": "The Delhi court granted Khalid interim bail on December 19 to attend to his mother during a medical procedure. The order provides for release from December 22 to December 26.",
+        "sources": [
+          "it",
+          "toi"
+        ]
+      },
+      {
+        "heading": "The separate bail proceedings",
+        "text": "The Supreme Court is considering bail pleas by Khalid and Sharjeel Imam in the case alleging a wider conspiracy tied to the 2020 Delhi riots. Court reporting lists January 11 for those arguments. The local court order deals with temporary release for Khalid.",
+        "sources": [
+          "it",
+          "bb"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "उमर खालिद को चार दिन की अंतरिम ज़मानत",
+    "dek": "दिल्ली की अदालत ने परिवार में चिकित्सा संबंधी वजह से अस्थायी रिहाई मंजूर की। सुप्रीम कोर्ट में ज़मानत की अलग कार्यवाही लंबित है।",
+    "sections": [
+      {
+        "heading": "दिल्ली की अदालत का आदेश",
+        "text": "दिल्ली की अदालत ने 19 दिसंबर को खालिद को माँ की चिकित्सा के दौरान उनके साथ रहने के लिए अंतरिम ज़मानत दी। आदेश में 22 से 26 दिसंबर तक की रिहाई है।",
+        "sources": [
+          "it",
+          "toi"
+        ]
+      },
+      {
+        "heading": "ज़मानत की अलग कार्यवाही",
+        "text": "सुप्रीम कोर्ट 2020 के दिल्ली दंगों से जुड़ी व्यापक साज़िश के आरोप वाले मामले में खालिद और शरजील इमाम की ज़मानत अर्ज़ियों पर विचार कर रहा है। अदालत की रिपोर्टिंग के मुताबिक दलीलों के लिए 11 जनवरी तय है। दिल्ली की अदालत का आदेश खालिद की अस्थायी रिहाई के लिए है।",
+        "sources": [
+          "it",
+          "bb"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-20T03:00:41.561Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "84c0a3c30ffa98c44832d489d82f0eeb661cc0a087e68f600ceba1980ac5c42c"
+  }
+}

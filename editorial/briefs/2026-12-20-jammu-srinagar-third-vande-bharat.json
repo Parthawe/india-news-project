@@ -1,0 +1,78 @@
+{
+  "slug": "jammu-srinagar-third-vande-bharat",
+  "date": "2026-12-20",
+  "sources": [
+    {
+      "id": "iex",
+      "origin": "express-rail-reporting",
+      "name": "The Indian Express on the new service",
+      "url": "https://indianexpress.com/article/india/third-jammu-srinagar-vande-bharat-express-26407-26408-timetable-udhampur-halt-11010533/lite/"
+    },
+    {
+      "id": "nd",
+      "origin": "northern-railway-notice",
+      "name": "NDTV India on the Northern Railway timetable",
+      "url": "https://ndtv.in/utility-news/indian-railways-starts-vande-bharat-express-services-between-jammu-tawi-to-srinagar-know-train-timetable-and-stopages-12486315"
+    },
+    {
+      "id": "ko",
+      "origin": "kashmir-observer",
+      "name": "Kashmir Observer’s regional coverage",
+      "url": "https://kashmirobserver.net/2026/12/18/third-jammu-srinagar-vande-bharat-flagged-off/"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Third Jammu–Srinagar train starts",
+    "dek": "Regular commercial services began December 19. The new round trip is scheduled on six days each week.",
+    "sections": [
+      {
+        "heading": "The new route option",
+        "text": "The third Vande Bharat service runs between Jammu Tawi and Srinagar. Regular trains 26407 and 26408 follow the December 17 inaugural run. The schedule includes Katra and Udhampur.",
+        "sources": [
+          "iex",
+          "ko",
+          "nd"
+        ]
+      },
+      {
+        "heading": "When it runs",
+        "text": "The published timetable provides for service on every day except Wednesday. Travellers can check the railway’s current timetable before booking.",
+        "sources": [
+          "nd",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "जम्मू–श्रीनगर की तीसरी वंदे भारत चली",
+    "dek": "19 दिसंबर से नियमित यात्री सेवा शुरू हुई। नई ट्रेन सप्ताह में छह दिन दोनों दिशाओं में चलेगी।",
+    "sections": [
+      {
+        "heading": "यात्रा का नया विकल्प",
+        "text": "तीसरी वंदे भारत सेवा जम्मू तवी और श्रीनगर के बीच चलती है। 17 दिसंबर के उद्घाटन के बाद नियमित ट्रेनें 26407 और 26408 शुरू हुईं। समय सारिणी में कटरा और उधमपुर के ठहराव शामिल हैं।",
+        "sources": [
+          "iex",
+          "ko",
+          "nd"
+        ]
+      },
+      {
+        "heading": "कब चलेगी ट्रेन",
+        "text": "प्रकाशित समय सारिणी के अनुसार, सेवा बुधवार को छोड़कर हर दिन चलेगी। टिकट लेने से पहले यात्री रेलवे की ताज़ा समय सारिणी देख सकते हैं।",
+        "sources": [
+          "nd",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-20T03:00:41.563Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "c556d7bc8b13247ab9dc040b457c5901c4ef4294de274cc4285db949602382e3"
+  }
+}
