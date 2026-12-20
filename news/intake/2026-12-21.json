@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-21",
+  "timeZone": "Asia/Kolkata",
+  "checkedAt": "2026-12-20T19:17:34.481Z",
+  "target": {
+    "links": 100,
+    "unit": "article_or_video_links",
+    "basis": "publication_day",
+    "ranking": "none"
+  },
+  "counts": {
+    "links": 1,
+    "shortfall": 99,
+    "publishers": 1,
+    "languages": [
+      "en"
+    ],
+    "fullTextAnalyses": 0,
+    "transcriptAnalyses": 0
+  },
+  "analysisStatus": "metadata_only",
+  "articles": [
+    {
+      "id": "report-85441208722d38a1a234593c",
+      "url": "https://organiser.org/2026/12/21/433713/bharat/world-hindu-congress-2026-raghvir-sodha-flags-hindu-persecution-in-pakistan-scotland-hindus-showcase-advocacy-success/",
+      "title": "World Hindu Congress 2026: Exposing Hindu persecution in Pakistan; Highlighting fight in Scotland against Hinduphobia",
+      "author": "Pragathi Kaundinya",
+      "sourceId": "organiser-en",
+      "publisher": "Organiser",
+      "publisherGroup": "organiser",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-20T18:55:26.000Z",
+      "firstSeenAt": "2026-12-20T19:17:34.481Z",
+      "lastSeenAt": "2026-12-20T19:17:34.481Z",
+      "headlineSha256": "64148d8eb26a8b5106517174bbe608d89b1c64e9d129b3a0ea1595e0da18af05",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://organiser.org/feed/",
+      "permissionUrl": "https://organiser.org/feed/",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://organiser.org/feed/"
+    }
+  ],
+  "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
+}
