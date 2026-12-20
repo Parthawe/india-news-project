@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-20T14:28:46.777Z",
-  "collectionCheckedAt": "2026-12-20T14:28:46.777Z",
+  "checkedAt": "2026-12-20T14:53:16.094Z",
+  "collectionCheckedAt": "2026-12-20T14:53:16.094Z",
   "windowStart": "2026-12-14",
   "windowEnd": "2026-12-20",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 1403,
+  "capturedLinks": 1406,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -46,7 +46,7 @@
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-20T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 944,
+      "capturedLinks": 946,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -229,10 +229,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
-      "newestPublishedAt": "2026-12-20T14:10:33.000Z",
+      "continuousFrom": "2026-12-20T14:53:16.094Z",
+      "newestPublishedAt": "2026-12-20T14:30:44.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 150,
+      "capturedLinks": 151,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -248,18 +248,16 @@
         "en"
       ],
       "official": false,
-      "healthy": false,
+      "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
+      "continuousFrom": "2026-12-20T14:53:16.094Z",
       "newestPublishedAt": "2026-12-20T04:40:33.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 49,
-      "eligible": false,
-      "leaning": null,
-      "reasons": [
-        "feed_unavailable"
-      ]
+      "eligible": true,
+      "leaning": "right",
+      "reasons": []
     },
     {
       "publisherGroup": "opindia",
@@ -372,11 +370,11 @@
       "reasons": []
     }
   ],
-  "classified": 6,
+  "classified": 7,
   "cohorts": {
     "left": 4,
     "centre": 0,
-    "right": 2
+    "right": 3
   },
   "evaluations": [
     {
@@ -515,6 +513,7 @@
       "excludedForOpportunity": [],
       "excludedForMonitoring": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -539,7 +538,6 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
-        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "covering_publishers_insufficient"
@@ -590,6 +588,7 @@
       ],
       "excludedForOpportunity": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -598,6 +597,7 @@
       ],
       "excludedForMonitoring": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -618,7 +618,6 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
-        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "wire_origin_review_pending",
