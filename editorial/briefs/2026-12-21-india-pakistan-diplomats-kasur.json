@@ -1,0 +1,84 @@
+{
+  "slug": "india-pakistan-diplomats-kasur",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press reporting from Islamabad",
+      "url": "https://apnews.com/article/7a89279ae7db5828581c3f47d5703300"
+    },
+    {
+      "id": "rt",
+      "origin": "rt",
+      "name": "Reuters account of the diplomatic protests",
+      "url": "https://www.aol.com/articles/india-pakistan-summon-diplomats-over-085723000.html"
+    },
+    {
+      "id": "pk",
+      "origin": "pk",
+      "name": "Pakistan Foreign Ministry statement",
+      "url": "https://www.mofa.gov.pk/press-releases/killing-of-innocent-civilian-by-indian-bsf"
+    },
+    {
+      "id": "it",
+      "origin": "it",
+      "name": "India Today reporting on the Indian statement",
+      "url": "https://www.indiatoday.in/india/story/india-summons-pakistani-diplomat-after-intruder-attacks-bsf-patrol-along-punjab-border-3065279-2026-12-20"
+    }
+  ],
+  "en": {
+    "topic": "Diplomacy",
+    "title": "India and Pakistan summon diplomats",
+    "dek": "The two governments lodged protests on Sunday after a man was killed near their border on December 17.",
+    "sections": [
+      {
+        "heading": "Two conflicting accounts",
+        "text": "Pakistan’s foreign ministry said the man was an unarmed civilian and that Indian border guards fired without provocation. India’s foreign ministry said the man was armed and opened fire after crossing into India.",
+        "sources": [
+          "pk",
+          "it",
+          "ap"
+        ]
+      },
+      {
+        "heading": "What is established",
+        "text": "Both governments confirmed that they summoned a diplomat from the other country. The circumstances of the shooting remain disputed, and the available reports do not independently resolve the accounts.",
+        "sources": [
+          "ap",
+          "rt"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कूटनीति",
+    "title": "भारत और पाकिस्तान ने राजनयिकों को तलब किया",
+    "dek": "17 दिसंबर को सीमा के पास एक व्यक्ति की मौत के बाद दोनों सरकारों ने रविवार को विरोध दर्ज कराया।",
+    "sections": [
+      {
+        "heading": "दो अलग-अलग बयान",
+        "text": "पाकिस्तान के विदेश मंत्रालय ने कहा कि मारा गया व्यक्ति निहत्था नागरिक था और भारतीय सीमा बल ने बिना उकसावे के गोली चलाई। भारत के विदेश मंत्रालय ने कहा कि वह व्यक्ति हथियारबंद था और भारत में दाखिल होने के बाद उसने गोली चलाई।",
+        "sources": [
+          "pk",
+          "it",
+          "ap"
+        ]
+      },
+      {
+        "heading": "अब तक क्या स्पष्ट है",
+        "text": "दोनों सरकारों ने दूसरे देश के एक राजनयिक को तलब करने की पुष्टि की। गोलीबारी की परिस्थितियों पर विवाद है। उपलब्ध रिपोर्टें दोनों बयानों की स्वतंत्र पुष्टि नहीं करतीं।",
+        "sources": [
+          "ap",
+          "rt"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:07:39.718Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d30057ec373dca1eed28d70d1e3699a6f3aab449c18884a1f9a6091e8ce8cfbe"
+  }
+}

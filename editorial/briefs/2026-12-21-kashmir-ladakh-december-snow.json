@@ -1,0 +1,76 @@
+{
+  "slug": "kashmir-ladakh-december-snow",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "imd",
+      "origin": "imd",
+      "name": "IMD December 20 forecast",
+      "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2020-12-2026.pdf"
+    },
+    {
+      "id": "gk",
+      "origin": "gk",
+      "name": "Greater Kashmir reporting on the Mughal Road",
+      "url": "https://www.greaterkashmir.com/pir-panjal/mughal-road-restored-for-traffic-after-2-days-12926818/amp"
+    },
+    {
+      "id": "rk",
+      "origin": "rk",
+      "name": "Roshan Kashmir reporting on the Sunday closure",
+      "url": "https://roshankashmir.net/2026/12/20/mughal-road-closed-due-to-fresh-snowfall-at-pir-ki-gali/"
+    }
+  ],
+  "en": {
+    "topic": "Weather",
+    "title": "Snow disrupts travel in Jammu and Kashmir",
+    "dek": "A fresh closure was reported on the Mughal Road as the weather office forecast isolated heavy rain or snow in Kashmir and Ladakh.",
+    "sections": [
+      {
+        "heading": "A route closes again",
+        "text": "The Mughal Road had reopened after an earlier snow closure. Local reporters said fresh snowfall at Pir Ki Gali shut it to vehicles on Sunday. The route links the Kashmir Valley with the Poonch and Rajouri districts.",
+        "sources": [
+          "gk",
+          "rk"
+        ]
+      },
+      {
+        "heading": "The forecast",
+        "text": "The India Meteorological Department expects two spells of unsettled weather. Its December 20 bulletin flagged a risk of heavy rain or snow in isolated areas of Kashmir and Ladakh on December 21 and again on December 25 and 26.",
+        "sources": [
+          "imd",
+          "rk"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "मौसम",
+    "title": "बर्फबारी से जम्मू-कश्मीर में आवाजाही बाधित",
+    "dek": "मुगल रोड फिर बंद होने की खबर है। मौसम विभाग ने कश्मीर और लद्दाख में कुछ स्थानों पर भारी बारिश या बर्फबारी का अनुमान जताया है।",
+    "sections": [
+      {
+        "heading": "फिर बंद हुआ रास्ता",
+        "text": "पहले की बर्फबारी के बाद मुगल रोड दोबारा खुली थी। स्थानीय रिपोर्टों के अनुसार, पीर की गली में ताजा बर्फबारी के बाद रविवार को वाहनों की आवाजाही रोक दी गई। यह मार्ग कश्मीर घाटी को पुंछ और राजौरी जिलों से जोड़ता है।",
+        "sources": [
+          "gk",
+          "rk"
+        ]
+      },
+      {
+        "heading": "मौसम का अनुमान",
+        "text": "भारत मौसम विज्ञान विभाग ने खराब मौसम के दो दौर का अनुमान जताया है। 20 दिसंबर के बुलेटिन में 21 दिसंबर और फिर 25 व 26 दिसंबर को कश्मीर और लद्दाख में कुछ स्थानों पर भारी बारिश या बर्फबारी की संभावना बताई गई।",
+        "sources": [
+          "imd",
+          "rk"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:07:39.717Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "6cff993a19445457c8a4710de3e5b8138cb566b1849ee7c3fb971a63011ab4e7"
+  }
+}
