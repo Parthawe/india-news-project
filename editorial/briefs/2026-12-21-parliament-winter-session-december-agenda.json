@@ -1,0 +1,76 @@
+{
+  "slug": "parliament-winter-session-december-agenda",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Ministry of Parliamentary Affairs meeting record",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352096&lang=1&reg=3"
+    },
+    {
+      "id": "prs",
+      "origin": "prs",
+      "name": "PRS Legislative Research analysis of the agenda",
+      "url": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert"
+    },
+    {
+      "id": "iex",
+      "origin": "iex",
+      "name": "Indian Express agenda reporting",
+      "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-20-december-2026-mangaluru-csmt-express-derailment-ratnagiri-rahul-gandhi-narendra-modi-parliament-winter-session-all-party-meet-11013347/lite/"
+    }
+  ],
+  "en": {
+    "topic": "Parliament",
+    "title": "Winter Session to open with GST bills on agenda",
+    "dek": "Party leaders met on December 20 ahead of a seven-sitting session scheduled through December 30.",
+    "sections": [
+      {
+        "heading": "The opening day",
+        "text": "Three connected GST amendment bills are scheduled for introduction in the Lok Sabha on Monday. They concern central GST, integrated GST and Union Territory GST and reflect recommendations from the GST Council.",
+        "sources": [
+          "prs",
+          "iex"
+        ]
+      },
+      {
+        "heading": "The rest of the agenda",
+        "text": "The agenda lists six new bills in all. Parliament is also due to consider the first supplementary demands for grants for 2026–27. The government said the closing date depends on parliamentary business.",
+        "sources": [
+          "pib",
+          "prs"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संसद",
+    "title": "शीतकालीन सत्र के एजेंडे में जीएसटी विधेयक",
+    "dek": "30 दिसंबर तक प्रस्तावित सात बैठकों वाले सत्र से पहले 20 दिसंबर को दलों के नेताओं की बैठक हुई।",
+    "sections": [
+      {
+        "heading": "पहले दिन का कामकाज",
+        "text": "सोमवार को लोकसभा में जीएसटी से जुड़े तीन संशोधन विधेयक पेश करने का कार्यक्रम है। ये केंद्रीय जीएसटी, एकीकृत जीएसटी और केंद्रशासित प्रदेशों के जीएसटी से संबंधित हैं और इनमें जीएसटी परिषद की सिफारिशें शामिल हैं।",
+        "sources": [
+          "prs",
+          "iex"
+        ]
+      },
+      {
+        "heading": "बाकी एजेंडा",
+        "text": "एजेंडे में कुल छह नए विधेयक हैं। संसद वित्त वर्ष 2026–27 के लिए अनुपूरक अनुदान माँगों के पहले समूह पर भी विचार करेगी। सरकार के अनुसार सत्र की समाप्ति की तारीख संसदीय कामकाज पर निर्भर है।",
+        "sources": [
+          "pib",
+          "prs"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.059Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "4b80ef4b27706313001bd73ba300fce97c0675b55895056ee49f95a7b31fc434"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "delhi-air-quality-december-20",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI reporting on the CPCB daily bulletin",
+      "url": "https://theprint.in/india/delhis-aqi-soars-to-304-as-air-quality-worsens-to-very-poor-relief-unlikely-for-3-days/3131960/"
+    },
+    {
+      "id": "bs",
+      "origin": "bs",
+      "name": "Business Standard’s morning monitoring report",
+      "url": "https://www.business-standard.com/india-news/india-news-delhi-air-quality-index-aqi-286-poor-fog-cold-weather-december-20-126122000053_1.html"
+    },
+    {
+      "id": "hk",
+      "origin": "hk",
+      "name": "Hawa Ka Hisab analysis of individual Delhi monitors",
+      "url": "https://hawakahisab.in/daily/2026-12-20"
+    }
+  ],
+  "en": {
+    "topic": "Air quality",
+    "title": "Delhi air returns to very poor",
+    "dek": "The capital’s official daily air quality index reached 304 on Sunday, up from 248 the day before.",
+    "sections": [
+      {
+        "heading": "Citywide change",
+        "text": "Delhi moved from the poor to the very poor band, according to figures from the Central Pollution Control Board reported by PTI. Business Standard reported a city reading of 286 early in the morning, before the daily bulletin.",
+        "sources": [
+          "pt",
+          "bs"
+        ]
+      },
+      {
+        "heading": "Variation across Delhi",
+        "text": "Station readings varied. Hawa Ka Hisab’s analysis reported a much higher particle pollution index at Nehru Nagar for the 24 hours to 4 pm. Station and citywide figures describe different areas and should be read at the stated times.",
+        "sources": [
+          "hk",
+          "pt"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "वायु गुणवत्ता",
+    "title": "दिल्ली की हवा फिर बहुत खराब श्रेणी में",
+    "dek": "रविवार को राजधानी का आधिकारिक दैनिक वायु गुणवत्ता सूचकांक 304 रहा। एक दिन पहले यह 248 था।",
+    "sections": [
+      {
+        "heading": "शहर के औसत में बदलाव",
+        "text": "पीटीआई ने केंद्रीय प्रदूषण नियंत्रण बोर्ड के आँकड़ों के आधार पर बताया कि दिल्ली की हवा खराब से बहुत खराब श्रेणी में पहुँच गई। दैनिक बुलेटिन से पहले, बिजनेस स्टैंडर्ड ने सुबह शहर का सूचकांक 286 बताया था।",
+        "sources": [
+          "pt",
+          "bs"
+        ]
+      },
+      {
+        "heading": "इलाकों के बीच अंतर",
+        "text": "अलग-अलग केंद्रों के आँकड़ों में अंतर था। हवा का हिसाब के विश्लेषण में शाम चार बजे तक के 24 घंटों में नेहरू नगर में कण प्रदूषण का सूचकांक कहीं अधिक था। पूरे शहर और किसी एक केंद्र के आँकड़े अलग क्षेत्रों और समय के संदर्भ में पढ़े जाने चाहिए।",
+        "sources": [
+          "hk",
+          "pt"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.058Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "1b240fc59bc5bf5632554b86e974261c32a40b48554a57bec5b987eeb4baa3d8"
+  }
+}

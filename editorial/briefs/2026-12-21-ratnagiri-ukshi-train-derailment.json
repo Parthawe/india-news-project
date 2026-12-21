@@ -1,0 +1,70 @@
+{
+  "slug": "ratnagiri-ukshi-train-derailment",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times railway reporting",
+      "url": "https://www.hindustantimes.com/cities/mumbai-news/mangalurucsmt-express-coach-derails-at-ukshi-300-passengers-shifted-to-another-train-101797756055669.html"
+    },
+    {
+      "id": "dc",
+      "origin": "dc",
+      "name": "Deccan Chronicle reporting from Mumbai",
+      "url": "https://www.deccanchronicle.com/nation/passenger-train-derails-near-ratnagiri-no-casualties-2015868"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Express train coach derails at Ukshi",
+    "dek": "Railway officials reported no injuries after the Mangaluru–Mumbai service derailed in Maharashtra’s Ratnagiri district.",
+    "sections": [
+      {
+        "heading": "Passenger transfers",
+        "text": "A sleeper coach left the tracks early on December 20. The train carried on with fewer coaches. Railway staff arranged seats on another service for about 300 passengers at Chiplun, Hindustan Times reported.",
+        "sources": [
+          "ht",
+          "dc"
+        ]
+      },
+      {
+        "heading": "Restoration and inquiry",
+        "text": "The adjacent line remained available for other trains. Safety officials supervised work at the site. The cause of the derailment is under inquiry.",
+        "sources": [
+          "ht",
+          "dc"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "उक्षी में एक्सप्रेस ट्रेन का डिब्बा पटरी से उतरा",
+    "dek": "महाराष्ट्र के रत्नागिरी जिले में मंगलूरु–मुंबई सेवा के हादसे में रेलवे अधिकारियों ने किसी के घायल होने की सूचना नहीं दी।",
+    "sections": [
+      {
+        "heading": "यात्रियों के लिए इंतजाम",
+        "text": "20 दिसंबर की सुबह स्लीपर का एक डिब्बा पटरी से उतरा। ट्रेन कम डिब्बों के साथ आगे बढ़ी। हिंदुस्तान टाइम्स के मुताबिक, रेलवे कर्मचारियों ने चिपलून में करीब 300 यात्रियों को दूसरी ट्रेन में सीटें दिलाईं।",
+        "sources": [
+          "ht",
+          "dc"
+        ]
+      },
+      {
+        "heading": "बहाली और जाँच",
+        "text": "बगल की पटरी अन्य ट्रेनों के लिए उपलब्ध रही। सुरक्षा अधिकारियों की निगरानी में घटनास्थल पर बहाली का काम हुआ। हादसे के कारण की जाँच जारी है।",
+        "sources": [
+          "ht",
+          "dc"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.054Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "feccbcccf7552aa517464caeab3158f6b72b188bd69c09cda565430c29bafc8d"
+  }
+}

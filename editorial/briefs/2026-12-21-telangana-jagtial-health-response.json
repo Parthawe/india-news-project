@@ -1,0 +1,78 @@
+{
+  "slug": "telangana-jagtial-health-response",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "who",
+      "origin": "who-assessment",
+      "name": "WHO December 19 public health assessment",
+      "url": "https://www.who.int/india/home/emergencies/disease-outbreak-news/item/2026-DON634"
+    },
+    {
+      "id": "pt",
+      "origin": "state-report-dec20",
+      "name": "PTI’s December 20 reporting on the state update",
+      "url": "https://theprint.in/india/no-new-nipah-case-reported-telangana-govt/3132074/"
+    },
+    {
+      "id": "nie",
+      "origin": "state-report-dec19",
+      "name": "The New Indian Express reporting from Hyderabad",
+      "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/20/no-fresh-nipah-cases-in-telangana-for-a-week"
+    }
+  ],
+  "en": {
+    "topic": "Public health",
+    "title": "Telangana reports no new Nipah cases",
+    "dek": "The state reported no new cases on Sunday. The World Health Organization assessed the national public health risk as low.",
+    "sections": [
+      {
+        "heading": "What authorities reported",
+        "text": "The World Health Organization reported seven confirmed cases and five deaths as of December 16 in Jagtial and Karimnagar districts. The state said it recorded no new cases on December 20.",
+        "sources": [
+          "who",
+          "pt"
+        ]
+      },
+      {
+        "heading": "Monitoring continues",
+        "text": "The state health department is continuing to monitor people who had contact with patients, PTI reported. The World Health Organization said there was no evidence of spread to other states at the time of its assessment.",
+        "sources": [
+          "pt",
+          "who",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन स्वास्थ्य",
+    "title": "तेलंगाना में निपाह का नया मामला नहीं मिला",
+    "dek": "राज्य ने रविवार को किसी नए मामले की सूचना नहीं दी। विश्व स्वास्थ्य संगठन ने राष्ट्रीय स्तर पर जन स्वास्थ्य जोखिम को कम आँका है।",
+    "sections": [
+      {
+        "heading": "अधिकारियों की जानकारी",
+        "text": "विश्व स्वास्थ्य संगठन के अनुसार, 16 दिसंबर तक जगतियाल और करीमनगर जिलों में सात मामलों की पुष्टि हुई और पाँच लोगों की मौत हुई। राज्य ने कहा कि 20 दिसंबर को कोई नया मामला दर्ज नहीं हुआ।",
+        "sources": [
+          "who",
+          "pt"
+        ]
+      },
+      {
+        "heading": "निगरानी जारी",
+        "text": "पीटीआई के अनुसार, राज्य का स्वास्थ्य विभाग मरीजों के संपर्क में आए लोगों की निगरानी जारी रखे हुए है। विश्व स्वास्थ्य संगठन ने कहा कि उसके आकलन के समय दूसरे राज्यों में संक्रमण फैलने का कोई प्रमाण नहीं था।",
+        "sources": [
+          "pt",
+          "who",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.062Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "6aed7d870f9c95f674556bf375c99c7a6cc5468bbe3e87dd87808373e9eaa6c9"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "st",
+      "origin": "st",
+      "name": "Reuters reporting from Asansol",
+      "url": "https://www.straitstimes.com/asia/south-asia/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on1"
+    },
+    {
+      "id": "bs",
+      "origin": "bs",
+      "name": "Business Standard reporting on the December 20 operator bulletin",
+      "url": "https://www.business-standard.com/india-news/india-news-chinakuri-coal-mine-blast-35-bodies-recovered-bengal-cm-arrests-rescue-126122000212_1.html"
+    },
+    {
+      "id": "ss",
+      "origin": "ss",
+      "name": "The Statesman’s local reporting on arrests",
+      "url": "https://www.thestatesman.com/cities/kolkata/chinakuri-blast-two-more-arrested-for-vandalising-mine-office-destroying-cctv-equipment-1503676618.html"
+    },
+    {
+      "id": "rt",
+      "origin": "st",
+      "name": "Reuters reporting on Eastern Coalfields’ response",
+      "url": "https://in.marketscreener.com/news/india-coal-mine-disaster-prompts-review-of-private-mining-contract-safety-audits-ce7850d2dc80ff22"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Chinakuri mine search enters final phase",
+    "dek": "Police reported two more arrests on Sunday. Flooding continued to hamper recovery, and published death counts differed.",
+    "sections": [
+      {
+        "heading": "Recovery and conflicting counts",
+        "text": "A December 20 morning bulletin from Eastern Coalfields said teams had recovered 35 bodies, Business Standard reported. Its report put the toll at 42, including bodies located but not brought out. Reuters separately reported a toll of 50 and said flooding was slowing the search. The figures have yet to be reconciled.",
+        "sources": [
+          "bs",
+          "st"
+        ]
+      },
+      {
+        "heading": "Investigation and contractor",
+        "text": "Police said the two latest arrests related to allegations of damaging evidence, bringing total arrests to eight. Eastern Coalfields has sought to suspend the private operator’s contract, Reuters reported. An arrest establishes no finding of guilt.",
+        "sources": [
+          "ss",
+          "rt"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "चिनाकुड़ी खदान में तलाश अंतिम चरण में",
+    "dek": "पुलिस ने रविवार को दो और गिरफ्तारियों की सूचना दी। खदान में भरे पानी से शव निकालने में दिक्कत आई और मृतकों के प्रकाशित आँकड़ों में अंतर रहा।",
+    "sections": [
+      {
+        "heading": "शवों की बरामदगी और अलग-अलग आँकड़े",
+        "text": "बिजनेस स्टैंडर्ड के अनुसार, ईस्टर्न कोलफील्ड्स के 20 दिसंबर के सुबह के बुलेटिन में 35 शव बाहर निकालने की जानकारी थी। उसकी रिपोर्ट में मृतकों की संख्या 42 थी, जिसमें वे शव भी शामिल थे जिनका पता चल चुका था। रॉयटर्स ने अलग से 50 मौतों और पानी भरने से तलाश धीमी होने की खबर दी। दोनों आँकड़ों में अंतर अभी स्पष्ट नहीं है।",
+        "sources": [
+          "bs",
+          "st"
+        ]
+      },
+      {
+        "heading": "जाँच और ठेकेदार",
+        "text": "पुलिस के अनुसार, दो नई गिरफ्तारियाँ सबूतों को नुकसान पहुँचाने के आरोपों से जुड़ी हैं। कुल गिरफ्तारियाँ आठ हो गईं। रॉयटर्स के अनुसार, ईस्टर्न कोलफील्ड्स ने निजी संचालक का अनुबंध निलंबित करने की माँग की है। अदालत में इन आरोपों पर दोष तय नहीं हुआ है।",
+        "sources": [
+          "ss",
+          "rt"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.061Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "c7ea073c79454c1e937c1f62e77e069370c0a6a8bec8c1cdd8de9062b8c3e003"
+  }
+}

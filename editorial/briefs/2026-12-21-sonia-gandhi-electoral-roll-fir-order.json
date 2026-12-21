@@ -1,0 +1,82 @@
+{
+  "slug": "sonia-gandhi-electoral-roll-fir-order",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "order",
+      "origin": "delhi-court-order",
+      "name": "Delhi court order in Complaint Case 19/2025",
+      "url": "https://app.ecourts.gov.in/helpdesk_alias/15d768ddb886b10cb97d9b535c7a12ff.pdf"
+    },
+    {
+      "id": "pt",
+      "origin": "police-sources",
+      "name": "PTI reporting on the December 20 police response",
+      "url": "https://www.rediff.com/news/report/no-notice-to-sonia-gandhi-yet-delhi-police-seeks-legal-advice/20261220.htm"
+    },
+    {
+      "id": "it",
+      "origin": "india-today-court",
+      "name": "India Today follow-up on the registration",
+      "url": "https://www.indiatoday.in/india/story/delhi-police-registers-fir-against-congress-mp-sonia-gandhi-in-voter-list-case-after-court-order-3064946-2026-12-19"
+    },
+    {
+      "id": "iex",
+      "origin": "congress-response",
+      "name": "The Indian Express on Congress’s response",
+      "url": "https://indianexpress.com/article/india/sonia-gandhi-fir-congress-political-vendetta-11012952/lite/"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Police register FIR in Delhi voter-roll case",
+    "dek": "Police registered a report in response to the court’s December 19 order over a complaint about Sonia Gandhi’s voter-roll entry.",
+    "sections": [
+      {
+        "heading": "Registration and next filing",
+        "text": "Police were seeking legal advice and had not issued a notice to Sonia Gandhi by Sunday, PTI reported. A compliance report is expected in court on December 22. It has yet to clarify the precise contents of the police report.",
+        "sources": [
+          "pt",
+          "it"
+        ]
+      },
+      {
+        "heading": "What the complaint alleges",
+        "text": "A private complainant alleges Gandhi’s name appeared on a 1980 voter roll before she became an Indian citizen. Congress disputes the allegation and says the case is politically motivated. The investigation is at an early stage and the court has made no finding of guilt.",
+        "sources": [
+          "order",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "दिल्ली मतदाता सूची मामले में एफ़आईआर दर्ज",
+    "dek": "सोनिया गांधी की मतदाता सूची में प्रविष्टि से जुड़ी शिकायत पर अदालत के 19 दिसंबर के आदेश के बाद पुलिस ने एफ़आईआर दर्ज की।",
+    "sections": [
+      {
+        "heading": "पुलिस की कार्रवाई",
+        "text": "पीटीआई के अनुसार, पुलिस कानूनी सलाह ले रही थी और रविवार तक सोनिया गांधी को नोटिस जारी नहीं किया गया था। अदालत में 22 दिसंबर को अनुपालन रिपोर्ट पेश होने की उम्मीद है। एफ़आईआर का पूरा विवरण अभी सार्वजनिक तौर पर स्पष्ट नहीं है।",
+        "sources": [
+          "pt",
+          "it"
+        ]
+      },
+      {
+        "heading": "शिकायत का आरोप",
+        "text": "एक निजी शिकायतकर्ता का आरोप है कि भारतीय नागरिकता मिलने से पहले गांधी का नाम 1980 की मतदाता सूची में था। कांग्रेस आरोप खारिज करती है और मामले को राजनीति से प्रेरित बताती है। जाँच शुरुआती चरण में है और अदालत ने दोष पर कोई फैसला नहीं दिया है।",
+        "sources": [
+          "order",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.063Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "733d0ffa30b752ffeb7d6518ccf1b795ef53ec4a4e636604f3bce50d49687f5d"
+  }
+}

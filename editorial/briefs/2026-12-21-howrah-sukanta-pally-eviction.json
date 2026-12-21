@@ -1,0 +1,70 @@
+{
+  "slug": "howrah-sukanta-pally-eviction",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "Times of India reporting on Sukanta Pally",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/right-to-livelihood-does-not-let-one-encroach-on-govt-property-says-calcutta-hc-eviction-notice-issued-by-railways-to-residents-of-howrahs-sukanta-pally-upheld/amp_articleshow/136862819.cms"
+    },
+    {
+      "id": "lc",
+      "origin": "lc",
+      "name": "LawChakra account of the judgment and submissions",
+      "url": "https://lawchakra.in/high-court/calcutta-high-court/howrah-railway-land/"
+    }
+  ],
+  "en": {
+    "topic": "Housing",
+    "title": "Court upholds Howrah railway eviction notice",
+    "dek": "Nineteen residents of Sukanta Pally challenged a railway notice affecting a settlement of about 500 families.",
+    "sections": [
+      {
+        "heading": "The residents’ case",
+        "text": "The petitioners cited long residence, identity records and a 1996 rehabilitation memo. They challenged the procedure the railway used to seek their eviction.",
+        "sources": [
+          "lc",
+          "toi"
+        ]
+      },
+      {
+        "heading": "What the judge decided",
+        "text": "The Calcutta High Court declined to set aside the notice. It found that the documents showed residence but conferred no authority to occupy railway land. The ruling allows the notice to stand. The timing of any removals remains unclear.",
+        "sources": [
+          "toi",
+          "lc"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "आवास",
+    "title": "हावड़ा में रेलवे का बेदखली नोटिस बरकरार",
+    "dek": "सुकांत पल्ली के 19 निवासियों ने रेलवे के उस नोटिस को चुनौती दी, जिसका असर करीब 500 परिवारों की बस्ती पर पड़ता है।",
+    "sections": [
+      {
+        "heading": "निवासियों की दलील",
+        "text": "याचिकाकर्ताओं ने लंबे समय से वहाँ रहने, पहचान के दस्तावेजों और पुनर्वास से जुड़े 1996 के एक ज्ञापन का हवाला दिया। उन्होंने रेलवे की बेदखली प्रक्रिया को चुनौती दी।",
+        "sources": [
+          "lc",
+          "toi"
+        ]
+      },
+      {
+        "heading": "अदालत का फैसला",
+        "text": "कलकत्ता उच्च न्यायालय ने नोटिस रद्द करने से इनकार किया। अदालत ने कहा कि दस्तावेज वहाँ रहने का प्रमाण देते हैं, लेकिन रेलवे की जमीन पर रहने का अधिकार नहीं देते। बेदखली की कार्रवाई कब होगी, यह अभी स्पष्ट नहीं है।",
+        "sources": [
+          "toi",
+          "lc"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.055Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "aba48b42e9976ff6d31a8f408c7a246225e6a4e9a145c5e37841e94d39897e06"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "lakshadweep-cargo-restrictions-androth",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "on",
+      "origin": "on",
+      "name": "Onmanorama’s interviews with port officials and workers",
+      "url": "https://www.onmanorama.com/news/kerala/2026/12/20/food-crunch-in-lakshadweep-sparks-hartal-dhow-owners-plan-court-battle.amp.html"
+    },
+    {
+      "id": "an",
+      "origin": "an",
+      "name": "Asianet News Malayalam reporting on Androth",
+      "url": "https://www.asianetnews.com/kerala-news/crisis-in-movement-of-goods-in-lakshadweep-hartal-in-androth-island-tomorrow-articleshow-9l7n4np"
+    },
+    {
+      "id": "db",
+      "origin": "db",
+      "name": "Deshabhimani reporting on cargo restrictions",
+      "url": "https://english.deshabhimani.com/deshabhimani-english-/kerala-news/lakshadweep-protests-goods-transport-restrictions-prohibitory-orders-pi1"
+    }
+  ],
+  "en": {
+    "topic": "Island supplies",
+    "title": "Androth calls stoppage over cargo curbs",
+    "dek": "A residents’ group called a Monday shutdown as reports of shortages continued and officials disputed the impact on essential supplies.",
+    "sections": [
+      {
+        "heading": "What the port is seeing",
+        "text": "The Beypore port officer told Onmanorama that several boats had been at the port for more than ten days and that some had received sailing permission over the past week. Vessel owners say restrictions on construction cargo have made the service harder to run.",
+        "sources": [
+          "on",
+          "db"
+        ]
+      },
+      {
+        "heading": "What is scheduled",
+        "text": "Asianet and Onmanorama reported a shutdown call on Androth for December 21. Vessel owners were preparing a separate legal challenge. The administration maintained that essential supplies were unaffected. There is no independently verified island-wide stock count.",
+        "sources": [
+          "an",
+          "on"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "द्वीपों में आपूर्ति",
+    "title": "माल ढुलाई पर रोक के खिलाफ आंद्रोत में हड़ताल का आह्वान",
+    "dek": "जरूरी सामान की कमी की खबरों के बीच एक स्थानीय समूह ने सोमवार को बंद बुलाया। प्रशासन ने जरूरी आपूर्ति प्रभावित होने की बात खारिज की।",
+    "sections": [
+      {
+        "heading": "बंदरगाह की स्थिति",
+        "text": "बेपुर के बंदरगाह अधिकारी ने ऑनमनोरमा को बताया कि कई नौकाएँ दस दिन से अधिक समय से बंदरगाह पर थीं और कुछ को पिछले सप्ताह रवाना होने की अनुमति मिली। नौका मालिकों के अनुसार, निर्माण सामग्री की ढुलाई पर लगी पाबंदियों से सेवा चलाना मुश्किल हो गया है।",
+        "sources": [
+          "on",
+          "db"
+        ]
+      },
+      {
+        "heading": "आगे क्या तय है",
+        "text": "एशियानेट और ऑनमनोरमा ने 21 दिसंबर को आंद्रोत में बंद के आह्वान की खबर दी। नौका मालिक अलग से अदालत जाने की तैयारी कर रहे थे। प्रशासन का कहना है कि जरूरी आपूर्ति प्रभावित नहीं हुई है। पूरे द्वीपसमूह में उपलब्ध भंडार का स्वतंत्र आँकड़ा अभी नहीं है।",
+        "sources": [
+          "an",
+          "on"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.064Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "89db8347ce30f0f0e243127b01de9f639327383c0c30f2fb7f3ff0f6cb907a0e"
+  }
+}

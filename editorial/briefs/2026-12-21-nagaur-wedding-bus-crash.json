@@ -1,0 +1,86 @@
+{
+  "slug": "nagaur-wedding-bus-crash",
+  "date": "2026-12-21",
+  "sources": [
+    {
+      "id": "it",
+      "origin": "it",
+      "name": "India Today reporting from Nagaur",
+      "url": "https://www.indiatoday.in/india/story/rajasthan-nagaur-bus-truck-trailer-accident-collision-deaths-injured-jodhpur-wedding-3065150-2026-12-20"
+    },
+    {
+      "id": "nd",
+      "origin": "nd",
+      "name": "NDTV Rajasthan’s updated report",
+      "url": "https://ndtv.in/rajasthan-news/nagaur-jodhpur-highway-tourist-bus-tanker-collision-four-dead-rajasthan-road-accident-12489296"
+    },
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI’s Rajasthan reporting",
+      "url": "https://hindi.theprint.in/india/six-killed-over-30-injured-in-a-collision-between-a-bus-and-a-trailer-in-nagaur-2/1096274/"
+    },
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Prime Minister’s Office condolence",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352033"
+    }
+  ],
+  "en": {
+    "topic": "Road safety",
+    "title": "Six killed in Nagaur bus crash",
+    "dek": "A bus carrying wedding guests collided with another vehicle on the Nagaur–Jodhpur highway on Saturday evening.",
+    "sections": [
+      {
+        "heading": "What happened",
+        "text": "The passengers were returning from a wedding. India Today and NDTV reported six deaths after two more people died following the collision. PTI reported more than 30 injuries.",
+        "sources": [
+          "it",
+          "nd",
+          "pt"
+        ]
+      },
+      {
+        "heading": "Hospital response",
+        "text": "Injured passengers were taken for treatment in Nagaur and some were referred to Jodhpur. The prime minister offered condolences on Sunday. The cause of the collision remains to be established.",
+        "sources": [
+          "it",
+          "pt",
+          "pib"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "सड़क सुरक्षा",
+    "title": "नागौर बस हादसे में छह लोगों की मौत",
+    "dek": "शनिवार शाम नागौर–जोधपुर राजमार्ग पर शादी से लौट रहे लोगों की बस की एक अन्य वाहन से टक्कर हो गई।",
+    "sections": [
+      {
+        "heading": "कैसे हुआ हादसा",
+        "text": "यात्री शादी से लौट रहे थे। इंडिया टुडे और एनडीटीवी की रिपोर्टों के मुताबिक, हादसे के बाद दो और लोगों की मौत होने से मृतकों की संख्या छह हो गई। पीटीआई ने 30 से अधिक लोगों के घायल होने की खबर दी।",
+        "sources": [
+          "it",
+          "nd",
+          "pt"
+        ]
+      },
+      {
+        "heading": "घायलों का इलाज",
+        "text": "घायलों को इलाज के लिए नागौर ले जाया गया और उनमें से कुछ को जोधपुर भेजा गया। प्रधानमंत्री ने रविवार को शोक जताया। टक्कर का कारण अभी तय होना बाकी है।",
+        "sources": [
+          "it",
+          "pt",
+          "pib"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-21T03:09:41.053Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "34ab0252b4f760e9e7d39157c7a1286ffb8d9cbc3ba9856345342b3b779ef655"
+  }
+}
