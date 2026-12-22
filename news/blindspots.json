@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-22T19:15:04.937Z",
-  "collectionCheckedAt": "2026-12-22T19:15:04.937Z",
+  "checkedAt": "2026-12-22T20:33:45.513Z",
+  "collectionCheckedAt": "2026-12-22T20:33:45.513Z",
   "windowStart": "2026-12-17",
   "windowEnd": "2026-12-23",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 1370,
+  "capturedLinks": 1384,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -46,7 +46,7 @@
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-22T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 918,
+      "capturedLinks": 932,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -229,7 +229,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
+      "continuousFrom": "2026-12-22T20:33:45.513Z",
       "newestPublishedAt": "2026-12-22T17:30:54.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 201,
