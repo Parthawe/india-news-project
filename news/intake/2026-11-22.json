@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-11-22",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-22T03:53:12.266Z",
+  "checkedAt": "2026-12-22T09:34:13.774Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -10,11 +10,10 @@
     "ranking": "none"
   },
   "counts": {
-    "links": 2,
-    "shortfall": 98,
-    "publishers": 2,
+    "links": 1,
+    "shortfall": 99,
+    "publishers": 1,
     "languages": [
-      "bn",
       "en"
     ],
     "fullTextAnalyses": 0,
@@ -44,29 +43,6 @@
       "bodyRetrieved": false,
       "reviewStatus": "unreviewed",
       "sourceFeed": "https://www.isignal.in/feeds.xml"
-    },
-    {
-      "id": "report-3f5a4fb517fc141e957ba5e0",
-      "url": "https://bn.globalvoices.org/2026/11/22/66672/",
-      "title": "আরাবল্লী কেন ভারতের পরিবেশের জন্য অপরিহার্য: অনুরাধা পি ধাওয়ানের মুখোমুখি",
-      "author": "সৌম্যদীপ দেওয়ানজী 🇮🇳",
-      "sourceId": "globalvoices-bn",
-      "publisher": "Global Voices বাংলা",
-      "publisherGroup": "globalvoices",
-      "language": "bn",
-      "kind": "reporting",
-      "publishedAt": "2026-11-22T04:00:30.000Z",
-      "firstSeenAt": "2026-11-26T16:32:14.081Z",
-      "lastSeenAt": "2026-12-19T08:36:53.437Z",
-      "headlineSha256": "7e1c37431ee4e1e8daced165bfa28dd84bb48fb4889cd0d2a353b808f9894c42",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-      "permissionUrl": "https://globalvoices.org/about/global-voices-attribution-policy/",
-      "datePrecision": "timestamp",
-      "materialExamined": "feed_headline_and_publication_metadata",
-      "bodyRetrieved": false,
-      "reviewStatus": "unreviewed",
-      "sourceFeed": "https://bn.globalvoices.org/category/world/south-asia/india/feed/"
     }
   ],
   "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
