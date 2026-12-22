@@ -1,0 +1,76 @@
+{
+  "slug": "karnataka-state-symbols-bill",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "bill",
+      "origin": "bill",
+      "name": "Karnataka Legislative Assembly bill text",
+      "url": "https://prsindia.org/files/bills_acts/bills_states/karnataka/2026/Bill39of2026KA.pdf"
+    },
+    {
+      "id": "vv",
+      "origin": "vv",
+      "name": "Vishwavani’s Kannada reporting on the Assembly",
+      "url": "https://www.vishwavani.news/karnataka/bengaluru-urban/the-karnataka-state-symbols-prevention-of-improper-use-bill-2026-is-passed-in-the-legislative-assembly-97560.html"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times reporting from Bengaluru",
+      "url": "https://www.hindustantimes.com/india-news/karnataka-assembly-passes-bill-to-protect-state-flag-emblem-101797855798540.html"
+    }
+  ],
+  "en": {
+    "topic": "Legislature",
+    "title": "Karnataka Assembly passes state symbols bill",
+    "dek": "The bill specifies the state flag, emblem and song and provides penalties for certain forms of misuse.",
+    "sections": [
+      {
+        "heading": "What the bill says",
+        "text": "The text provides formal recognition for the state symbols and specifies how the state song should be performed. It provides penalties for certain acts of public desecration and improper use. The national flag retains precedence.",
+        "sources": [
+          "bill",
+          "ht"
+        ]
+      },
+      {
+        "heading": "When it could apply",
+        "text": "Lawmakers passed the bill in the Assembly on Monday. The bill itself says it would come into force on the date the state government appoints by notification in the Official Gazette.",
+        "sources": [
+          "vv",
+          "bill"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "विधानमंडल",
+    "title": "कर्नाटक विधानसभा ने राज्य प्रतीक विधेयक पारित किया",
+    "dek": "विधेयक राज्य के ध्वज, चिह्न और गीत का स्वरूप तय करता है और कुछ तरह के दुरुपयोग पर दंड का प्रावधान करता है।",
+    "sections": [
+      {
+        "heading": "विधेयक में क्या है",
+        "text": "विधेयक राज्य के प्रतीकों को औपचारिक मान्यता देता है और राज्य गीत की प्रस्तुति का तरीका तय करता है। सार्वजनिक रूप से कुछ प्रकार के अपमान और दुरुपयोग पर दंड का प्रावधान है। राष्ट्रीय ध्वज को प्राथमिकता रहेगी।",
+        "sources": [
+          "bill",
+          "ht"
+        ]
+      },
+      {
+        "heading": "कब लागू होगा",
+        "text": "विधानसभा ने सोमवार को विधेयक पारित किया। विधेयक के मुताबिक, यह उस तारीख को लागू होगा जिसे राज्य सरकार राजपत्र में अधिसूचित करेगी।",
+        "sources": [
+          "vv",
+          "bill"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.074Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "034400b34798a5ed9f268074d42753dc758c6e8bcd7aaf7e51a48c6a9422fa97"
+  }
+}

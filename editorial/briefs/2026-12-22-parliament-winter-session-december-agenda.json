@@ -1,0 +1,84 @@
+{
+  "slug": "parliament-winter-session-december-agenda",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "sansad",
+      "origin": "sansad",
+      "name": "Lok Sabha legislative register",
+      "url": "https://sansad.in/ls/hi/legislation/bills"
+    },
+    {
+      "id": "et",
+      "origin": "et",
+      "name": "The Economic Times parliamentary reporting",
+      "url": "https://economictimes.indiatimes.com/news/newsblogs/parliament-winter-session-2026-live-updates-lok-sabha-rajya-sabha-gst-bills-bjp-congress-r-gst-banking-reforms-anti-doping-among-key-bills-on-agenda-opposition-seeks-debate-on-sir-tribal-rights-inflation-rahul-gandhi-nirmala-sitharaman/liveblog/136908993.cms"
+    },
+    {
+      "id": "fe",
+      "origin": "fe",
+      "name": "Financial Express analysis of the spending request",
+      "url": "https://www.financialexpress.com/india-news/centre-seeks-house-nod-for-rs-1-58-lakh-cr-extra-spend/4416320/"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "The New Indian Express reporting from Parliament",
+      "url": "https://www.newindianexpress.com/live/2026/Dec/21/parliament-winter-session-live-updates-day-1"
+    }
+  ],
+  "en": {
+    "topic": "Parliament",
+    "title": "Three GST bills introduced in Lok Sabha",
+    "dek": "The government also sought parliamentary approval for about ₹1.58 lakh crore in additional gross spending.",
+    "sections": [
+      {
+        "heading": "GST bills tabled",
+        "text": "Finance Minister Nirmala Sitharaman introduced three bills to amend central, integrated and Union Territory GST laws on the first day of the Winter Session. Opposition MPs sought discussions on issues including tribal rights and the revision of electoral rolls.",
+        "sources": [
+          "sansad",
+          "et",
+          "nie"
+        ]
+      },
+      {
+        "heading": "Additional spending",
+        "text": "The supplementary demands include about ₹1.10 lakh crore of proposed net cash outgo. Savings and higher receipts or recoveries would cover most of the difference between the gross and net figures. The request still needs Parliament’s approval.",
+        "sources": [
+          "fe",
+          "et"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संसद",
+    "title": "लोकसभा में जीएसटी के तीन विधेयक पेश",
+    "dek": "सरकार ने करीब 1.58 लाख करोड़ रुपये के अतिरिक्त सकल खर्च के लिए संसद से मंजूरी भी माँगी।",
+    "sections": [
+      {
+        "heading": "जीएसटी विधेयक पेश हुए",
+        "text": "वित्त मंत्री निर्मला सीतारमण ने शीतकालीन सत्र के पहले दिन केंद्रीय, एकीकृत और केंद्रशासित प्रदेशों के जीएसटी कानूनों में संशोधन के लिए तीन विधेयक पेश किए। विपक्षी सांसदों ने आदिवासी अधिकारों और मतदाता सूचियों के पुनरीक्षण समेत कई मुद्दों पर चर्चा माँगी।",
+        "sources": [
+          "sansad",
+          "et",
+          "nie"
+        ]
+      },
+      {
+        "heading": "अतिरिक्त खर्च",
+        "text": "अनुपूरक माँगों में करीब 1.10 लाख करोड़ रुपये के शुद्ध नकद खर्च का प्रस्ताव है। सकल और शुद्ध रकम के बीच का ज्यादातर अंतर बचत, बढ़ी हुई प्राप्तियों या वसूली से पूरा होगा। प्रस्ताव को संसद की मंजूरी चाहिए।",
+        "sources": [
+          "fe",
+          "et"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.077Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "9bb748dc12a2886c1bd454dafdee9c98e49d2b309d3fe31f95389983c5293f34"
+  }
+}

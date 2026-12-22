@@ -1,0 +1,76 @@
+{
+  "slug": "india-world-bank-poverty-lines",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "wb",
+      "origin": "wb",
+      "name": "World Bank India Development Update, box 2.1",
+      "url": "https://thedocs.worldbank.org/en/doc/4262e1e15b463ecb360cec4ad78cf062-0310012026/original/April-2026-India-Development-Update.pdf#page=13"
+    },
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Government account of World Bank figures",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10632_20261201_12160801.pdf"
+    },
+    {
+      "id": "ie",
+      "origin": "ie",
+      "name": "Aviral Pandey’s independent analysis of survey comparability",
+      "url": "https://indianexpress.com/article/opinion/columns/india-has-reduced-poverty-but-are-families-financially-secure-10950109/lite/"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "What India’s two poverty rates measure",
+    "dek": "The World Bank applies two spending thresholds to the same period. The distinction matters when comparing widely cited estimates.",
+    "sections": [
+      {
+        "heading": "Two thresholds",
+        "text": "The World Bank estimates that the share of Indians below its extreme poverty line fell from 27.1% in 2011–12 to 2.6% in 2023–24. It uses $3 per person per day in 2021 purchasing-power terms. At its $4.20 benchmark for lower-middle-income countries, the estimated share fell from 57.7% to 16.1%.",
+        "sources": [
+          "wb",
+          "pib"
+        ]
+      },
+      {
+        "heading": "What follows from the figures",
+        "text": "The World Bank’s estimate of 496 million fewer people below the line refers to the $4.20 benchmark. Economist Aviral Pandey noted that the household surveys used for the comparison differ in design and collection methods. The estimates describe changes in measured consumption and cannot isolate the effect of an individual policy.",
+        "sources": [
+          "wb",
+          "ie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "भारत में गरीबी की दो दरें क्या मापती हैं",
+    "dek": "विश्व बैंक एक ही अवधि के लिए खर्च की दो अलग सीमाएँ इस्तेमाल करता है। प्रचलित अनुमानों की तुलना करने में यह अंतर अहम है।",
+    "sections": [
+      {
+        "heading": "दो अलग सीमाएँ",
+        "text": "विश्व बैंक के अनुसार, उसकी अत्यधिक गरीबी की सीमा से नीचे रहने वाले लोगों का हिस्सा 2011–12 में 27.1% से घटकर 2023–24 में 2.6% रह गया। यह सीमा 2021 की क्रय शक्ति के हिसाब से प्रति व्यक्ति रोजाना 3 डॉलर है। निम्न-मध्यम आय वाले देशों के लिए 4.20 डॉलर की सीमा पर अनुमानित हिस्सा 57.7% से घटकर 16.1% रह गया।",
+        "sources": [
+          "wb",
+          "pib"
+        ]
+      },
+      {
+        "heading": "आँकड़े क्या बताते हैं",
+        "text": "विश्व बैंक का 49.6 करोड़ कम लोगों का अनुमान 4.20 डॉलर की सीमा से जुड़ा है। अर्थशास्त्री अविरल पांडेय ने बताया कि तुलना के लिए इस्तेमाल हुए घरेलू सर्वेक्षणों की रूपरेखा और जानकारी जुटाने के तरीके अलग हैं। ये अनुमान मापी गई खपत में बदलाव बताते हैं। इनसे किसी एक नीति का असर अलग से तय नहीं होता।",
+        "sources": [
+          "wb",
+          "ie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.076Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "c16c92a0fa4245ae86366661892252ecc605fdb5ab2d185dbc30f0efe9b1c07e"
+  }
+}

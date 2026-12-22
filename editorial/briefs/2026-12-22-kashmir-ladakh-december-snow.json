@@ -1,0 +1,76 @@
+{
+  "slug": "kashmir-ladakh-december-snow",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times reporting on flights and mountain roads",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/6-flights-cancelled-highways-shut-as-40-day-harshest-winter-period-chillai-kalan-begins-101797870199384.html"
+    },
+    {
+      "id": "jk",
+      "origin": "jk",
+      "name": "JK Media’s Srinagar Airport reporting",
+      "url": "https://jkmedia.net/adverse-weather-disrupts-air-traffic-at-srinagar-airport-air-india-express-cancels-three-flight-pairs/"
+    },
+    {
+      "id": "sk",
+      "origin": "sk",
+      "name": "Skymet’s December 21 forecast analysis",
+      "url": "https://www.skymetweather.com/content/weather-news-and-analysis/red-fog-alerts-across-uttar-pradeshs-terai-fresh-snow-over-kashmirs-passes-new-system-in-bay-of-bengal"
+    }
+  ],
+  "en": {
+    "topic": "Weather",
+    "title": "Snow disrupts flights and roads in Kashmir",
+    "dek": "Air India Express cancelled six Srinagar flights on Monday. Fresh snow also affected several mountain routes.",
+    "sections": [
+      {
+        "heading": "Flights cancelled",
+        "text": "Srinagar Airport said the airline cancelled three round trips because of weather. The airport advised travellers to check their flight status with the airline before setting out.",
+        "sources": [
+          "ht",
+          "jk"
+        ]
+      },
+      {
+        "heading": "Roads and forecast",
+        "text": "Snow affected the Mughal Road and other higher routes, Hindustan Times reported. Independent forecaster Skymet expects another spell of rain and mountain snow later in the week as a new weather system approaches.",
+        "sources": [
+          "ht",
+          "sk"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "मौसम",
+    "title": "बर्फबारी से कश्मीर में उड़ानें और सड़कें प्रभावित",
+    "dek": "एयर इंडिया एक्सप्रेस ने सोमवार को श्रीनगर की छह उड़ानें रद्द कीं। ताजा बर्फबारी ने कई पहाड़ी मार्गों को भी प्रभावित किया।",
+    "sections": [
+      {
+        "heading": "उड़ानें रद्द",
+        "text": "श्रीनगर हवाई अड्डे के अनुसार, मौसम के कारण एयरलाइन ने आने-जाने की तीन जोड़ी उड़ानें रद्द कीं। हवाई अड्डे ने यात्रियों को घर से निकलने से पहले एयरलाइन से उड़ान की स्थिति जानने की सलाह दी।",
+        "sources": [
+          "ht",
+          "jk"
+        ]
+      },
+      {
+        "heading": "सड़कें और मौसम",
+        "text": "हिंदुस्तान टाइम्स के अनुसार, मुगल रोड और ऊँचाई वाले दूसरे रास्तों पर बर्फबारी का असर पड़ा। मौसम एजेंसी स्काईमेट का अनुमान है कि एक नए मौसमी तंत्र के आने से सप्ताह के आगे के दिनों में बारिश और पहाड़ों पर बर्फबारी का एक और दौर हो सकता है।",
+        "sources": [
+          "ht",
+          "sk"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.079Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "b0be2b5c2047d6c828221f8fdcb298edd32fa4d2365c38526eb4225a92ec4f49"
+  }
+}

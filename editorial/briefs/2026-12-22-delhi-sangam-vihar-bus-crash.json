@@ -1,0 +1,78 @@
+{
+  "slug": "delhi-sangam-vihar-bus-crash",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times reporting and crash footage",
+      "url": "https://www.hindustantimes.com/india-news/cctv-captures-moment-dtc-bus-ploughs-into-vehicles-killing-8-in-delhis-sangam-vihar-101797860906455.html"
+    },
+    {
+      "id": "tr",
+      "origin": "tr",
+      "name": "The Tribune reporting on the police case",
+      "url": "https://www.tribuneindia.com/news/delhi/8-dead-as-dtc-bus-rams-vehicles-at-delhis-sangam-vihar-red-light-driver-arrested/amp"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India’s late update",
+      "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-bus-tragedy-dtc-electric-bus-clocked-at-60kmph-before-ploughing-into-vehicles-at-sangam-vihar-driver-arrested/amp_articleshow/136930428.cms"
+    }
+  ],
+  "en": {
+    "topic": "Road safety",
+    "title": "Eight killed in Delhi bus crash",
+    "dek": "A Delhi Transport Corporation bus struck vehicles and pedestrians near Sangam Vihar on Monday. More than 30 people were injured.",
+    "sections": [
+      {
+        "heading": "What happened",
+        "text": "The bus struck vehicles stopped near a traffic signal on MB Road. Later accounts placed the death toll at eight and reported injuries to more than 30 people.",
+        "sources": [
+          "ht",
+          "tr",
+          "toi"
+        ]
+      },
+      {
+        "heading": "The investigation",
+        "text": "Police opened a case and arrested the driver, according to The Tribune. Investigators have yet to establish the cause of the crash.",
+        "sources": [
+          "tr",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "सड़क सुरक्षा",
+    "title": "दिल्ली बस हादसे में आठ लोगों की मौत",
+    "dek": "सोमवार को संगम विहार के पास दिल्ली परिवहन निगम की बस ने वाहनों और राहगीरों को टक्कर मारी। 30 से अधिक लोग घायल हुए।",
+    "sections": [
+      {
+        "heading": "क्या हुआ",
+        "text": "बस ने एमबी रोड पर ट्रैफिक सिग्नल के पास रुके वाहनों को टक्कर मारी। बाद की रिपोर्टों में आठ लोगों की मौत और 30 से अधिक लोगों के घायल होने की जानकारी दी गई।",
+        "sources": [
+          "ht",
+          "tr",
+          "toi"
+        ]
+      },
+      {
+        "heading": "जाँच",
+        "text": "द ट्रिब्यून के मुताबिक, पुलिस ने मामला दर्ज कर चालक को गिरफ्तार किया। हादसे का कारण जाँच में अभी तय होना बाकी है।",
+        "sources": [
+          "tr",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.082Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5a3930f81b8a34b1d372b0efd5150ed2e3aa7148bb9abd37dbc275a4e268e9e1"
+  }
+}

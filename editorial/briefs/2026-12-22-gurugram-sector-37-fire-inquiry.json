@@ -1,0 +1,84 @@
+{
+  "slug": "gurugram-sector-37-fire-inquiry",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "iex",
+      "origin": "iex",
+      "name": "The Indian Express reporting from Gurugram",
+      "url": "https://indianexpress.com/article/cities/delhi/gurgaon-fire-gurugram-sector-37-building-rescue-firefighting-operations-underway-casualties-11014517/"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times interviews with residents",
+      "url": "https://www.hindustantimes.com/india-news/no-drill-in-4-years-fire-brigade-reached-after-45-mins-residents-allege-apathy-in-fatal-gurugram-high-rise-blaze-1-dead-101797838405297-amp.html"
+    },
+    {
+      "id": "it",
+      "origin": "it",
+      "name": "India Today reporting on safety concerns",
+      "url": "https://www.indiatoday.in/amp/india/story/gurugram-high-rise-fire-woman-dies-alarm-sprinkler-rescue-failures-3066013-2026-12-21"
+    },
+    {
+      "id": "ians",
+      "origin": "ians",
+      "name": "IANS on Haryana’s inquiry",
+      "url": "https://www.thehawk.in/news/states-and-uts/haryana/gurugram-fire-incident-haryana-govt-forms-inquiry-committee"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Haryana orders inquiry into Gurugram fire",
+    "dek": "One woman died after a fire broke out in a high-rise apartment building in Sector 37 on Monday.",
+    "sections": [
+      {
+        "heading": "What happened",
+        "text": "The fire broke out on an upper floor. The woman died while trying to escape, and her husband and son were rescued, according to reports from the scene.",
+        "sources": [
+          "iex",
+          "ht"
+        ]
+      },
+      {
+        "heading": "Safety concerns",
+        "text": "Residents questioned whether fire alarms and other safety equipment worked. Haryana formed a four-member panel to examine the response and possible lapses. Investigators have yet to establish the cause of the fire.",
+        "sources": [
+          "ht",
+          "it",
+          "ians"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "गुरुग्राम की आग की जाँच के आदेश",
+    "dek": "सोमवार को सेक्टर 37 की एक बहुमंजिला आवासीय इमारत में आग लगने के बाद एक महिला की मौत हो गई।",
+    "sections": [
+      {
+        "heading": "क्या हुआ",
+        "text": "आग इमारत की ऊपरी मंजिल पर लगी। घटनास्थल की रिपोर्टों के अनुसार, बचने की कोशिश में महिला की मौत हो गई। उनके पति और बेटे को बचाया गया।",
+        "sources": [
+          "iex",
+          "ht"
+        ]
+      },
+      {
+        "heading": "सुरक्षा पर सवाल",
+        "text": "निवासियों ने सवाल उठाए कि आग की चेतावनी देने वाले अलार्म और दूसरे सुरक्षा उपकरणों ने काम किया या नहीं। हरियाणा ने राहत कार्रवाई और संभावित चूकों की जाँच के लिए चार सदस्यीय समिति बनाई है। आग का कारण अभी तय नहीं हुआ है।",
+        "sources": [
+          "ht",
+          "it",
+          "ians"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.072Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5d03fc9b592ad1eac7bd80187ffdc0482201c8923af67e8357269ec718571761"
+  }
+}
