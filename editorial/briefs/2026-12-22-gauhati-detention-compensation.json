@@ -1,0 +1,76 @@
+{
+  "slug": "gauhati-detention-compensation",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "order",
+      "origin": "order",
+      "name": "Gauhati High Court judgment in Jakir Hussain v. State of Assam",
+      "url": "https://research.lawsathi.in/gauhati-high-court/2026/crl-33-2025-jakir-hussain-state-assam-GAHC010141242025/"
+    },
+    {
+      "id": "iex",
+      "origin": "iex",
+      "name": "The Indian Express reporting on the detention",
+      "url": "https://indianexpress.com/article/legal-news/mother-son-wrongly-detained-foreigner-gauhati-high-court-rs-2-lakh-11014688/"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times reporting on the compensation order",
+      "url": "https://www.hindustantimes.com/india-news/gauhati-hc-orders-2-lakh-compensation-to-woman-son-illegally-detained-for-33-days-101797694189238.html"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Assam ordered to pay for wrongful detention",
+    "dek": "The Gauhati High Court awarded compensation to a woman and her son after they were held for 33 days in a case of mistaken identity.",
+    "sections": [
+      {
+        "heading": "How the detention happened",
+        "text": "Police relied on tribunal decisions concerning two other people. The court found that the names and addresses differed and ruled that the detention had been unlawful.",
+        "sources": [
+          "order",
+          "iex"
+        ]
+      },
+      {
+        "heading": "What the state must pay",
+        "text": "The December 17 judgment orders the Assam government to pay ₹1 lakh to each person within three months. The judgment allows the state to seek recovery from officials if an inquiry establishes responsibility.",
+        "sources": [
+          "order",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "गलत हिरासत पर असम को मुआवजा देने का आदेश",
+    "dek": "पहचान में गलती के कारण 33 दिन हिरासत में रखी गई एक महिला और उनके बेटे को गुवाहाटी उच्च न्यायालय ने मुआवजा देने का आदेश दिया।",
+    "sections": [
+      {
+        "heading": "हिरासत कैसे हुई",
+        "text": "पुलिस ने अधिकरण के उन फैसलों का हवाला दिया जो दो दूसरे लोगों से संबंधित थे। अदालत ने पाया कि नाम और पते अलग थे और हिरासत को गैरकानूनी ठहराया।",
+        "sources": [
+          "order",
+          "iex"
+        ]
+      },
+      {
+        "heading": "राज्य कितना देगा",
+        "text": "17 दिसंबर के फैसले में असम सरकार को दोनों को तीन महीने के भीतर एक-एक लाख रुपये देने का आदेश दिया गया। जाँच में जिम्मेदारी तय होने पर राज्य संबंधित अधिकारियों से रकम वसूल सकता है।",
+        "sources": [
+          "order",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.073Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "2edcec209a6e809d84004fa0b6f779a738eb6282a930973ae900ef5d24558f76"
+  }
+}

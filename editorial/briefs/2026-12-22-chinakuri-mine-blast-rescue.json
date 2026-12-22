@@ -1,0 +1,86 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "iex",
+      "origin": "iex",
+      "name": "The Indian Express reporting from Asansol",
+      "url": "https://indianexpress.com/article/cities/kolkata/bengal-coal-mine-blast-dna-confirms-pregnant-wife-11015048/"
+    },
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI reporting on Monday’s recovery and protest",
+      "url": "https://theprint.in/india/bengal-mine-blast-workers-families-clash-with-police-36-bodies-recovered-so-far-20-still-trapped/3132317/?amp="
+    },
+    {
+      "id": "et",
+      "origin": "et",
+      "name": "The Economic Times reporting on the protest",
+      "url": "https://economictimes.indiatimes.com/news/politics-and-nation/chinakuri-accident-families-of-trapped-workers-clash-with-police-during-protest-in-asansol-death-toll-reaches-42/articleshow/136914921.cms"
+    },
+    {
+      "id": "st",
+      "origin": "st",
+      "name": "Reuters reporting from Asansol on Sunday",
+      "url": "https://www.straitstimes.com/asia/south-asia/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on1"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Families demand answers at Chinakuri mine",
+    "dek": "By Monday, crews had brought 36 bodies to the surface, according to reports from Asansol. Families protested as recovery continued.",
+    "sections": [
+      {
+        "heading": "Recovered and located",
+        "text": "Officials told reporters that crews had located 42 bodies and recovered 36. Reuters reported a higher toll on Sunday. The figures remain unreconciled, and the number of workers still underground is uncertain.",
+        "sources": [
+          "iex",
+          "pt",
+          "st"
+        ]
+      },
+      {
+        "heading": "Families and identification",
+        "text": "Relatives seeking information protested near the mine, and reports described confrontations with police. The Indian Express reported that six of the recovered victims had been identified by Monday afternoon.",
+        "sources": [
+          "iex",
+          "pt",
+          "et"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "चिनाकुड़ी खदान हादसे पर परिवारों ने जवाब माँगा",
+    "dek": "आसनसोल की रिपोर्टों के मुताबिक, सोमवार तक बचाव दल 36 शव बाहर ला चुके थे। तलाशी जारी रहने के बीच परिवारों ने प्रदर्शन किया।",
+    "sections": [
+      {
+        "heading": "बाहर निकाले गए शव और कुल पता चले शव",
+        "text": "अधिकारियों ने पत्रकारों को बताया कि 42 शवों का पता चला है और उनमें से 36 बाहर निकाले गए हैं। रॉयटर्स ने रविवार को इससे ज्यादा मौतों की सूचना दी थी। आँकड़ों में अंतर अभी स्पष्ट नहीं है और अब भी खदान में मौजूद श्रमिकों की संख्या अनिश्चित है।",
+        "sources": [
+          "iex",
+          "pt",
+          "st"
+        ]
+      },
+      {
+        "heading": "परिवार और पहचान",
+        "text": "जानकारी माँग रहे परिजनों ने खदान के पास प्रदर्शन किया। रिपोर्टों में पुलिस से टकराव की भी जानकारी है। इंडियन एक्सप्रेस के मुताबिक, सोमवार दोपहर तक बाहर निकाले गए शवों में से छह की पहचान हो गई थी।",
+        "sources": [
+          "iex",
+          "pt",
+          "et"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.081Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "1a4e52ef22eddc62e21aabbd2d08dccc7ab05634fccde03a96f9db219166c585"
+  }
+}

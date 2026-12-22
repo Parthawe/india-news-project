@@ -1,0 +1,76 @@
+{
+  "slug": "chhattisgarh-tribal-quota-protest",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "Times of India reporting from Raipur and Kanker",
+      "url": "https://timesofindia.indiatimes.com/city/raipur/chhattisgarh-tribal-stir-reaches-parliament-samaj-warns-of-bastar-blockade-unless-protesters-are-freed/articleshow/136929313.cms"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "The New Indian Express parliamentary reporting",
+      "url": "https://www.newindianexpress.com/live/2026/Dec/21/parliament-winter-session-live-updates-day-1"
+    },
+    {
+      "id": "toi2",
+      "origin": "toi",
+      "name": "Times of India on the police investigation",
+      "url": "https://timesofindia.indiatimes.com/city/raipur/chhattisgarh-assembly-breach-block-level-whatsapp-groups-discussed-stir-for-months-say-cops/articleshow/136929409.cms"
+    }
+  ],
+  "en": {
+    "topic": "Rights",
+    "title": "Chhattisgarh tribal demands reach Parliament",
+    "dek": "Opposition MPs sought a discussion after arrests linked to last week’s protest at the state Assembly.",
+    "sections": [
+      {
+        "heading": "Protest and arrests",
+        "text": "The December 15 march in Nava Raipur called for a lasting 32% reservation for Scheduled Tribes and safeguards for tribal land. Police announced 21 arrests in a case concerning alleged violence inside the Assembly. The allegations remain under investigation.",
+        "sources": [
+          "toi",
+          "toi2"
+        ]
+      },
+      {
+        "heading": "What changed Monday",
+        "text": "Opposition MPs raised tribal rights as Parliament opened. A local coordination committee told reporters the agitation could extend across Bastar if the government did not halt further arrests and act on the demands. No blockade date was announced.",
+        "sources": [
+          "toi",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अधिकार",
+    "title": "छत्तीसगढ़ के आदिवासी समुदायों की माँगें संसद में उठीं",
+    "dek": "राज्य विधानसभा में पिछले हफ्ते के प्रदर्शन से जुड़ी गिरफ्तारियों के बाद विपक्षी सांसदों ने चर्चा की माँग की।",
+    "sections": [
+      {
+        "heading": "प्रदर्शन और गिरफ्तारियाँ",
+        "text": "15 दिसंबर को नवा रायपुर की पदयात्रा में अनुसूचित जनजातियों के लिए 32% आरक्षण का स्थायी प्रावधान और आदिवासी जमीन की सुरक्षा माँगी गई। विधानसभा परिसर के अंदर कथित हिंसा के एक मामले में पुलिस ने 21 गिरफ्तारियों की सूचना दी। आरोपों की जाँच जारी है।",
+        "sources": [
+          "toi",
+          "toi2"
+        ]
+      },
+      {
+        "heading": "सोमवार को क्या बदला",
+        "text": "संसद का सत्र शुरू होते ही विपक्षी सांसदों ने आदिवासी अधिकारों का मुद्दा उठाया। स्थानीय समन्वय समिति के अनुसार, आगे की गिरफ्तारियाँ रोकने और माँगों पर कार्रवाई की शर्त पूरी नहीं हुई तो आंदोलन पूरे बस्तर में फैल सकता है। नाकेबंदी की कोई तारीख घोषित नहीं हुई।",
+        "sources": [
+          "toi",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.078Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "80a06ee7a425aab1718efd9efd42e1f35f8a7b08a6ad9ed2415b9fedaf682c9e"
+  }
+}

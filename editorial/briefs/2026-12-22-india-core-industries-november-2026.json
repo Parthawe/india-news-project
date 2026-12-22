@@ -1,0 +1,76 @@
+{
+  "slug": "india-core-industries-november-2026",
+  "date": "2026-12-22",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Commerce ministry’s provisional November index",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352445"
+    },
+    {
+      "id": "mny",
+      "origin": "mny",
+      "name": "Moneycontrol economic reporting",
+      "url": "https://www.moneycontrol.com/news/business/economy/india-s-core-sector-growth-falls-to-six-month-low-of-4-5-in-november-14108605.html"
+    },
+    {
+      "id": "fort",
+      "origin": "fort",
+      "name": "Fortune India analysis of November output",
+      "url": "https://www.fortuneindia.com/economy/core-sector-growth-slows-to-45-in-november-as-festive-calendar-holidays-weigh-on-output/177133"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "Core industry growth slows to 4.5%",
+    "dek": "The Commerce Ministry’s provisional November figure follows a revised annual growth rate of 11.6% in October.",
+    "sections": [
+      {
+        "heading": "Where production rose",
+        "text": "Electricity production was up 12.1% from a year earlier. Iron ore and coal also grew. The aggregate index measures output of selected industries that supply basic inputs.",
+        "sources": [
+          "pib",
+          "mny"
+        ]
+      },
+      {
+        "heading": "How to read the slowdown",
+        "text": "November’s gain is measured against November 2025. Fortune India identified differences in the timing of holidays as one factor in the weaker growth rate. The monthly release represents a subset of industrial production.",
+        "sources": [
+          "pib",
+          "fort"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "बुनियादी उद्योगों की वृद्धि धीमी होकर 4.5% रही",
+    "dek": "वाणिज्य मंत्रालय के नवंबर के शुरुआती आँकड़े से पहले अक्टूबर की सालाना वृद्धि का संशोधित अनुमान 11.6% था।",
+    "sections": [
+      {
+        "heading": "कहाँ बढ़ा उत्पादन",
+        "text": "एक साल पहले की तुलना में बिजली उत्पादन 12.1% बढ़ा। लौह अयस्क और कोयले का उत्पादन भी बढ़ा। यह सूचकांक बुनियादी सामग्री और सेवाएँ देने वाले चुनिंदा उद्योगों का उत्पादन मापता है।",
+        "sources": [
+          "pib",
+          "mny"
+        ]
+      },
+      {
+        "heading": "गिरती वृद्धि दर का मतलब",
+        "text": "नवंबर की वृद्धि की तुलना नवंबर 2025 से है। फॉर्च्यून इंडिया ने छुट्टियों के समय में अंतर को धीमी वृद्धि की एक वजह बताया। मासिक सूचकांक औद्योगिक उत्पादन के एक हिस्से को मापता है।",
+        "sources": [
+          "pib",
+          "fort"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-22T03:04:26.075Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "6d9feb3eb28add73f9b4bf5ea7a50d96008b42b668499b7ecdfff945b3fad1a5"
+  }
+}
