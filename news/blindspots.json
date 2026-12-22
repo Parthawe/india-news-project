@@ -1,13 +1,13 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-22T09:34:13.774Z",
-  "collectionCheckedAt": "2026-12-22T09:34:13.774Z",
+  "checkedAt": "2026-12-22T11:28:56.466Z",
+  "collectionCheckedAt": "2026-12-22T11:28:56.466Z",
   "windowStart": "2026-12-16",
   "windowEnd": "2026-12-22",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
   "archiveComplete": true,
-  "capturedLinks": 1329,
+  "capturedLinks": 1382,
   "sample": [
     {
       "publisherGroup": "pib",
@@ -46,7 +46,7 @@
       "continuousFrom": null,
       "newestPublishedAt": "2026-12-22T00:00:00.000Z",
       "newestDatePrecision": "day",
-      "capturedLinks": 871,
+      "capturedLinks": 917,
       "eligible": false,
       "leaning": null,
       "reasons": [
@@ -103,7 +103,7 @@
         "bn"
       ],
       "official": false,
-      "healthy": true,
+      "healthy": false,
       "active": false,
       "assessmentLeaning": null,
       "continuousFrom": null,
@@ -113,6 +113,7 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "feed_unavailable",
         "no_recent_observations",
         "editorial_approval_pending",
         "political_position_unassessed",
@@ -229,10 +230,10 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
-      "newestPublishedAt": "2026-12-22T09:30:41.000Z",
+      "continuousFrom": "2026-12-22T11:28:56.466Z",
+      "newestPublishedAt": "2026-12-22T11:10:29.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 187,
+      "capturedLinks": 191,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -248,18 +249,16 @@
         "en"
       ],
       "official": false,
-      "healthy": false,
+      "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
+      "continuousFrom": "2026-12-22T11:28:56.466Z",
       "newestPublishedAt": "2026-12-21T15:56:56.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 42,
-      "eligible": false,
-      "leaning": null,
-      "reasons": [
-        "feed_unavailable"
-      ]
+      "capturedLinks": 43,
+      "eligible": true,
+      "leaning": "right",
+      "reasons": []
     },
     {
       "publisherGroup": "opindia",
@@ -276,9 +275,9 @@
       "active": true,
       "assessmentLeaning": "right",
       "continuousFrom": "2026-12-22T09:34:13.774Z",
-      "newestPublishedAt": "2026-12-21T16:32:11.000Z",
+      "newestPublishedAt": "2026-12-22T10:28:25.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 38,
+      "capturedLinks": 39,
       "eligible": true,
       "leaning": "right",
       "reasons": []
@@ -298,9 +297,9 @@
       "active": true,
       "assessmentLeaning": "left",
       "continuousFrom": "2026-12-22T09:34:13.774Z",
-      "newestPublishedAt": "2026-12-22T08:20:16.000Z",
+      "newestPublishedAt": "2026-12-22T10:38:21.000Z",
       "newestDatePrecision": "timestamp",
-      "capturedLinks": 142,
+      "capturedLinks": 143,
       "eligible": true,
       "leaning": "left",
       "reasons": []
@@ -374,11 +373,11 @@
       ]
     }
   ],
-  "classified": 5,
+  "classified": 6,
   "cohorts": {
     "left": 3,
     "centre": 0,
-    "right": 2
+    "right": 3
   },
   "evaluations": [
     {
@@ -517,6 +516,7 @@
       "excludedForOpportunity": [],
       "excludedForMonitoring": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -591,6 +591,7 @@
       ],
       "excludedForOpportunity": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
@@ -598,6 +599,7 @@
       ],
       "excludedForMonitoring": [
         "organiser",
+        "tfipost",
         "opindia",
         "scroll",
         "peoples-democracy",
