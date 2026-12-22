@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "timeZone": "Asia/Kolkata",
+  "checkedAt": "2026-12-22T19:15:04.937Z",
+  "target": {
+    "links": 100,
+    "unit": "article_or_video_links",
+    "basis": "publication_day",
+    "ranking": "none"
+  },
+  "counts": {
+    "links": 1,
+    "shortfall": 99,
+    "publishers": 1,
+    "languages": [
+      "en"
+    ],
+    "fullTextAnalyses": 0,
+    "transcriptAnalyses": 0
+  },
+  "analysisStatus": "metadata_only",
+  "articles": [
+    {
+      "id": "report-5b7e5b5575f5da76bbc38b0a",
+      "url": "https://peoplesdemocracy.in/2026/1223_pd/eerie-resemblance",
+      "title": "An Eerie Resemblance",
+      "author": "People’s Democracy (feed institutional byline; individual author not supplied)",
+      "sourceId": "peoples-democracy-en",
+      "publisher": "People’s Democracy",
+      "publisherGroup": "peoples-democracy",
+      "language": "en",
+      "kind": "reporting",
+      "publishedAt": "2026-12-22T18:30:00.000Z",
+      "firstSeenAt": "2026-12-22T19:15:04.937Z",
+      "lastSeenAt": "2026-12-22T19:15:04.937Z",
+      "headlineSha256": "bbdfb2633644de3549bf1bde03e8897781a665298f0ed0025cc5afa853294e92",
+      "license": "Publisher RSS: attributed metadata links only; no body republication licence claimed",
+      "licenseUrl": "https://peoplesdemocracy.in/rss.xml",
+      "permissionUrl": "https://peoplesdemocracy.in/rss.xml",
+      "datePrecision": "timestamp",
+      "materialExamined": "feed_headline_and_publication_metadata",
+      "bodyRetrieved": false,
+      "reviewStatus": "unreviewed",
+      "sourceFeed": "https://peoplesdemocracy.in/rss.xml"
+    }
+  ],
+  "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
+}
