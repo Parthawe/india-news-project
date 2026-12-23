@@ -1,0 +1,86 @@
+{
+  "slug": "sonia-gandhi-electoral-roll-fir-order",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "order",
+      "origin": "order",
+      "name": "Delhi court order in Complaint Case 19/2025",
+      "url": "https://app.ecourts.gov.in/helpdesk_alias/15d768ddb886b10cb97d9b535c7a12ff.pdf"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times court reporting",
+      "url": "https://www.hindustantimes.com/india-news/fir-against-sonia-gandhi-registered-probe-started-delhi-cops-tell-court-101797925111573.html"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "New Indian Express reporting on the compliance filing",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/22/sonia-gandhi-voter-list-case-delhi-police-files-fir-compliance-report-before-court"
+    },
+    {
+      "id": "iex",
+      "origin": "iex",
+      "name": "The Indian Express on the Congress response",
+      "url": "https://indianexpress.com/article/india/sonia-gandhi-fir-congress-political-vendetta-11012952/lite/"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Delhi police file voter-roll inquiry report",
+    "dek": "Police filed a copy of the FIR and a compliance report in court on December 22 in the case involving Sonia Gandhi.",
+    "sections": [
+      {
+        "heading": "The filing",
+        "text": "Police told a Delhi magistrate that an investigation was underway following the December 19 court order. The electoral registration office confirmed entries in the rolls but said the original enrolment documents were unavailable, according to The New Indian Express.",
+        "sources": [
+          "order",
+          "ht",
+          "nie"
+        ]
+      },
+      {
+        "heading": "The allegation and response",
+        "text": "The complaint alleges that Gandhi was on the electoral roll before she acquired Indian citizenship. Congress disputes the allegation and has called the case politically motivated. The filing records an investigation, with no finding of guilt.",
+        "sources": [
+          "order",
+          "ht",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "दिल्ली पुलिस ने मतदाता सूची मामले में रिपोर्ट दाखिल की",
+    "dek": "सोनिया गांधी से जुड़े मामले में पुलिस ने 22 दिसंबर को अदालत में एफ़आईआर की प्रति और अनुपालन रिपोर्ट दाखिल की।",
+    "sections": [
+      {
+        "heading": "अदालत में क्या बताया",
+        "text": "पुलिस ने दिल्ली के मजिस्ट्रेट को बताया कि 19 दिसंबर के आदेश के बाद जाँच शुरू हुई। द न्यू इंडियन एक्सप्रेस के मुताबिक, निर्वाचन पंजीकरण कार्यालय ने सूची में प्रविष्टियों की पुष्टि की, लेकिन मूल नामांकन दस्तावेज उपलब्ध नहीं होने की बात कही।",
+        "sources": [
+          "order",
+          "ht",
+          "nie"
+        ]
+      },
+      {
+        "heading": "आरोप और प्रतिक्रिया",
+        "text": "शिकायत में आरोप है कि भारतीय नागरिकता मिलने से पहले गांधी का नाम मतदाता सूची में था। कांग्रेस ने आरोप खारिज किया और मामले को राजनीति से प्रेरित बताया। अभी जाँच जारी है और दोष तय नहीं हुआ है।",
+        "sources": [
+          "order",
+          "ht",
+          "iex"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.894Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5e8edde86d30c806f06b7654dcd23feca955759447e351d6c384090357110a3e"
+  }
+}

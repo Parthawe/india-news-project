@@ -1,0 +1,76 @@
+{
+  "slug": "garo-hills-council-election-january",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "gov",
+      "origin": "gov",
+      "name": "Meghalaya government electoral-roll notification",
+      "url": "https://www.meghalaya.gov.in/notifications/content/52516"
+    },
+    {
+      "id": "mt",
+      "origin": "mt",
+      "name": "Meghalaya Times reporting after the Cabinet meeting",
+      "url": "https://meghalayatimes.in/ghadc-polls-set-for-jan-29/"
+    },
+    {
+      "id": "t7",
+      "origin": "t7",
+      "name": "T7 News reporting on the deferred elections",
+      "url": "https://t7news.com/ghadc-elections-scheduled-for-january-29-counting-on-february-1/"
+    }
+  ],
+  "en": {
+    "topic": "Elections",
+    "title": "Meghalaya sets January 29 for Garo Hills poll",
+    "dek": "The Cabinet approved the schedule for the autonomous district council election. Counting is planned for February 1.",
+    "sections": [
+      {
+        "heading": "The approved schedule",
+        "text": "State officials announced the dates after a Cabinet meeting on December 21. Earlier government orders began preparation of constituency rolls for the council election.",
+        "sources": [
+          "gov",
+          "mt"
+        ]
+      },
+      {
+        "heading": "Why the timing matters",
+        "text": "The election had been deferred earlier in 2026. Local reporting says the council’s term was extended while the state made further preparations.",
+        "sources": [
+          "mt",
+          "t7"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "चुनाव",
+    "title": "गारो हिल्स परिषद का चुनाव 29 जनवरी को",
+    "dek": "मेघालय मंत्रिमंडल ने स्वायत्त जिला परिषद के चुनाव कार्यक्रम को मंजूरी दी। मतगणना 1 फरवरी को होगी।",
+    "sections": [
+      {
+        "heading": "मंजूर कार्यक्रम",
+        "text": "21 दिसंबर की मंत्रिमंडल बैठक के बाद राज्य के अधिकारियों ने तारीखों की घोषणा की। सरकार ने इससे पहले परिषद के निर्वाचन क्षेत्रों की मतदाता सूचियाँ तैयार करने का आदेश दिया था।",
+        "sources": [
+          "gov",
+          "mt"
+        ]
+      },
+      {
+        "heading": "तारीख क्यों अहम है",
+        "text": "चुनाव 2026 में पहले टल चुका था। स्थानीय रिपोर्टों के अनुसार, राज्य ने बाकी तैयारियाँ पूरी करने के लिए परिषद का कार्यकाल बढ़ाया था।",
+        "sources": [
+          "mt",
+          "t7"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.890Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "c6a82aec45b596adfb0112559cf806cf4adcdfab962d494820b73b5285668e96"
+  }
+}
