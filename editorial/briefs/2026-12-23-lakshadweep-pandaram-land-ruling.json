@@ -1,0 +1,76 @@
+{
+  "slug": "lakshadweep-pandaram-land-ruling",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "order",
+      "origin": "order",
+      "name": "Kerala High Court judgment of August 5, 2026",
+      "url": "https://lawlibrary.online/judgment/mohammed-koya-k-anr-v-union-territory-of-lakshadweep/"
+    },
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI reporting on the residents’ challenge",
+      "url": "https://theprint.in/india/kerala-hc-quashes-lakshadweep-administration-order-seeking-to-reclaim-pandaram-land/3006691/"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "Times of India reporting on the December 22 letter",
+      "url": "https://timesofindia.indiatimes.com/india/lakshadweep-cargo-row-why-congress-is-protesting-and-whats-at-stake/amp_articleshow/136955319.cms"
+    }
+  ],
+  "en": {
+    "topic": "Land rights",
+    "title": "What the Pandaram land ruling covers",
+    "dek": "A December 22 letter to the Union Home Minister cited a Kerala High Court judgment on land rights in Lakshadweep.",
+    "sections": [
+      {
+        "heading": "The August decision",
+        "text": "The Kerala High Court set aside specified administrative orders concerning Pandaram land. It held that people recorded as Cowledars who held such land when the 1965 regulation took effect qualify as landowners under that regulation. The judgment addresses the holders and orders at issue.",
+        "sources": [
+          "order",
+          "pt"
+        ]
+      },
+      {
+        "heading": "Why it is back in the news",
+        "text": "MP John Brittas cited the ruling in a letter raising concerns about cargo restrictions and land rights. The case concerned actions to reclaim land. The available records do not establish that the ruling disposed of the current cargo dispute.",
+        "sources": [
+          "toi",
+          "order"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "भूमि अधिकार",
+    "title": "पंडारम भूमि पर अदालत के फैसले का दायरा",
+    "dek": "22 दिसंबर को केंद्रीय गृह मंत्री को लिखे एक पत्र में लक्षद्वीप के भूमि अधिकारों पर केरल उच्च न्यायालय के फैसले का जिक्र किया गया।",
+    "sections": [
+      {
+        "heading": "अगस्त का फैसला",
+        "text": "केरल उच्च न्यायालय ने पंडारम भूमि से जुड़े कुछ प्रशासनिक आदेश रद्द किए। अदालत ने कहा कि 1965 का विनियम लागू होने के समय ऐसी भूमि रखने वाले दर्ज काउलेदार उस विनियम के तहत भूमिधर माने जाएँगे। फैसला मामले में शामिल भूमिधारकों और आदेशों पर है।",
+        "sources": [
+          "order",
+          "pt"
+        ]
+      },
+      {
+        "heading": "फिर चर्चा में क्यों",
+        "text": "सांसद जॉन ब्रिटास ने माल ढुलाई की पाबंदियों और भूमि अधिकारों पर लिखे पत्र में फैसले का हवाला दिया। वह मामला जमीन वापस लेने की कार्रवाई से जुड़ा था। उपलब्ध दस्तावेज मौजूदा ढुलाई विवाद के निपटारे की पुष्टि नहीं करते।",
+        "sources": [
+          "toi",
+          "order"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:06:44.373Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "0f69019784b1c16230b713f57da0d2e0ffe089f6296fc994ba1bdbd94c6fcabb"
+  }
+}
