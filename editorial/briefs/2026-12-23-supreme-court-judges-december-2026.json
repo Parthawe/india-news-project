@@ -1,0 +1,68 @@
+{
+  "slug": "supreme-court-judges-december-2026",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "bb",
+      "origin": "bb",
+      "name": "Bar and Bench reporting from the oath ceremony",
+      "url": "https://www.barandbench.com/amp/story/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength"
+    },
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI reporting on the Supreme Court oath",
+      "url": "https://www.thesamaja.com/en/accident/pti-highlights-top-stories-at-115-pm-22-dec"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Supreme Court returns to 38 judges",
+    "dek": "Justices Ashwani Kumar Mishra and K. M. Nataraj took their oaths on Tuesday.",
+    "sections": [
+      {
+        "heading": "The appointments",
+        "text": "Chief Justice of India Surya Kant administered the oaths. The two appointments fill the remaining places in the court’s sanctioned strength.",
+        "sources": [
+          "bb",
+          "pt"
+        ]
+      },
+      {
+        "heading": "How the court expanded",
+        "text": "The sanctioned number of judges rose from 34 to 38 earlier in 2026. An ordinance made the initial change and Parliament subsequently replaced it with legislation.",
+        "sources": [
+          "bb"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "सुप्रीम कोर्ट में फिर 38 न्यायाधीश",
+    "dek": "न्यायमूर्ति अश्वनी कुमार मिश्रा और के. एम. नटराज ने मंगलवार को शपथ ली।",
+    "sections": [
+      {
+        "heading": "नियुक्तियाँ",
+        "text": "भारत के मुख्य न्यायाधीश सूर्यकांत ने दोनों को शपथ दिलाई। इन नियुक्तियों से अदालत में मंजूर सभी पद भर गए हैं।",
+        "sources": [
+          "bb",
+          "pt"
+        ]
+      },
+      {
+        "heading": "अदालत का विस्तार",
+        "text": "इस साल न्यायाधीशों के मंजूर पदों की संख्या 34 से बढ़ाकर 38 की गई थी। शुरुआत में यह बदलाव अध्यादेश से हुआ, जिसकी जगह बाद में संसद ने कानून बनाया।",
+        "sources": [
+          "bb"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.886Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "fd8c88d1b352bbddc1d6b2dbf4b1b95f96cfb68fcc946a0bce064c9cfed12cbf"
+  }
+}

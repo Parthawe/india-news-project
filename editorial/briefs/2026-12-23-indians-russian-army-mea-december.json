@@ -1,0 +1,76 @@
+{
+  "slug": "indians-russian-army-mea-december",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "New Indian Express reporting on the foreign ministry briefing",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/22/india-shared-certain-ideas-with-russia-ukraine-63-indians-who-joined-russian-army-dead-mea"
+    },
+    {
+      "id": "ani",
+      "origin": "ani",
+      "name": "Reporting on the foreign ministry’s figures",
+      "url": "https://anine.ws/en/india/63-indians-dead-russian-army-122-still-serving-mea"
+    },
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press reporting on recruitment complaints",
+      "url": "https://apnews.com/article/78285219e6e10be694e8e1e007c5b6e4"
+    }
+  ],
+  "en": {
+    "topic": "International",
+    "title": "India reports 63 deaths among Russian army recruits",
+    "dek": "The foreign ministry said it was seeking information from Russia about 122 other Indian nationals.",
+    "sections": [
+      {
+        "heading": "What India knows",
+        "text": "The ministry said on December 22 that 63 Indians recruited into the Russian army had died. It said 140 had returned after Indian intervention and that it was in touch with Russia about the remaining cases. The numbers are the ministry’s account.",
+        "sources": [
+          "nie",
+          "ani"
+        ]
+      },
+      {
+        "heading": "Recruitment complaints",
+        "text": "Previous Associated Press reporting documented complaints from South Asian recruits who said they had been offered other jobs. Those accounts provide context for India’s warning about deceptive offers and do not establish the circumstances of each case.",
+        "sources": [
+          "ap",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अंतरराष्ट्रीय",
+    "title": "रूसी सेना में भर्ती 63 भारतीयों की मौत की पुष्टि भारत ने की",
+    "dek": "विदेश मंत्रालय ने कहा कि वह 122 अन्य भारतीय नागरिकों के बारे में रूस से जानकारी माँग रहा है।",
+    "sections": [
+      {
+        "heading": "भारत के पास क्या जानकारी है",
+        "text": "मंत्रालय ने 22 दिसंबर को बताया कि रूसी सेना में भर्ती 63 भारतीयों की मौत हो चुकी है। मंत्रालय के मुताबिक, भारत के हस्तक्षेप के बाद 140 लोग लौटे और बाकी मामलों पर रूस से संपर्क जारी है।",
+        "sources": [
+          "nie",
+          "ani"
+        ]
+      },
+      {
+        "heading": "भर्ती से जुड़ी शिकायतें",
+        "text": "एसोसिएटेड प्रेस ने पहले उन दक्षिण एशियाई लोगों की शिकायतें दर्ज की थीं जिन्हें उनके मुताबिक दूसरी नौकरियों का प्रस्ताव दिया गया था। ये शिकायतें भ्रामक प्रस्तावों पर भारत की चेतावनी का संदर्भ देती हैं। हर मामले की परिस्थितियाँ अलग से तय होनी हैं।",
+        "sources": [
+          "ap",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.893Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "bcb789c610428b19ae57b7d8b1382d1b5694594fda1ff4887050c5927d30f00d"
+  }
+}

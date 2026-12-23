@@ -1,0 +1,78 @@
+{
+  "slug": "sabarimala-advance-booking-december",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "kl",
+      "origin": "kl",
+      "name": "Kerala government’s Sabarimala updates",
+      "url": "https://www.sabarimala.kerala.gov.in/press-release.php?lang=en"
+    },
+    {
+      "id": "ll",
+      "origin": "ll",
+      "name": "LiveLaw reporting on the High Court order",
+      "url": "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-orders-complete-withdrawal-of-spot-booking-from-december-25-563690"
+    },
+    {
+      "id": "om",
+      "origin": "om",
+      "name": "Onmanorama reporting from Kerala",
+      "url": "https://www.onmanorama.com/news/kerala/2026/12/22/sabarimala-spot-bookings-halted-kerala-high-court.amp.html"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Sabarimala to end spot booking on December 25",
+    "dek": "The Kerala High Court ordered the switch to advance booking to manage crowds at the hill shrine.",
+    "sections": [
+      {
+        "heading": "For pilgrims",
+        "text": "The order directs the temple board to stop spot bookings from December 25. Online Virtual-Q reservations will continue, with an overall limit of 90,000 pilgrims per day.",
+        "sources": [
+          "kl",
+          "ll",
+          "om"
+        ]
+      },
+      {
+        "heading": "After the reopening",
+        "text": "Spot booking will remain unavailable when the temple reopens for the Makaravilakku season on December 30. The court also asked the board to make cancelled online slots available promptly.",
+        "sources": [
+          "ll",
+          "om"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "सबरीमला में 25 दिसंबर से मौके पर बुकिंग बंद",
+    "dek": "केरल उच्च न्यायालय ने पहाड़ी मंदिर में भीड़ सँभालने के लिए अग्रिम बुकिंग की व्यवस्था लागू करने का आदेश दिया।",
+    "sections": [
+      {
+        "heading": "श्रद्धालुओं के लिए",
+        "text": "अदालत ने मंदिर बोर्ड से 25 दिसंबर से मौके पर बुकिंग बंद करने को कहा। ऑनलाइन वर्चुअल-क्यू बुकिंग जारी रहेगी और रोजाना अधिकतम 90,000 श्रद्धालुओं की सीमा रहेगी।",
+        "sources": [
+          "kl",
+          "ll",
+          "om"
+        ]
+      },
+      {
+        "heading": "मंदिर दोबारा खुलने पर",
+        "text": "30 दिसंबर को मकरविलक्कु के लिए मंदिर दोबारा खुलने पर भी मौके पर बुकिंग नहीं होगी। अदालत ने बोर्ड से रद्द किए गए ऑनलाइन स्लॉट तुरंत उपलब्ध कराने को भी कहा।",
+        "sources": [
+          "ll",
+          "om"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.885Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "356fa3666582a9dc43c1fb005e59dd12db61fc5a02d4b5bf33ec770bda1b9073"
+  }
+}

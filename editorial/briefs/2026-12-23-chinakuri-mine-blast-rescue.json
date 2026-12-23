@@ -1,0 +1,84 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI report on the West Bengal minister’s update",
+      "url": "https://theprint.in/india/6-more-deceased-workers-in-chinakuri-mine-blast-identified-bengal-minister/3133280/?amp="
+    },
+    {
+      "id": "ss",
+      "origin": "ss",
+      "name": "The Statesman reporting on the Rajya Sabha statement",
+      "url": "https://www.thestatesman.com/?p=1503677522"
+    },
+    {
+      "id": "ie",
+      "origin": "ie",
+      "name": "The Indian Express interviews with families and officials",
+      "url": "https://indianexpress.com/article/cities/kolkata/chinakuri-mine-blast-36-bodies-retrieved-ecl-job-protest-asansol-11015853/"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times reporting from West Bengal",
+      "url": "https://www.hindustantimes.com/india-news/no-trace-of-19-trapped-chinakuri-3-miners-as-rescue-ops-enter-10th-day-101797946658462.html"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Twelve Chinakuri victims identified",
+    "dek": "West Bengal reported six more identifications on Tuesday. The coal minister told Parliament that search and recovery crews had brought 36 bodies to the surface.",
+    "sections": [
+      {
+        "heading": "Search and identification",
+        "text": "A state minister told PTI that six new identifications took the total to 12. News reports put the number of bodies located at 42, including those crews had yet to recover. The overall number of missing workers remains uncertain.",
+        "sources": [
+          "pt",
+          "ss",
+          "ht"
+        ]
+      },
+      {
+        "heading": "Families and investigation",
+        "text": "The Indian Express reported that relatives raised questions about the timing and terms of assistance. Coal Minister G. Kishan Reddy told Rajya Sabha that eight people had been arrested in connection with the incident. The investigations are ongoing.",
+        "sources": [
+          "ie",
+          "ss"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "चिनाकुड़ी हादसे के 12 मृतकों की पहचान",
+    "dek": "पश्चिम बंगाल ने मंगलवार को छह और मृतकों की पहचान की सूचना दी। कोयला मंत्री ने संसद को बताया कि बचाव दल 36 शव बाहर ला चुके हैं।",
+    "sections": [
+      {
+        "heading": "तलाश और पहचान",
+        "text": "राज्य के एक मंत्री ने पीटीआई को बताया कि छह और पहचान के बाद कुल 12 मृतकों की पहचान हुई है। खबरों के अनुसार 42 शवों का पता चला है, जिसमें वे शव भी शामिल हैं जिन्हें बाहर निकालना बाकी है। लापता श्रमिकों की कुल संख्या अब भी स्पष्ट नहीं है।",
+        "sources": [
+          "pt",
+          "ss",
+          "ht"
+        ]
+      },
+      {
+        "heading": "परिवार और जाँच",
+        "text": "इंडियन एक्सप्रेस के मुताबिक, परिजनों ने सहायता मिलने के समय और शर्तों पर सवाल उठाए। कोयला मंत्री जी. किशन रेड्डी ने राज्यसभा में कहा कि हादसे के सिलसिले में आठ लोगों को गिरफ्तार किया गया है। जाँच जारी है।",
+        "sources": [
+          "ie",
+          "ss"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.895Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "62fa07c64657e2471b60bbd9a21a1d7a78a946508e2d7c4c4b5018a6ac44bf01"
+  }
+}

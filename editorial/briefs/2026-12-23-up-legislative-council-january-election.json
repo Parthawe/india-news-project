@@ -1,0 +1,70 @@
+{
+  "slug": "up-legislative-council-january-election",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "eci",
+      "origin": "eci",
+      "name": "Election Commission election programme",
+      "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzPKLkuiExxOKadAHYzWQYglpeBXSsnQZZ9%2F7T4x79iAahSsZ33gtl4ZMkorXF1Nre8W4cyApQ57rLcQMeosIPQg%3D%3D"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "Times of India reporting from Lucknow",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/council-polls-no-nomination-filed-on-day-1/amp_articleshow/136929877.cms"
+    }
+  ],
+  "en": {
+    "topic": "Elections",
+    "title": "Uttar Pradesh starts election for 12 council seats",
+    "dek": "Nominations close December 28. If a vote is needed, state legislators will cast ballots on January 7.",
+    "sections": [
+      {
+        "heading": "The schedule",
+        "text": "The election notification was issued on December 21. Candidates have until December 31 to withdraw. Polling, if required, and the count are scheduled for January 7.",
+        "sources": [
+          "eci",
+          "toi"
+        ]
+      },
+      {
+        "heading": "Who votes",
+        "text": "These Legislative Council seats are elected by members of the Uttar Pradesh Legislative Assembly. The outgoing members’ terms end on January 30, 2027.",
+        "sources": [
+          "eci",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "चुनाव",
+    "title": "यूपी विधान परिषद की 12 सीटों की चुनाव प्रक्रिया शुरू",
+    "dek": "नामांकन 28 दिसंबर तक होंगे। जरूरत पड़ी तो विधायक 7 जनवरी को वोट देंगे।",
+    "sections": [
+      {
+        "heading": "चुनाव कार्यक्रम",
+        "text": "चुनाव की अधिसूचना 21 दिसंबर को जारी हुई। उम्मीदवार 31 दिसंबर तक नाम वापस ले सकते हैं। जरूरत पड़ने पर मतदान और मतगणना 7 जनवरी को होगी।",
+        "sources": [
+          "eci",
+          "toi"
+        ]
+      },
+      {
+        "heading": "कौन वोट देगा",
+        "text": "इन विधान परिषद सीटों के लिए उत्तर प्रदेश विधानसभा के सदस्य वोट देते हैं। मौजूदा सदस्यों का कार्यकाल 30 जनवरी 2027 को खत्म होगा।",
+        "sources": [
+          "eci",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.889Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "2712c30eb6a07bfb0b4e55d7f4e21d20c4e2e5b2f900cac79db36a7a833088d2"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "mekedatu-reservoir-conditional-survey",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "ie",
+      "origin": "ie",
+      "name": "The Indian Express review of wildlife panel minutes",
+      "url": "https://indianexpress.com/article/india/nbwl-mekedatu-survey-tadoba-tiger-corridor-amrabd-dindi-reservoir-11011393/"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "Times of India reporting from Chennai",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/national-wildlife-panel-recommends-survey-for-proposed-mekedatu-reservoir-in-karnataka/amp_articleshow/136922869.cms"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "New Indian Express interviews in Karnataka",
+      "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/20/karnataka-gets-central-body-nod-for-survey-at-mekedatu"
+    }
+  ],
+  "en": {
+    "topic": "Environment",
+    "title": "Wildlife panel backs a Mekedatu survey",
+    "dek": "The conditional recommendation concerns investigation for Karnataka’s proposed reservoir on the Cauvery.",
+    "sections": [
+      {
+        "heading": "Scope of the decision",
+        "text": "The wildlife board’s standing committee recommended permitting survey and investigation work. Its recommendation is subject to the outcome of Supreme Court proceedings. It does not grant construction clearance.",
+        "sources": [
+          "ie",
+          "toi"
+        ]
+      },
+      {
+        "heading": "Environmental review",
+        "text": "The proposed site is part of a wider landscape where tigers have been recorded, the panel was told. The review includes possible environmental effects and limits on survey work.",
+        "sources": [
+          "toi",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "पर्यावरण",
+    "title": "वन्यजीव समिति ने मेकेदाटु सर्वेक्षण की सिफारिश की",
+    "dek": "सशर्त सिफारिश कावेरी पर कर्नाटक के प्रस्तावित जलाशय के लिए सर्वेक्षण और जाँच से संबंधित है।",
+    "sections": [
+      {
+        "heading": "फैसले का दायरा",
+        "text": "वन्यजीव बोर्ड की स्थायी समिति ने सर्वेक्षण और जाँच की अनुमति देने की सिफारिश की। यह सुप्रीम कोर्ट की कार्यवाही के नतीजे पर निर्भर है। इससे निर्माण की मंजूरी नहीं मिलती।",
+        "sources": [
+          "ie",
+          "toi"
+        ]
+      },
+      {
+        "heading": "पर्यावरण की समीक्षा",
+        "text": "समिति को बताया गया कि प्रस्तावित स्थल उस बड़े क्षेत्र में है जहाँ बाघों की मौजूदगी दर्ज हुई है। समीक्षा में संभावित पर्यावरणीय प्रभाव और सर्वेक्षण कार्य की सीमाएँ शामिल हैं।",
+        "sources": [
+          "toi",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.892Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "68354f1fee9d88c6924daa50459f19fdefa1e19d4020c3fc02b6a6423c8cf79e"
+  }
+}

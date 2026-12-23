@@ -1,0 +1,70 @@
+{
+  "slug": "nhrc-school-christmas-order-recalled",
+  "date": "2026-12-23",
+  "sources": [
+    {
+      "id": "nhrc",
+      "origin": "nhrc",
+      "name": "National Human Rights Commission statement",
+      "url": "https://nhrc.nic.in/media/press-release/nhrc-full-commission-sets-aside-its-single-member-bench-order-on-childrens-participation-in-christmas-celebrations-without-parental-consent"
+    },
+    {
+      "id": "ie",
+      "origin": "ie",
+      "name": "The Indian Express reporting on both orders",
+      "url": "https://indianexpress.com/article/india/national-human-rights-commission-order-on-parental-consent-for-non-christian-children-celebrating-xmas-11017039/"
+    }
+  ],
+  "en": {
+    "topic": "Schools",
+    "title": "Rights panel recalls schools’ Christmas order",
+    "dek": "The full National Human Rights Commission set aside a December 11 direction by a single member.",
+    "sections": [
+      {
+        "heading": "The earlier direction",
+        "text": "The December 11 order asked states to ensure that Sikh and other non-Christian children were not pressured into joining Christmas celebrations without parental consent.",
+        "sources": [
+          "nhrc",
+          "ie"
+        ]
+      },
+      {
+        "heading": "The new decision",
+        "text": "The full commission set aside that direction on December 22. In explaining its decision it called for respect for freedom of conscience and religious harmony during events held around the same dates.",
+        "sources": [
+          "nhrc",
+          "ie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "स्कूल",
+    "title": "आयोग ने स्कूलों के क्रिसमस कार्यक्रमों पर आदेश वापस लिया",
+    "dek": "राष्ट्रीय मानवाधिकार आयोग की पूर्ण पीठ ने एक सदस्य के 11 दिसंबर के निर्देश को रद्द कर दिया।",
+    "sections": [
+      {
+        "heading": "पहला निर्देश",
+        "text": "11 दिसंबर के आदेश में राज्यों से कहा गया था कि अभिभावकों की सहमति के बिना सिख और अन्य गैर-ईसाई बच्चों पर क्रिसमस कार्यक्रमों में भाग लेने का दबाव न डाला जाए।",
+        "sources": [
+          "nhrc",
+          "ie"
+        ]
+      },
+      {
+        "heading": "नया फैसला",
+        "text": "पूर्ण आयोग ने 22 दिसंबर को वह निर्देश रद्द कर दिया। फैसले में उसने एक ही समय में होने वाले कार्यक्रमों के दौरान अंतरात्मा की स्वतंत्रता और धार्मिक सद्भाव का सम्मान करने को कहा।",
+        "sources": [
+          "nhrc",
+          "ie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-23T03:05:30.891Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f3fb35f0e164bb390287d793a34fcae14ef44bfa6514938cf6f79bb483a0e493"
+  }
+}
