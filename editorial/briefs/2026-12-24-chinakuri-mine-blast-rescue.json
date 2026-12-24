@@ -1,0 +1,76 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI reporting on the Chief Minister’s December 23 update",
+      "url": "https://news.abplive.com/cities/chinakuri-mine-blast-dna-tests-match-32-bodies-25-handed-over-to-families-1881444/amp"
+    },
+    {
+      "id": "tel",
+      "origin": "tel",
+      "name": "The Telegraph’s reporting from West Bengal",
+      "url": "https://www.telegraphindia.com/amp/west-bengal/chinakuri-mine-toll-25-victims-identified-through-dna-tests-rescue-teams-battle-waterlogging-underground/cid/2195737"
+    },
+    {
+      "id": "ie",
+      "origin": "ie",
+      "name": "The Indian Express interviews with families",
+      "url": "https://indianexpress.com/article/cities/kolkata/chinakuri-mine-blast-36-bodies-retrieved-ecl-job-protest-asansol-11015853/"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Chinakuri families receive 25 victims’ remains",
+    "dek": "West Bengal’s chief minister said on December 23 that identifications had been completed for 32 of the 36 bodies recovered.",
+    "sections": [
+      {
+        "heading": "Identification and handover",
+        "text": "The chief minister said 25 bodies had been returned to families, PTI reported. The Telegraph reported a lower identification count earlier on Wednesday. Identification and handover are separate steps.",
+        "sources": [
+          "pt",
+          "tel"
+        ]
+      },
+      {
+        "heading": "Recovery continues",
+        "text": "Water remained an obstacle underground. The Telegraph reported that crews were restoring power and using pumps. Families have also raised questions about compensation and employment support.",
+        "sources": [
+          "tel",
+          "ie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "चिनाकुड़ी में 25 मृतकों के शव परिजनों को सौंपे गए",
+    "dek": "पश्चिम बंगाल के मुख्यमंत्री ने 23 दिसंबर को कहा कि बाहर निकाले गए 36 शवों में से 32 की पहचान हो गई है।",
+    "sections": [
+      {
+        "heading": "पहचान और शव सौंपने की प्रक्रिया",
+        "text": "पीटीआई के अनुसार, मुख्यमंत्री ने कहा कि 25 शव परिजनों को सौंपे गए। बुधवार की पहले की रिपोर्ट में द टेलीग्राफ ने पहचाने गए शवों की कम संख्या बताई थी। पहचान करना और शव परिवारों को सौंपना अलग चरण हैं।",
+        "sources": [
+          "pt",
+          "tel"
+        ]
+      },
+      {
+        "heading": "बरामदगी जारी",
+        "text": "खदान में पानी अब भी बाधा बना हुआ था। द टेलीग्राफ के मुताबिक, दल बिजली बहाल कर रहे थे और पंप इस्तेमाल कर रहे थे। परिवारों ने मुआवजे और रोजगार सहायता पर भी सवाल उठाए हैं।",
+        "sources": [
+          "tel",
+          "ie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.693Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "93938a7b460b8835f8d900d458d69b3d08b6e262d98596880b2f36bc89886bca"
+  }
+}

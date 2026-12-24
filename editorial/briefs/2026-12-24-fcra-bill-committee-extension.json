@@ -1,0 +1,76 @@
+{
+  "slug": "fcra-bill-committee-extension",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI account of the Lok Sabha motion",
+      "url": "https://theprint.in/india/tenure-of-joint-panel-on-fcra-bill-extended-till-last-week-of-budget-session/3133474/?amp="
+    },
+    {
+      "id": "prs",
+      "origin": "prs",
+      "name": "PRS Legislative Research analysis of the bill",
+      "url": "https://prsindia.org/billtrack/the-foreign-contribution-regulation-amendment-bill-2026"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "Times of India coverage of objections and consultations",
+      "url": "https://timesofindia.indiatimes.com/india/jpc-given-more-time-fcra-tweaks-put-off/amp_articleshow/136967094.cms"
+    }
+  ],
+  "en": {
+    "topic": "Parliament",
+    "title": "Lok Sabha gives foreign funding panel more time",
+    "dek": "The joint committee examining the Foreign Contribution Regulation amendment has until the last week of the 2027 Budget Session to report, according to PTI.",
+    "sections": [
+      {
+        "heading": "What the House voted on",
+        "text": "Lok Sabha agreed by voice vote to extend the committee’s reporting timeline. The panel is examining the draft legislation and its report is still pending.",
+        "sources": [
+          "pt",
+          "toi"
+        ]
+      },
+      {
+        "heading": "What the bill would change",
+        "text": "The bill sets out a process for controlling and disposing of foreign-funded assets when an organisation’s registration ends. PRS notes that non-renewal is among the situations covered by the proposal.",
+        "sources": [
+          "prs",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संसद",
+    "title": "विदेशी चंदा विधेयक पर समिति को और समय मिला",
+    "dek": "पीटीआई के अनुसार, विदेशी अंशदान विनियमन संशोधन की जाँच कर रही संयुक्त समिति को 2027 के बजट सत्र के अंतिम सप्ताह तक रिपोर्ट देने का समय मिला।",
+    "sections": [
+      {
+        "heading": "सदन ने क्या मंजूर किया",
+        "text": "लोकसभा ने ध्वनिमत से समिति की रिपोर्ट देने की समयसीमा बढ़ाई। समिति विधेयक की जाँच कर रही है और उसकी रिपोर्ट अभी आनी बाकी है।",
+        "sources": [
+          "pt",
+          "toi"
+        ]
+      },
+      {
+        "heading": "विधेयक में क्या बदलेगा",
+        "text": "विधेयक किसी संस्था का पंजीकरण समाप्त होने पर विदेशी चंदे से बनी संपत्ति के प्रबंधन और निपटारे की प्रक्रिया तय करता है। पीआरएस के अनुसार, पंजीकरण का नवीनीकरण न होना भी प्रस्ताव के दायरे में है।",
+        "sources": [
+          "prs",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.689Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "233c19e995b942be92a268a8b1b30eb7c7affc6ffade17b650545efb1063966f"
+  }
+}

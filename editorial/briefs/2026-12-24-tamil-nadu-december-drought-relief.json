@@ -1,0 +1,76 @@
+{
+  "slug": "tamil-nadu-december-drought-relief",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "nd",
+      "origin": "nd",
+      "name": "NDTV Profit on the state’s announcement",
+      "url": "https://www.ndtvprofit.com/india/tamil-nadu-drought-24-districts-declared-affected-cm-vijay-announces-rs-1-000-crore-relief-for-farmers-12502379"
+    },
+    {
+      "id": "dt",
+      "origin": "dt",
+      "name": "DT Next interviews with farmers’ representatives",
+      "url": "https://www.dtnext.in/news/tamilnadu/farmers-hail-rs-1000-cr-package-urge-cm-vijay-to-meet-pm-for-additional-funds"
+    },
+    {
+      "id": "d2",
+      "origin": "dt",
+      "name": "DT Next reporting on districts left off the list",
+      "url": "https://www.dtnext.in/news/tamilnadu/tiruchy-virudhunagar-off-drought-list-despite-crop-loss"
+    }
+  ],
+  "en": {
+    "topic": "Agriculture",
+    "title": "Tamil Nadu announces drought relief in 24 districts",
+    "dek": "The state announced an initial ₹1,000 crore after deficient northeast monsoon rainfall.",
+    "sections": [
+      {
+        "heading": "The first allocation",
+        "text": "Tamil Nadu declared 24 districts drought-affected on December 23. It announced the allocation for relief and related measures. This is a state allocation, and the amount reaching individual farmers will depend on subsequent decisions.",
+        "sources": [
+          "nd",
+          "dt"
+        ]
+      },
+      {
+        "heading": "The districts left out",
+        "text": "DT Next reported objections from farmers and political representatives over the exclusion of Tiruchy and Virudhunagar. Some farmers’ representatives also asked the state to seek additional central funding.",
+        "sources": [
+          "dt",
+          "d2"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कृषि",
+    "title": "तमिलनाडु के 24 जिलों के लिए सूखा राहत की घोषणा",
+    "dek": "पूर्वोत्तर मानसून में कम बारिश के बाद राज्य ने शुरुआती राहत के लिए 1,000 करोड़ रुपये की घोषणा की।",
+    "sections": [
+      {
+        "heading": "पहला आवंटन",
+        "text": "तमिलनाडु ने 23 दिसंबर को 24 जिलों को सूखाग्रस्त घोषित किया। राज्य ने राहत और उससे जुड़े उपायों के लिए राशि आवंटित करने की घोषणा की। अलग-अलग किसानों को मिलने वाली रकम आगे के फैसलों पर निर्भर करेगी।",
+        "sources": [
+          "nd",
+          "dt"
+        ]
+      },
+      {
+        "heading": "सूची से बाहर जिले",
+        "text": "डीटी नेक्स्ट के मुताबिक, किसानों और राजनीतिक प्रतिनिधियों ने तिरुचि और विरुधुनगर को सूची में शामिल न करने पर आपत्ति जताई। कुछ किसान प्रतिनिधियों ने राज्य से केंद्र की अतिरिक्त मदद माँगने को भी कहा।",
+        "sources": [
+          "dt",
+          "d2"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.684Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "1708d3175c88bba4727453d17f77abbffc91faf63501826f9ce3f62c46837a24"
+  }
+}

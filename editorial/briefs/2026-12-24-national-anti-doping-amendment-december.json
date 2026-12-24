@@ -1,0 +1,76 @@
+{
+  "slug": "national-anti-doping-amendment-december",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "gaz",
+      "origin": "gaz",
+      "name": "National Anti-Doping Amendment Bill in the Gazette",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278986.pdf#page=16"
+    },
+    {
+      "id": "ie",
+      "origin": "ie",
+      "name": "The Indian Express reporting on the debate and vote",
+      "url": "https://indianexpress.com/article/india/anti-doping-bill-with-jail-term-for-aiding-violations-gets-rs-approval-11018817/"
+    },
+    {
+      "id": "stv",
+      "origin": "stv",
+      "name": "Sansad TV record of the Rajya Sabha vote",
+      "url": "https://www.youtube.com/watch?v=vZjTcY1FoJA"
+    }
+  ],
+  "en": {
+    "topic": "Sports",
+    "title": "Rajya Sabha passes anti-doping amendment",
+    "dek": "The bill would add criminal penalties for specified conduct that enables doping in sport.",
+    "sections": [
+      {
+        "heading": "What the bill proposes",
+        "text": "The bill creates offences for certain acts involving the supply or administration of prohibited substances or methods. Its stated aim is to address organised doping and align the law with the 2027 World Anti-Doping Code.",
+        "sources": [
+          "gaz",
+          "ie"
+        ]
+      },
+      {
+        "heading": "What the minister said",
+        "text": "During the December 23 debate, the sports minister said athletes would remain subject to sporting sanctions, including bans. Rajya Sabha passed the bill by voice vote.",
+        "sources": [
+          "ie",
+          "stv"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "खेल",
+    "title": "राज्यसभा ने डोपिंग रोधी संशोधन पारित किया",
+    "dek": "विधेयक खेलों में डोपिंग कराने में मदद करने वाले कुछ कामों के लिए आपराधिक दंड जोड़ेगा।",
+    "sections": [
+      {
+        "heading": "विधेयक का प्रस्ताव",
+        "text": "विधेयक में प्रतिबंधित पदार्थ या तरीके उपलब्ध कराने या इस्तेमाल कराने से जुड़े कुछ कामों को अपराध बनाया गया है। इसका घोषित उद्देश्य संगठित डोपिंग को रोकना और कानून को 2027 की विश्व डोपिंग रोधी संहिता के अनुरूप बनाना है।",
+        "sources": [
+          "gaz",
+          "ie"
+        ]
+      },
+      {
+        "heading": "मंत्री ने क्या कहा",
+        "text": "23 दिसंबर की बहस में खेल मंत्री ने कहा कि खिलाड़ियों पर खेल से जुड़े प्रतिबंध लागू रहेंगे। राज्यसभा ने विधेयक ध्वनिमत से पारित किया।",
+        "sources": [
+          "ie",
+          "stv"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.685Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "6aabdc20fa197eba7ce69e5517dab3158206046f45f5f65739f923956bb7a29b"
+  }
+}

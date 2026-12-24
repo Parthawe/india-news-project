@@ -1,0 +1,70 @@
+{
+  "slug": "assam-rights-commission-investigation-posts",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "ijr",
+      "origin": "ijr",
+      "name": "India Justice Report study of state commissions",
+      "url": "https://indiajusticereport.org/files/IJR_SHRC_Main%20Report_Small.pdf"
+    },
+    {
+      "id": "east",
+      "origin": "east",
+      "name": "The Eastell’s reporting from Guwahati",
+      "url": "https://theeastell.in/story/india-justice-report-finds-two-thirds-vacancy-in-assam-rights-commission-investigation-wing"
+    }
+  ],
+  "en": {
+    "topic": "Rights",
+    "title": "Study finds Assam rights investigation vacancies",
+    "dek": "A nationwide study records two people in the Assam Human Rights Commission’s investigation wing against six sanctioned positions.",
+    "sections": [
+      {
+        "heading": "What the study counted",
+        "text": "The Assam figures show two personnel in each of three financial years through 2025–26. The study also records no head of investigations as of March 31, 2026.",
+        "sources": [
+          "ijr",
+          "east"
+        ]
+      },
+      {
+        "heading": "How the figures were compiled",
+        "text": "India Justice Report used public records, including responses to information requests and annual reports. These are staffing figures for the reported period. They do not measure how individual complaints were handled.",
+        "sources": [
+          "ijr",
+          "east"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अधिकार",
+    "title": "असम मानवाधिकार आयोग की जाँच शाखा में पद खाली",
+    "dek": "देशव्यापी अध्ययन के अनुसार, असम मानवाधिकार आयोग की जाँच शाखा में छह मंजूर पदों के मुकाबले दो लोग थे।",
+    "sections": [
+      {
+        "heading": "अध्ययन में क्या मिला",
+        "text": "असम के आँकड़ों में 2025–26 तक तीनों वित्त वर्षों में दो-दो कर्मचारी दर्ज हैं। अध्ययन के अनुसार, 31 मार्च 2026 को जाँच शाखा का प्रमुख भी नहीं था।",
+        "sources": [
+          "ijr",
+          "east"
+        ]
+      },
+      {
+        "heading": "आँकड़े कैसे जुटाए गए",
+        "text": "इंडिया जस्टिस रिपोर्ट ने सूचना अनुरोधों के जवाब और वार्षिक रिपोर्टों समेत सार्वजनिक रिकॉर्ड इस्तेमाल किए। ये उस अवधि के कर्मचारियों की संख्या बताते हैं। अलग-अलग शिकायतों के निपटारे का आकलन इनसे नहीं होता।",
+        "sources": [
+          "ijr",
+          "east"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.687Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "752b599d6743a9575f0a1f0f012ffcbb4240069d4d70dc215a150a7f3f4b1721"
+  }
+}

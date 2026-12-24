@@ -1,0 +1,76 @@
+{
+  "slug": "parliament-winter-session-december-agenda",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "air",
+      "origin": "air",
+      "name": "Akashvani account of the appropriation vote",
+      "url": "https://newsonair.gov.in/parliament-approves-bill-enabling-govt-to-appropriate-some-funds-for-additional-expenditure/"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "New Indian Express parliamentary reporting",
+      "url": "https://www.newindianexpress.com/amp/story/live/2026/Dec/23/parliament-winter-session-day-3-live"
+    },
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI reporting on the GST debate",
+      "url": "https://www.thesamaja.com/en/politics/ls-functions-smoothly-debates-gst-bills-govt-gives-statement-on-bengal-mine-tragedy"
+    }
+  ],
+  "en": {
+    "topic": "Parliament",
+    "title": "Parliament approves extra spending",
+    "dek": "Rajya Sabha returned the appropriation bill on December 23, completing parliamentary approval for about ₹1.10 lakh crore in additional net expenditure.",
+    "sections": [
+      {
+        "heading": "Gross and net amounts",
+        "text": "The government sought about ₹1.58 lakh crore in gross additional expenditure. The net additional cash requirement is about ₹1.10 lakh crore because some spending is matched by savings or additional receipts.",
+        "sources": [
+          "air",
+          "nie"
+        ]
+      },
+      {
+        "heading": "GST proposals debated",
+        "text": "Lok Sabha debated three bills concerning central, integrated and Union Territory GST. They are separate pieces of legislation from the additional spending bill.",
+        "sources": [
+          "nie",
+          "pt"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संसद",
+    "title": "संसद ने अतिरिक्त खर्च को मंजूरी दी",
+    "dek": "राज्यसभा ने 23 दिसंबर को विनियोग विधेयक लोकसभा को लौटाया। इसके साथ लगभग 1.10 लाख करोड़ रुपये के अतिरिक्त शुद्ध खर्च को संसदीय मंजूरी मिली।",
+    "sections": [
+      {
+        "heading": "सकल और शुद्ध राशि",
+        "text": "सरकार ने करीब 1.58 लाख करोड़ रुपये के सकल अतिरिक्त खर्च की मंजूरी माँगी थी। कुछ खर्च बचत या अतिरिक्त प्राप्तियों से पूरा होगा, इसलिए शुद्ध नकद जरूरत करीब 1.10 लाख करोड़ रुपये है।",
+        "sources": [
+          "air",
+          "nie"
+        ]
+      },
+      {
+        "heading": "जीएसटी विधेयकों पर बहस",
+        "text": "लोकसभा ने केंद्रीय, एकीकृत और केंद्रशासित प्रदेशों के जीएसटी से जुड़े तीन विधेयकों पर बहस की। ये अतिरिक्त खर्च वाले विधेयक से अलग हैं।",
+        "sources": [
+          "nie",
+          "pt"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.691Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "4fa8e232f4a57390e1f57b44c718f9bbd80ac0cd2e57a4526684d4f657acf8f0"
+  }
+}
