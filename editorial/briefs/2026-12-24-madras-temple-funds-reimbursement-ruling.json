@@ -1,0 +1,78 @@
+{
+  "slug": "madras-temple-funds-reimbursement-ruling",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "jud",
+      "origin": "jud",
+      "name": "Madras High Court full bench judgment in P. R. Jeyakumar",
+      "url": "https://cdjlawjournal.com/view_judgment1.php?id=1042061"
+    },
+    {
+      "id": "bb",
+      "origin": "bb",
+      "name": "Bar and Bench legal reporting",
+      "url": "https://www.barandbench.com/amp/story/news/litigation/madras-high-court-pulls-up-tamil-nadu-government-for-using-temple-funds-to-pay-its-employees"
+    },
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI reporting on the December 18 order",
+      "url": "https://theprint.in/india/madras-hc-raps-tn-govt-over-using-temple-funds-to-pay-hr-ce-staff-calls-it-colourable-exercise/3132331/"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Madras High Court rules on temple fund reimbursements",
+    "dek": "A full bench held that Tamil Nadu could not use the department’s temple-funded account to reimburse pay and pensions of government staff.",
+    "sections": [
+      {
+        "heading": "What the bench examined",
+        "text": "The case concerned payments made first from government funds and then recovered from the Hindu Religious and Charitable Endowments administration fund. The court pointed to a 1968 amendment that removed a provision expressly allowing those costs.",
+        "sources": [
+          "jud",
+          "bb",
+          "pt"
+        ]
+      },
+      {
+        "heading": "The contribution ruling",
+        "text": "The bench also held that the denominational temples in the cases were not liable for the annual contribution at issue, including where open to the public. The judgment addressed contributions and reimbursement under the state’s temple administration law.",
+        "sources": [
+          "jud",
+          "bb"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "मद्रास उच्च न्यायालय का मंदिर निधि से भुगतान पर फैसला",
+    "dek": "पूर्ण पीठ ने कहा कि तमिलनाडु सरकारी कर्मचारियों के वेतन और पेंशन की भरपाई मंदिरों के योगदान वाली विभागीय निधि से नहीं कर सकता।",
+    "sections": [
+      {
+        "heading": "पीठ ने किस प्रक्रिया को देखा",
+        "text": "मामला पहले सरकारी कोष से भुगतान और फिर हिंदू धार्मिक एवं धर्मार्थ बंदोबस्ती प्रशासन निधि से उसकी भरपाई का था। अदालत ने 1968 के उस संशोधन का उल्लेख किया जिसने ऐसे खर्च की स्पष्ट अनुमति देने वाला प्रावधान हटा दिया था।",
+        "sources": [
+          "jud",
+          "bb",
+          "pt"
+        ]
+      },
+      {
+        "heading": "वार्षिक योगदान पर फैसला",
+        "text": "पीठ ने कहा कि इन मामलों में धार्मिक संप्रदायों के मंदिरों पर संबंधित वार्षिक योगदान की देनदारी नहीं थी, भले ही वे आम लोगों के लिए खुले हों। फैसला राज्य के मंदिर प्रशासन कानून के तहत योगदान और भुगतान की भरपाई से संबंधित है।",
+        "sources": [
+          "jud",
+          "bb"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.688Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "11191b3fdb9a91448dc234a149bcd9a0f6c08deab405f7e44d7dea9320a267e4"
+  }
+}

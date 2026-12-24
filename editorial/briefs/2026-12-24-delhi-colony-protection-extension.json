@@ -1,0 +1,84 @@
+{
+  "slug": "delhi-colony-protection-extension",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "gaz",
+      "origin": "gaz",
+      "name": "Gazette text of the bill",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278986.pdf"
+    },
+    {
+      "id": "stv",
+      "origin": "stv",
+      "name": "Sansad TV record of the Lok Sabha vote",
+      "url": "https://www.youtube.com/watch?v=77Pr1hKUpOA"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "New Indian Express reporting on Parliament",
+      "url": "https://www.newindianexpress.com/amp/story/live/2026/Dec/23/parliament-winter-session-day-3-live"
+    },
+    {
+      "id": "prs",
+      "origin": "prs",
+      "name": "PRS analysis of the covered categories",
+      "url": "https://prsindia.org/billtrack/the-national-capital-territory-of-delhi-laws-special-provisions-second-amendment-bill-2026"
+    }
+  ],
+  "en": {
+    "topic": "Housing",
+    "title": "Parliament clears Delhi colony protection bill",
+    "dek": "Lok Sabha followed Rajya Sabha in passing a bill that would extend temporary protection through December 2030.",
+    "sections": [
+      {
+        "heading": "What Parliament passed",
+        "text": "The December 23 Lok Sabha vote completed passage through both Houses. The bill moves the expiry date from December 31, 2026 to December 31, 2030.",
+        "sources": [
+          "gaz",
+          "stv",
+          "nie"
+        ]
+      },
+      {
+        "heading": "Who is covered",
+        "text": "The law covers specified categories, including certain unauthorised colonies, informal settlements and village residential areas. The extension concerns temporary safeguards against certain enforcement actions. Regularisation and rehabilitation have separate processes.",
+        "sources": [
+          "gaz",
+          "prs"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "आवास",
+    "title": "दिल्ली की बस्तियों की सुरक्षा का विधेयक संसद से पारित",
+    "dek": "राज्यसभा के बाद लोकसभा ने भी अस्थायी सुरक्षा दिसंबर 2030 तक बढ़ाने का विधेयक पारित किया।",
+    "sections": [
+      {
+        "heading": "संसद ने क्या पारित किया",
+        "text": "23 दिसंबर को लोकसभा में पारित होने के साथ विधेयक को दोनों सदनों की मंजूरी मिली। इसमें अवधि 31 दिसंबर 2026 से बढ़ाकर 31 दिसंबर 2030 करने का प्रावधान है।",
+        "sources": [
+          "gaz",
+          "stv",
+          "nie"
+        ]
+      },
+      {
+        "heading": "किन क्षेत्रों को सुरक्षा",
+        "text": "कानून कुछ अनधिकृत कॉलोनियों, झुग्गी बस्तियों और गाँवों के आबादी क्षेत्रों समेत तय श्रेणियों पर लागू है। अवधि बढ़ाने का प्रावधान कुछ कार्रवाइयों से अस्थायी सुरक्षा देता है। नियमितीकरण और पुनर्वास की प्रक्रियाएँ अलग हैं।",
+        "sources": [
+          "gaz",
+          "prs"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.690Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "25c2a0a1fdc98f9ba67c4f1eb8d1a777223801eb15a4cf6ebd9f38cac7161651"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "pathan-moitra-defamation-mediation",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "ll",
+      "origin": "ll",
+      "name": "LiveLaw reporting from the hearing",
+      "url": "https://www.livelaw.in/top-stories/delhi-high-court-former-cricketer-yusuf-pathan-mahua-moitra-defamation-563792"
+    },
+    {
+      "id": "bb",
+      "origin": "bb",
+      "name": "Bar and Bench reporting from the hearing",
+      "url": "https://www.barandbench.com/amp/story/news/litigation/delhi-high-court-refers-yusuf-pathans-defamation-suit-against-mahua-moitra-to-mediation"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Delhi High Court sends MPs’ dispute to mediation",
+    "dek": "Yusuf Pathan sued Mahua Moitra over remarks he alleges were defamatory.",
+    "sections": [
+      {
+        "heading": "The referral",
+        "text": "The judge referred the case to mediation on December 23 after lawyers for both sides agreed. The court asked the parties to exercise restraint while mediation proceeds.",
+        "sources": [
+          "ll",
+          "bb"
+        ]
+      },
+      {
+        "heading": "What remains contested",
+        "text": "Pathan’s suit concerns remarks in a December 10 speech. Moitra’s lawyer disputed the claim of defamation and said the complete speech was missing from the court record. The court has yet to decide the claim.",
+        "sources": [
+          "ll",
+          "bb"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "सांसदों का विवाद दिल्ली उच्च न्यायालय ने मध्यस्थता को भेजा",
+    "dek": "यूसुफ पठान ने महुआ मोइत्रा की टिप्पणियों को मानहानिकारक बताते हुए मुकदमा किया है।",
+    "sections": [
+      {
+        "heading": "मध्यस्थता का फैसला",
+        "text": "दोनों पक्षों के वकीलों की सहमति के बाद न्यायाधीश ने 23 दिसंबर को मामला मध्यस्थता के लिए भेजा। अदालत ने दोनों पक्षों से इस दौरान संयम रखने को कहा।",
+        "sources": [
+          "ll",
+          "bb"
+        ]
+      },
+      {
+        "heading": "विवाद किस पर है",
+        "text": "पठान की याचिका 10 दिसंबर के भाषण की टिप्पणियों पर है। मोइत्रा के वकील ने मानहानि का दावा खारिज किया और कहा कि पूरा भाषण अदालत के रिकॉर्ड में नहीं है। अदालत ने दावे पर अभी फैसला नहीं दिया है।",
+        "sources": [
+          "ll",
+          "bb"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:04.686Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "84f07cd154bc8965e1c0b16f657c2ee278fd3ce5d11f035c05efe24ee2e98996"
+  }
+}
