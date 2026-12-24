@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-11-24",
   "timeZone": "Asia/Kolkata",
-  "checkedAt": "2026-12-24T00:15:42.988Z",
+  "checkedAt": "2026-12-24T06:06:21.179Z",
   "target": {
     "links": 100,
     "unit": "article_or_video_links",
@@ -10,9 +10,9 @@
     "ranking": "none"
   },
   "counts": {
-    "links": 13,
-    "shortfall": 87,
-    "publishers": 5,
+    "links": 12,
+    "shortfall": 88,
+    "publishers": 4,
     "languages": [
       "en",
       "hi"
@@ -148,8 +148,8 @@
       "language": "hi",
       "kind": "reporting",
       "publishedAt": "2026-11-24T14:25:29.000Z",
-      "firstSeenAt": "2026-12-24T00:15:42.988Z",
-      "lastSeenAt": "2026-12-24T00:15:42.988Z",
+      "firstSeenAt": "2026-12-24T06:06:21.179Z",
+      "lastSeenAt": "2026-12-24T06:06:21.179Z",
       "headlineSha256": "8e6bd22f5eaffec31c4934d739d895e41257c4cd3f49b94c6fb4532b8815f0bb",
       "license": "CC BY-ND 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-nd/4.0/",
@@ -297,29 +297,6 @@
       "bodyRetrieved": false,
       "reviewStatus": "unreviewed",
       "sourceFeed": "https://sabrangindia.in/feed/"
-    },
-    {
-      "id": "report-12cdc107a698b54a78e8ef10",
-      "url": "https://idronline.org/article/youth/how-a-volleyball-league-rallies-thousands-of-youths-in-assam/",
-      "title": "How a volleyball league rallies thousands of youths in Assam",
-      "author": "Jasmine Bal",
-      "sourceId": "idr-en",
-      "publisher": "India Development Review",
-      "publisherGroup": "idr",
-      "language": "en",
-      "kind": "reporting",
-      "publishedAt": "2026-11-24T06:00:00.000Z",
-      "firstSeenAt": "2026-11-26T16:32:14.081Z",
-      "lastSeenAt": "2026-12-04T03:35:50.438Z",
-      "headlineSha256": "e3a52f5f6ab263d0c3c507148ed7a54c628a65fe7aa404498ee52b3288472a93",
-      "license": "CC BY-SA 4.0; publisher guidelines apply",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "permissionUrl": "https://idronline.org/republishing-guidelines/",
-      "datePrecision": "timestamp",
-      "materialExamined": "feed_headline_and_publication_metadata",
-      "bodyRetrieved": false,
-      "reviewStatus": "unreviewed",
-      "sourceFeed": "https://idronline.org/feed/"
     }
   ],
   "limitations": "Selected permitted feeds only. Links are not distinct stories or completed reviews. No daily minimum is guaranteed. No video transcript intake is enabled. Day-only publisher dates are retained as supplied."
