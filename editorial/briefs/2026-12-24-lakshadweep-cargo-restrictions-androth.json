@@ -1,0 +1,82 @@
+{
+  "slug": "lakshadweep-cargo-restrictions-androth",
+  "date": "2026-12-24",
+  "sources": [
+    {
+      "id": "tnm",
+      "origin": "tnm",
+      "name": "The News Minute interviews with residents and operators",
+      "url": "https://www.thenewsminute.com/kerala/how-cargo-curbs-choked-lakshadweep-lifelines-sparked-island-unrest"
+    },
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Lakshadweep administration’s cargo statement",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352638&lang=2&reg=48"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "New Indian Express reporting from Kerala",
+      "url": "https://www.newindianexpress.com/states/kerala/2026/Dec/23/discontent-brewing-against-administrator-in-lakshadweep"
+    },
+    {
+      "id": "tel",
+      "origin": "tel",
+      "name": "Telegraph reporting on the Lok Sabha appeal",
+      "url": "https://www.telegraphindia.com/amp/india/priyanka-takes-lakshadweeps-cargo-blockade-to-lok-sabha-warns-of-food-shortages-stalled-weddings/cid/2195776"
+    }
+  ],
+  "en": {
+    "topic": "Island supplies",
+    "title": "Reports of disruption mount in Lakshadweep cargo row",
+    "dek": "The dispute was raised in Lok Sabha on December 23. A separate report said scheduled December 24 passenger services to Kadmat and Androth had been cancelled.",
+    "sections": [
+      {
+        "heading": "What operators and residents say",
+        "text": "The News Minute reported that operators who usually carry construction supplies and groceries on the same trips faced disruption. In Parliament, Priyanka Gandhi Vadra asked the Centre to restore services, citing concerns about essential supplies.",
+        "sources": [
+          "tnm",
+          "tel"
+        ]
+      },
+      {
+        "heading": "The administration’s account",
+        "text": "The administration said it kept essential goods moving and that 14 cargo vessels reached six islands from December 19 to 21. The New Indian Express reported passengers stranded in Kochi after the cancellations. A cargo arrival count alone cannot establish the availability of goods on each island.",
+        "sources": [
+          "pib",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "द्वीपों में आपूर्ति",
+    "title": "लक्षद्वीप ढुलाई विवाद में आवाजाही बाधित होने की और खबरें",
+    "dek": "23 दिसंबर को विवाद लोकसभा में उठा। एक अलग रिपोर्ट के मुताबिक, 24 दिसंबर को कदमत और आंद्रोत जाने वाली तय यात्री सेवाएँ रद्द हो गईं।",
+    "sections": [
+      {
+        "heading": "संचालकों और निवासियों का कहना",
+        "text": "द न्यूज़ मिनट के अनुसार, आम तौर पर एक ही खेप में निर्माण सामग्री और किराने का सामान ले जाने वाले नौका संचालकों को बाधा का सामना करना पड़ा। संसद में प्रियंका गांधी वाड्रा ने जरूरी आपूर्ति पर चिंता जताई और केंद्र से सेवाएँ बहाल करने को कहा।",
+        "sources": [
+          "tnm",
+          "tel"
+        ]
+      },
+      {
+        "heading": "प्रशासन का पक्ष",
+        "text": "प्रशासन ने कहा कि आवश्यक वस्तुओं की ढुलाई जारी रही और 19 से 21 दिसंबर तक 14 मालवाहक नौकाएँ छह द्वीपों पर पहुँचीं। द न्यू इंडियन एक्सप्रेस के अनुसार, सेवाएँ रद्द होने से यात्री कोच्चि में फँसे। नौकाओं की संख्या से हर द्वीप पर सामान की उपलब्धता तय नहीं होती।",
+        "sources": [
+          "pib",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-24T03:05:47.576Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "89b39626a6974cc9efb1e6c5a76d0e9d092d364aaa395516fc519b1857cf191b"
+  }
+}
