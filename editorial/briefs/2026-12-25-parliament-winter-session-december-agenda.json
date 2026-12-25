@@ -1,0 +1,78 @@
+{
+  "slug": "parliament-winter-session-december-agenda",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "ls",
+      "origin": "ls",
+      "name": "Lok Sabha legislative register",
+      "url": "https://sansad.in/ls/hi/legislation/bills"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "New Indian Express reporting on the December 24 vote",
+      "url": "https://www.newindianexpress.com/amp/story/live/2026/Dec/24/parliament-winter-session-day-4-live-updates"
+    },
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI report on the GST measures",
+      "url": "https://www.thesamaja.com/en/national-news/pti-highlights-top-stories-at-5-pm-24-dec"
+    }
+  ],
+  "en": {
+    "topic": "Parliament",
+    "title": "Lok Sabha passes three GST bills",
+    "dek": "The lower house approved changes to central, integrated and Union Territory GST on December 24.",
+    "sections": [
+      {
+        "heading": "What the bills would change",
+        "text": "The proposals would remove the GST law’s arrest provision for tax officers and raise the threshold for prosecution. They follow recommendations agreed by the GST Council in October.",
+        "sources": [
+          "ls",
+          "nie",
+          "pt"
+        ]
+      },
+      {
+        "heading": "Where the measures stand",
+        "text": "The Lok Sabha vote completes passage in the lower house. The bills are separate from the supplementary spending measure Parliament cleared earlier in the week.",
+        "sources": [
+          "ls",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संसद",
+    "title": "लोकसभा ने जीएसटी के तीन विधेयक पारित किए",
+    "dek": "निचले सदन ने 24 दिसंबर को केंद्रीय, एकीकृत और केंद्रशासित प्रदेशों के जीएसटी कानूनों में बदलाव मंजूर किए।",
+    "sections": [
+      {
+        "heading": "विधेयकों में क्या बदलेगा",
+        "text": "प्रस्ताव जीएसटी कानून में कर अधिकारियों को गिरफ्तारी का अधिकार देने वाला प्रावधान हटाएँगे और अभियोजन की सीमा बढ़ाएँगे। ये अक्टूबर में जीएसटी परिषद की सिफारिशों के बाद आए हैं।",
+        "sources": [
+          "ls",
+          "nie",
+          "pt"
+        ]
+      },
+      {
+        "heading": "विधेयकों की स्थिति",
+        "text": "लोकसभा के मतदान से विधेयक निचले सदन से पारित हो गए। ये संसद से इसी हफ्ते पारित अनुपूरक खर्च के विधेयक से अलग हैं।",
+        "sources": [
+          "ls",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.556Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d833358a082bb3a5a1bde2d5baf17671b11e688ebe1f7a4fa44da38a49dbd350"
+  }
+}

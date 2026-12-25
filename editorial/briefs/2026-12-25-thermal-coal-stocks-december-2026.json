@@ -1,0 +1,74 @@
+{
+  "slug": "thermal-coal-stocks-december-2026",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Coal Ministry December 24 stock release",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354347&lang=2&reg=48"
+    },
+    {
+      "id": "cea",
+      "origin": "cea",
+      "name": "India.TF analysis of Central Electricity Authority daily power records",
+      "url": "https://india.tf/library/power-daily/"
+    },
+    {
+      "id": "pl",
+      "origin": "pl",
+      "name": "PL Capital independent analysis of thermal plant stocks",
+      "url": "https://plindia.com/ResReport/Power-22-12-26-PL.pdf#page=5"
+    }
+  ],
+  "en": {
+    "topic": "Energy",
+    "title": "Coal stocks recover at thermal plants",
+    "dek": "The Coal Ministry reported 25.87 million tonnes in stock on December 22, up from 17.41 million in late October.",
+    "sections": [
+      {
+        "heading": "What the ministry reported",
+        "text": "The December 22 national total was about 49% above the October 24 seasonal low. The ministry also said rail loading for the power sector reached 512 rakes on December 21, a one-day figure.",
+        "sources": [
+          "pib"
+        ]
+      },
+      {
+        "heading": "Why plant stocks still matter",
+        "text": "An analysis of Central Electricity Authority data shows substantial differences in stock relative to requirements across operators. PL Capital also tracks the share of plants with low reserves. The national tonnage alone does not establish that every plant holds enough coal.",
+        "sources": [
+          "cea",
+          "pl"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "ऊर्जा",
+    "title": "ताप बिजलीघरों में कोयले का भंडार बढ़ा",
+    "dek": "कोयला मंत्रालय के अनुसार, 22 दिसंबर को 2.587 करोड़ टन कोयला था। अक्टूबर के अंत में यह 1.741 करोड़ टन था।",
+    "sections": [
+      {
+        "heading": "मंत्रालय के आँकड़े",
+        "text": "22 दिसंबर का राष्ट्रीय भंडार 24 अक्टूबर के मौसमी निचले स्तर से लगभग 49% अधिक था। मंत्रालय ने कहा कि बिजली क्षेत्र के लिए 21 दिसंबर को 512 रेल रेक लोड किए गए। यह एक दिन का आँकड़ा है।",
+        "sources": [
+          "pib"
+        ]
+      },
+      {
+        "heading": "अलग-अलग बिजलीघरों की स्थिति",
+        "text": "केंद्रीय विद्युत प्राधिकरण के आँकड़ों के विश्लेषण में अलग-अलग संचालकों के पास जरूरत के मुकाबले भंडार में काफी अंतर दिखता है। पीएल कैपिटल कम भंडार वाले संयंत्रों के हिस्से पर भी नजर रखती है। कुल राष्ट्रीय भंडार से हर संयंत्र की स्थिति तय नहीं होती।",
+        "sources": [
+          "cea",
+          "pl"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.555Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "a3e31a0db13b9923ecce854dba96fb21aaaf39312cf6210fc38957e7236ce798"
+  }
+}

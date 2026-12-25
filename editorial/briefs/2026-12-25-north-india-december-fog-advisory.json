@@ -1,0 +1,78 @@
+{
+  "slug": "north-india-december-fog-advisory",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "bs",
+      "origin": "bs",
+      "name": "Business Standard on the civil aviation ministry update",
+      "url": "https://www.business-standard.com/amp/industry/aviation/dense-fog-disrupts-delhi-airport-operations-70-flights-cancelled-126122401094_1.html"
+    },
+    {
+      "id": "it",
+      "origin": "it",
+      "name": "India Today airport and rail reporting",
+      "url": "https://www.indiatoday.in/amp/cities/delhi/story/delhi-ncr-dense-fog-flight-trains-impact-commuters-traffic-weather-aqi-3067858-2026-12-24"
+    },
+    {
+      "id": "imd",
+      "origin": "imd",
+      "name": "India Meteorological Department weather bulletin",
+      "url": "https://city.imd.gov.in/mausam_admin/api/v1/latest/nwfc/press-release"
+    }
+  ],
+  "en": {
+    "topic": "Weather",
+    "title": "Dense fog forces Delhi flight cancellations",
+    "dek": "The civil aviation ministry reported around 70 cancellations by midday on December 24.",
+    "sections": [
+      {
+        "heading": "What was disrupted",
+        "text": "The ministry’s count covered 35 departures and 35 arrivals, Business Standard reported. Rail services also faced delays as fog reduced visibility in northern India.",
+        "sources": [
+          "bs",
+          "it"
+        ]
+      },
+      {
+        "heading": "What travellers can check",
+        "text": "Visibility improved later in the morning, according to the ministry account. The weather department’s forecast still included fog in parts of northern India, and airlines advised travellers to check their flights before leaving.",
+        "sources": [
+          "imd",
+          "bs",
+          "it"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "मौसम",
+    "title": "घने कोहरे से दिल्ली की उड़ानें रद्द",
+    "dek": "नागर विमानन मंत्रालय ने 24 दिसंबर को दोपहर तक करीब 70 उड़ानें रद्द होने की सूचना दी।",
+    "sections": [
+      {
+        "heading": "किन सेवाओं पर असर पड़ा",
+        "text": "बिजनेस स्टैंडर्ड के अनुसार, मंत्रालय के आँकड़े में दिल्ली से जाने वाली 35 और आने वाली 35 उड़ानें शामिल थीं। उत्तर भारत में कम दृश्यता से रेल सेवाओं में भी देरी हुई।",
+        "sources": [
+          "bs",
+          "it"
+        ]
+      },
+      {
+        "heading": "यात्री क्या जाँच सकते हैं",
+        "text": "मंत्रालय की जानकारी के मुताबिक, सुबह बाद में दृश्यता सुधरी। मौसम विभाग ने उत्तर भारत के कुछ हिस्सों में आगे भी कोहरे का अनुमान जताया। एयरलाइनों ने यात्रियों से निकलने से पहले उड़ान की स्थिति जाँचने को कहा।",
+        "sources": [
+          "imd",
+          "bs",
+          "it"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.557Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "16bb9531d0e83a3feb5fdbb272e236dbf49320ced8e9b9eef97d6cdc885bc1ae"
+  }
+}

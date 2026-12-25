@@ -1,0 +1,76 @@
+{
+  "slug": "public-bank-governance-bill-committee",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "bill",
+      "origin": "bill",
+      "name": "Banking Corporate Governance Reforms Bill text",
+      "url": "https://prsindia.org/files/bills_acts/bills_parliament/2026/Banking_Corporate_Governance_Reforms_Bill_2026.pdf"
+    },
+    {
+      "id": "bs",
+      "origin": "bs",
+      "name": "Business Standard reporting on committee referral",
+      "url": "https://www.business-standard.com/amp/finance/news/lok-sabha-refers-banking-bill-to-parliament-s-standing-committee-on-finance-126122401017_1.html"
+    },
+    {
+      "id": "stv",
+      "origin": "stv",
+      "name": "Sansad TV record of introduction and referral",
+      "url": "https://www.youtube.com/watch?v=pKFLt5trXug"
+    }
+  ],
+  "en": {
+    "topic": "Banking",
+    "title": "Lok Sabha sends public bank reforms to committee",
+    "dek": "The banking bill would let the Centre raise the overall foreign investment ceiling for covered public sector banks to as much as 49%.",
+    "sections": [
+      {
+        "heading": "What the bill proposes",
+        "text": "The proposal would let the central government set a ceiling by notification, up from the present 20% and subject to a 49% maximum. It also proposes changes to the composition of bank boards.",
+        "sources": [
+          "bill",
+          "bs"
+        ]
+      },
+      {
+        "heading": "The next step",
+        "text": "Lok Sabha referred the bill to the Standing Committee on Finance on December 24. The committee will examine it and make recommendations. The referral itself makes no change to the current investment rules.",
+        "sources": [
+          "stv",
+          "bs"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "बैंकिंग",
+    "title": "सरकारी बैंकों का सुधार विधेयक समिति को भेजा गया",
+    "dek": "बैंकिंग विधेयक केंद्र को इसके दायरे वाले सरकारी बैंकों में कुल विदेशी निवेश की सीमा अधिकतम 49% तक बढ़ाने की अनुमति देगा।",
+    "sections": [
+      {
+        "heading": "विधेयक का प्रस्ताव",
+        "text": "केंद्र अधिसूचना के जरिए मौजूदा 20% की सीमा बढ़ा सकेगा। नई सीमा अधिकतम 49% होगी। विधेयक में बैंकों के निदेशक मंडलों की संरचना बदलने का प्रस्ताव भी है।",
+        "sources": [
+          "bill",
+          "bs"
+        ]
+      },
+      {
+        "heading": "आगे की प्रक्रिया",
+        "text": "लोकसभा ने 24 दिसंबर को विधेयक वित्त संबंधी स्थायी समिति को भेजा। समिति इसकी जाँच करके सिफारिशें देगी। इससे अभी लागू निवेश नियमों में बदलाव नहीं हुआ है।",
+        "sources": [
+          "stv",
+          "bs"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.551Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "141b6e438a9d8d157f2dcd622d4219b93bebd3eb0520cfb9d2ff3aeafa7be58a"
+  }
+}

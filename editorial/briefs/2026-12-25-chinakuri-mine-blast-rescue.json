@@ -1,0 +1,76 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "nhrc",
+      "origin": "nhrc",
+      "name": "National Human Rights Commission notice",
+      "url": "https://nhrc.nic.in/media/press-release/nhrc%2C-india-takes-cognizance-of-a-complaint-alleging-negligence-by-ecl-and-dgms-resulting-in-the-deaths-of-42-coal-mine-workers-in-a-mine-in-bardhaman-district%2C-west-bengal"
+    },
+    {
+      "id": "rt",
+      "origin": "rt",
+      "name": "Reuters reporting from Kolkata",
+      "url": "https://www.straitstimes.com/asia/india-rights-panel-calls-for-details-of-coal-mine-recovery-efforts"
+    },
+    {
+      "id": "nie",
+      "origin": "nie",
+      "name": "New Indian Express reporting from Asansol",
+      "url": "https://www.newindianexpress.com/states/west-bengal/2026/Dec/24/chinakuri-mine-blast-dewatering-to-begin-no-bodies-recovered-in-overnight-operations"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Rights panel seeks reports on Chinakuri mine blast",
+    "dek": "The National Human Rights Commission issued notices after receiving a complaint alleging negligence. Recovery work continued on December 24.",
+    "sections": [
+      {
+        "heading": "The commission’s request",
+        "text": "The commission asked the coal ministry, state authorities, Eastern Coalfields and the mines safety regulator for detailed reports within one week. The notices seek information in response to allegations.",
+        "sources": [
+          "nhrc",
+          "rt"
+        ]
+      },
+      {
+        "heading": "Recovery remains slow",
+        "text": "Reuters and The New Indian Express reported 36 bodies recovered. Water and debris continued to obstruct access. The New Indian Express reported that six bodies had been located but had yet to be brought out.",
+        "sources": [
+          "rt",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "चिनाकुड़ी हादसे पर मानवाधिकार आयोग ने रिपोर्ट माँगी",
+    "dek": "लापरवाही की शिकायत मिलने पर राष्ट्रीय मानवाधिकार आयोग ने नोटिस जारी किए। 24 दिसंबर को शव निकालने का काम जारी रहा।",
+    "sections": [
+      {
+        "heading": "आयोग ने क्या माँगा",
+        "text": "आयोग ने कोयला मंत्रालय, राज्य के अधिकारियों, ईस्टर्न कोलफील्ड्स और खान सुरक्षा नियामक से एक सप्ताह में विस्तृत रिपोर्ट माँगी। नोटिस शिकायत में लगे आरोपों पर जानकारी माँगते हैं।",
+        "sources": [
+          "nhrc",
+          "rt"
+        ]
+      },
+      {
+        "heading": "शव निकालने की रफ्तार धीमी",
+        "text": "रॉयटर्स और द न्यू इंडियन एक्सप्रेस ने 36 शव निकाले जाने की सूचना दी। पानी और मलबे से पहुँच बाधित रही। द न्यू इंडियन एक्सप्रेस के अनुसार, छह शवों का पता चला था लेकिन उन्हें बाहर निकालना बाकी था।",
+        "sources": [
+          "rt",
+          "nie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.559Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "890ea0454342c13c931c08f5a946909bdeb9352f1f02bebd473a1cc69596c478"
+  }
+}
