@@ -1,0 +1,76 @@
+{
+  "slug": "assam-flood-rehabilitation-december",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "sa",
+      "origin": "sa",
+      "name": "The Sentinel’s reporting from Assam",
+      "url": "https://www.sentinelassam.com/breakingnews/assam-government-disburses-rs-1363-crore-in-flood-rehabilitation-grants-to-55939-families"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times reporting and state disaster authority figures",
+      "url": "https://www.hindustantimes.com/india-news/assam-releases-1-363-crore-flood-relief-for-55-939-families-affected-by-this-year-s-floods-101798030911864-amp.html"
+    },
+    {
+      "id": "ani",
+      "origin": "ani",
+      "name": "ANI on the household and wider relief allocations",
+      "url": "https://www.devdiscourse.com/article/headlines/4025111-assam-cm-releases-rs-144686-crore-rehabilitation-assistance-to-55939-flood-hit-families"
+    }
+  ],
+  "en": {
+    "topic": "Flood recovery",
+    "title": "Assam releases ₹1,363 crore in flood grants",
+    "dek": "The state says rehabilitation grants cover 55,939 families in four of the districts affected by this year’s flooding.",
+    "sections": [
+      {
+        "heading": "Where the grants go",
+        "text": "The household grants cover Sivasagar, Charaideo, Jorhat and Golaghat. The state’s damage assessment included losses to homes, handlooms and livestock. Sivasagar accounts for most of this allocation.",
+        "sources": [
+          "sa",
+          "ani"
+        ]
+      },
+      {
+        "heading": "Other support",
+        "text": "Crop insurance and school reconstruction are separate parts of the wider response. The announced grant total describes the state’s release of funds. It does not show whether every eligible household has been paid.",
+        "sources": [
+          "ht",
+          "ani"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "बाढ़ राहत",
+    "title": "असम ने बाढ़ राहत के लिए 1,363 करोड़ रुपये जारी किए",
+    "dek": "राज्य के अनुसार, इस साल की बाढ़ से प्रभावित चार जिलों के 55,939 परिवार पुनर्वास अनुदान के दायरे में हैं।",
+    "sections": [
+      {
+        "heading": "किन जिलों के लिए अनुदान",
+        "text": "परिवारों के लिए अनुदान शिवसागर, चराइदेव, जोरहाट और गोलाघाट में है। राज्य ने घरों, हथकरघों और पशुधन को हुए नुकसान का आकलन किया। इस राशि का सबसे बड़ा हिस्सा शिवसागर के लिए है।",
+        "sources": [
+          "sa",
+          "ani"
+        ]
+      },
+      {
+        "heading": "दूसरी सहायता",
+        "text": "फसल बीमा और स्कूलों का पुनर्निर्माण व्यापक राहत कार्यक्रम के अलग हिस्से हैं। घोषित कुल रकम राज्य की ओर से जारी राशि है। इससे हर पात्र परिवार को भुगतान होने की पुष्टि नहीं होती।",
+        "sources": [
+          "ht",
+          "ani"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.550Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "a7789a9da5cb6467066248a74e6505c0cbbeea618f093bdb3a45e5ccdc864685"
+  }
+}

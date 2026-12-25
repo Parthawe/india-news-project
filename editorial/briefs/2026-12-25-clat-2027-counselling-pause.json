@@ -1,0 +1,78 @@
+{
+  "slug": "clat-2027-counselling-pause",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "nl",
+      "origin": "nl",
+      "name": "Consortium of National Law Universities’ admissions page",
+      "url": "https://consortiumofnlus.ac.in/clat-2027/index.html"
+    },
+    {
+      "id": "pdf",
+      "origin": "nl",
+      "name": "December 22 consortium notice",
+      "url": "https://images.assettype.com/barandbench/2026-12-22/4tlzl7j4/Consortium_of_NLUs_Notification_dated_December_22.pdf"
+    },
+    {
+      "id": "ll",
+      "origin": "ll",
+      "name": "LiveLaw reporting on answer-key challenges",
+      "url": "https://www.livelaw.in/top-stories/nlu-consortium-to-move-supreme-court-for-consolidated-hearing-of-challenge-to-final-answer-key-counselling-to-remain-on-hold-563724"
+    }
+  ],
+  "en": {
+    "topic": "Education",
+    "title": "CLAT undergraduate counselling remains on hold",
+    "dek": "The law universities’ consortium paused registration while courts consider challenges to the final answer key.",
+    "sections": [
+      {
+        "heading": "What applicants should know",
+        "text": "The consortium’s December 22 notice puts CLAT UG 2027 counselling registration on hold. The consortium says it will issue a revised calendar depending on the outcome of legal proceedings.",
+        "sources": [
+          "nl",
+          "pdf",
+          "ll"
+        ]
+      },
+      {
+        "heading": "Why the dates are on hold",
+        "text": "Applicants have challenged answers in the final key in more than one High Court. The consortium said it intended to seek a consolidated hearing. The pause concerns counselling registration.",
+        "sources": [
+          "ll",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "शिक्षा",
+    "title": "क्लैट स्नातक काउंसलिंग का पंजीकरण रुका",
+    "dek": "अंतिम उत्तर कुंजी को अदालतों में चुनौती मिलने के बाद विधि विश्वविद्यालयों के संघ ने पंजीकरण रोक दिया है।",
+    "sections": [
+      {
+        "heading": "उम्मीदवारों के लिए जानकारी",
+        "text": "संघ की 22 दिसंबर की सूचना के अनुसार, क्लैट यूजी 2027 की काउंसलिंग का पंजीकरण फिलहाल रुका है। संघ अदालत की कार्यवाही के नतीजे के आधार पर नया कार्यक्रम जारी करेगा।",
+        "sources": [
+          "nl",
+          "pdf",
+          "ll"
+        ]
+      },
+      {
+        "heading": "तारीखें क्यों रुकी हैं",
+        "text": "उम्मीदवारों ने अंतिम उत्तर कुंजी के कुछ उत्तरों को एक से अधिक उच्च न्यायालयों में चुनौती दी है। संघ ने कहा कि वह मामलों की एक साथ सुनवाई का अनुरोध करेगा। रोक काउंसलिंग के पंजीकरण पर है।",
+        "sources": [
+          "ll",
+          "pdf"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.553Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "2664a3dd221bd7e0d78aa0ed83b4260228cb324af89bff327d7192bfd6a77d8c"
+  }
+}

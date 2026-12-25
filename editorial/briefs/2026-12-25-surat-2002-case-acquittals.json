@@ -1,0 +1,70 @@
+{
+  "slug": "surat-2002-case-acquittals",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "ie",
+      "origin": "ie",
+      "name": "The Indian Express court and interview reporting",
+      "url": "https://indianexpress.com/article/cities/ahmedabad/surat-court-acquits-11-facing-trial-in-post-godhra-2002-riots-case-11020281/lite/"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "Times of India reporting from Surat",
+      "url": "https://timesofindia.indiatimes.com/city/surat/11-acquitted-in-post-godhra-rioting-case/articleshow/136994818.cms"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Surat court acquits 11 in 2002 case",
+    "dek": "A sessions court held that prosecutors had failed to link the defendants to an incident of rioting after the Godhra train fire.",
+    "sections": [
+      {
+        "heading": "The judgment",
+        "text": "The December 22 judgment gave 11 defendants the benefit of doubt. The case concerned violence reported on March 2, 2002 in the Nanpura area of Surat.",
+        "sources": [
+          "ie",
+          "toi"
+        ]
+      },
+      {
+        "heading": "What the court found",
+        "text": "The court distinguished evidence that a mob had gathered from evidence linking particular people to its actions. It found the prosecution did not prove the defendants’ involvement beyond reasonable doubt.",
+        "sources": [
+          "toi",
+          "ie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "सूरत की अदालत ने 2002 के मामले में 11 को बरी किया",
+    "dek": "सत्र अदालत ने कहा कि अभियोजन गोधरा ट्रेन अग्निकांड के बाद हुई हिंसा की एक घटना से आरोपियों को नहीं जोड़ सका।",
+    "sections": [
+      {
+        "heading": "अदालत का फैसला",
+        "text": "22 दिसंबर के फैसले में अदालत ने 11 आरोपियों को संदेह का लाभ दिया। मामला सूरत के नानपुरा इलाके में 2 मार्च 2002 को हुई हिंसा से जुड़ा था।",
+        "sources": [
+          "ie",
+          "toi"
+        ]
+      },
+      {
+        "heading": "अदालत ने क्या पाया",
+        "text": "अदालत ने भीड़ जुटने के सबूत और उसके कामों से किसी व्यक्ति को जोड़ने वाले सबूत में फर्क किया। उसने पाया कि अभियोजन आरोपियों की भागीदारी संदेह से परे साबित नहीं कर सका।",
+        "sources": [
+          "toi",
+          "ie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.552Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5acc112dcbf628e2d3f718fbea4f230a9cad605c731b413897a53edb4d51638b"
+  }
+}

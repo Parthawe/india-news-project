@@ -1,0 +1,76 @@
+{
+  "slug": "madras-seven-temple-audits",
+  "date": "2026-12-25",
+  "sources": [
+    {
+      "id": "th",
+      "origin": "th",
+      "name": "The Hindu reporting on the scrutiny panels",
+      "url": "https://news.ebenezerdigital.info/india/madras-high-court-orders-forensic-audit-of-seven-t-n-temples"
+    },
+    {
+      "id": "org",
+      "origin": "org",
+      "name": "Organiser reporting on the order and the petitioner’s response",
+      "url": "https://organiser.org/2026/12/24/434429/bharat/tamil-nadu-madras-hc-orders-forensic-audit-of-seven-major-temples-appoints-panel-headed-by-retired-judge/"
+    },
+    {
+      "id": "dt",
+      "origin": "dt",
+      "name": "DT Next on the department’s earlier submissions",
+      "url": "https://www.dtnext.in/news/tamilnadu/will-upload-temple-audit-summaries-within-two-months-hrce-department-to-madras-high-court"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Madras High Court orders audits of seven temples",
+    "dek": "Reports on the proceedings say a retired judge will head oversight of the forensic review.",
+    "sections": [
+      {
+        "heading": "What the court ordered",
+        "text": "The court directed external forensic audits of the accounts of seven Tamil Nadu temples. The Hindu reported that separate three-member scrutiny committees would be formed for each temple.",
+        "sources": [
+          "th",
+          "org"
+        ]
+      },
+      {
+        "heading": "Earlier concerns",
+        "text": "The department had previously told the court it would publish audit summaries. The petitioner argued those summaries lacked necessary detail. The audits are a step to examine the accounts, and findings are still pending.",
+        "sources": [
+          "dt",
+          "org"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालत",
+    "title": "मद्रास उच्च न्यायालय ने सात मंदिरों की जाँच का आदेश दिया",
+    "dek": "सुनवाई की रिपोर्टों के अनुसार, एक सेवानिवृत्त न्यायाधीश वित्तीय खातों की विशेष जाँच की निगरानी करेंगे।",
+    "sections": [
+      {
+        "heading": "अदालत का आदेश",
+        "text": "अदालत ने तमिलनाडु के सात मंदिरों के खातों का बाहरी फॉरेंसिक ऑडिट कराने का आदेश दिया। द हिंदू की रिपोर्ट के अनुसार, हर मंदिर के लिए अलग तीन सदस्यीय जाँच समिति बनेगी।",
+        "sources": [
+          "th",
+          "org"
+        ]
+      },
+      {
+        "heading": "पहले उठे सवाल",
+        "text": "विभाग ने पहले अदालत से कहा था कि वह ऑडिट के सारांश प्रकाशित करेगा। याचिकाकर्ता ने कहा कि सारांशों में जरूरी विवरण नहीं थे। खातों की जाँच के नतीजे अभी आने बाकी हैं।",
+        "sources": [
+          "dt",
+          "org"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-25T02:59:20.554Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "48b4bde3a117efc85b768d137c67f55a0bdb1db8a861382ca794a9b8174a7a79"
+  }
+}
