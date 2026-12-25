@@ -1,8 +1,8 @@
 {
   "version": 2,
   "method": "inp-monitored-coverage-v3",
-  "checkedAt": "2026-12-25T19:47:42.492Z",
-  "collectionCheckedAt": "2026-12-25T19:47:42.492Z",
+  "checkedAt": "2026-12-25T20:08:21.198Z",
+  "collectionCheckedAt": "2026-12-25T20:08:21.198Z",
   "windowStart": "2026-12-20",
   "windowEnd": "2026-12-26",
   "scope": "Archived captured metadata from selected feeds; not full publisher archives or all Indian media.",
@@ -40,7 +40,7 @@
         "as"
       ],
       "official": true,
-      "healthy": true,
+      "healthy": false,
       "active": true,
       "assessmentLeaning": null,
       "continuousFrom": null,
@@ -50,6 +50,7 @@
       "eligible": false,
       "leaning": null,
       "reasons": [
+        "feed_unavailable",
         "official_communication",
         "editorial_approval_pending",
         "political_position_unassessed",
@@ -228,7 +229,7 @@
       "healthy": true,
       "active": true,
       "assessmentLeaning": "right",
-      "continuousFrom": null,
+      "continuousFrom": "2026-12-25T20:08:21.198Z",
       "newestPublishedAt": "2026-12-25T18:28:37.000Z",
       "newestDatePrecision": "timestamp",
       "capturedLinks": 191,
@@ -538,6 +539,7 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
+        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "covering_publishers_insufficient"
@@ -616,6 +618,7 @@
       ],
       "reasons": [
         "event_monitoring_incomplete",
+        "feed_health_incomplete",
         "classified_cohorts_insufficient",
         "event_review_pending",
         "wire_origin_review_pending",
