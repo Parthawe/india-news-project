@@ -1,0 +1,78 @@
+{
+  "slug": "srinagar-snow-flight-cancellations",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/flights-srinagar-airport-cancelled-snow-blankets-kashmir-11020610/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/all-flights-at-srinagar-airport-cancelled-due-to-fresh-snowfall/3136159/?amp="
+    },
+    {
+      "id": "kno",
+      "origin": "kno",
+      "name": "Kashmir News Observer",
+      "url": "https://kashmirnewsobserver.com/top-stories/snow-grounds-flights-at-srinagar-airport-all-scheduled-services-cancelled-kno-211813"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Snow disrupts flights at Srinagar airport",
+    "dek": "Snowfall prompted widespread cancellations on December 25. Travellers should check their airline’s status for later flights.",
+    "sections": [
+      {
+        "heading": "Friday’s disruption",
+        "text": "Srinagar airport said snowfall and poor weather led airlines to cancel scheduled services on Friday. Early updates placed two Air India services on standby. PTI later quoted officials as saying no flight had been able to operate in the conditions.",
+        "sources": [
+          "express",
+          "pti",
+          "kno"
+        ]
+      },
+      {
+        "heading": "What to check next",
+        "text": "The December 25 disruption and the regional forecast cover different time frames. Travellers with later bookings can check with their airline for flight status and with local authorities for conditions on the road to the airport.",
+        "sources": [
+          "express",
+          "kno"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "बर्फबारी से श्रीनगर हवाई अड्डे की उड़ानें बाधित",
+    "dek": "25 दिसंबर को बर्फबारी के कारण बड़े पैमाने पर उड़ानें रद्द हुईं। आगे की उड़ानों की स्थिति यात्री अपनी एयरलाइन से पूछ सकते हैं।",
+    "sections": [
+      {
+        "heading": "शुक्रवार को क्या हुआ",
+        "text": "श्रीनगर हवाई अड्डे ने कहा कि शुक्रवार को बर्फबारी और खराब मौसम के कारण एयरलाइनों ने निर्धारित उड़ानें रद्द कीं। शुरुआती सूचनाओं में एयर इंडिया की दो सेवाओं पर अंतिम फैसला बाकी था। बाद में पीटीआई ने अधिकारियों के हवाले से खबर दी कि इन हालात में कोई उड़ान संचालित नहीं हो पाई थी।",
+        "sources": [
+          "express",
+          "pti",
+          "kno"
+        ]
+      },
+      {
+        "heading": "अब किन सूचनाओं पर नजर रखें",
+        "text": "25 दिसंबर की उड़ान बाधा और क्षेत्र का मौसम पूर्वानुमान अलग अवधियों से जुड़े हैं। बाद की बुकिंग वाले यात्री उड़ान की स्थिति अपनी एयरलाइन से और हवाई अड्डे तक सड़क का हाल स्थानीय अधिकारियों से पता कर सकते हैं।",
+        "sources": [
+          "express",
+          "kno"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.543Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "4485fbb9874c46a3801367fd907d4244344a5cac42e823799e5004a104e1c74a"
+  }
+}

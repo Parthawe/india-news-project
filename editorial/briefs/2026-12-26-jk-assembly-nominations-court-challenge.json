@@ -1,0 +1,70 @@
+{
+  "slug": "jk-assembly-nominations-court-challenge",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "livelaw",
+      "origin": "livelaw",
+      "name": "LiveLaw",
+      "url": "https://www.livelaw.in/high-court/jammu-kashmir/five-nominated-seats-in-jk-assembly-nc-takes-lgs-decision-to-high-court-563993"
+    },
+    {
+      "id": "tribune",
+      "origin": "tribune",
+      "name": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/j-k/colourable-exercise-of-power-national-conference-moves-high-court-against-l-gs-nomination-of-5-mlas/amp/"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "National Conference challenges five J&K nominations",
+    "dek": "The petition asks the High Court to set aside notifications naming five members to the Jammu and Kashmir Assembly.",
+    "sections": [
+      {
+        "heading": "The challenge",
+        "text": "The National Conference moved the High Court of Jammu and Kashmir and Ladakh over three December 15 notifications. The party seeks to overturn Lieutenant Governor Manoj Sinha’s nominations of five members to the Assembly.",
+        "sources": [
+          "livelaw",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "The question before the court",
+        "text": "The party argues that the lieutenant governor should have acted on the advice of the elected Council of Ministers. That is the petitioner’s interpretation of the nomination power under the 2019 reorganisation law. The reports establish the filing of the petition. A ruling on the merits is still awaited.",
+        "sources": [
+          "livelaw",
+          "tribune"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालतें",
+    "title": "नेशनल कॉन्फ्रेंस ने जम्मू-कश्मीर के पाँच नामांकन चुनौती दिए",
+    "dek": "याचिका में जम्मू-कश्मीर विधानसभा के पाँच सदस्यों के नामांकन की अधिसूचनाएँ रद्द करने की माँग है।",
+    "sections": [
+      {
+        "heading": "याचिका किस बारे में है",
+        "text": "नेशनल कॉन्फ्रेंस ने 15 दिसंबर की तीन अधिसूचनाओं के खिलाफ जम्मू-कश्मीर और लद्दाख उच्च न्यायालय का रुख किया। पार्टी उपराज्यपाल मनोज सिन्हा की ओर से विधानसभा में पाँच सदस्यों के नामांकन रद्द करवाना चाहती है।",
+        "sources": [
+          "livelaw",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "अदालत के सामने सवाल",
+        "text": "पार्टी का तर्क है कि उपराज्यपाल को निर्वाचित मंत्रिपरिषद की सलाह पर काम करना चाहिए था। यह 2019 के पुनर्गठन कानून में नामांकन के अधिकार पर याचिकाकर्ता की व्याख्या है। रिपोर्टों में याचिका दायर होने की पुष्टि है। मामले पर अदालत के फैसले का इंतजार है।",
+        "sources": [
+          "livelaw",
+          "tribune"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.540Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "255a0483b1a033393f19ea7867a0c8ef79f3d580cdd25552d6149ab5a0d576f3"
+  }
+}

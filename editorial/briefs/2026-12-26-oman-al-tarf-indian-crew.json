@@ -1,0 +1,76 @@
+{
+  "slug": "oman-al-tarf-indian-crew",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/780e3e25049a96d957d37eeb27333e64"
+    },
+    {
+      "id": "embassy",
+      "origin": "embassy",
+      "name": "Indian Embassy statement via Akashvani",
+      "url": "https://newsonair.gov.in/indian-embassy-in-oman-in-touch-with-crews-of-nicaragua-flagged-vessel-near-shinas/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/two-indian-seafarers-missing-after-projectile-attack-on-oil-tanker-in-gulf-of-oman-sonowal/3135700/?amp="
+    }
+  ],
+  "en": {
+    "topic": "Maritime",
+    "title": "Two Indian crew missing after tanker hit off Oman",
+    "dek": "Indian officials said eight crew members reached shore and three were receiving hospital care.",
+    "sections": [
+      {
+        "heading": "The crew’s status",
+        "text": "India’s embassy identified the tanker as MT Al Tarf and said 13 Indian crew members were aboard. Eight reached shore, three were hospitalised in Oman, and two were still missing in the embassy’s account. AP separately reported the missing and injured figures.",
+        "sources": [
+          "embassy",
+          "ap"
+        ]
+      },
+      {
+        "heading": "Search and assistance",
+        "text": "India’s shipping minister said Omani authorities were conducting the search. The Indian embassy said it was following the case and coordinating assistance. The status of the two missing crew members remained unresolved in the cited accounts.",
+        "sources": [
+          "pti",
+          "embassy"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "समुद्री मामले",
+    "title": "ओमान के पास टैंकर पर हमले के बाद दो भारतीय लापता",
+    "dek": "भारतीय अधिकारियों के मुताबिक चालक दल के आठ सदस्य तट पर पहुँच गए और तीन का अस्पताल में इलाज चल रहा है।",
+    "sections": [
+      {
+        "heading": "चालक दल की स्थिति",
+        "text": "भारतीय दूतावास ने टैंकर की पहचान एमटी अल तारफ़ के रूप में की और कहा कि उस पर चालक दल के 13 भारतीय सदस्य सवार थे। आठ तट पर पहुँचे, तीन को ओमान के अस्पतालों में भर्ती कराया गया और दो लापता थे। एपी ने भी लापता और घायल सदस्यों की यही संख्या बताई।",
+        "sources": [
+          "embassy",
+          "ap"
+        ]
+      },
+      {
+        "heading": "तलाश और सहायता",
+        "text": "भारत के पोत परिवहन मंत्री के मुताबिक ओमान के अधिकारी तलाश में जुटे थे। भारतीय दूतावास ने कहा कि वह मामले पर नजर रख रहा है और सहायता का समन्वय कर रहा है। उपलब्ध रिपोर्टों में दोनों लापता सदस्यों का पता चलने की पुष्टि बाकी थी।",
+        "sources": [
+          "pti",
+          "embassy"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.541Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "a422c82854b4bfc91a21beb8821671fd78f3dece11b09d51778d83d279076877"
+  }
+}

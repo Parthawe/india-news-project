@@ -1,0 +1,78 @@
+{
+  "slug": "bangladesh-clashes-hasina-return",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/5cd12d293e8804191896e0fa318c16e8"
+    },
+    {
+      "id": "reuters",
+      "origin": "reuters",
+      "name": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/world-news/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks-5104091"
+    },
+    {
+      "id": "ap-prior",
+      "origin": "ap",
+      "name": "Associated Press on December 19 clashes",
+      "url": "https://apnews.com/article/db8cfa6577cbd3b181e208b493a5ccf2"
+    }
+  ],
+  "en": {
+    "topic": "South Asia",
+    "title": "Hasina’s party moves planned return to December 28",
+    "dek": "The Awami League gave a new date for the former prime minister’s proposed return to Bangladesh from India.",
+    "sections": [
+      {
+        "heading": "A revised plan",
+        "text": "The Awami League said Sheikh Hasina plans to return on Monday, December 28, through the land border with India. Earlier statements had put the attempted return on or before the weekend. Both reports attribute the new date to her party. The crossing has yet to take place.",
+        "sources": [
+          "ap",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "Why the return is contested",
+        "text": "Hasina has been in India since leaving Bangladesh in 2024. A Bangladeshi tribunal convicted her of crimes against humanity and sentenced her to death. Reuters reports that Bangladesh has sought her extradition. AP reported fatal clashes involving her supporters and security forces on December 19.",
+        "sources": [
+          "ap",
+          "ap-prior",
+          "reuters"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "दक्षिण एशिया",
+    "title": "हसीना की पार्टी ने वापसी की योजना 28 दिसंबर तक टाली",
+    "dek": "अवामी लीग ने भारत से बांग्लादेश लौटने की पूर्व प्रधानमंत्री की प्रस्तावित यात्रा की नई तारीख बताई।",
+    "sections": [
+      {
+        "heading": "योजना में बदलाव",
+        "text": "अवामी लीग के मुताबिक शेख हसीना सोमवार, 28 दिसंबर को भारत से लगती स्थल सीमा पार कर बांग्लादेश लौटने की योजना बना रही हैं। पहले कहा गया था कि वह सप्ताहांत तक लौटने की कोशिश करेंगी। दोनों खबरों में नई तारीख का स्रोत उनकी पार्टी है। सीमा पार करने की पुष्टि अभी बाकी है।",
+        "sources": [
+          "ap",
+          "reuters"
+        ]
+      },
+      {
+        "heading": "वापसी पर विवाद क्यों",
+        "text": "हसीना 2024 में बांग्लादेश छोड़ने के बाद से भारत में हैं। बांग्लादेश के एक न्यायाधिकरण ने उन्हें मानवता के खिलाफ अपराधों का दोषी ठहराकर मौत की सजा सुनाई। रॉयटर्स के अनुसार बांग्लादेश ने उनके प्रत्यर्पण की मांग की है। एपी ने 19 दिसंबर को उनके समर्थकों और सुरक्षा बलों के बीच घातक झड़पों की खबर दी थी।",
+        "sources": [
+          "ap",
+          "ap-prior",
+          "reuters"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.537Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "6c48c8c4c813168d72d2557b24341dfb7b16ba50856009b6eaa8ba045fbff585"
+  }
+}

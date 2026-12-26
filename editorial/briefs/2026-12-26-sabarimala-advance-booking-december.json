@@ -1,0 +1,76 @@
+{
+  "slug": "sabarimala-advance-booking-december",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "notice",
+      "origin": "notice",
+      "name": "Sabarimala official notice",
+      "url": "https://sabarimala.kerala.gov.in/uploads/press/pdf_6b2a5e76ee24c3.44424653.pdf"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Manorama Online",
+      "url": "https://www.manoramaonline.com/news/latest-news/2026/12/25/sabarimala-pilgrimage-rush-strict-darshan-restrictions.html"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/thiruvananthapuram/no-room-to-even-stretch-an-arm-record-surge-at-sabarimala-exposes-gaps-in-crowd-management-11017205/"
+    }
+  ],
+  "en": {
+    "topic": "Public services",
+    "title": "Sabarimala suspends walk-in bookings",
+    "dek": "Pilgrims need an online booking for darshan. The change remains in force when the temple reopens on December 30.",
+    "sections": [
+      {
+        "heading": "How to book",
+        "text": "Walk-in bookings stopped on December 25 under a Kerala High Court order. The official notice says those slots are moving to the online virtual queue. The overall daily limit is 90,000 pilgrims.",
+        "sources": [
+          "local",
+          "notice"
+        ]
+      },
+      {
+        "heading": "Why entry is being managed",
+        "text": "Reporting from the pilgrimage route describes congestion and long waiting times. The booking checks govern access during busy periods. Travel and queue times can still vary for people with confirmed bookings.",
+        "sources": [
+          "express",
+          "local"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जनसेवाएँ",
+    "title": "सबरीमला में मौके पर बुकिंग बंद",
+    "dek": "दर्शन के लिए ऑनलाइन बुकिंग जरूरी है। 30 दिसंबर को मंदिर दोबारा खुलने पर भी यह व्यवस्था लागू रहेगी।",
+    "sections": [
+      {
+        "heading": "बुकिंग कैसे होगी",
+        "text": "केरल उच्च न्यायालय के आदेश पर 25 दिसंबर से मौके पर बुकिंग बंद हो गई। आधिकारिक सूचना के मुताबिक इन स्लॉट को ऑनलाइन वर्चुअल कतार में जोड़ा जा रहा है। एक दिन में कुल 90,000 श्रद्धालुओं की सीमा रहेगी।",
+        "sources": [
+          "local",
+          "notice"
+        ]
+      },
+      {
+        "heading": "प्रवेश पर नियंत्रण क्यों",
+        "text": "तीर्थ मार्ग की रिपोर्टों में भीड़ और लंबी प्रतीक्षा का जिक्र है। बुकिंग की जाँच से व्यस्त दिनों में प्रवेश नियंत्रित किया जा रहा है। पक्की बुकिंग वाले यात्रियों के लिए भी यात्रा और कतार में लगने वाला समय बदल सकता है।",
+        "sources": [
+          "express",
+          "local"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:09:54.830Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5bd19d2d4fe666e0ef655d6b476e8523aec579bded73379bb95c614c78cb01b6"
+  }
+}
