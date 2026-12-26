@@ -1,0 +1,70 @@
+{
+  "slug": "bengal-christmas-church-disruptions",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/kolkata/bengal-some-churches-curtail-celebrations-amid-threats-11020280/"
+    },
+    {
+      "id": "telegraph",
+      "origin": "telegraph",
+      "name": "The Telegraph",
+      "url": "https://www.telegraphindia.com/west-bengal/kolkata/church-event-obstructed-in-west-midnapore-christian-leader-alleges-prnt/cid/2195888"
+    }
+  ],
+  "en": {
+    "topic": "Rights",
+    "title": "Some Bengal churches cut back Christmas events",
+    "dek": "Congregations in parts of West Bengal sought police protection after church leaders reported threats and disruption.",
+    "sections": [
+      {
+        "heading": "Complaints in two districts",
+        "text": "In Sabang, Paschim Medinipur, a Christian organisation leader lodged a complaint saying a group had blocked him from attending a church event. In Dhaniakhali, Hooghly, a pastor told The Indian Express that police removed protesters after a disruption during prayers.",
+        "sources": [
+          "telegraph",
+          "express"
+        ]
+      },
+      {
+        "heading": "The response",
+        "text": "Some congregations reduced or cancelled their holiday programmes, church leaders told The Indian Express. A Paschim Medinipur district official told The Telegraph that authorities had directed police to act on the Sabang complaint.",
+        "sources": [
+          "express",
+          "telegraph"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अधिकार",
+    "title": "बंगाल के कुछ गिरजाघरों ने क्रिसमस के कार्यक्रम सीमित किए",
+    "dek": "पश्चिम बंगाल के कुछ इलाकों में चर्च के पदाधिकारियों ने धमकियों और रुकावटों की शिकायत की। इसके बाद कुछ मंडलियों ने पुलिस सुरक्षा माँगी।",
+    "sections": [
+      {
+        "heading": "दो जिलों में शिकायतें",
+        "text": "पश्चिम मेदिनीपुर के सबंग में एक ईसाई संगठन के पदाधिकारी ने शिकायत दर्ज कराई कि एक समूह ने उन्हें चर्च के कार्यक्रम में जाने से रोका। हुगली के धनियाखाली में एक पादरी ने इंडियन एक्सप्रेस को बताया कि प्रार्थना में व्यवधान के बाद पुलिस ने प्रदर्शनकारियों को परिसर से हटाया।",
+        "sources": [
+          "telegraph",
+          "express"
+        ]
+      },
+      {
+        "heading": "प्रशासन की प्रतिक्रिया",
+        "text": "चर्च के पदाधिकारियों ने इंडियन एक्सप्रेस को बताया कि कुछ मंडलियों ने त्योहार के कार्यक्रम सीमित या रद्द किए। पश्चिम मेदिनीपुर के एक जिला अधिकारी ने द टेलीग्राफ से कहा कि सबंग की शिकायत पर पुलिस को कार्रवाई के निर्देश दिए गए हैं।",
+        "sources": [
+          "express",
+          "telegraph"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:09:54.839Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d78e0c9d12fd564d00feaa1440cdd82b006648e5d24df3d4b2768820798dea61"
+  }
+}

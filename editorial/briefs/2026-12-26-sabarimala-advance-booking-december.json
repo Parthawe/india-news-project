@@ -23,12 +23,12 @@
   ],
   "en": {
     "topic": "Public services",
-    "title": "Sabarimala checks advance bookings amid holiday rush",
-    "dek": "The December 25 update reports stricter entry checks as pilgrims arrive for the busy end of the Mandala season.",
+    "title": "Sabarimala suspends walk-in bookings",
+    "dek": "Pilgrims need an online booking for darshan. The change remains in force when the temple reopens on December 30.",
     "sections": [
       {
-        "heading": "Booking checks in effect",
-        "text": "Local reporting on Friday described tighter checks during the holiday rush at Sabarimala. The official pilgrimage notice sets out the advance booking arrangements for the period. Pilgrims can consult that notice for the dates and entry conditions before setting out.",
+        "heading": "How to book",
+        "text": "Walk-in bookings stopped on December 25 under a Kerala High Court order. The official notice says those slots are moving to the online virtual queue. The overall daily limit is 90,000 pilgrims.",
         "sources": [
           "local",
           "notice"
@@ -46,12 +46,12 @@
   },
   "hi": {
     "topic": "जनसेवाएँ",
-    "title": "सबरीमला में भीड़ के बीच अग्रिम बुकिंग की सख्त जाँच",
-    "dek": "मंडला तीर्थयात्रा के अंतिम दिनों में श्रद्धालुओं की भीड़ बढ़ने पर 25 दिसंबर की रिपोर्ट में प्रवेश जाँच सख्त होने की बात कही गई।",
+    "title": "सबरीमला में मौके पर बुकिंग बंद",
+    "dek": "दर्शन के लिए ऑनलाइन बुकिंग जरूरी है। 30 दिसंबर को मंदिर दोबारा खुलने पर भी यह व्यवस्था लागू रहेगी।",
     "sections": [
       {
-        "heading": "बुकिंग की जाँच शुरू",
-        "text": "शुक्रवार की स्थानीय रिपोर्ट में छुट्टियों की भीड़ के दौरान सबरीमला में कड़ी जाँच का जिक्र है। तीर्थयात्रा की आधिकारिक सूचना में इस अवधि के लिए अग्रिम बुकिंग की व्यवस्था दी गई है। श्रद्धालु रवाना होने से पहले उसमें तारीखें और प्रवेश की शर्तें देख सकते हैं।",
+        "heading": "बुकिंग कैसे होगी",
+        "text": "केरल उच्च न्यायालय के आदेश पर 25 दिसंबर से मौके पर बुकिंग बंद हो गई। आधिकारिक सूचना के मुताबिक इन स्लॉट को ऑनलाइन वर्चुअल कतार में जोड़ा जा रहा है। एक दिन में कुल 90,000 श्रद्धालुओं की सीमा रहेगी।",
         "sources": [
           "local",
           "notice"
@@ -69,8 +69,8 @@
   },
   "review": {
     "decision": "publish",
-    "at": "2026-12-26T03:08:02.536Z",
+    "at": "2026-12-26T03:09:54.830Z",
     "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
-    "revision": "24a9c60ad963335dab49458464ad7fff56046f090912b2ab8efa48eb24f7d3ca"
+    "revision": "5bd19d2d4fe666e0ef655d6b476e8523aec579bded73379bb95c614c78cb01b6"
   }
 }

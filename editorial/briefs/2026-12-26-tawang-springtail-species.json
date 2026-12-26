@@ -1,0 +1,76 @@
+{
+  "slug": "tawang-springtail-species",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "journal",
+      "origin": "journal",
+      "name": "Records of the Zoological Survey of India",
+      "url": "https://doi.org/10.26515/rzsi/v126/i1S/2026/173269"
+    },
+    {
+      "id": "science",
+      "origin": "science",
+      "name": "Research Matters",
+      "url": "https://researchmatters.in/news/researchers-discover-new-blue-spotted-springtail-from-arunachal-pradesh-named-after-war-hero-jaswant-singh-rawat"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/new-springtail-species-discovered-in-arunachal-named-after-war-hero-jaswant-singh-rawat/3136242/"
+    }
+  ],
+  "en": {
+    "topic": "Science",
+    "title": "Researchers describe a new springtail from Tawang",
+    "dek": "The blue-marked animal is about two millimetres long and was found in high-altitude pine forest litter.",
+    "sections": [
+      {
+        "heading": "The Tawang finding",
+        "text": "Zoological Survey of India researchers describe Willowsia jaswanti from specimens collected in Arunachal Pradesh. Their study identifies a combination of markings and microscopic features that distinguish it from related springtails, wingless animals common in soil and decaying leaves.",
+        "sources": [
+          "journal",
+          "science"
+        ]
+      },
+      {
+        "heading": "The name and the setting",
+        "text": "The name honours Rifleman Jaswant Singh Rawat, who fought near Tawang in 1962. Arunachal Pradesh officials highlighted the finding on December 25. The study adds one species to the documented soil fauna of the eastern Himalayas.",
+        "sources": [
+          "journal",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "विज्ञान",
+    "title": "तवांग में स्प्रिंगटेल की नई प्रजाति दर्ज",
+    "dek": "नीले निशानों वाला यह जीव करीब दो मिलीमीटर लंबा है। इसे ऊँचाई पर स्थित चीड़ के जंगल में गिरी पत्तियों के बीच पाया गया।",
+    "sections": [
+      {
+        "heading": "तवांग में क्या मिला",
+        "text": "भारतीय प्राणी सर्वेक्षण के शोधकर्ताओं ने अरुणाचल प्रदेश से मिले नमूनों के आधार पर विलोज़िया जसवंती का वर्णन किया है। शरीर के निशान और सूक्ष्म बनावट इसे संबंधित स्प्रिंगटेल प्रजातियों से अलग करते हैं। स्प्रिंगटेल पंखरहित जीव हैं जो अक्सर मिट्टी और सड़ती पत्तियों में पाए जाते हैं।",
+        "sources": [
+          "journal",
+          "science"
+        ]
+      },
+      {
+        "heading": "नाम और क्षेत्र का संबंध",
+        "text": "इस प्रजाति का नाम राइफलमैन जसवंत सिंह रावत के सम्मान में रखा गया है, जिन्होंने 1962 में तवांग के पास युद्ध लड़ा था। अरुणाचल प्रदेश के अधिकारियों ने 25 दिसंबर को इस खोज का उल्लेख किया। अध्ययन से पूर्वी हिमालय की मिट्टी में रहने वाली दर्ज प्रजातियों की सूची में एक और नाम जुड़ा है।",
+        "sources": [
+          "journal",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:09:54.840Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e1ca32e56a0914d3424af72bb66ab748750223bed0d6cba60c24b345dfd71d3d"
+  }
+}
