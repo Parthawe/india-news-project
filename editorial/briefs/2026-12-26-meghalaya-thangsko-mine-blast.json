@@ -1,0 +1,78 @@
+{
+  "slug": "meghalaya-thangsko-mine-blast",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via Rediff",
+      "url": "https://www.rediff.com/news/report/blast-at-illegal-meghalaya-mine-several-feared-trapped/20261225.htm"
+    },
+    {
+      "id": "dy",
+      "origin": "dy",
+      "name": "DY365",
+      "url": "https://dy365live.com/meghalaya/coal-mine-blast-reported-in-meghalaya-five-workers-from-assam-dead-12948533"
+    },
+    {
+      "id": "statesman",
+      "origin": "statesman",
+      "name": "The Statesman",
+      "url": "https://www.thestatesman.com/india/meghalaya-coal-mine-blast-several-feared-trapped-in-illegal-rat-hole-mine-ndrf-sdrf-teams-deployed-1503678560.html/amp"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Workers killed in Meghalaya mine blast",
+    "dek": "At least five workers from Assam died, according to police cited by PTI. Authorities were still trying to establish how many people were underground.",
+    "sections": [
+      {
+        "heading": "What is confirmed",
+        "text": "The December 24 blast was reported near Thangsko in East Jaintia Hills. PTI cited Assam police confirming five deaths among workers from Darrang district. Regional outlet DY365 separately reported on the return of remains to Assam. Some accounts gave higher figures, and the full toll was still unclear.",
+        "sources": [
+          "pti",
+          "dy",
+          "statesman"
+        ]
+      },
+      {
+        "heading": "What authorities are checking",
+        "text": "The Statesman reported that rescue teams had been called in and that district officials were trying to establish how many people had been working at the site. The Assam chief minister’s office said it was coordinating with authorities in Meghalaya.",
+        "sources": [
+          "statesman",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "मेघालय की खदान में विस्फोट से श्रमिकों की मौत",
+    "dek": "पीटीआई ने पुलिस के हवाले से असम के कम से कम पाँच श्रमिकों की मौत की खबर दी। अधिकारी पता लगा रहे थे कि खदान के भीतर कितने लोग थे।",
+    "sections": [
+      {
+        "heading": "अब तक की पुष्टि",
+        "text": "पूर्वी जयंतिया हिल्स के थांगस्को के पास 24 दिसंबर को विस्फोट की खबर आई। पीटीआई के अनुसार असम पुलिस ने दरंग जिले के पाँच श्रमिकों की मौत की पुष्टि की। क्षेत्रीय चैनल डीवाई365 ने अलग से शव असम लाए जाने की जानकारी दी। कुछ रिपोर्टों में इससे अधिक मौतों की बात कही गई। कुल संख्या स्पष्ट नहीं थी।",
+        "sources": [
+          "pti",
+          "dy",
+          "statesman"
+        ]
+      },
+      {
+        "heading": "अधिकारी क्या पता लगा रहे हैं",
+        "text": "द स्टेट्समैन के मुताबिक बचाव दल बुलाए गए और जिला अधिकारी पता लगा रहे थे कि घटनास्थल पर कितने लोग काम कर रहे थे। असम के मुख्यमंत्री कार्यालय ने कहा कि वह मेघालय के अधिकारियों के संपर्क में है।",
+        "sources": [
+          "statesman",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.544Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "44ca7efef7f721b59d6a020b8514cf4aefe7745a2ac4fa8dd1d0d85063f22d4a"
+  }
+}

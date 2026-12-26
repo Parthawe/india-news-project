@@ -1,0 +1,78 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/west-bengal/2026/Dec/25/bengal-mine-blast-dna-profiling-confirms-identities-of-34-workers-remains-handed-over-says-minister"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/asansol-mine-blast-two-more-bodies-handed-over-to-families/articleshow/137024438.cms"
+    },
+    {
+      "id": "nhrc",
+      "origin": "nhrc",
+      "name": "National Human Rights Commission",
+      "url": "https://nhrc.nic.in/media/press-release/nhrc%2C-india-takes-cognizance-of-a-complaint-alleging-negligence-by-ecl-and-dgms-resulting-in-the-deaths-of-42-coal-mine-workers-in-a-mine-in-bardhaman-district%2C-west-bengal"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "DNA tests identify 34 Chinakuri mine victims",
+    "dek": "Officials say the remains of 34 workers have been returned to families. Six sets of remains are still underground.",
+    "sections": [
+      {
+        "heading": "Identification and handover",
+        "text": "West Bengal minister Ajay Poddar said on Friday that DNA tests had identified 34 of the 36 workers recovered from Chinakuri No. 3 mine and that their remains had been returned to families. The Times of India reported the same handover total, citing local police, and said two cases needed further sampling.",
+        "sources": [
+          "tnie",
+          "toi"
+        ]
+      },
+      {
+        "heading": "Recovery and scrutiny",
+        "text": "The reports put the unrecovered total at six following the December 13 explosion. The National Human Rights Commission has taken up a complaint alleging negligence by the mine owner and the mine safety regulator. Its notice records allegations, and the recovery figures describe a separate part of the response.",
+        "sources": [
+          "tnie",
+          "toi",
+          "nhrc"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "चिनाकुड़ी खदान हादसे में 34 मृतकों की डीएनए से पहचान",
+    "dek": "अधिकारियों के मुताबिक 34 श्रमिकों के शव परिवारों को सौंपे गए। छह श्रमिकों के शव अभी खदान के अंदर हैं।",
+    "sections": [
+      {
+        "heading": "पहचान और शव सौंपने की प्रक्रिया",
+        "text": "पश्चिम बंगाल के मंत्री अजय पोद्दार ने शुक्रवार को कहा कि चिनाकुड़ी नंबर तीन खदान से निकाले गए 36 श्रमिकों में से 34 की पहचान डीएनए जाँच से हुई और उनके शव परिवारों को सौंप दिए गए। टाइम्स ऑफ इंडिया ने स्थानीय पुलिस के हवाले से यही संख्या बताई और लिखा कि दो मामलों में फिर से नमूने लेने की जरूरत है।",
+        "sources": [
+          "tnie",
+          "toi"
+        ]
+      },
+      {
+        "heading": "बरामदगी और जाँच",
+        "text": "रिपोर्टों के अनुसार 13 दिसंबर के विस्फोट के बाद छह शव अब भी खदान में हैं। राष्ट्रीय मानवाधिकार आयोग ने खदान के मालिक और खदान सुरक्षा नियामक पर लापरवाही के आरोप वाली शिकायत पर संज्ञान लिया है। शिकायत की जाँच और शवों की बरामदगी अलग प्रक्रियाएँ हैं।",
+        "sources": [
+          "tnie",
+          "toi",
+          "nhrc"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.538Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "26026ce3b5bfc6cd7bc9e1fe256ee9e9de0f7e6f7ad64c87fb22f7b10dbe2e45"
+  }
+}

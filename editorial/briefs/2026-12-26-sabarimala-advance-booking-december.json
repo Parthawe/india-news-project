@@ -1,0 +1,76 @@
+{
+  "slug": "sabarimala-advance-booking-december",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "notice",
+      "origin": "notice",
+      "name": "Sabarimala official notice",
+      "url": "https://sabarimala.kerala.gov.in/uploads/press/pdf_6b2a5e76ee24c3.44424653.pdf"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Manorama Online",
+      "url": "https://www.manoramaonline.com/news/latest-news/2026/12/25/sabarimala-pilgrimage-rush-strict-darshan-restrictions.html"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/thiruvananthapuram/no-room-to-even-stretch-an-arm-record-surge-at-sabarimala-exposes-gaps-in-crowd-management-11017205/"
+    }
+  ],
+  "en": {
+    "topic": "Public services",
+    "title": "Sabarimala checks advance bookings amid holiday rush",
+    "dek": "The December 25 update reports stricter entry checks as pilgrims arrive for the busy end of the Mandala season.",
+    "sections": [
+      {
+        "heading": "Booking checks in effect",
+        "text": "Local reporting on Friday described tighter checks during the holiday rush at Sabarimala. The official pilgrimage notice sets out the advance booking arrangements for the period. Pilgrims can consult that notice for the dates and entry conditions before setting out.",
+        "sources": [
+          "local",
+          "notice"
+        ]
+      },
+      {
+        "heading": "Why entry is being managed",
+        "text": "Reporting from the pilgrimage route describes congestion and long waiting times. The booking checks govern access during busy periods. Travel and queue times can still vary for people with confirmed bookings.",
+        "sources": [
+          "express",
+          "local"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जनसेवाएँ",
+    "title": "सबरीमला में भीड़ के बीच अग्रिम बुकिंग की सख्त जाँच",
+    "dek": "मंडला तीर्थयात्रा के अंतिम दिनों में श्रद्धालुओं की भीड़ बढ़ने पर 25 दिसंबर की रिपोर्ट में प्रवेश जाँच सख्त होने की बात कही गई।",
+    "sections": [
+      {
+        "heading": "बुकिंग की जाँच शुरू",
+        "text": "शुक्रवार की स्थानीय रिपोर्ट में छुट्टियों की भीड़ के दौरान सबरीमला में कड़ी जाँच का जिक्र है। तीर्थयात्रा की आधिकारिक सूचना में इस अवधि के लिए अग्रिम बुकिंग की व्यवस्था दी गई है। श्रद्धालु रवाना होने से पहले उसमें तारीखें और प्रवेश की शर्तें देख सकते हैं।",
+        "sources": [
+          "local",
+          "notice"
+        ]
+      },
+      {
+        "heading": "प्रवेश पर नियंत्रण क्यों",
+        "text": "तीर्थ मार्ग की रिपोर्टों में भीड़ और लंबी प्रतीक्षा का जिक्र है। बुकिंग की जाँच से व्यस्त दिनों में प्रवेश नियंत्रित किया जा रहा है। पक्की बुकिंग वाले यात्रियों के लिए भी यात्रा और कतार में लगने वाला समय बदल सकता है।",
+        "sources": [
+          "express",
+          "local"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.536Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "24a9c60ad963335dab49458464ad7fff56046f090912b2ab8efa48eb24f7d3ca"
+  }
+}

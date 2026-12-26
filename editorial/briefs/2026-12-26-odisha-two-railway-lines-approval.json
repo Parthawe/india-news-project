@@ -1,0 +1,70 @@
+{
+  "slug": "odisha-two-railway-lines-approval",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Cabinet decision via Press Information Bureau",
+      "url": "https://www.pib.gov.in/PressReleasepage.aspx?PRID=2354574&lang=1&reg=48"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express Odisha",
+      "url": "https://www.newindianexpress.com/states/odisha/2026/Dec/25/centre-clears-indias-first-hybrid-railway-projects-for-odisha"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Cabinet clears two Odisha rail lines",
+    "dek": "The two proposed freight corridors cover about 163 kilometres and are estimated to cost ₹11,220 crore.",
+    "sections": [
+      {
+        "heading": "The routes",
+        "text": "The cabinet committee cleared a 113-kilometre line between Budhapank and Luburi and a 50-kilometre line between Balaram and Tentuloi via Putagadia. The links are intended to improve rail access for coal freight from the Talcher coalfields.",
+        "sources": [
+          "pib",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "How construction would be funded",
+        "text": "Indian Railways plans to contribute 40% of the project cost through construction payments tied to milestones. A private concessionaire would build and maintain the lines under the approved model. The cabinet decision is an approval to proceed with the projects.",
+        "sources": [
+          "pib",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "ओडिशा में दो नई रेल लाइनों को कैबिनेट की मंजूरी",
+    "dek": "करीब 163 किलोमीटर लंबी दोनों प्रस्तावित माल ढुलाई लाइनों की अनुमानित लागत 11,220 करोड़ रुपये है।",
+    "sections": [
+      {
+        "heading": "कहाँ बनेंगी लाइनें",
+        "text": "कैबिनेट समिति ने बुधापंक से लुबुरी तक 113 किलोमीटर और बलराम से पुटगड़िया होते हुए तेंतुलोई तक 50 किलोमीटर की लाइन मंजूर की है। इनका उद्देश्य तालचेर कोयला क्षेत्र से रेल के जरिए माल ढुलाई की सुविधा बढ़ाना है।",
+        "sources": [
+          "pib",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "निर्माण का खर्च",
+        "text": "भारतीय रेल परियोजना लागत का 40 प्रतिशत निर्माण के तय पड़ाव पूरे होने पर देने की योजना बना रही है। स्वीकृत मॉडल में निजी भागीदार लाइनें बनाएगा और उनका रखरखाव करेगा। कैबिनेट ने इन परियोजनाओं को आगे बढ़ाने की मंजूरी दी है।",
+        "sources": [
+          "pib",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.542Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "deb8d6235a18e6bb2f96d67f63e60af4f418607c7df7f4edadcacedb85bb9d7c"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "gwalior-telecom-manufacturing-zone",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "dot",
+      "origin": "dot",
+      "name": "Department of Telecommunications",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353961&lang=2&reg=48"
+    },
+    {
+      "id": "pib",
+      "origin": "dot",
+      "name": "Home Ministry ceremony readout",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354889&lang=1&reg=6"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/rs-5000-cr-capex-planned-at-asias-1st-telecom-manufacturing-zone-in-gwalior/articleshow/137040815.cms"
+    }
+  ],
+  "en": {
+    "topic": "Industry",
+    "title": "Gwalior lays foundation for telecom manufacturing zone",
+    "dek": "The Centre has approved ₹493 crore for infrastructure in the first phase of the planned industrial cluster.",
+    "sections": [
+      {
+        "heading": "What is planned",
+        "text": "A December 24 ceremony marked the start of the project in Madhavrao Scindia Counter Magnet City. The telecom department plans a site where equipment makers and suppliers can share access to testing and research facilities.",
+        "sources": [
+          "dot",
+          "pib",
+          "toi"
+        ]
+      },
+      {
+        "heading": "Funding and land",
+        "text": "The telecom department says the Centre is providing ₹493 crore for first-phase infrastructure and Madhya Pradesh is contributing about 170 acres free of charge. The investment and employment figures reported after the ceremony are projections from the telecom minister.",
+        "sources": [
+          "dot",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "उद्योग",
+    "title": "ग्वालियर में दूरसंचार विनिर्माण क्षेत्र की नींव रखी गई",
+    "dek": "प्रस्तावित औद्योगिक क्षेत्र के पहले चरण की बुनियादी सुविधाओं के लिए केंद्र ने 493 करोड़ रुपये मंजूर किए हैं।",
+    "sections": [
+      {
+        "heading": "क्या बनाने की योजना है",
+        "text": "माधवराव सिंधिया काउंटर मैग्नेट सिटी में 24 दिसंबर के समारोह के साथ परियोजना की शुरुआत हुई। दूरसंचार विभाग की योजना है कि उपकरण निर्माता और आपूर्तिकर्ता वहाँ परीक्षण और अनुसंधान की साझा सुविधाओं का इस्तेमाल कर सकें।",
+        "sources": [
+          "dot",
+          "pib",
+          "toi"
+        ]
+      },
+      {
+        "heading": "धन और जमीन",
+        "text": "दूरसंचार विभाग के मुताबिक केंद्र पहले चरण की सुविधाओं पर 493 करोड़ रुपये दे रहा है और मध्य प्रदेश करीब 170 एकड़ जमीन बिना शुल्क उपलब्ध करा रहा है। समारोह के बाद सामने आए निवेश और रोजगार के आँकड़े दूरसंचार मंत्री के अनुमान हैं।",
+        "sources": [
+          "dot",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.539Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "df96a0e139ce6d28948b21981c2c21ea531c019e11d1dcd0c09203ef5b7dc8b9"
+  }
+}

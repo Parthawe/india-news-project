@@ -1,0 +1,76 @@
+{
+  "slug": "foreign-nationals-protest-order",
+  "date": "2026-12-26",
+  "sources": [
+    {
+      "id": "canada",
+      "origin": "canada",
+      "name": "Government of Canada",
+      "url": "https://travel.gc.ca/destinations/india"
+    },
+    {
+      "id": "order",
+      "origin": "order",
+      "name": "Gazette of India",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278976.pdf"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/explained/mha-new-immigration-rules-foreigners-protests-india-11016288/lite/"
+    }
+  ],
+  "en": {
+    "topic": "Rights",
+    "title": "Canada warns travellers about India protest rules",
+    "dek": "The advisory tells Canadian visitors, including OCI cardholders, that joining some demonstrations in India could have immigration consequences.",
+    "sections": [
+      {
+        "heading": "What Canada says",
+        "text": "Canada’s India travel advisory warns foreigners against participating in demonstrations directed at the Indian government or its projects. It explicitly includes Overseas Citizen of India cardholders and warns of possible deportation.",
+        "sources": [
+          "canada",
+          "order"
+        ]
+      },
+      {
+        "heading": "What readers should check",
+        "text": "The advisory sets out Canada’s advice to travellers. India’s published order and the rules applicable to a person’s immigration status govern how any individual case is handled.",
+        "sources": [
+          "order",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अधिकार",
+    "title": "कनाडा ने भारत में प्रदर्शन को लेकर यात्रियों को चेताया",
+    "dek": "कनाडा की यात्रा सलाह के मुताबिक भारत में कुछ प्रदर्शनों में शामिल होने पर ओसीआई कार्डधारकों सहित कनाडाई यात्रियों को आव्रजन संबंधी कार्रवाई का सामना करना पड़ सकता है।",
+    "sections": [
+      {
+        "heading": "कनाडा की सलाह",
+        "text": "कनाडा ने विदेशी यात्रियों को भारत सरकार या उसकी परियोजनाओं के खिलाफ प्रदर्शनों में शामिल होने से आगाह किया है। सलाह में ओवरसीज सिटिजन ऑफ इंडिया कार्डधारकों का भी जिक्र है और देश से निकाले जाने की आशंका बताई गई है।",
+        "sources": [
+          "canada",
+          "order"
+        ]
+      },
+      {
+        "heading": "किसके लिए कौन सा नियम",
+        "text": "यह कनाडा की ओर से यात्रियों को दी गई सलाह है। किसी व्यक्ति के मामले में भारत का प्रकाशित आदेश और उसकी आव्रजन स्थिति पर लागू नियम तय करेंगे कि क्या कार्रवाई हो सकती है।",
+        "sources": [
+          "order",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-26T03:08:02.535Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "8804547296d76b27534ea179dca65b731489f71efc1648ea04594eb0fbb1f568"
+  }
+}
