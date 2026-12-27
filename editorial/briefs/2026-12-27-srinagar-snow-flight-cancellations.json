@@ -1,0 +1,70 @@
+{
+  "slug": "srinagar-snow-flight-cancellations",
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "id": "life",
+      "origin": "life",
+      "name": "Kashmir Life",
+      "url": "https://kashmirlife.net/srinagar-airport-issues-flight-advisory-for-december-27-467263/"
+    },
+    {
+      "id": "observer",
+      "origin": "observer",
+      "name": "Kashmir Observer",
+      "url": "https://kashmirobserver.net/2026/12/26/snowfall-grounds-flights-at-srinagar-airport-for-2nd-day/"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Snow grounds Srinagar flights for a second day",
+    "dek": "All scheduled flights were cancelled on December 26. Sunday operations were subject to a runway assessment.",
+    "sections": [
+      {
+        "heading": "Saturday cancellations",
+        "text": "All airlines suspended their scheduled services at Srinagar airport on Saturday after continued snowfall. No flights operated on Friday either.",
+        "sources": [
+          "observer",
+          "life"
+        ]
+      },
+      {
+        "heading": "Sunday’s outlook",
+        "text": "The airport said Sunday operations depended on conditions and a fresh airfield assessment. Passengers can check directly with their airline for the status of their flight, rebooking and refunds.",
+        "sources": [
+          "life",
+          "observer"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "बर्फबारी से श्रीनगर की उड़ानें दूसरे दिन भी रद्द",
+    "dek": "26 दिसंबर को सभी निर्धारित उड़ानें रद्द हुईं। रविवार की उड़ानों पर फैसला रनवे की जाँच के बाद होना था।",
+    "sections": [
+      {
+        "heading": "शनिवार की उड़ानें",
+        "text": "लगातार बर्फबारी के बाद सभी एयरलाइनों ने शनिवार को श्रीनगर हवाई अड्डे की अपनी निर्धारित उड़ानें रोक दीं। शुक्रवार को भी कोई उड़ान संचालित नहीं हुई थी।",
+        "sources": [
+          "observer",
+          "life"
+        ]
+      },
+      {
+        "heading": "रविवार की स्थिति",
+        "text": "हवाई अड्डे के मुताबिक रविवार की उड़ानें मौसम और रनवे की नई जाँच पर निर्भर थीं। यात्री उड़ान की स्थिति, नई बुकिंग या किराये की वापसी के लिए अपनी एयरलाइन से संपर्क कर सकते हैं।",
+        "sources": [
+          "life",
+          "observer"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-27T03:07:11.132Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "ecd88699dd97e3ca95b10488feeb3ad29b23e3dde526a88e7c92f4d1c481f07b"
+  }
+}

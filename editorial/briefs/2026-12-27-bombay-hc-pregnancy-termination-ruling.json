@@ -1,0 +1,70 @@
+{
+  "slug": "bombay-hc-pregnancy-termination-ruling",
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/mumbai/bombay-high-court-full-bench-on-christmas-day-allows-29-year-old-to-terminate-21-5-week-pregnancy-overturns-aurangabad-bench-refusal/amp_articleshow/137043759.cms"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/mumbai/bombay-hc-permits-termination-of-21-week-pregnancy-amid-womans-divorce-plea-calls-medical-opinion-horrendous-11021465/"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Bombay High Court overturns abortion refusal",
+    "dek": "A full bench allowed the petition after examining when the woman applied and how the medical opinion was assessed.",
+    "sections": [
+      {
+        "heading": "The ruling",
+        "text": "The full bench set aside an earlier refusal and allowed the woman to terminate her pregnancy. The reports say she had approached the court before 20 weeks, though the pregnancy had advanced while the case was pending.",
+        "sources": [
+          "toi",
+          "express"
+        ]
+      },
+      {
+        "heading": "The legal point",
+        "text": "The bench explained that the law does not require a court order in cases covered by the provision for pregnancies up to 20 weeks. That provision still requires the applicable statutory conditions and a registered medical practitioner’s opinion.",
+        "sources": [
+          "toi",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालतें",
+    "title": "बॉम्बे हाई कोर्ट ने गर्भसमापन से इनकार का फैसला पलटा",
+    "dek": "पूर्ण पीठ ने याचिका की तारीख और चिकित्सकीय राय के आकलन पर विचार करने के बाद गर्भसमापन की अनुमति दी।",
+    "sections": [
+      {
+        "heading": "अदालत का फैसला",
+        "text": "पूर्ण पीठ ने पहले का इनकार रद्द कर महिला को गर्भसमापन की अनुमति दी। रिपोर्टों के अनुसार महिला 20 सप्ताह पूरे होने से पहले अदालत पहुँची थी। मामले की सुनवाई के दौरान गर्भावस्था आगे बढ़ गई।",
+        "sources": [
+          "toi",
+          "express"
+        ]
+      },
+      {
+        "heading": "कानूनी प्रावधान",
+        "text": "पीठ ने स्पष्ट किया कि 20 सप्ताह तक की गर्भावस्था वाले प्रावधान के तहत आने वाले मामलों में अदालत का आदेश जरूरी नहीं है। कानून की लागू शर्तें और पंजीकृत चिकित्सक की राय फिर भी जरूरी हैं।",
+        "sources": [
+          "toi",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-27T03:07:11.130Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e4cac7236ae30bdb89b6fd05ad6a002d944dd4398f5b2fb53bf90a5e8005becf"
+  }
+}

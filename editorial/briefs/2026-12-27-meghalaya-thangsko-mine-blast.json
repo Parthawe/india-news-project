@@ -1,0 +1,70 @@
+{
+  "slug": "meghalaya-thangsko-mine-blast",
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/meghalaya-coal-mine-blast-ndrf-search-yields-no-breakthrough-toll-rises-to-10/3137251/"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/meghalaya-thangsko-mine-explosion-sit-probe-assam-casualties-11021815/1/"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Search at Meghalaya mine finds no workers on Saturday",
+    "dek": "PTI reported 10 deaths among workers from Assam, citing officials. The number of people underground remained unclear.",
+    "sections": [
+      {
+        "heading": "The Saturday search",
+        "text": "Specialised rescue teams searched the mine near Thangsko in East Jaintia Hills on December 26. PTI reported no breakthrough and said the search was due to resume on Sunday. It cited officials who put the death toll among Assam workers at 10.",
+        "sources": [
+          "pti",
+          "express"
+        ]
+      },
+      {
+        "heading": "The investigation",
+        "text": "Meghalaya police were forming a special investigation team, The Indian Express reported. The district police account and Assam officials’ casualty reports describe different parts of the response. A full list of workers at the site had yet to be established.",
+        "sources": [
+          "express",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "मेघालय की खदान में शनिवार की तलाश में कोई श्रमिक नहीं मिला",
+    "dek": "पीटीआई ने अधिकारियों के हवाले से असम के 10 श्रमिकों की मौत की खबर दी। खदान के अंदर कितने लोग थे, यह अब भी स्पष्ट नहीं था।",
+    "sections": [
+      {
+        "heading": "शनिवार का बचाव अभियान",
+        "text": "विशेष बचाव दलों ने 26 दिसंबर को पूर्वी जयंतिया हिल्स में थांगस्को के पास खदान में तलाश की। पीटीआई के मुताबिक अभियान में कोई सफलता नहीं मिली और तलाश रविवार को फिर शुरू होनी थी। एजेंसी ने अधिकारियों के हवाले से असम के 10 श्रमिकों की मौत की खबर दी।",
+        "sources": [
+          "pti",
+          "express"
+        ]
+      },
+      {
+        "heading": "जाँच की तैयारी",
+        "text": "इंडियन एक्सप्रेस के मुताबिक मेघालय पुलिस विशेष जाँच दल बना रही थी। जिला पुलिस की रिपोर्ट घटनास्थल की जाँच पर थी, जबकि असम के अधिकारियों ने हताहतों की जानकारी दी। घटनास्थल पर मौजूद श्रमिकों की पूरी सूची अभी तैयार नहीं हुई थी।",
+        "sources": [
+          "express",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-27T03:07:11.133Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "17c0f24bcef928d549be949a2e0e6c6e3b23181bf3502fac72a06b8e33a1a39a"
+  }
+}
