@@ -1,0 +1,78 @@
+{
+  "slug": "ladakh-drass-avalanche-rescue",
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/665b5a3b9b8c999fbb7c8959f043aba4"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/27/heavy-snowfall-and-record-december-rains-leave-kashmir-cut-off-for-third-day-at-least-six-dead"
+    },
+    {
+      "id": "knt",
+      "origin": "knt",
+      "name": "Kashmir News Trust",
+      "url": "https://newsagencyknt.com/two-killed-19-rescued-after-avalanche-hits-minamarg-in-drass-seven-vehicles-trapped/"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Drass avalanche rescue tally rises to more than 60",
+    "dek": "Two people died after an avalanche struck near Minamarg in Ladakh.",
+    "sections": [
+      {
+        "heading": "The updated figure",
+        "text": "The New Indian Express reported 63 rescues after Saturday’s avalanche near a vehicle stand on the Srinagar–Leh highway. AP separately reported at least 60 rescued and two deaths.",
+        "sources": [
+          "tnie",
+          "ap"
+        ]
+      },
+      {
+        "heading": "How the count developed",
+        "text": "An early report from a Drass official cited 19 people rescued while operations were underway. The later figures describe a wider stage of the response.",
+        "sources": [
+          "knt",
+          "tnie",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "द्रास हिमस्खलन में 60 से अधिक लोगों को बचाया गया",
+    "dek": "लद्दाख के मीनामर्ग के पास हिमस्खलन में दो लोगों की मौत हुई।",
+    "sections": [
+      {
+        "heading": "नई संख्या",
+        "text": "द न्यू इंडियन एक्सप्रेस के अनुसार शनिवार को श्रीनगर–लेह राजमार्ग पर वाहन स्टैंड के पास हिमस्खलन के बाद 63 लोगों को बचाया गया। एपी ने अलग से कम से कम 60 लोगों को बचाए जाने और दो मौतों की खबर दी।",
+        "sources": [
+          "tnie",
+          "ap"
+        ]
+      },
+      {
+        "heading": "पहले की सूचना",
+        "text": "बचाव अभियान के दौरान द्रास के एक अधिकारी ने शुरुआत में 19 लोगों के बचाए जाने की जानकारी दी थी। बाद के आँकड़े अभियान के अगले चरण की तस्वीर देते हैं।",
+        "sources": [
+          "knt",
+          "tnie",
+          "ap"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-28T02:58:56.501Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "a2b39e1b82693901e6430c2d67a47915f394e69c9bb88a9a3279eb2b875c80be"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "delhi-air-quality-december-27",
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "id": "cpcb",
+      "origin": "cpcb",
+      "name": "Central Pollution Control Board",
+      "url": "https://cpcb.gov.in/backend/storage/daily_aqi_bulletin/AQI_Bulletin_20261227.pdf#page=5"
+    },
+    {
+      "id": "ews",
+      "origin": "ews",
+      "name": "IITM Delhi Air Quality Early Warning System",
+      "url": "https://ews.tropmet.res.in/"
+    }
+  ],
+  "en": {
+    "topic": "Environment",
+    "title": "Delhi’s air quality was very poor on December 27",
+    "dek": "The pollution board recorded a citywide air quality index of 326 at 4 pm.",
+    "sections": [
+      {
+        "heading": "The reading",
+        "text": "The Central Pollution Control Board’s December 27 bulletin classified Delhi’s air as very poor. Fine particles were a prominent pollutant in its citywide reading.",
+        "sources": [
+          "cpcb",
+          "ews"
+        ]
+      },
+      {
+        "heading": "What the number covers",
+        "text": "The citywide figure summarises contributing monitoring stations. The early warning system separately lists local station readings and publishes a forecast. Conditions can vary by place and time.",
+        "sources": [
+          "ews",
+          "cpcb"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "पर्यावरण",
+    "title": "27 दिसंबर को दिल्ली की हवा बेहद खराब रही",
+    "dek": "केंद्रीय प्रदूषण नियंत्रण बोर्ड ने शाम चार बजे दिल्ली का वायु गुणवत्ता सूचकांक 326 दर्ज किया।",
+    "sections": [
+      {
+        "heading": "दर्ज आँकड़ा",
+        "text": "केंद्रीय प्रदूषण नियंत्रण बोर्ड ने 27 दिसंबर की बुलेटिन में दिल्ली की हवा को बेहद खराब श्रेणी में रखा। शहर के आँकड़े में सूक्ष्म कण प्रमुख प्रदूषकों में थे।",
+        "sources": [
+          "cpcb",
+          "ews"
+        ]
+      },
+      {
+        "heading": "आँकड़े का दायरा",
+        "text": "शहर का आँकड़ा कई निगरानी केंद्रों की रीडिंग पर आधारित है। पूर्व चेतावनी प्रणाली अलग-अलग केंद्रों के आँकड़े और पूर्वानुमान भी देती है। हवा की स्थिति जगह और समय के साथ बदल सकती है।",
+        "sources": [
+          "ews",
+          "cpcb"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-28T02:58:56.496Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "0958f1e7d7956de887c4c7062eeab71aafda341f3b057e4476d79ee24761308f"
+  }
+}

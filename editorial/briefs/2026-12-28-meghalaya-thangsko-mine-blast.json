@@ -1,0 +1,76 @@
+{
+  "slug": "meghalaya-thangsko-mine-blast",
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "NDRF operation bulletin via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355572&lang=2&reg=48"
+    },
+    {
+      "id": "siasat",
+      "origin": "siasat",
+      "name": "The Siasat Daily",
+      "url": "https://www.siasat.com/meghalaya-mine-blast-toll-hits-10-cm-wants-culprits-booked-3609158/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/meghalaya-coal-mine-blast-ndrf-search-yields-no-breakthrough-toll-rises-to-10/3137251/"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Meghalaya mine search widens after blast",
+    "dek": "A rescue official reported new areas to examine. Assam officials had reported 10 deaths among workers from the state.",
+    "sections": [
+      {
+        "heading": "Search developments",
+        "text": "The National Disaster Response Force said its teams searched the mine near Thangsko on December 26 without finding anyone. On December 27, a rescue officer told reporters that reconnaissance had located additional connected workings to search.",
+        "sources": [
+          "pib",
+          "siasat"
+        ]
+      },
+      {
+        "heading": "Casualties and investigation",
+        "text": "PTI reported 10 deaths among Assam workers, citing officials. Meghalaya’s chief minister directed local authorities to identify those responsible for the illegal operation. The total number of workers present remained unclear.",
+        "sources": [
+          "pti",
+          "siasat"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "विस्फोट के बाद मेघालय की खदान में तलाश का दायरा बढ़ा",
+    "dek": "एक बचाव अधिकारी ने तलाश के लिए नए हिस्से मिलने की जानकारी दी। असम के अधिकारियों ने राज्य के 10 श्रमिकों की मौत की सूचना दी थी।",
+    "sections": [
+      {
+        "heading": "तलाश में क्या बदला",
+        "text": "राष्ट्रीय आपदा मोचन बल ने कहा कि 26 दिसंबर को थांगस्को के पास खदान में तलाश के दौरान कोई नहीं मिला। 27 दिसंबर को एक बचाव अधिकारी ने संवाददाताओं से कहा कि मुआयने में खदान से जुड़े कुछ और हिस्से मिले जहाँ तलाश की जाएगी।",
+        "sources": [
+          "pib",
+          "siasat"
+        ]
+      },
+      {
+        "heading": "मौतें और जाँच",
+        "text": "पीटीआई ने अधिकारियों के हवाले से असम के 10 श्रमिकों की मौत की खबर दी। मेघालय के मुख्यमंत्री ने स्थानीय प्रशासन को अवैध खनन के लिए जिम्मेदार लोगों की पहचान करने को कहा है। घटनास्थल पर मौजूद श्रमिकों की कुल संख्या स्पष्ट नहीं थी।",
+        "sources": [
+          "pti",
+          "siasat"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-28T02:58:56.500Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "765bd355555055893b41d4b555e0fa4be70e1a9866505e31b6ff5769f1a6141f"
+  }
+}

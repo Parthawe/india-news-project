@@ -1,0 +1,70 @@
+{
+  "slug": "chandigarh-municipal-election-december-2026",
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/political-pulse/chandigarh-mc-mayor-race-polls-aap-ward-19-repoll-lalit-mohan-bjp-sad-11022975/"
+    },
+    {
+      "id": "tribune",
+      "origin": "tribune",
+      "name": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/chandigarh-mc-poll-aap-wins-ward-19-bjp-sad-one-vote-short-of-majority/"
+    }
+  ],
+  "en": {
+    "topic": "Elections",
+    "title": "AAP wins Chandigarh’s final ward after repoll",
+    "dek": "The result puts AAP at three council seats. The BJP and SAD together won 18 of 35.",
+    "sections": [
+      {
+        "heading": "The final result",
+        "text": "Lalit Mohan of the Aam Aadmi Party won Ward 19 after one booth voted again on December 27. The district election officer told The Tribune that Mohan defeated Congress candidate Sonia Chanderwal by 277 votes.",
+        "sources": [
+          "tribune",
+          "express"
+        ]
+      },
+      {
+        "heading": "How the council stands",
+        "text": "The BJP won 17 seats, Congress 12, AAP three, independents two and the Shiromani Akali Dal one. The city’s member of Parliament also has a vote in the separate mayoral election.",
+        "sources": [
+          "express",
+          "tribune"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "चुनाव",
+    "title": "दोबारा मतदान के बाद चंडीगढ़ का आखिरी वार्ड आप ने जीता",
+    "dek": "नतीजे के बाद नगर निगम में आप की तीन सीटें हो गईं। भाजपा और अकाली दल ने मिलकर 35 में से 18 सीटें जीतीं।",
+    "sections": [
+      {
+        "heading": "अंतिम नतीजा",
+        "text": "27 दिसंबर को एक बूथ पर दोबारा मतदान के बाद आम आदमी पार्टी के ललित मोहन ने वार्ड 19 जीता। जिला निर्वाचन अधिकारी ने द ट्रिब्यून को बताया कि मोहन ने कांग्रेस उम्मीदवार सोनिया चंदरवाल को 277 मतों से हराया।",
+        "sources": [
+          "tribune",
+          "express"
+        ]
+      },
+      {
+        "heading": "नगर निगम में सीटें",
+        "text": "भाजपा ने 17, कांग्रेस ने 12, आप ने तीन और शिरोमणि अकाली दल ने एक सीट जीती। दो सीटें निर्दलीयों को मिलीं। महापौर के अलग चुनाव में शहर के सांसद भी वोट दे सकते हैं।",
+        "sources": [
+          "express",
+          "tribune"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-28T02:58:56.499Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e9df255a7de3ec9754dd036ae069b837807ed347cf33852c42d9eea94b3b8037"
+  }
+}

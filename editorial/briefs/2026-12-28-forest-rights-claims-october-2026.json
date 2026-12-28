@@ -1,0 +1,76 @@
+{
+  "slug": "forest-rights-claims-october-2026",
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "id": "ministry",
+      "origin": "ministry",
+      "name": "Ministry of Tribal Affairs forest rights portal",
+      "url": "https://forestrights.tribal.gov.in/statistics"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/ahead-of-parliament-debate-govt-records-reveal-gaps-in-tribal-welfare-recognition-of-forest-rights/3137551/"
+    },
+    {
+      "id": "field",
+      "origin": "field",
+      "name": "The Indian Express reporting from Chhattisgarh",
+      "url": "https://indianexpress.com/article/india/chhattisgarh-government-assembly-storming-tribal-discontent-11022624/"
+    }
+  ],
+  "en": {
+    "topic": "Rights",
+    "title": "Over 10 lakh forest rights claims were pending in October",
+    "dek": "The national figures resurfaced as Parliament prepared to discuss tribal issues.",
+    "sections": [
+      {
+        "heading": "What the figures show",
+        "text": "PTI’s review of government records put pending Forest Rights Act claims at 10.46 lakh as of October 31. The figures cover claims submitted by eligible forest dwellers. The ministry publishes implementation data through its forest rights portal.",
+        "sources": [
+          "ministry",
+          "pti"
+        ]
+      },
+      {
+        "heading": "What communities are asking for",
+        "text": "In Chhattisgarh, Sarva Adivasi Samaj representatives have pressed the state to implement the Forest Rights Act and protect tribal land rights. That dispute illustrates why case outcomes and village-level decisions matter alongside the nationwide totals.",
+        "sources": [
+          "field",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अधिकार",
+    "title": "अक्टूबर के अंत में वन अधिकार के 10 लाख से ज्यादा दावे लंबित",
+    "dek": "आदिवासी मुद्दों पर संसद में चर्चा की तैयारी के बीच ये राष्ट्रीय आँकड़े सामने आए।",
+    "sections": [
+      {
+        "heading": "आँकड़ों का मतलब",
+        "text": "सरकारी रिकॉर्ड की पीटीआई की समीक्षा के मुताबिक 31 अक्टूबर तक वन अधिकार अधिनियम के तहत 10.46 लाख दावे लंबित थे। आँकड़ों में पात्र वनवासियों के दावे शामिल हैं। मंत्रालय अपने वन अधिकार पोर्टल पर क्रियान्वयन के आँकड़े प्रकाशित करता है।",
+        "sources": [
+          "ministry",
+          "pti"
+        ]
+      },
+      {
+        "heading": "समुदायों की माँग",
+        "text": "छत्तीसगढ़ में सर्व आदिवासी समाज के प्रतिनिधियों ने राज्य से वन अधिकार अधिनियम लागू करने और आदिवासी जमीन के अधिकारों की रक्षा करने की माँग की है। यह विवाद दिखाता है कि राष्ट्रीय आँकड़ों के साथ स्थानीय फैसलों और दावों के नतीजों पर भी नजर रखना जरूरी है।",
+        "sources": [
+          "field",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-28T02:58:56.497Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d879782c22cfe55a012a82e3687690aab837f5f7fd8ba62b3da3d65af4d79910"
+  }
+}
