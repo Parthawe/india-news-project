@@ -1,0 +1,76 @@
+{
+  "slug": "meghalaya-thangsko-mine-blast",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "mc",
+      "origin": "mc",
+      "name": "Moneycontrol",
+      "url": "https://www.moneycontrol.com/news/india/meghalaya-mine-blast-smoke-odour-from-two-more-shafts-as-ndrf-searches-180-feet-underground-14112440.html"
+    },
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "NDRF operation bulletin via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355572&lang=2&reg=48"
+    },
+    {
+      "id": "ne",
+      "origin": "ne",
+      "name": "India Today NE",
+      "url": "https://www.indiatodayne.in//meghalaya/story/meghalaya-coal-mine-blast-ndrf-search-yields-no-breakthrough-toll-rises-to-10-1492429-2026-12-26"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Meghalaya mine search continues into a third day",
+    "dek": "Rescuers examined more areas on December 28 as officials continued to verify missing-worker reports.",
+    "sections": [
+      {
+        "heading": "The continuing operation",
+        "text": "Moneycontrol reported that rescue teams widened their search on Monday near Thlangmoui in East Jaintia Hills. The NDRF’s earlier bulletin described the first day of operations at the December 24 blast site.",
+        "sources": [
+          "mc",
+          "pib"
+        ]
+      },
+      {
+        "heading": "What is known about the workers",
+        "text": "India Today NE reported 10 deaths among workers from Assam, citing officials. Teams were checking reports about missing workers in Assam. The number of people who were at the site when the blast occurred remained uncertain.",
+        "sources": [
+          "ne",
+          "mc"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "मेघालय की खदान में तीसरे दिन भी तलाश जारी",
+    "dek": "28 दिसंबर को बचाव दलों ने और हिस्सों की जाँच की। अधिकारी लापता श्रमिकों की सूचनाओं की पुष्टि कर रहे थे।",
+    "sections": [
+      {
+        "heading": "बचाव अभियान",
+        "text": "मनीकंट्रोल के मुताबिक बचाव दलों ने सोमवार को पूर्वी जयंतिया हिल्स के थ्लांगमोई के पास तलाश का दायरा बढ़ाया। एनडीआरएफ ने अपनी पिछली बुलेटिन में 24 दिसंबर के विस्फोट स्थल पर अभियान के पहले दिन की जानकारी दी थी।",
+        "sources": [
+          "mc",
+          "pib"
+        ]
+      },
+      {
+        "heading": "श्रमिकों के बारे में जानकारी",
+        "text": "इंडिया टुडे नॉर्थ ईस्ट ने अधिकारियों के हवाले से असम के 10 श्रमिकों की मौत की खबर दी। दल असम में लापता श्रमिकों की सूचनाएँ जाँच रहे थे। विस्फोट के समय घटनास्थल पर मौजूद लोगों की संख्या स्पष्ट नहीं थी।",
+        "sources": [
+          "ne",
+          "mc"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-29T03:06:23.300Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "735558df64767f988f2b54e04e47f9add1e702771db11d5b4e641062169c92bd"
+  }
+}

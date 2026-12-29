@@ -1,0 +1,76 @@
+{
+  "slug": "india-climate-adaptation-cost-estimates",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "et",
+      "origin": "et",
+      "name": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/news/india/indias-climate-adaptation-costs-could-touch-rs-72-trillion-by-2030-govt/articleshow/137113681.cms"
+    },
+    {
+      "id": "cpi",
+      "origin": "cpi",
+      "name": "Climate Policy Initiative",
+      "url": "https://www.climatepolicyinitiative.org/id/publication/financing-adaptation-in-india-recent-developments-and-emerging-pathways/"
+    },
+    {
+      "id": "finance",
+      "origin": "finance",
+      "name": "Government climate finance taxonomy document",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10793_20261217_20030301.pdf#page=16"
+    }
+  ],
+  "en": {
+    "topic": "Climate",
+    "title": "Parliament hears estimates for India’s climate adaptation",
+    "dek": "A government reply put the baseline estimate through 2030 at ₹56.68 trillion. A broader estimate reached ₹72 trillion.",
+    "sections": [
+      {
+        "heading": "How the two estimates differ",
+        "text": "The December 28 reply cites the lower estimate as the cumulative cost under a business-as-usual scenario. The upper figure reflects broader development needs and added climate pressures. The government’s earlier climate finance document also cites the baseline.",
+        "sources": [
+          "et",
+          "finance"
+        ]
+      },
+      {
+        "heading": "How adaptation is financed",
+        "text": "Climate Policy Initiative separately measured adaptation finance flows. It found that domestic public sources accounted for most tracked finance in 2023–24. The projected requirements and measured financing refer to different periods and measures.",
+        "sources": [
+          "cpi",
+          "et"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जलवायु",
+    "title": "संसद में जलवायु अनुकूलन की लागत के अनुमान रखे गए",
+    "dek": "सरकार के जवाब में 2030 तक बुनियादी अनुमान 56.68 लाख करोड़ रुपये बताया गया। व्यापक अनुमान 72 लाख करोड़ रुपये तक है।",
+    "sections": [
+      {
+        "heading": "दोनों अनुमान कैसे अलग हैं",
+        "text": "28 दिसंबर के जवाब में कम राशि को मौजूदा रुझान जारी रहने की स्थिति में कुल खर्च का अनुमान बताया गया। ऊँचे अनुमान में विकास की व्यापक जरूरतें और जलवायु से जुड़े अतिरिक्त दबाव शामिल हैं। सरकार के पहले के जलवायु वित्त दस्तावेज में भी बुनियादी अनुमान दिया गया है।",
+        "sources": [
+          "et",
+          "finance"
+        ]
+      },
+      {
+        "heading": "धन कहाँ से आता है",
+        "text": "क्लाइमेट पॉलिसी इनिशिएटिव ने अनुकूलन के लिए आए धन का अलग से आकलन किया। उसके मुताबिक 2023–24 में दर्ज धन का बड़ा हिस्सा घरेलू सार्वजनिक स्रोतों से आया। अनुमानित जरूरत और दर्ज वित्तीय प्रवाह अलग अवधियों और मापों से जुड़े हैं।",
+        "sources": [
+          "cpi",
+          "et"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-29T03:06:23.295Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "4e6bb6393336a534bee4e76c9c74a009bc6f742238bd319e3ea0a9c191b8c11e"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "srinagar-snow-flight-cancellations",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "life",
+      "origin": "life",
+      "name": "Kashmir Life, airport reopening",
+      "url": "https://kashmirlife.net/flights-resume-at-srinagar-airport-after-three-days-3361-passengers-travel-467575/"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express on snow clearance",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/28/srinagar-airport-to-resume-flights-today-after-snow-clearance-met-warns-of-five-day-cold-wave"
+    },
+    {
+      "id": "road",
+      "origin": "road",
+      "name": "Traffic police advisory via Kashmir Life",
+      "url": "https://kashmirlife.net/traffic-advisory-issued-as-jammu-srinagar-highway-partially-reopens-467653/"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Srinagar flights resume after three days of snow disruption",
+    "dek": "The Airports Authority of India recorded 18 flights and 3,361 passengers on December 28.",
+    "sections": [
+      {
+        "heading": "The airport reopens",
+        "text": "Flights resumed on Monday after snow clearance. Kashmir Life reported nine arrivals and nine departures, citing the airport authority. Some Monday services had already been cancelled before reopening.",
+        "sources": [
+          "life",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "The road timetable is separate",
+        "text": "A traffic police advisory said some passenger vehicles could use the Jammu–Srinagar highway on December 29, subject to road and weather conditions. Travellers can check the latest status for their particular route.",
+        "sources": [
+          "road",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "तीन दिन की बर्फबारी के बाद श्रीनगर की उड़ानें फिर शुरू",
+    "dek": "भारतीय विमानपत्तन प्राधिकरण के मुताबिक 28 दिसंबर को 18 उड़ानें चलीं और 3,361 यात्रियों ने सफर किया।",
+    "sections": [
+      {
+        "heading": "हवाई अड्डा फिर खुला",
+        "text": "बर्फ हटाने के बाद सोमवार को उड़ानें फिर शुरू हुईं। कश्मीर लाइफ ने विमानपत्तन प्राधिकरण के हवाले से नौ आगमन और नौ प्रस्थान की जानकारी दी। हवाई अड्डा खुलने से पहले सोमवार की कुछ सेवाएँ रद्द हो चुकी थीं।",
+        "sources": [
+          "life",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "सड़क पर अलग व्यवस्था",
+        "text": "यातायात पुलिस की सूचना के मुताबिक सड़क और मौसम की स्थिति अनुकूल रहने पर 29 दिसंबर को कुछ यात्री वाहन जम्मू–श्रीनगर राजमार्ग से जा सकेंगे। यात्री अपने मार्ग की ताजा स्थिति देख सकते हैं।",
+        "sources": [
+          "road",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-29T03:06:23.301Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "53d62b69034f0e348c08f5ff4e6c5976ba30ef5b3b38734c8501ee3dd6c2a067"
+  }
+}

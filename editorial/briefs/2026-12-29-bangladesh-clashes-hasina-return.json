@@ -1,0 +1,70 @@
+{
+  "slug": "bangladesh-clashes-hasina-return",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/0792fda17e9416a24e32b97669751553"
+    },
+    {
+      "id": "aa",
+      "origin": "aa",
+      "name": "Anadolu",
+      "url": "https://www.aa.com.tr/en/asia-pacific/sheikh-hasina-denied-entry-into-bangladesh-at-border-with-india-security-sources/4173016"
+    }
+  ],
+  "en": {
+    "topic": "South Asia",
+    "title": "Bangladesh bars Sheikh Hasina’s return from India",
+    "dek": "The former prime minister reached the land border on December 28 but was denied entry.",
+    "sections": [
+      {
+        "heading": "What happened at the border",
+        "text": "AP and Anadolu independently reported that Hasina arrived on the Indian side of the Petrapole–Benapole crossing and did not enter Bangladesh. Anadolu cited security sources who said she lacked valid travel documents.",
+        "sources": [
+          "ap",
+          "aa"
+        ]
+      },
+      {
+        "heading": "What Bangladesh’s government says",
+        "text": "AP reported that the Bangladesh government says she can return through extradition. Hasina faces a death sentence after a Bangladeshi tribunal convicted her of crimes against humanity over the 2024 crackdown. She denies the charges.",
+        "sources": [
+          "ap",
+          "aa"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "दक्षिण एशिया",
+    "title": "बांग्लादेश ने शेख हसीना को भारत से लौटने पर प्रवेश नहीं दिया",
+    "dek": "पूर्व प्रधानमंत्री 28 दिसंबर को स्थल सीमा पर पहुँचीं, लेकिन उन्हें बांग्लादेश में प्रवेश नहीं मिला।",
+    "sections": [
+      {
+        "heading": "सीमा पर क्या हुआ",
+        "text": "एपी और अनादोलु की अलग-अलग खबरों के मुताबिक हसीना पेट्रापोल–बेनापोल सीमा के भारतीय हिस्से में पहुँचीं और बांग्लादेश में प्रवेश नहीं कर सकीं। अनादोलु ने सुरक्षा सूत्रों के हवाले से बताया कि उनके पास वैध यात्रा दस्तावेज नहीं थे।",
+        "sources": [
+          "ap",
+          "aa"
+        ]
+      },
+      {
+        "heading": "बांग्लादेश सरकार का रुख",
+        "text": "एपी के मुताबिक बांग्लादेश सरकार का कहना है कि वह प्रत्यर्पण के जरिए लौट सकती हैं। बांग्लादेश के न्यायाधिकरण ने 2024 की दमनात्मक कार्रवाई के मामले में उन्हें मानवता के खिलाफ अपराधों का दोषी ठहराकर मौत की सजा सुनाई है। हसीना आरोपों से इनकार करती हैं।",
+        "sources": [
+          "ap",
+          "aa"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-29T03:06:23.302Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "a0ca0476d9dfaad43675f4d316fd5381199d67597a5ff4c55f0130d05df67a83"
+  }
+}

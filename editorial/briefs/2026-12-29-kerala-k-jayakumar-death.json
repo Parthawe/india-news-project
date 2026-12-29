@@ -1,0 +1,70 @@
+{
+  "slug": "kerala-k-jayakumar-death",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "manorama",
+      "origin": "manorama",
+      "name": "Onmanorama",
+      "url": "https://www.onmanorama.com/news/kerala/2026/12/28/former-kerala-chief-secretary-k-jayakumar-passes-away.amp.html"
+    },
+    {
+      "id": "hindu",
+      "origin": "hindu",
+      "name": "The Hindu, December 28 edition",
+      "url": "https://preppyq.in/wp-content/uploads/2026/12/th.th_delhi.28_12_2026.pdf#page=7"
+    }
+  ],
+  "en": {
+    "topic": "Kerala",
+    "title": "Former Kerala chief secretary K Jayakumar dies at 74",
+    "dek": "Jayakumar led the Travancore Devaswom Board and had served as the first vice-chancellor of Kerala’s Malayalam University.",
+    "sections": [
+      {
+        "heading": "The announcement",
+        "text": "Onmanorama reported Jayakumar’s death early on December 28. The Hindu reported that a medical team attended to him after he fell ill during a visit to Sabarimala.",
+        "sources": [
+          "manorama",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "His public roles",
+        "text": "Jayakumar was a former Kerala chief secretary. He later took charge of the Travancore Devaswom Board, which administers Sabarimala among other temples. He also served as the first vice-chancellor of Thunchath Ezhuthachan Malayalam University.",
+        "sources": [
+          "manorama",
+          "hindu"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "केरल",
+    "title": "केरल के पूर्व मुख्य सचिव के जयकुमार का 74 वर्ष की उम्र में निधन",
+    "dek": "जयकुमार त्रावणकोर देवस्वम बोर्ड के अध्यक्ष थे और केरल के मलयालम विश्वविद्यालय के पहले कुलपति रह चुके थे।",
+    "sections": [
+      {
+        "heading": "निधन की सूचना",
+        "text": "ऑनमनोरमा ने 28 दिसंबर की शुरुआत में जयकुमार के निधन की खबर दी। द हिंदू के मुताबिक सबरीमला की यात्रा के दौरान उनकी तबीयत बिगड़ने के बाद एक चिकित्सकीय दल ने उनका इलाज किया।",
+        "sources": [
+          "manorama",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "सार्वजनिक जीवन",
+        "text": "जयकुमार केरल के मुख्य सचिव रह चुके थे। बाद में उन्होंने त्रावणकोर देवस्वम बोर्ड की कमान संभाली, जो सबरीमला समेत कई मंदिरों का प्रबंधन करता है। वह तुंचत्त एझुत्तच्छन मलयालम विश्वविद्यालय के पहले कुलपति भी रहे।",
+        "sources": [
+          "manorama",
+          "hindu"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-29T03:06:23.293Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "ee3989ee9c69c99db2c636318151f6acd70f68d420edce21509d097af7ec0332"
+  }
+}
