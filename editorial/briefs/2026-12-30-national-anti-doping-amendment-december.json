@@ -1,0 +1,70 @@
+{
+  "slug": "national-anti-doping-amendment-december",
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Sports Ministry via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356667&lang=2&reg=48"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via The Samaja",
+      "url": "https://www.thesamaja.com/en/politics/indias-new-rules-of-engagement-in-fight-against-doping-amended-law-criminalises-supply-of-banned-drugs-1"
+    }
+  ],
+  "en": {
+    "topic": "Sport",
+    "title": "Parliament passes anti-doping amendments",
+    "dek": "The bill introduces criminal provisions for supplying prohibited substances in sport. It awaits presidential assent.",
+    "sections": [
+      {
+        "heading": "What Parliament approved",
+        "text": "The Lok Sabha passed the bill on December 29, following earlier approval by the Rajya Sabha. The amendments cover activities including trafficking, selling and promoting prohibited substances in sport.",
+        "sources": [
+          "pib",
+          "pti"
+        ]
+      },
+      {
+        "heading": "How athletes are treated",
+        "text": "The sports ministry said athletes who take such substances themselves remain subject to sporting sanctions. It also described exceptions involving valid therapeutic-use exemptions and lawful sales.",
+        "sources": [
+          "pib",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "खेल",
+    "title": "संसद ने डोपिंग रोधी संशोधन पारित किए",
+    "dek": "विधेयक में खेलों में प्रतिबंधित पदार्थों की आपूर्ति पर आपराधिक कार्रवाई के प्रावधान हैं। राष्ट्रपति की मंजूरी बाकी है।",
+    "sections": [
+      {
+        "heading": "संसद ने क्या पारित किया",
+        "text": "राज्यसभा की पहले की मंजूरी के बाद लोकसभा ने 29 दिसंबर को विधेयक पारित किया। संशोधन खेलों में प्रतिबंधित पदार्थों की तस्करी, बिक्री और प्रचार जैसी गतिविधियों पर लागू होंगे।",
+        "sources": [
+          "pib",
+          "pti"
+        ]
+      },
+      {
+        "heading": "खिलाड़ियों के लिए प्रावधान",
+        "text": "खेल मंत्रालय के अनुसार खुद ऐसे पदार्थ लेने वाले खिलाड़ियों पर खेल संबंधी प्रतिबंध लागू रहेंगे। मंत्रालय ने इलाज के लिए वैध छूट और कानूनी बिक्री से जुड़े अपवादों की भी जानकारी दी।",
+        "sources": [
+          "pib",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-30T03:01:56.009Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "ed1e1935f98740095cc1f342f7519e3bbfd0d6db0ce88d7cc5fcda471b53e252"
+  }
+}

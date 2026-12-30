@@ -1,0 +1,76 @@
+{
+  "slug": "railways-amendment-high-speed-safety",
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "today",
+      "origin": "today",
+      "name": "India Today Parliament coverage",
+      "url": "https://www.indiatoday.in/india/story/parliament-winter-session-live-updates-adivasi-tribal-rights-discussion-rajya-sabha-3070536-2026-12-29"
+    },
+    {
+      "id": "pt",
+      "origin": "pt",
+      "name": "PTI via The Week",
+      "url": "https://www.theweek.in/wire-updates/national/2026/12/28/rs-passes-bill-to-strengthen-rail-passenger-safety-framework-for-high-speed-trains.html"
+    },
+    {
+      "id": "gazette",
+      "origin": "gazette",
+      "name": "Draft bill via Gazette Tracker",
+      "url": "https://www.gazettetracker.com/g/CG-DL-E-28122026-279122"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Lok Sabha clears railway safety amendment bill",
+    "dek": "Both houses have passed the proposal, which includes a framework for high-speed railway systems.",
+    "sections": [
+      {
+        "heading": "Parliamentary passage",
+        "text": "The Lok Sabha passed the Railways (Amendment) Bill on December 29, a day after the Rajya Sabha cleared it. The bill’s scope includes passenger safety and the regulation of newer railway systems.",
+        "sources": [
+          "today",
+          "pt"
+        ]
+      },
+      {
+        "heading": "What the proposal would do",
+        "text": "The draft text allows the Centre to notify particular railway systems and changes the definition of bodies responsible for railway safety. Parliamentary passage brings the bill to the next stage before it can take effect.",
+        "sources": [
+          "gazette",
+          "today"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "लोकसभा ने रेल सुरक्षा संशोधन विधेयक पारित किया",
+    "dek": "दोनों सदनों ने प्रस्ताव पारित कर दिया है। इसमें हाई-स्पीड रेल प्रणालियों के लिए नियामक ढाँचे का प्रावधान है।",
+    "sections": [
+      {
+        "heading": "संसद की मंजूरी",
+        "text": "राज्यसभा के पारित करने के एक दिन बाद लोकसभा ने 29 दिसंबर को रेल संशोधन विधेयक पारित किया। इसके दायरे में यात्री सुरक्षा और नई रेल प्रणालियों का नियमन शामिल है।",
+        "sources": [
+          "today",
+          "pt"
+        ]
+      },
+      {
+        "heading": "प्रस्ताव से क्या बदलेगा",
+        "text": "मसौदे के तहत केंद्र कुछ रेल प्रणालियों को अधिसूचित कर सकेगा। इसमें रेल सुरक्षा के लिए जिम्मेदार निकायों की परिभाषा भी बदलती है। संसद की मंजूरी के बाद विधेयक लागू होने से पहले अगली प्रक्रिया से गुजरेगा।",
+        "sources": [
+          "gazette",
+          "today"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-30T03:01:56.010Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d68719d315e0e1ae6a88dcb74388d28f1489331d86b80a040b6ce23ea9448d74"
+  }
+}

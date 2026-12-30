@@ -1,0 +1,70 @@
+{
+  "slug": "india-leprosy-reported-cases-2025-26",
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "reply",
+      "origin": "reply",
+      "name": "Health Ministry parliamentary answer via PIB",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2356410&lang=2&reg=48"
+    },
+    {
+      "id": "analysis",
+      "origin": "analysis",
+      "name": "Health reporting archived by the National Institute of Health and Family Welfare",
+      "url": "https://nihfw.ac.in/upload/importent/6adb2cc21302c4.10.2026_compressed.pdf#page=2"
+    }
+  ],
+  "en": {
+    "topic": "Health",
+    "title": "India reports 91,783 new leprosy cases in 2025–26",
+    "dek": "The Health Ministry told Parliament that recorded new cases were about one-third lower than in 2016–17.",
+    "sections": [
+      {
+        "heading": "What the ministry reported",
+        "text": "The December 29 answer put recorded new cases at 91,783, down from 135,479 in 2016–17. It said 148 districts met its criteria for interruption of transmission in the latest reporting year.",
+        "sources": [
+          "reply",
+          "analysis"
+        ]
+      },
+      {
+        "heading": "Why continued surveillance matters",
+        "text": "Earlier health reporting notes that new cases among children can indicate recent transmission. Case counts reflect people detected and reported, and the ministry acknowledged that diagnosis and reporting can be delayed.",
+        "sources": [
+          "analysis",
+          "reply"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "स्वास्थ्य",
+    "title": "भारत में 2025–26 में कुष्ठ रोग के 91,783 नए मामले दर्ज",
+    "dek": "स्वास्थ्य मंत्रालय ने संसद को बताया कि 2016–17 के मुकाबले दर्ज नए मामलों की संख्या करीब एक तिहाई कम रही।",
+    "sections": [
+      {
+        "heading": "मंत्रालय ने क्या बताया",
+        "text": "29 दिसंबर के जवाब के मुताबिक 91,783 नए मामले दर्ज हुए। 2016–17 में यह संख्या 1,35,479 थी। मंत्रालय के अनुसार नवीनतम रिपोर्टिंग वर्ष में 148 जिलों ने संक्रमण का प्रसार रुकने के मानदंड पूरे किए।",
+        "sources": [
+          "reply",
+          "analysis"
+        ]
+      },
+      {
+        "heading": "निगरानी क्यों जरूरी है",
+        "text": "पहले की स्वास्थ्य रिपोर्टिंग बताती है कि बच्चों में नए मामले हाल में संक्रमण फैलने का संकेत हो सकते हैं। आँकड़ों में वे मामले आते हैं जिनकी पहचान हुई और सूचना दर्ज हुई। मंत्रालय ने कहा कि पहचान और रिपोर्टिंग में देरी हो सकती है।",
+        "sources": [
+          "analysis",
+          "reply"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-30T03:01:56.004Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "90684625c63dba37e11865ffef4d6e3f3884206ca0a37954881e6021ab72bc15"
+  }
+}

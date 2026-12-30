@@ -1,0 +1,70 @@
+{
+  "slug": "parliament-illegal-mining-enforcement-report",
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/amp/story/india/2026/Dec/29/parliamentary-panel-seeks-ai-surveillance-deadlines-to-curb-illegal-mining"
+    },
+    {
+      "id": "hindu",
+      "origin": "hindu",
+      "name": "The Hindu via Allpress",
+      "url": "https://www.allpress.in/article/9ea3b4eaa2e8.html"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Parliamentary panel seeks deadlines for illegal mining alerts",
+    "dek": "The committee also called for a national record of enforcement actions and closer coordination with states.",
+    "sections": [
+      {
+        "heading": "The recommendations",
+        "text": "The Standing Committee on Coal, Mines and Steel presented its report on December 29. It called for deadlines to verify alerts and for consolidated records on prosecutions and penalties.",
+        "sources": [
+          "express",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "Who would act",
+        "text": "The committee said states have primary responsibility for on-the-ground enforcement. The recommendations describe actions governments could take. How they are applied will depend on subsequent decisions.",
+        "sources": [
+          "hindu",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "संसदीय समिति ने अवैध खनन की सूचनाओं की जाँच के लिए समयसीमा माँगी",
+    "dek": "समिति ने कार्रवाई का राष्ट्रीय रिकॉर्ड रखने और राज्यों के साथ बेहतर तालमेल की भी सिफारिश की।",
+    "sections": [
+      {
+        "heading": "समिति की सिफारिशें",
+        "text": "कोयला, खान और इस्पात पर स्थायी समिति ने 29 दिसंबर को रिपोर्ट पेश की। समिति ने सूचनाओं की पुष्टि के लिए समयसीमा तय करने और मुकदमों व जुर्मानों का साझा रिकॉर्ड रखने को कहा।",
+        "sources": [
+          "express",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "कार्रवाई किसकी जिम्मेदारी",
+        "text": "समिति के मुताबिक मौके पर नियम लागू करने की मुख्य जिम्मेदारी राज्यों की है। सिफारिशें बताती हैं कि सरकारें क्या कदम उठा सकती हैं। इन्हें लागू करने का तरीका आगे के फैसलों पर निर्भर करेगा।",
+        "sources": [
+          "hindu",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-30T03:01:56.003Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "dd5168d55c780e341e09fd3c21dfbf114b7c394a6d0e71e95d378963c6ec94ce"
+  }
+}

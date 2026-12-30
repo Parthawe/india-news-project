@@ -1,0 +1,70 @@
+{
+  "slug": "motor-vehicles-highways-bills-committee",
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/motor-vehicles-amendment-bill-2026-nitin-gadkari-11024826/"
+    },
+    {
+      "id": "et",
+      "origin": "et",
+      "name": "ETInfra",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/gadkaris-two-amendment-bills-referred-to-standing-committee/137134095"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Road and driving bills go to parliamentary committee",
+    "dek": "The proposals cover traffic penalty points, interstate vehicle registration and highway land acquisition.",
+    "sections": [
+      {
+        "heading": "For drivers",
+        "text": "The proposed motor vehicle amendment would introduce a points system for traffic violations. It would also extend the period in which a private vehicle can be used in another state before re-registration.",
+        "sources": [
+          "express",
+          "et"
+        ]
+      },
+      {
+        "heading": "For highway projects",
+        "text": "ETInfra reported that the separate highways bill would set compensation deadlines and revise parts of the land acquisition process. Both bills will face committee examination.",
+        "sources": [
+          "et",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "सड़क और वाहन संबंधी विधेयक संसदीय समिति को भेजे गए",
+    "dek": "प्रस्तावों में यातायात उल्लंघन पर अंक, दूसरे राज्य में वाहन पंजीकरण और राजमार्गों के लिए भूमि अधिग्रहण शामिल हैं।",
+    "sections": [
+      {
+        "heading": "वाहन चालकों के लिए प्रस्ताव",
+        "text": "मोटर वाहन संशोधन में यातायात उल्लंघनों पर अंक देने की व्यवस्था प्रस्तावित है। निजी वाहन का दोबारा पंजीकरण कराए बिना उसे दूसरे राज्य में चलाने की अवधि बढ़ाने का भी प्रस्ताव है।",
+        "sources": [
+          "express",
+          "et"
+        ]
+      },
+      {
+        "heading": "राजमार्ग परियोजनाओं के लिए",
+        "text": "ईटीइन्फ्रा ने बताया कि अलग राजमार्ग विधेयक में मुआवजे की समयसीमा और जमीन अधिग्रहण की प्रक्रिया में बदलाव प्रस्तावित हैं। समिति दोनों विधेयकों की जाँच करेगी।",
+        "sources": [
+          "et",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-30T03:01:56.005Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "4e2e57cc64804f108da10738cc03ddb0462ff901609d24ecbfa36f6b24843ebb"
+  }
+}

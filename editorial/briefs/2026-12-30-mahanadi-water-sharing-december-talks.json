@@ -1,0 +1,76 @@
+{
+  "slug": "mahanadi-water-sharing-december-talks",
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Home Ministry meeting summary via PIB",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356170&lang=1&reg=3"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/mahanadi-breakthrough-odisha-chhattisgarh-find-common-ground-on-water-sharing-11024537/"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "OdishaBytes",
+      "url": "https://odishabytes.com/mahanadi-row-odisha-cabinet-likely-to-take-up-cwc-water-sharing-formula-tomorrow/"
+    }
+  ],
+  "en": {
+    "topic": "Water",
+    "title": "Odisha and Chhattisgarh advance Mahanadi water talks",
+    "dek": "Both states are due to tell the water disputes tribunal where they stand on the proposed formula by January 1.",
+    "sections": [
+      {
+        "heading": "Talks on water sharing",
+        "text": "The chief ministers of Odisha and Chhattisgarh discussed sharing the Mahanadi’s water at a December 28 meeting in Delhi. The technical committee’s proposed formula informed the talks.",
+        "sources": [
+          "pib",
+          "express"
+        ]
+      },
+      {
+        "heading": "Written positions still due",
+        "text": "The Indian Express and OdishaBytes reported that the tribunal directed the states to submit affidavits by January 1. Those filings will give a clearer account of what each government accepts.",
+        "sources": [
+          "express",
+          "local"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जल",
+    "title": "महानदी के पानी के बँटवारे पर ओडिशा और छत्तीसगढ़ की वार्ता आगे बढ़ी",
+    "dek": "दोनों राज्यों को प्रस्तावित फॉर्मूले पर अपना रुख एक जनवरी तक जल विवाद न्यायाधिकरण को बताना है।",
+    "sections": [
+      {
+        "heading": "पानी के बँटवारे पर चर्चा",
+        "text": "ओडिशा और छत्तीसगढ़ के मुख्यमंत्रियों ने 28 दिसंबर को दिल्ली में महानदी के पानी के बँटवारे पर चर्चा की। तकनीकी समिति के प्रस्तावित फॉर्मूले पर भी विचार हुआ।",
+        "sources": [
+          "pib",
+          "express"
+        ]
+      },
+      {
+        "heading": "लिखित रुख का इंतजार",
+        "text": "इंडियन एक्सप्रेस और ओडिशाबाइट्स के मुताबिक न्यायाधिकरण ने राज्यों को एक जनवरी तक हलफनामे दाखिल करने का निर्देश दिया। उनसे स्पष्ट होगा कि प्रत्येक सरकार किन बातों से सहमत है।",
+        "sources": [
+          "express",
+          "local"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-30T03:01:56.007Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5bcd534e229bcd6d1fc20ce6a488daf78bf5b01e61ec6ae50fa0ce289b025ff4"
+  }
+}

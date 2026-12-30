@@ -1,0 +1,76 @@
+{
+  "slug": "geographical-indications-producer-rights-bill",
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/gi-amendment-bill-2026-rajya-sabha-piyush-goyal-11026295/"
+    },
+    {
+      "id": "prs",
+      "origin": "prs",
+      "name": "PRS Legislative Research",
+      "url": "https://prsindia.org/billtrack/the-geographical-indications-of-goods-registration-and-protection-amendment-bill-2026"
+    },
+    {
+      "id": "dd",
+      "origin": "dd",
+      "name": "DD India",
+      "url": "https://ddindia.co.in/2026/12/rajya-sabha-to-consider-bill-for-stronger-protection-of-indias-gi-tagged-products-today/"
+    }
+  ],
+  "en": {
+    "topic": "Economy",
+    "title": "Rajya Sabha passes bill extending GI rights to producers",
+    "dek": "The bill would let producers who meet prescribed standards use the designation without separate authorised-user registration.",
+    "sections": [
+      {
+        "heading": "How access would change",
+        "text": "The proposal would allow eligible producers to use a geographical indication and take action against misuse. Product standards would still apply. The separate registration step for these producers would cease to be compulsory.",
+        "sources": [
+          "prs",
+          "dd"
+        ]
+      },
+      {
+        "heading": "Where it stands",
+        "text": "The Indian Express reported that the Rajya Sabha cleared the bill by voice vote on December 29. This is a stage in the legislative process.",
+        "sources": [
+          "express",
+          "prs"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अर्थव्यवस्था",
+    "title": "राज्यसभा ने उत्पादकों के जीआई अधिकार बढ़ाने वाला विधेयक पारित किया",
+    "dek": "तय मानक पूरे करने वाले उत्पादक अलग से अधिकृत उपयोगकर्ता के तौर पर पंजीकरण कराए बिना जीआई का इस्तेमाल कर सकेंगे।",
+    "sections": [
+      {
+        "heading": "उत्पादकों के लिए बदलाव",
+        "text": "प्रस्ताव पात्र उत्पादकों को भौगोलिक संकेतक का इस्तेमाल करने और उसके दुरुपयोग पर कार्रवाई करने का अधिकार देगा। उत्पाद के मानक लागू रहेंगे। इन उत्पादकों के लिए अलग पंजीकरण अनिवार्य नहीं रहेगा।",
+        "sources": [
+          "prs",
+          "dd"
+        ]
+      },
+      {
+        "heading": "विधेयक की स्थिति",
+        "text": "इंडियन एक्सप्रेस के मुताबिक राज्यसभा ने 29 दिसंबर को विधेयक ध्वनिमत से पारित किया। यह विधायी प्रक्रिया का एक चरण है।",
+        "sources": [
+          "express",
+          "prs"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-30T03:01:56.006Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f6d2cdac39555510f86974022336af2095da6b3d5e4ed6aeee2ba8f8bee1ffe6"
+  }
+}
