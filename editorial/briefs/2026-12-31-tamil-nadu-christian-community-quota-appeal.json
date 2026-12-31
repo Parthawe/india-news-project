@@ -1,0 +1,70 @@
+{
+  "slug": "tamil-nadu-christian-community-quota-appeal",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "bar",
+      "origin": "bar",
+      "name": "Bar and Bench",
+      "url": "https://www.barandbench.com/news/litigation/tamil-nadu-moves-supreme-court-against-madras-hc-verdict-quashing-reservation-for-several-christian-communities"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/30/tamil-nadu-moves-sc-against-madras-hc-order-striking-down-quota-for-christian-converts"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Tamil Nadu appeals ruling on Christian community quotas",
+    "dek": "The state asked the Supreme Court to stay a High Court judgment affecting some public employment categories.",
+    "sections": [
+      {
+        "heading": "What the High Court ruled",
+        "text": "The Madras High Court struck down several entries covering Christian communities and converts in Tamil Nadu’s state job reservation lists. The reports say the ruling protected appointments already made.",
+        "sources": [
+          "bar",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "What the state asks for",
+        "text": "Tamil Nadu challenged the December 22 judgment and asked for it to be stayed. The filing records the state’s challenge. The cited coverage does not report a Supreme Court decision on that request.",
+        "sources": [
+          "tnie",
+          "bar"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालतें",
+    "title": "ईसाई समुदायों के आरक्षण पर फैसले के खिलाफ तमिलनाडु की अपील",
+    "dek": "राज्य ने सरकारी नियुक्तियों की कुछ श्रेणियों से जुड़े उच्च न्यायालय के फैसले पर रोक माँगी है।",
+    "sections": [
+      {
+        "heading": "उच्च न्यायालय का फैसला",
+        "text": "मद्रास उच्च न्यायालय ने तमिलनाडु की सरकारी नौकरियों की आरक्षण सूची से कुछ ईसाई समुदायों और धर्मांतरित समूहों से जुड़ी प्रविष्टियाँ रद्द कर दीं। रिपोर्टों के मुताबिक अदालत ने पहले से हो चुकी नियुक्तियों को सुरक्षित रखा।",
+        "sources": [
+          "bar",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "राज्य की माँग",
+        "text": "तमिलनाडु ने 22 दिसंबर के फैसले को सुप्रीम कोर्ट में चुनौती देकर उस पर रोक माँगी है। उपलब्ध रिपोर्टों में रोक की माँग पर सुप्रीम कोर्ट का फैसला दर्ज नहीं है।",
+        "sources": [
+          "tnie",
+          "bar"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.649Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "3af6a9b1cc6a7884cbde6e0455f938c4cd0b2f14b453b0e232e01c14ae1d493a"
+  }
+}

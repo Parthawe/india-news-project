@@ -1,0 +1,76 @@
+{
+  "slug": "himachal-chamba-avalanche-search",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/chandigarh/5-labourers-buried-in-chamba-avalanche-11026401/"
+    },
+    {
+      "id": "tribune",
+      "origin": "tribune",
+      "name": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/himachal/himachal-avalanche-5-forest-corporation-workers-feared-trapped-under-snow-in-chamba"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/chandigarh/ndrf-fails-to-trace-5-buried-in-chamba-avalanche-search-to-resume-today/articleshow/137180656.cms"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Five workers missing after avalanche in Himachal’s Chamba",
+    "dek": "Rescuers searched the Churah area on December 30 after the avalanche struck a day earlier.",
+    "sections": [
+      {
+        "heading": "Where the avalanche struck",
+        "text": "The avalanche hit a remote area of Chamba where workers had been engaged in forestry operations. The district administration called in the National Disaster Response Force.",
+        "sources": [
+          "express",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "The search",
+        "text": "The Times of India reported that Wednesday’s search had yet to locate the five missing workers. The operation was due to resume on Thursday.",
+        "sources": [
+          "toi",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "हिमाचल के चंबा में हिमस्खलन के बाद पाँच श्रमिक लापता",
+    "dek": "एक दिन पहले हुए हिमस्खलन के बाद बचाव दलों ने 30 दिसंबर को चुराह इलाके में तलाश की।",
+    "sections": [
+      {
+        "heading": "हिमस्खलन कहाँ हुआ",
+        "text": "चंबा के एक दूरस्थ इलाके में हिमस्खलन हुआ, जहाँ श्रमिक वन संबंधी काम कर रहे थे। जिला प्रशासन ने राष्ट्रीय आपदा मोचन बल को बुलाया।",
+        "sources": [
+          "express",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "तलाश की स्थिति",
+        "text": "टाइम्स ऑफ इंडिया के मुताबिक बुधवार की तलाश में पाँच लापता श्रमिकों का पता नहीं चला। अभियान गुरुवार को फिर शुरू होना था।",
+        "sources": [
+          "toi",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.652Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "d2aec543cd974fd85b007c8f43f285e5e0179e01498d4b156bc73179d4c4e0b5"
+  }
+}

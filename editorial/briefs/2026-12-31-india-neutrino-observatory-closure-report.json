@@ -1,0 +1,70 @@
+{
+  "slug": "india-neutrino-observatory-closure-report",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express investigation",
+      "url": "https://indianexpress.com/article/express-exclusive/india-neutrino-research-observatory-ino-project-tamil-nadu-11026223/"
+    },
+    {
+      "id": "casrai",
+      "origin": "casrai",
+      "name": "CASRAI review of the science roadmap",
+      "url": "https://casrai.org/news/india-neutrino-observatory-closure-report-2026"
+    }
+  ],
+  "en": {
+    "topic": "Science",
+    "title": "India’s neutrino observatory project files closure report",
+    "dek": "The Indian Express reported that the collaboration filed a closure report after years without a suitable site.",
+    "sections": [
+      {
+        "heading": "What the investigation found",
+        "text": "The planned underground observatory was approved in 2015. The Indian Express reported that funding had stopped and the project team filed a closure report. Its director told the paper that there was no official closure document.",
+        "sources": [
+          "express",
+          "casrai"
+        ]
+      },
+      {
+        "heading": "What the earlier record says",
+        "text": "A government science roadmap published in 2025 had described the project as indefinitely stalled for lack of a suitable site. CASRAI examined the roadmap and set out the earlier efforts to obtain land and clearances.",
+        "sources": [
+          "casrai",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "विज्ञान",
+    "title": "भारत की न्यूट्रिनो वेधशाला परियोजना ने समापन रिपोर्ट दाखिल की",
+    "dek": "इंडियन एक्सप्रेस के मुताबिक उपयुक्त जगह न मिलने के वर्षों बाद परियोजना दल ने समापन रिपोर्ट दाखिल की।",
+    "sections": [
+      {
+        "heading": "पड़ताल में क्या सामने आया",
+        "text": "प्रस्तावित भूमिगत वेधशाला को 2015 में मंजूरी मिली थी। इंडियन एक्सप्रेस के मुताबिक धन मिलना बंद हो गया और परियोजना दल ने समापन रिपोर्ट दाखिल की। परियोजना निदेशक ने अखबार से कहा कि बंद करने का कोई आधिकारिक दस्तावेज जारी नहीं हुआ है।",
+        "sources": [
+          "express",
+          "casrai"
+        ]
+      },
+      {
+        "heading": "पहले के रिकॉर्ड में क्या है",
+        "text": "सरकार के 2025 के विज्ञान रोडमैप में कहा गया था कि उपयुक्त स्थल न मिलने से परियोजना अनिश्चितकाल के लिए रुकी है। कासराई ने रोडमैप की समीक्षा की और जमीन तथा मंजूरियाँ हासिल करने के पहले के प्रयासों का विवरण दिया।",
+        "sources": [
+          "casrai",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.644Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "de91d47d8eed85c3192e753e82a4c2d42da8424cac9395bee7ec035585ef81d2"
+  }
+}

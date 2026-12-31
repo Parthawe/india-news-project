@@ -1,0 +1,78 @@
+{
+  "slug": "mahanadi-water-sharing-december-talks",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "od",
+      "origin": "od",
+      "name": "PTI on the Odisha cabinet via ThePrint",
+      "url": "https://theprint.in/india/odisha-cabinet-approves-cwc-report-agreement-between-cms-on-mahanadi-dispute-with-chhattisgarh/3140561/"
+    },
+    {
+      "id": "cg",
+      "origin": "od",
+      "name": "PTI on the Chhattisgarh cabinet via ThePrint",
+      "url": "https://theprint.in/india/chhattisgarh-cabinet-approves-proposed-mahanadi-river-water-sharing-agreement-with-odisha/3140580/"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India Bhubaneswar",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-chhattisgarh-accept-cwc-formula-to-end-mahanadi-dispute/articleshow/137176986.cms"
+    }
+  ],
+  "en": {
+    "topic": "Water",
+    "title": "Odisha and Chhattisgarh cabinets back Mahanadi formula",
+    "dek": "Both governments approved the technical committee’s report. The interstate water tribunal is still considering the matter.",
+    "sections": [
+      {
+        "heading": "What the cabinets approved",
+        "text": "On December 30 the state cabinets separately approved a Central Water Commission committee report and a proposed agreement on sharing the Mahanadi’s water. It follows the December 28 talks between their chief ministers.",
+        "sources": [
+          "od",
+          "cg",
+          "toi"
+        ]
+      },
+      {
+        "heading": "The next tribunal step",
+        "text": "The Times of India reported that Odisha authorised its chief secretary to file an affidavit accepting the formula before the next hearing on January 1. A tribunal order is still awaited.",
+        "sources": [
+          "toi",
+          "od"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जल",
+    "title": "ओडिशा और छत्तीसगढ़ मंत्रिमंडलों ने महानदी फॉर्मूले को मंजूरी दी",
+    "dek": "दोनों सरकारों ने तकनीकी समिति की रिपोर्ट मंजूर की। अंतरराज्यीय जल विवाद न्यायाधिकरण में मामला अभी विचाराधीन है।",
+    "sections": [
+      {
+        "heading": "मंत्रिमंडलों का फैसला",
+        "text": "30 दिसंबर को दोनों राज्यों के मंत्रिमंडलों ने अलग-अलग बैठकों में केंद्रीय जल आयोग की समिति की रिपोर्ट और महानदी का पानी बाँटने के प्रस्तावित समझौते को मंजूरी दी। इससे पहले 28 दिसंबर को दोनों मुख्यमंत्रियों ने बातचीत की थी।",
+        "sources": [
+          "od",
+          "cg",
+          "toi"
+        ]
+      },
+      {
+        "heading": "न्यायाधिकरण में अगला कदम",
+        "text": "टाइम्स ऑफ इंडिया के मुताबिक ओडिशा ने मुख्य सचिव को एक जनवरी की अगली सुनवाई से पहले फॉर्मूला स्वीकार करने का हलफनामा दाखिल करने की अनुमति दी। न्यायाधिकरण के आदेश का इंतजार है।",
+        "sources": [
+          "toi",
+          "od"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.650Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "b48a410cb68a7b2141fbb8c4a5e9dda712296df3e27f52e763e931f95cfbf1ea"
+  }
+}

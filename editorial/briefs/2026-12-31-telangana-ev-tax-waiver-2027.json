@@ -1,0 +1,76 @@
+{
+  "slug": "telangana-ev-tax-waiver-2027",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/telangana/2026/Dec/30/telangana-govt-extends-ev-tax-waiver-plans-fossil-fuel-free-hyderabad-by-2028"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Telangana Today",
+      "url": "https://telanganatoday.com/telangana-extends-100pc-road-tax-exemption-for-evs-until-december-2027"
+    },
+    {
+      "id": "gov",
+      "origin": "gov",
+      "name": "Telangana Transport Department dashboard",
+      "url": "https://tgtransport.net/onlinedashboard/Dashboard/Flagship.aspx"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Telangana announces year-long extension of EV tax waiver",
+    "dek": "The transport minister told the Assembly that the exemption would continue through December 31, 2027.",
+    "sections": [
+      {
+        "heading": "What would continue",
+        "text": "The waiver covers road tax and registration fees for eligible electric vehicles. The transport department lists the original concession as ending on December 31, 2026.",
+        "sources": [
+          "gov",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "The announced extension",
+        "text": "Transport Minister Ponnam Prabhakar announced another year of relief. Telangana Today reported that formal extension orders were still to be issued. Those orders will provide the operative terms.",
+        "sources": [
+          "local",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "तेलंगाना ने ईवी कर छूट एक साल बढ़ाने का ऐलान किया",
+    "dek": "परिवहन मंत्री ने विधानसभा में कहा कि छूट 31 दिसंबर 2027 तक जारी रहेगी।",
+    "sections": [
+      {
+        "heading": "किस पर छूट मिलेगी",
+        "text": "पात्र इलेक्ट्रिक वाहनों को सड़क कर और पंजीकरण शुल्क में छूट मिलती है। परिवहन विभाग के अनुसार मूल छूट 31 दिसंबर 2026 तक के लिए थी।",
+        "sources": [
+          "gov",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "अवधि बढ़ाने की घोषणा",
+        "text": "परिवहन मंत्री पोन्नम प्रभाकर ने एक और साल राहत देने की घोषणा की। तेलंगाना टुडे के मुताबिक अवधि बढ़ाने का औपचारिक आदेश जारी होना बाकी था। लागू शर्तें उस आदेश में दी जाएँगी।",
+        "sources": [
+          "local",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.647Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "1de992e14cd13ffc2e0608b93cea341a30b946dd2342aa7264f847de9d0feb25"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "parliament-winter-session-ends-december-2026",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Parliamentary Affairs Ministry via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357125&lang=1&reg=3"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/explained/explained-politics/parliament-winter-session-adjournment-sine-die-terms-bills-passed-11027120/lite/"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/amp/story/live/2026/Dec/30/parliament-winter-session-day-7-live-updates"
+    }
+  ],
+  "en": {
+    "topic": "Parliament",
+    "title": "Parliament’s winter session ends after seven sittings",
+    "dek": "Both houses adjourned on December 30 after debating tribal rights and passing bills on railways, sport and taxation.",
+    "sections": [
+      {
+        "heading": "What Parliament took up",
+        "text": "The session began on December 21. Members debated tribal development and rights. The parliamentary affairs ministry listed railway and anti-doping amendments and three GST amendment bills among the legislation passed.",
+        "sources": [
+          "pib",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "How the session ended",
+        "text": "The presiding officers adjourned both houses without naming a date for the next sitting. The New Indian Express reported that the Lok Sabha sat for about 52 hours across seven sittings.",
+        "sources": [
+          "express",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संसद",
+    "title": "सात बैठकों के बाद संसद का शीतकालीन सत्र समाप्त",
+    "dek": "आदिवासी अधिकारों पर चर्चा और रेल, खेल व कर से जुड़े विधेयकों के पारित होने के बाद दोनों सदन 30 दिसंबर को स्थगित हुए।",
+    "sections": [
+      {
+        "heading": "संसद में क्या हुआ",
+        "text": "सत्र 21 दिसंबर को शुरू हुआ। सदस्यों ने आदिवासी विकास और अधिकारों पर चर्चा की। संसदीय कार्य मंत्रालय की सूची में रेल और डोपिंग रोधी संशोधन तथा तीन जीएसटी संशोधन विधेयक पारित विधेयकों में शामिल हैं।",
+        "sources": [
+          "pib",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "सत्र का समापन",
+        "text": "पीठासीन अधिकारियों ने अगली बैठक की तारीख तय किए बिना दोनों सदनों को स्थगित किया। द न्यू इंडियन एक्सप्रेस के अनुसार लोकसभा की सात बैठकों में करीब 52 घंटे काम हुआ।",
+        "sources": [
+          "express",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.651Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "db9de4d934b686e90a13d94d0f826c946acaebc89445092a404414a44322f578"
+  }
+}

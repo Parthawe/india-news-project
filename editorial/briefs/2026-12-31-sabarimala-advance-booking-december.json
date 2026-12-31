@@ -1,0 +1,76 @@
+{
+  "slug": "sabarimala-advance-booking-december",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "temple",
+      "origin": "temple",
+      "name": "Sabarimala official notices",
+      "url": "https://sabarimala.kerala.gov.in/press-release.php?lang=en"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Onmanorama",
+      "url": "https://www.onmanorama.com/news/kerala/2026/12/28/sabarimala-mandala-season-concludes-peacefully.html"
+    },
+    {
+      "id": "court",
+      "origin": "temple",
+      "name": "Temple notice on the Kerala High Court direction",
+      "url": "https://sabarimala.kerala.gov.in/uploads/press/pdf_6b2a5e76ee24c3.44424653.pdf#page=1"
+    }
+  ],
+  "en": {
+    "topic": "Public services",
+    "title": "Online booking requirement continues at Sabarimala",
+    "dek": "Pilgrims travelling for the Makaravilakku season need a valid virtual-queue ticket for darshan.",
+    "sections": [
+      {
+        "heading": "The new season",
+        "text": "The temple’s notices scheduled the Makaravilakku opening for December 30 and regular darshan from the following morning. Onmanorama reported that the preceding Mandala season ended on December 27.",
+        "sources": [
+          "temple",
+          "local"
+        ]
+      },
+      {
+        "heading": "Before travelling",
+        "text": "The official notice says online booking is mandatory under the Kerala High Court’s direction. Pilgrims can check the temple’s current notice and booking portal for availability.",
+        "sources": [
+          "court",
+          "temple"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जनसेवाएँ",
+    "title": "सबरीमला में ऑनलाइन बुकिंग की शर्त जारी",
+    "dek": "मकरविलक्कु तीर्थयात्रा के लिए जाने वाले श्रद्धालुओं को दर्शन के लिए वर्चुअल कतार का वैध टिकट चाहिए।",
+    "sections": [
+      {
+        "heading": "नया तीर्थ सत्र",
+        "text": "मंदिर की सूचनाओं में मकरविलक्कु के लिए 30 दिसंबर को कपाट खोलने और अगली सुबह से नियमित दर्शन का कार्यक्रम दिया गया। ऑनमनोरमा के मुताबिक इससे पहले का मंडला सत्र 27 दिसंबर को समाप्त हुआ।",
+        "sources": [
+          "temple",
+          "local"
+        ]
+      },
+      {
+        "heading": "यात्रा से पहले",
+        "text": "आधिकारिक सूचना के अनुसार केरल उच्च न्यायालय के निर्देश पर ऑनलाइन बुकिंग अनिवार्य है। श्रद्धालु उपलब्धता के लिए मंदिर की ताजा सूचना और बुकिंग पोर्टल देख सकते हैं।",
+        "sources": [
+          "court",
+          "temple"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.643Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "2f7d1529fc5b63066f687c6590315a38b0fce2052ef5b93b441576ac5c031739"
+  }
+}
