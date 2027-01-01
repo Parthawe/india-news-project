@@ -1,0 +1,70 @@
+{
+  "slug": "delimitation-commission-chair-december-2026",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Election Commission announcement via PIB",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357681&lang=1&reg=1"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/"
+    }
+  ],
+  "en": {
+    "topic": "Elections",
+    "title": "Satish Chandra Sharma takes charge of Delimitation Commission",
+    "dek": "The retired Supreme Court judge assumed charge on December 31. The commission has a two-year term.",
+    "sections": [
+      {
+        "heading": "Who is on the commission",
+        "text": "The Centre constituted the panel under the Delimitation Act, 2026. Chief Election Commissioner Gyanesh Kumar and designated members from the relevant states serve alongside Sharma under the notified structure.",
+        "sources": [
+          "pib",
+          "express"
+        ]
+      },
+      {
+        "heading": "What comes next",
+        "text": "The commission’s work concerns the boundaries of Lok Sabha and state assembly constituencies. Its appointment starts the process. The announcement did not publish any new constituency boundaries.",
+        "sources": [
+          "express",
+          "pib"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "चुनाव",
+    "title": "सतीश चंद्र शर्मा ने परिसीमन आयोग की कमान संभाली",
+    "dek": "सुप्रीम कोर्ट के सेवानिवृत्त न्यायाधीश ने 31 दिसंबर को पद संभाला। आयोग का कार्यकाल दो साल का है।",
+    "sections": [
+      {
+        "heading": "आयोग में कौन है",
+        "text": "केंद्र ने परिसीमन अधिनियम, 2026 के तहत आयोग बनाया। अधिसूचित व्यवस्था के अनुसार मुख्य निर्वाचन आयुक्त ज्ञानेश कुमार और संबंधित राज्यों के नामित सदस्य शर्मा के साथ शामिल हैं।",
+        "sources": [
+          "pib",
+          "express"
+        ]
+      },
+      {
+        "heading": "आगे क्या होगा",
+        "text": "आयोग का काम लोकसभा और राज्य विधानसभा क्षेत्रों की सीमाओं से जुड़ा है। नियुक्ति से प्रक्रिया शुरू हुई है। इस घोषणा में नई निर्वाचन सीमाएँ जारी नहीं की गईं।",
+        "sources": [
+          "express",
+          "pib"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-01T03:03:24.597Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "0d1f3bdeae56519950ee0dee496c5818d0c59b9d87fcc78bacdbec3824dabdb0"
+  }
+}

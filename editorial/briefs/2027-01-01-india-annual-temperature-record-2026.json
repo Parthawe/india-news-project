@@ -1,0 +1,78 @@
+{
+  "slug": "india-annual-temperature-record-2026",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/2026-warmest-year-for-india-since-1901-imd/3141107/"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/india-hottest-year-2026-imd-report-11028959/"
+    },
+    {
+      "id": "imd",
+      "origin": "imd",
+      "name": "India Meteorological Department 2025 climate statement",
+      "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Statement_climate_of_india_2025.pdf#page=1"
+    }
+  ],
+  "en": {
+    "topic": "Climate",
+    "title": "2026 was India’s warmest year on record, IMD says",
+    "dek": "The annual mean air temperature was 0.67°C above normal in the national series that starts in 1901.",
+    "sections": [
+      {
+        "heading": "The annual comparison",
+        "text": "The India Meteorological Department said 2026 exceeded the previous record set in 2024. Its 2025 climate statement had put the 2024 temperature at 0.65°C above the long-term average.",
+        "sources": [
+          "pti",
+          "imd",
+          "express"
+        ]
+      },
+      {
+        "heading": "The seasonal figures",
+        "text": "PTI reported above-normal averages in all four seasonal periods. The year’s temperature figures describe a national average and do not measure conditions at every location.",
+        "sources": [
+          "pti",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जलवायु",
+    "title": "आईएमडी के मुताबिक 2026 भारत का सबसे गर्म दर्ज वर्ष",
+    "dek": "1901 से शुरू हुए राष्ट्रीय रिकॉर्ड में साल का औसत वायु तापमान सामान्य से 0.67 डिग्री सेल्सियस ऊपर रहा।",
+    "sections": [
+      {
+        "heading": "सालाना तुलना",
+        "text": "भारत मौसम विज्ञान विभाग ने कहा कि 2026 ने 2024 का पिछला रिकॉर्ड पार किया। विभाग की 2025 की जलवायु रिपोर्ट में 2024 का तापमान दीर्घकालीन औसत से 0.65 डिग्री सेल्सियस ऊपर बताया गया था।",
+        "sources": [
+          "pti",
+          "imd",
+          "express"
+        ]
+      },
+      {
+        "heading": "मौसमवार आँकड़े",
+        "text": "पीटीआई के अनुसार चारों मौसमी अवधियों का औसत सामान्य से ऊपर था। साल का तापमान पूरे देश का औसत है। अलग-अलग जगहों पर स्थिति अलग हो सकती है।",
+        "sources": [
+          "pti",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-01T03:03:24.596Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "afef53a41728397b210fc88113f584071b419036e49bbba73ad93bc065913d2d"
+  }
+}

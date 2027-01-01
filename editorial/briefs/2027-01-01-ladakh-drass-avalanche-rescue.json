@@ -1,0 +1,76 @@
+{
+  "slug": "ladakh-drass-avalanche-rescue",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/three-more-bodies-recovered-from-avalanche-hit-drass-in-ladakh-toll-reaches-7/3140282/"
+    },
+    {
+      "id": "air",
+      "origin": "air",
+      "name": "Indian Air Force relief statement via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357412&lang=2&reg=48"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express live reporting",
+      "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752/lite/"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Drass avalanche death toll rises to seven",
+    "dek": "Three more bodies were recovered on December 30, the Ladakh divisional commissioner told PTI.",
+    "sections": [
+      {
+        "heading": "Updated recovery count",
+        "text": "The bodies were recovered from the Minamarg area after the December 26 avalanche. Officials had reported four deaths before the latest recoveries.",
+        "sources": [
+          "pti",
+          "express"
+        ]
+      },
+      {
+        "heading": "Separate evacuation figures",
+        "text": "The Indian Air Force reported 195 civilian rescues across its relief operations in Kashmir and Ladakh. That regional count covers a broader response than the single Drass avalanche.",
+        "sources": [
+          "air",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "द्रास हिमस्खलन में मृतकों की संख्या सात हुई",
+    "dek": "लद्दाख के संभागीय आयुक्त ने पीटीआई को बताया कि 30 दिसंबर को तीन और शव मिले।",
+    "sections": [
+      {
+        "heading": "बरामदगी की नई संख्या",
+        "text": "26 दिसंबर के हिमस्खलन के बाद मीनामर्ग इलाके से शव बरामद किए गए। नई बरामदगी से पहले अधिकारियों ने चार मौतों की जानकारी दी थी।",
+        "sources": [
+          "pti",
+          "express"
+        ]
+      },
+      {
+        "heading": "बचाव का अलग आँकड़ा",
+        "text": "भारतीय वायुसेना ने कश्मीर और लद्दाख में राहत अभियानों के दौरान 195 नागरिकों को बचाने की जानकारी दी। यह क्षेत्रीय आँकड़ा द्रास की एक घटना से बड़े अभियान का है।",
+        "sources": [
+          "air",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-01T03:03:24.598Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "11696ce7edafcfd4da1492d0b5a7269f18adb52b051566fcbfd66c9c8cbe5c23"
+  }
+}
