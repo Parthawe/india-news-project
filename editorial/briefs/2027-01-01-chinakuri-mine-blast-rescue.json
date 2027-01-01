@@ -1,0 +1,76 @@
+{
+  "slug": "chinakuri-mine-blast-rescue",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/bengals-chinakuri-coal-mine-blast-rescue-enters-day-19-36-bodies-recovered-19-miners-remain-missing-101798719111412.html"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/kolkata/chinakuri-no-3-mine-blast-ecl-compensation-36-bodies-recovered-11026949/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/chinakuri-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds/3140731/?amp="
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Chinakuri mine search continues as 19 remain unaccounted for",
+    "dek": "All 36 recovered victims had been identified. Officials said six more bodies remained underground.",
+    "sections": [
+      {
+        "heading": "The recovery count",
+        "text": "Hindustan Times reported on December 31 that six bodies located underground had not been brought out. Its report separately counted 19 workers still unaccounted for. PTI reported further pumping and continuing recovery work.",
+        "sources": [
+          "ht",
+          "pti"
+        ]
+      },
+      {
+        "heading": "Families await the outcome",
+        "text": "The Indian Express reported that Eastern Coalfields had said compensation under existing norms would cover the families of identified workers who entered the mine and remain untraceable when operations end. The company’s commitment describes proposed payments.",
+        "sources": [
+          "express",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "चिनाकुड़ी खदान में तलाश जारी, 19 श्रमिकों का पता नहीं",
+    "dek": "निकाले गए सभी 36 मृतकों की पहचान हो चुकी थी। अधिकारियों के अनुसार छह और शव खदान के अंदर थे।",
+    "sections": [
+      {
+        "heading": "बरामदगी की स्थिति",
+        "text": "हिंदुस्तान टाइम्स के मुताबिक 31 दिसंबर तक खदान के अंदर मिले छह शव बाहर नहीं निकाले जा सके थे। रिपोर्ट में अलग से 19 श्रमिकों का अब भी पता नहीं चलने की बात कही गई। पीटीआई ने पानी निकालने और बरामदगी का काम जारी रहने की खबर दी।",
+        "sources": [
+          "ht",
+          "pti"
+        ]
+      },
+      {
+        "heading": "परिवारों को नतीजे का इंतजार",
+        "text": "इंडियन एक्सप्रेस के अनुसार ईस्टर्न कोलफील्ड्स ने कहा कि अभियान खत्म होने पर भी जिन श्रमिकों का पता नहीं चलेगा, उनके खदान में जाने की पुष्टि होने पर परिवारों को मौजूदा नियमों के तहत मुआवजा मिलेगा। कंपनी का बयान प्रस्तावित भुगतान के बारे में है।",
+        "sources": [
+          "express",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-01T03:04:08.110Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "da0027b56d2223ff8672a2a5c3e9e1cfb9d68d73c97ac18d228e67af7d367522"
+  }
+}
