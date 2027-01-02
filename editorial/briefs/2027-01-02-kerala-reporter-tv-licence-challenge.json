@@ -1,0 +1,76 @@
+{
+  "slug": "kerala-reporter-tv-licence-challenge",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "Onmanorama",
+      "url": "https://www.onmanorama.com/news/kerala/2027/01/01/high-court-declines-relief-to-reporter-tv.html"
+    },
+    {
+      "id": "law",
+      "origin": "law",
+      "name": "LiveLaw",
+      "url": "https://www.livelaw.in/amp/high-court/kerala-high-court/reporter-tv-moves-kerala-high-court-challenging-centres-cancellation-broadcasting-license-564533"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India Kochi",
+      "url": "https://timesofindia.indiatimes.com/city/kochi/kerala-hc-declines-to-stay-ib-order-against-reporter-tv/articleshow/137229738.cms"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Kerala High Court declines interim relief for Reporter TV",
+    "dek": "The Malayalam channel’s operator is challenging the cancellation of its satellite broadcasting permission.",
+    "sections": [
+      {
+        "heading": "The challenge",
+        "text": "Indo Asian News Channel challenged the information and broadcasting ministry’s December 31 order. The dispute followed a refusal of security clearance for renewal, according to court reporting.",
+        "sources": [
+          "law",
+          "toi"
+        ]
+      },
+      {
+        "heading": "The interim ruling",
+        "text": "The Kerala High Court declined to pause the order on January 1. The petition remains before the court, with a further hearing listed for January 4.",
+        "sources": [
+          "local",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालतें",
+    "title": "केरल हाई कोर्ट ने रिपोर्टर टीवी को अंतरिम राहत नहीं दी",
+    "dek": "मलयालम चैनल का संचालन करने वाली कंपनी ने उपग्रह प्रसारण की अनुमति रद्द करने को चुनौती दी है।",
+    "sections": [
+      {
+        "heading": "याचिका किस बारे में है",
+        "text": "इंडो एशियन न्यूज़ चैनल ने सूचना और प्रसारण मंत्रालय के 31 दिसंबर के आदेश को चुनौती दी। अदालती रिपोर्टों के अनुसार नवीनीकरण के लिए सुरक्षा मंजूरी न मिलने के बाद विवाद शुरू हुआ।",
+        "sources": [
+          "law",
+          "toi"
+        ]
+      },
+      {
+        "heading": "अंतरिम फैसला",
+        "text": "केरल उच्च न्यायालय ने एक जनवरी को आदेश पर रोक लगाने से इनकार किया। याचिका पर सुनवाई जारी है और अगली सुनवाई चार जनवरी के लिए तय है।",
+        "sources": [
+          "local",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.522Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "75a5c948d97b058930024f8684ddad7f9297f425059b6512b707bad73e89f67b"
+  }
+}

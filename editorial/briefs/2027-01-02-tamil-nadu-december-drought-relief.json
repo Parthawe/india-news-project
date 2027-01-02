@@ -1,0 +1,76 @@
+{
+  "slug": "tamil-nadu-december-drought-relief",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2027/Jan/01/cm-joseph-vijay-seeks-over-rs-8000-crore-in-central-aid-to-tackle-drought-across-tamil-nadu"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via The Week",
+      "url": "https://www.theweek.in/wire-updates/national/2027/01/01/tn-cm-seeks-over-rs-8-000-cr-advance-central-aid-to-tackle-drought-in-all-38-districts.amp.html"
+    },
+    {
+      "id": "tn",
+      "origin": "tn",
+      "name": "Tamil Nadu Gazette, initial drought declaration",
+      "url": "https://www.stationeryprinting.tn.gov.in/extraordinary/2026/538_Ex_II_1_2026.pdf#page=2"
+    }
+  ],
+  "en": {
+    "topic": "Agriculture",
+    "title": "Tamil Nadu seeks more than ₹8,000 crore in central drought aid",
+    "dek": "The chief minister also asked for an assessment team and 50 additional days of rural wage employment.",
+    "sections": [
+      {
+        "heading": "What the state requested",
+        "text": "Chief Minister C Joseph Vijay asked the Centre on January 1 for an advance to address drought across all 38 Tamil Nadu districts. The request includes 50 more days of work under the rural employment scheme.",
+        "sources": [
+          "tnie",
+          "pti"
+        ]
+      },
+      {
+        "heading": "How it relates to earlier relief",
+        "text": "Tamil Nadu initially declared drought in 24 districts and later extended the declaration statewide. Its previously announced ₹6,000 crore state allocation is distinct from the new request for central funding.",
+        "sources": [
+          "tn",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कृषि",
+    "title": "तमिलनाडु ने सूखा राहत के लिए केंद्र से 8,000 करोड़ रुपये से अधिक माँगे",
+    "dek": "मुख्यमंत्री ने आकलन दल भेजने और ग्रामीण मजदूरी वाले रोजगार के 50 अतिरिक्त दिन देने की भी माँग की।",
+    "sections": [
+      {
+        "heading": "राज्य की माँग",
+        "text": "मुख्यमंत्री सी जोसेफ विजय ने एक जनवरी को तमिलनाडु के सभी 38 जिलों में सूखे से निपटने के लिए केंद्र से अग्रिम सहायता माँगी। अनुरोध में ग्रामीण रोजगार योजना के तहत 50 और दिन काम देने की माँग भी है।",
+        "sources": [
+          "tnie",
+          "pti"
+        ]
+      },
+      {
+        "heading": "पहले की राहत से संबंध",
+        "text": "तमिलनाडु ने पहले 24 जिलों को सूखाग्रस्त घोषित किया और बाद में पूरी राज्य सीमा में घोषणा लागू की। राज्य का पहले घोषित 6,000 करोड़ रुपये का आवंटन केंद्र से अब माँगी गई राशि से अलग है।",
+        "sources": [
+          "tn",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.529Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "17c5715e7af997b11b1c89ecdfea31c055f175a372606dff332c67bc71c37bcb"
+  }
+}

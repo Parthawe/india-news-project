@@ -1,0 +1,76 @@
+{
+  "slug": "mahanadi-water-sharing-december-talks",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/mahanadi-water-disputes-tribunal-completes-hearing-reserves-order/3141914/"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "OdishaBytes",
+      "url": "https://odishabytes.com/mahanadi-water-dispute-tribunal-reserves-verdict-order-expected-on-jan-6/amp/"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India on the state cabinet decisions",
+      "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/odisha-chhattisgarh-accept-cwc-formula-to-end-mahanadi-dispute/articleshow/137176986.cms"
+    }
+  ],
+  "en": {
+    "topic": "Water",
+    "title": "Mahanadi tribunal reserves water-sharing order",
+    "dek": "Odisha and Chhattisgarh submitted their positions on the proposed arrangement. The next date is January 6.",
+    "sections": [
+      {
+        "heading": "The hearing concludes",
+        "text": "The tribunal completed its January 1 hearing and reserved its order. Odisha’s advocate general said both states filed affidavits and agreed to abide by the decision.",
+        "sources": [
+          "pti",
+          "local"
+        ]
+      },
+      {
+        "heading": "What the states approved",
+        "text": "Both cabinets had approved a Central Water Commission committee report and the proposed agreement. The reports say the full terms were not publicly available.",
+        "sources": [
+          "toi",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जल",
+    "title": "महानदी जल बँटवारे पर न्यायाधिकरण ने फैसला सुरक्षित रखा",
+    "dek": "ओडिशा और छत्तीसगढ़ ने प्रस्तावित व्यवस्था पर अपना रुख दाखिल किया। अगली तारीख छह जनवरी है।",
+    "sections": [
+      {
+        "heading": "सुनवाई पूरी",
+        "text": "न्यायाधिकरण ने एक जनवरी को सुनवाई पूरी की और फैसला सुरक्षित रखा। ओडिशा के महाधिवक्ता के अनुसार दोनों राज्यों ने हलफनामे दाखिल किए और फैसला मानने पर सहमति दी।",
+        "sources": [
+          "pti",
+          "local"
+        ]
+      },
+      {
+        "heading": "राज्यों ने क्या मंजूर किया",
+        "text": "दोनों मंत्रिमंडलों ने केंद्रीय जल आयोग की समिति की रिपोर्ट और प्रस्तावित समझौते को मंजूरी दी थी। रिपोर्टों के मुताबिक समझौते की पूरी शर्तें सार्वजनिक नहीं थीं।",
+        "sources": [
+          "toi",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.525Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "2db5765495587b52f8b53f6b0acb12bc7881bede1a5dd4b21b9925a879e061f6"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "rbi-digital-lending-app-complaints",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "rbi",
+      "origin": "rbi",
+      "name": "Reserve Bank of India amendment announcement",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63305"
+    },
+    {
+      "id": "air",
+      "origin": "air",
+      "name": "Akashvani News",
+      "url": "https://newsonair.gov.in/new-rbi-rules-on-cyber-fraud-loan-recovery-and-customer-protection-take-effect/"
+    },
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Finance Ministry parliamentary answer via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356125&lang=2&reg=48"
+    }
+  ],
+  "en": {
+    "topic": "Consumer affairs",
+    "title": "RBI’s updated loan recovery rules take effect",
+    "dek": "The January 1 directions cover how regulated lenders and their recovery agents deal with borrowers.",
+    "sections": [
+      {
+        "heading": "What the directions cover",
+        "text": "The Reserve Bank’s amendments set out fair treatment during recovery, requirements for lenders to vet and train agents, and rules for recovery conduct. Akashvani reported that revised standards also cover contact and advance notice of visits.",
+        "sources": [
+          "rbi",
+          "air"
+        ]
+      },
+      {
+        "heading": "Why the dates matter",
+        "text": "The Finance Ministry’s recent parliamentary answer distinguished these recovery directions from separate rules on temporary holds on some accounts. The recovery amendments took effect on January 1.",
+        "sources": [
+          "rbi",
+          "pib"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "उपभोक्ता मामले",
+    "title": "आरबीआई के संशोधित ऋण वसूली नियम लागू हुए",
+    "dek": "एक जनवरी से लागू निर्देश बताते हैं कि विनियमित ऋणदाता और उनके वसूली एजेंट कर्ज लेने वालों से कैसे व्यवहार करें।",
+    "sections": [
+      {
+        "heading": "निर्देशों का दायरा",
+        "text": "आरबीआई के संशोधनों में वसूली के दौरान उचित व्यवहार, एजेंटों की जाँच और प्रशिक्षण तथा उनके आचरण के नियम हैं। आकाशवाणी के मुताबिक नए मानक संपर्क और मुलाकात से पहले सूचना देने पर भी लागू हैं।",
+        "sources": [
+          "rbi",
+          "air"
+        ]
+      },
+      {
+        "heading": "तारीखों में अंतर",
+        "text": "वित्त मंत्रालय ने संसद में इन वसूली निर्देशों और कुछ खातों पर अस्थायी रोक के अलग नियमों का उल्लेख किया। वसूली संबंधी संशोधन एक जनवरी से प्रभावी हुए।",
+        "sources": [
+          "rbi",
+          "pib"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.523Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "4e7e88d3510b117c24ed30c2803b3d409cdbaadd3dda434059e8d350abb9d909"
+  }
+}

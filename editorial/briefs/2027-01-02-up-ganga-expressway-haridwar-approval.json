@@ -1,0 +1,70 @@
+{
+  "slug": "up-ganga-expressway-haridwar-approval",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India Lucknow",
+      "url": "https://timesofindia.indiatimes.com/city/lucknow/eway-expansion-in-fast-lane-as-up-clears-rs-28223cr-projects/articleshow/137210004.cms"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/uttar-pradesh/2026/Dec/31/up-cabinet-clears-ganga-expressway-extension-to-haridwar-raises-pensions-by-50-per-cent"
+    }
+  ],
+  "en": {
+    "topic": "Transport",
+    "title": "Uttar Pradesh clears Ganga Expressway extension to Haridwar",
+    "dek": "The state cabinet also approved a link between the proposed Vindhya and Purvanchal expressways.",
+    "sections": [
+      {
+        "heading": "The Haridwar route",
+        "text": "The December 31 cabinet decision covers a proposed extension from Amroha through Bijnor to the Haridwar area in Uttarakhand, according to The Times of India.",
+        "sources": [
+          "toi",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "A separate eastern link",
+        "text": "The cabinet approved a link of about 117 kilometres in eastern Uttar Pradesh. The reports describe cabinet approvals ahead of construction.",
+        "sources": [
+          "tnie",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "परिवहन",
+    "title": "उत्तर प्रदेश ने गंगा एक्सप्रेसवे को हरिद्वार तक बढ़ाने की मंजूरी दी",
+    "dek": "राज्य मंत्रिमंडल ने प्रस्तावित विंध्य और पूर्वांचल एक्सप्रेसवे के बीच संपर्क मार्ग को भी मंजूरी दी।",
+    "sections": [
+      {
+        "heading": "हरिद्वार तक का मार्ग",
+        "text": "टाइम्स ऑफ इंडिया के मुताबिक 31 दिसंबर की मंत्रिमंडल की मंजूरी में अमरोहा से बिजनौर होते हुए उत्तराखंड के हरिद्वार क्षेत्र तक प्रस्तावित विस्तार शामिल है।",
+        "sources": [
+          "toi",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "पूर्वी उत्तर प्रदेश में अलग संपर्क मार्ग",
+        "text": "मंत्रिमंडल ने पूर्वी उत्तर प्रदेश में करीब 117 किलोमीटर का संपर्क मार्ग भी मंजूर किया। रिपोर्टों में निर्माण से पहले की मंत्रिमंडलीय मंजूरी का विवरण है।",
+        "sources": [
+          "tnie",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.521Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "bc9ada828514df94207fc4a7fa15d500135a1e25470fe511a81c2cde4f5c9992"
+  }
+}
