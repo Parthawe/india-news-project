@@ -1,0 +1,76 @@
+{
+  "slug": "neet-pg-2026-revised-qualifying-scores",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "notice",
+      "origin": "notice",
+      "name": "National Board of Examinations in Medical Sciences",
+      "url": "https://natboard.edu.in/viewNotice.php?NBE=QjFpWFptS3NkL0ZYRDFHVXVDeUtQdz09"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/neetpg-cut-off-lowered-by-10-percentile-for-all-categories-to-fill-vacant-pg-seats-101798804462381.html"
+    },
+    {
+      "id": "counselling",
+      "origin": "counselling",
+      "name": "Medical Counselling Committee",
+      "url": "https://mcc.nic.in/pg-medical-counselling/"
+    }
+  ],
+  "en": {
+    "topic": "Education",
+    "title": "Exam board lowers NEET-PG 2026 qualifying scores",
+    "dek": "The qualifying threshold fell by 10 percentile points across all categories. Published ranks remain the same.",
+    "sections": [
+      {
+        "heading": "The revised cutoffs",
+        "text": "The December 31 notice lists qualifying scores out of 720 of 226 for General and EWS, 209 for General PwBD and 191 for SC, ST and OBC, including PwBD candidates from those categories.",
+        "sources": [
+          "notice",
+          "ht"
+        ]
+      },
+      {
+        "heading": "Counselling is a separate step",
+        "text": "The notice changes the qualifying scores and leaves the ranks as published in September. Applicants can check the Medical Counselling Committee’s site for the applicable schedule.",
+        "sources": [
+          "notice",
+          "counselling"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "शिक्षा",
+    "title": "परीक्षा बोर्ड ने नीट पीजी 2026 के अर्हक अंक घटाए",
+    "dek": "सभी श्रेणियों के लिए अर्हक परसेंटाइल 10 अंक घटा। पहले जारी रैंक में कोई बदलाव नहीं है।",
+    "sections": [
+      {
+        "heading": "संशोधित कटऑफ",
+        "text": "31 दिसंबर की सूचना के मुताबिक 720 में से सामान्य और ईडब्ल्यूएस के लिए 226, सामान्य दिव्यांग श्रेणी के लिए 209 और एससी, एसटी व ओबीसी के लिए 191 अंक जरूरी हैं। इन तीन श्रेणियों के दिव्यांग अभ्यर्थियों पर भी 191 अंक की सीमा लागू है।",
+        "sources": [
+          "notice",
+          "ht"
+        ]
+      },
+      {
+        "heading": "काउंसलिंग अलग चरण है",
+        "text": "सूचना से अर्हक अंक बदलते हैं। सितंबर में जारी रैंक वही हैं। अभ्यर्थी संबंधित कार्यक्रम के लिए मेडिकल काउंसलिंग कमेटी की वेबसाइट देख सकते हैं।",
+        "sources": [
+          "notice",
+          "counselling"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:05:51.410Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "259202b0cf2b3e2aa2311105692cc140673effc23b8afa291d7b75e83e9a54c3"
+  }
+}
