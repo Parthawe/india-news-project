@@ -1,0 +1,76 @@
+{
+  "slug": "delhi-air-quality-december-27",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "cpcb",
+      "origin": "cpcb",
+      "name": "Central Pollution Control Board December 27 bulletin",
+      "url": "https://cpcb.gov.in/backend/storage/daily_aqi_bulletin/AQI_Bulletin_20261227.pdf#page=5"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via The Week",
+      "url": "https://www.theweek.in/wire-updates/national/2026/12/28/delhi-air-improves-to-poor-category-following-winds-rainfall.amp.html"
+    },
+    {
+      "id": "ews",
+      "origin": "ews",
+      "name": "IITM Air Quality Early Warning System",
+      "url": "https://ews.tropmet.res.in/"
+    }
+  ],
+  "en": {
+    "topic": "Environment",
+    "title": "Delhi’s air quality improves to poor after rain",
+    "dek": "The 4 pm citywide index fell to 274 on December 28, from 326 the previous day.",
+    "sections": [
+      {
+        "heading": "The citywide readings",
+        "text": "The pollution board classified Delhi’s air as very poor on Sunday. PTI reported that Monday’s 4 pm average moved into the poor category after a day of scattered rain and stronger winds.",
+        "sources": [
+          "cpcb",
+          "pti"
+        ]
+      },
+      {
+        "heading": "Variation across the city",
+        "text": "PTI reported that some stations still had very poor readings on Monday. The citywide average reflects readings from multiple locations. The early warning system publishes readings for individual stations.",
+        "sources": [
+          "pti",
+          "ews"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "पर्यावरण",
+    "title": "बारिश के बाद दिल्ली की वायु गुणवत्ता खराब श्रेणी में आई",
+    "dek": "28 दिसंबर को शाम चार बजे शहर का सूचकांक 274 था। एक दिन पहले इसी समय यह 326 था।",
+    "sections": [
+      {
+        "heading": "शहर के आँकड़े",
+        "text": "प्रदूषण नियंत्रण बोर्ड ने रविवार को दिल्ली की हवा बेहद खराब बताई थी। पीटीआई के मुताबिक हल्की बारिश और तेज हवा वाले सोमवार को शाम चार बजे का औसत खराब श्रेणी में आ गया।",
+        "sources": [
+          "cpcb",
+          "pti"
+        ]
+      },
+      {
+        "heading": "इलाकों के बीच अंतर",
+        "text": "पीटीआई के मुताबिक सोमवार को कुछ निगरानी केंद्रों पर हवा अब भी बेहद खराब थी। शहर का औसत कई जगहों की रीडिंग पर आधारित है। पूर्व चेतावनी प्रणाली अलग-अलग केंद्रों की रीडिंग भी देती है।",
+        "sources": [
+          "pti",
+          "ews"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-29T03:06:23.297Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "7f617d7fa9a81079431da0f7c0bd62c3c1633ebf3de2a96c1b19b2ea013247a7"
+  }
+}

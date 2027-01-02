@@ -1,0 +1,70 @@
+{
+  "slug": "andaman-island-tourism-festival-2026",
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "id": "vp",
+      "origin": "vp",
+      "name": "Vice President’s Office via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355638&lang=1&reg=3"
+    },
+    {
+      "id": "schedule",
+      "origin": "schedule",
+      "name": "Andaman and Nicobar Administration",
+      "url": "https://andamannicobar.gov.in/admin-pannel/whatsnew/3639-Press%20Release%20ITF%202026.pdf#page=1"
+    }
+  ],
+  "en": {
+    "topic": "Culture",
+    "title": "Island Tourism Festival opens in Sri Vijaya Puram",
+    "dek": "The Andaman and Nicobar administration scheduled cultural events from December 27 through December 31.",
+    "sections": [
+      {
+        "heading": "Opening day",
+        "text": "Vice President C P Radhakrishnan opened Dweepotsav on December 27 in Sri Vijaya Puram. The festival features music, traditional art and work by local artisans.",
+        "sources": [
+          "vp",
+          "schedule"
+        ]
+      },
+      {
+        "heading": "Events beyond the opening",
+        "text": "The territorial administration’s programme notice lists activities across island venues over five days. The December 31 date marks the end of the scheduled festival.",
+        "sources": [
+          "schedule",
+          "vp"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "संस्कृति",
+    "title": "श्री विजयपुरम में द्वीप पर्यटन महोत्सव शुरू",
+    "dek": "अंडमान और निकोबार प्रशासन ने 27 से 31 दिसंबर तक सांस्कृतिक कार्यक्रम तय किए हैं।",
+    "sections": [
+      {
+        "heading": "उद्घाटन",
+        "text": "उपराष्ट्रपति सी पी राधाकृष्णन ने 27 दिसंबर को श्री विजयपुरम में द्वीपोत्सव का उद्घाटन किया। महोत्सव में संगीत, पारंपरिक कला और स्थानीय कारीगरों का काम शामिल है।",
+        "sources": [
+          "vp",
+          "schedule"
+        ]
+      },
+      {
+        "heading": "अगले दिनों के कार्यक्रम",
+        "text": "केंद्रशासित प्रदेश के प्रशासन की सूचना के अनुसार पाँच दिनों तक द्वीपों के अलग-अलग स्थलों पर कार्यक्रम होंगे। तय कार्यक्रम 31 दिसंबर को समाप्त होगा।",
+        "sources": [
+          "schedule",
+          "vp"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-28T02:58:56.493Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "74ac19d90ed45963376b9303db5723b4a8ed637a4aa3a515a7d027f85bdf50e0"
+  }
+}

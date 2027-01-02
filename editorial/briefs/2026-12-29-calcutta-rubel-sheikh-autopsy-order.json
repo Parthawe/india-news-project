@@ -1,0 +1,70 @@
+{
+  "slug": "calcutta-rubel-sheikh-autopsy-order",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "law",
+      "origin": "law",
+      "name": "LiveLaw",
+      "url": "https://www.livelaw.in/top-stories/calcutta-high-court-rubel-sheikh-second-post-mortem-appeal-564223"
+    },
+    {
+      "id": "telegraph",
+      "origin": "telegraph",
+      "name": "The Telegraph",
+      "url": "https://www.telegraphindia.com/west-bengal/kolkata/calcutta-high-court-division-bench-to-hear-appeal-seeking-second-autopsy-of-man-killed-in-police-encounter/cid/2196462"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Calcutta High Court calls for Rubel Sheikh autopsy report",
+    "dek": "The court is considering the family’s request for a second post-mortem after Sheikh died in police custody.",
+    "sections": [
+      {
+        "heading": "What the bench ordered",
+        "text": "A two-judge bench directed West Bengal to submit the existing post-mortem report under seal. The direction came in an appeal against a single judge’s refusal to order another examination.",
+        "sources": [
+          "law",
+          "telegraph"
+        ]
+      },
+      {
+        "heading": "What remains before the court",
+        "text": "Sheikh’s family is seeking further examination of his death after police firing. The division bench kept the request for a second post-mortem open while awaiting the record.",
+        "sources": [
+          "telegraph",
+          "law"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालतें",
+    "title": "कलकत्ता हाई कोर्ट ने रुबेल शेख की पोस्टमार्टम रिपोर्ट माँगी",
+    "dek": "पुलिस हिरासत में शेख की मौत के बाद परिवार ने दूसरी बार पोस्टमार्टम की माँग की है। अदालत इस पर विचार कर रही है।",
+    "sections": [
+      {
+        "heading": "पीठ का निर्देश",
+        "text": "दो न्यायाधीशों की पीठ ने पश्चिम बंगाल सरकार से मौजूदा पोस्टमार्टम रिपोर्ट सीलबंद लिफाफे में दाखिल करने को कहा। यह निर्देश एकल न्यायाधीश के उस फैसले के खिलाफ अपील पर आया जिसमें दोबारा जाँच का आदेश देने से इनकार किया गया था।",
+        "sources": [
+          "law",
+          "telegraph"
+        ]
+      },
+      {
+        "heading": "अदालत के सामने क्या बाकी है",
+        "text": "पुलिस की गोलीबारी के बाद हुई मौत की और जाँच की माँग शेख के परिवार ने की है। खंडपीठ ने रिपोर्ट मिलने तक दूसरे पोस्टमार्टम की माँग पर विचार खुला रखा है।",
+        "sources": [
+          "telegraph",
+          "law"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-29T03:06:23.294Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "3cf47c49a4b6aca42e41ab89ea88ccfeb7a23ad1c242b60b0faae4a84d4b1c51"
+  }
+}

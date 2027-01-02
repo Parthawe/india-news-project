@@ -1,0 +1,76 @@
+{
+  "slug": "india-wheat-sowing-december-2026",
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via Mint",
+      "url": "https://www.livemint.com/focus/wheat-sowing-falls-7-6-pc-so-far-raising-output-concerns-11798277966640.html"
+    },
+    {
+      "id": "ians",
+      "origin": "ians",
+      "name": "IANS via Ten News",
+      "url": "https://tennews.in/indias-area-under-wheat-dips-7-6-pc-oilseeds-up-5-8-pc/"
+    },
+    {
+      "id": "icar",
+      "origin": "icar",
+      "name": "Indian Institute of Wheat and Barley Research",
+      "url": "https://iiwbr.org.in/wp-content/uploads/2026/12/Final-english-advisory-16-31-Dec-2026.pdf#page=1"
+    }
+  ],
+  "en": {
+    "topic": "Agriculture",
+    "title": "India’s wheat acreage falls 7.6% in late-December tally",
+    "dek": "Sowing covered 29.64 million hectares by December 25, down from 32.09 million a year earlier.",
+    "sections": [
+      {
+        "heading": "The winter crop figures",
+        "text": "Both reports cite government data showing less area planted with wheat than at the same point last year. The area under rapeseed and mustard increased by about 5.8% to 10.25 million hectares.",
+        "sources": [
+          "pti",
+          "ians"
+        ]
+      },
+      {
+        "heading": "What acreage can tell us",
+        "text": "The Indian Institute of Wheat and Barley Research reported sowing delays in parts of Punjab, Haryana, Uttar Pradesh and Rajasthan in its late-December field advisory. The acreage tally measures land planted. The eventual harvest will also depend on yields.",
+        "sources": [
+          "icar",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कृषि",
+    "title": "दिसंबर के आखिरी सप्ताह में गेहूँ का रकबा 7.6% कम",
+    "dek": "25 दिसंबर तक 296.4 लाख हेक्टेयर में गेहूँ बोया गया। साल भर पहले इसी समय यह क्षेत्र 320.9 लाख हेक्टेयर था।",
+    "sections": [
+      {
+        "heading": "रबी फसलों के आँकड़े",
+        "text": "दोनों खबरों में सरकारी आँकड़ों के हवाले से कहा गया कि पिछले साल की इसी अवधि के मुकाबले कम जमीन में गेहूँ बोया गया। तोरिया और सरसों का रकबा करीब 5.8 प्रतिशत बढ़कर 102.5 लाख हेक्टेयर हो गया।",
+        "sources": [
+          "pti",
+          "ians"
+        ]
+      },
+      {
+        "heading": "रकबे से क्या पता चलता है",
+        "text": "भारतीय गेहूँ और जौ अनुसंधान संस्थान ने दिसंबर के दूसरे पखवाड़े की सलाह में पंजाब, हरियाणा, उत्तर प्रदेश और राजस्थान के कुछ इलाकों में बुवाई में देरी की जानकारी दी। रकबा बताता है कि कितनी जमीन पर बुवाई हुई। कुल पैदावार प्रति हेक्टेयर उपज पर भी निर्भर करेगी।",
+        "sources": [
+          "icar",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-27T03:08:06.300Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "cdb58bb421f3c1b0dfed99e26694c92aab257a141157751bbe1c18af33e4ba6e"
+  }
+}

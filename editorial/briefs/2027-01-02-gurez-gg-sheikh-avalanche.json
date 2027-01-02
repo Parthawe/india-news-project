@@ -1,0 +1,78 @@
+{
+  "slug": "gurez-gg-sheikh-avalanche",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "ap",
+      "origin": "ap",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/4dffa53f2bcd791d1f7f85084d7679c2"
+    },
+    {
+      "id": "gk",
+      "origin": "gk",
+      "name": "Greater Kashmir",
+      "url": "https://www.greaterkashmir.com/kashmir/gurez-death-toll-reaches-72-10-missing-12977939"
+    },
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/amid-gurez-avalance-rescue-imd-issues-orange-alert-for-7-jk-districts-warns-of-fresh-snowfall-via-back-to-back-western-disturbances-11029879/"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Rescuers reach another avalanche-hit village in Gurez",
+    "dek": "Search teams continued work across the valley on January 1. Reports covered different villages and stages of recovery.",
+    "sections": [
+      {
+        "heading": "A second affected village",
+        "text": "AP reported bodies had been recovered in another village after the avalanche in G G Sheikh. Greater Kashmir identified an additional hit settlement as Abdulhan and reported a higher toll across several villages, citing officials.",
+        "sources": [
+          "ap",
+          "gk"
+        ]
+      },
+      {
+        "heading": "Figures and weather",
+        "text": "Officials’ early accounts of people missing and bodies recovered in G G Sheikh covered that village. Later regional counts included more communities. The Indian Express reported that the weather department warned of fresh snowfall.",
+        "sources": [
+          "ap",
+          "gk",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "गुरेज में बचाव दल हिमस्खलन प्रभावित एक और गाँव पहुँचे",
+    "dek": "एक जनवरी को घाटी में तलाश जारी रही। रिपोर्टों में अलग-अलग गाँवों और बचाव अभियान के अलग चरणों के आँकड़े हैं।",
+    "sections": [
+      {
+        "heading": "एक और प्रभावित गाँव",
+        "text": "एपी ने बताया कि जी जी शेख के हिमस्खलन के बाद एक और गाँव में शव मिले। ग्रेटर कश्मीर ने एक और प्रभावित बस्ती की पहचान अब्दुलहान के रूप में की और अधिकारियों के हवाले से कई गाँवों में अधिक मौतों की खबर दी।",
+        "sources": [
+          "ap",
+          "gk"
+        ]
+      },
+      {
+        "heading": "आँकड़े और मौसम",
+        "text": "जी जी शेख में लापता लोगों और मिले शवों की शुरुआती सूचनाएँ उसी गाँव की थीं। बाद के क्षेत्रीय आँकड़ों में और बस्तियाँ शामिल थीं। इंडियन एक्सप्रेस के मुताबिक मौसम विभाग ने फिर बर्फबारी की चेतावनी दी।",
+        "sources": [
+          "ap",
+          "gk",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.530Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "17662997320471e13fbb7a91f50725bcf15336ff559fb1273a69e1cdf90016c1"
+  }
+}

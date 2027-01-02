@@ -1,0 +1,76 @@
+{
+  "slug": "bangladesh-clashes-hasina-return",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "bd",
+      "origin": "bd",
+      "name": "bdnews24.com",
+      "url": "https://bdnews24.com/bangladesh/m6j11j9z8d"
+    },
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Prime Minister’s Office via PIB",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PMO=3&PRID=2358301&lang=1&reg=1"
+    },
+    {
+      "id": "star",
+      "origin": "star",
+      "name": "The Daily Star on the diplomatic summons",
+      "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-summons-indian-envoy-over-hasinas-border-move-4372491"
+    }
+  ],
+  "en": {
+    "topic": "South Asia",
+    "title": "Bangladesh prime minister calls for fresh start with India",
+    "dek": "Tarique Rahman and Narendra Modi exchanged New Year greetings after a diplomatic dispute over Sheikh Hasina.",
+    "sections": [
+      {
+        "heading": "The exchange",
+        "text": "Rahman used his January 1 message to call for renewed cooperation. Modi reciprocated and highlighted ties between the two neighbouring countries, according to the Indian prime minister’s office.",
+        "sources": [
+          "bd",
+          "pib"
+        ]
+      },
+      {
+        "heading": "The outstanding dispute",
+        "text": "Bangladesh previously summoned India’s envoy after Hasina’s failed attempt to return and renewed its extradition request. The New Year messages did not announce a decision on that request.",
+        "sources": [
+          "star",
+          "bd"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "दक्षिण एशिया",
+    "title": "बांग्लादेश के प्रधानमंत्री ने भारत के साथ नई शुरुआत का आह्वान किया",
+    "dek": "शेख हसीना को लेकर कूटनीतिक विवाद के बाद तारिक रहमान और नरेंद्र मोदी ने नए साल की शुभकामनाएँ दीं।",
+    "sections": [
+      {
+        "heading": "संदेशों का आदान-प्रदान",
+        "text": "रहमान ने एक जनवरी के संदेश में नया सहयोग बढ़ाने का आह्वान किया। भारत के प्रधानमंत्री कार्यालय के अनुसार मोदी ने शुभकामनाएँ लौटाईं और दोनों पड़ोसियों के संबंधों का जिक्र किया।",
+        "sources": [
+          "bd",
+          "pib"
+        ]
+      },
+      {
+        "heading": "विवाद अब भी बाकी",
+        "text": "हसीना की वापसी की कोशिश विफल होने के बाद बांग्लादेश ने भारत के उच्चायुक्त को तलब किया था और प्रत्यर्पण की माँग दोहराई थी। नए साल के संदेशों में उस माँग पर कोई फैसला घोषित नहीं हुआ।",
+        "sources": [
+          "star",
+          "bd"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.528Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f73393f1463ec6a8856f823ca8f4fb3c98cd4ac1a0507ad101912c205be987b5"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "up-electoral-roll-summary-revision-december",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times Lucknow",
+      "url": "https://www.hindustantimes.com/cities/lucknow-news/112-crore-names-added-to-up-voter-rolls-during-ssr-so-far-ceo-rinwa-101798569048115.html"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via The Week",
+      "url": "https://www.theweek.in/wire-updates/national/2026/12/30/at-least-1-12-crore-names-added-to-up-voter-list-during-claims-and-objections-period-ceo.html"
+    }
+  ],
+  "en": {
+    "topic": "Elections",
+    "title": "Uttar Pradesh reports over 1.12 crore additions to rolls",
+    "dek": "The chief electoral officer said the final tally is due with the revised list on January 4.",
+    "sections": [
+      {
+        "heading": "Which revision the figure covers",
+        "text": "Uttar Pradesh’s chief electoral officer said the additions were made during the claims and objections stage of the Special Summary Revision. That stage ran from November 17 through December 16.",
+        "sources": [
+          "ht",
+          "pti"
+        ]
+      },
+      {
+        "heading": "What is still provisional",
+        "text": "The election office has yet to release the final total. Hindustan Times reported that enrolment can continue through the regular updating process after the revised roll is published.",
+        "sources": [
+          "ht",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "चुनाव",
+    "title": "उत्तर प्रदेश की मतदाता सूची में 1.12 करोड़ से अधिक नाम जुड़े",
+    "dek": "मुख्य निर्वाचन अधिकारी के मुताबिक अंतिम संख्या चार जनवरी को संशोधित सूची के साथ जारी होगी।",
+    "sections": [
+      {
+        "heading": "आँकड़ा किस अवधि का है",
+        "text": "उत्तर प्रदेश के मुख्य निर्वाचन अधिकारी ने कहा कि विशेष संक्षिप्त पुनरीक्षण में दावे और आपत्तियाँ लेने के दौरान ये नाम जोड़े गए। यह चरण 17 नवंबर से 16 दिसंबर तक चला।",
+        "sources": [
+          "ht",
+          "pti"
+        ]
+      },
+      {
+        "heading": "अंतिम संख्या बाकी",
+        "text": "निर्वाचन कार्यालय ने अंतिम संख्या अभी जारी नहीं की है। हिंदुस्तान टाइम्स के मुताबिक संशोधित सूची जारी होने के बाद नियमित प्रक्रिया के तहत पंजीकरण जारी रह सकता है।",
+        "sources": [
+          "ht",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.648Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "1093fafb7675e2127801bcfadc1fc9fb12a0fd05016a48b3236df5495a661b35"
+  }
+}

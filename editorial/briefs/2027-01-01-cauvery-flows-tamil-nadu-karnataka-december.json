@@ -1,0 +1,78 @@
+{
+  "slug": "cauvery-flows-tamil-nadu-karnataka-december",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "id": "ka",
+      "origin": "tnie",
+      "name": "The New Indian Express Karnataka desk",
+      "url": "https://www.newindianexpress.com/states/karnataka/2026/Dec/31/cauvery-panel-directs-karnataka-to-maintain-water-flow-to-tamil-nadu"
+    },
+    {
+      "id": "tn",
+      "origin": "tnie",
+      "name": "The New Indian Express Tamil Nadu desk",
+      "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/31/tn-dissents-from-cwma-decision-on-water-quantum"
+    },
+    {
+      "id": "hindu",
+      "origin": "hindu",
+      "name": "The Hindu December 31 edition",
+      "url": "https://billydoesdev.github.io/e-newspapers/hindu/pages/page-04.html"
+    }
+  ],
+  "en": {
+    "topic": "Water",
+    "title": "Cauvery authority directs Karnataka to maintain flows",
+    "dek": "Tamil Nadu sought additional releases to make up what it described as a shortfall.",
+    "sections": [
+      {
+        "heading": "The direction",
+        "text": "The Cauvery Water Management Authority upheld a direction to maintain stipulated flows at the Biligundlu gauge. The Hindu reported that it would apply until the authority’s next meeting on January 19.",
+        "sources": [
+          "ka",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "The states’ positions",
+        "text": "Karnataka said it needed to conserve water for drinking supplies. Tamil Nadu disputed the volume and asked for additional releases to cover its estimate of the backlog.",
+        "sources": [
+          "ka",
+          "tn",
+          "hindu"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जल",
+    "title": "कावेरी प्राधिकरण ने कर्नाटक को तय जल प्रवाह बनाए रखने को कहा",
+    "dek": "तमिलनाडु ने अपने आकलन के मुताबिक कम मिली मात्रा की भरपाई के लिए अतिरिक्त पानी माँगा।",
+    "sections": [
+      {
+        "heading": "प्राधिकरण का निर्देश",
+        "text": "कावेरी जल प्रबंधन प्राधिकरण ने बिलिगुंडलु मापक केंद्र पर निर्धारित जल प्रवाह बनाए रखने के निर्देश को बरकरार रखा। द हिंदू के अनुसार यह निर्देश 19 जनवरी की अगली बैठक तक लागू रहेगा।",
+        "sources": [
+          "ka",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "राज्यों का रुख",
+        "text": "कर्नाटक ने कहा कि पेयजल के लिए पानी बचाना जरूरी है। तमिलनाडु ने पानी की मात्रा पर असहमति जताई और अपने आकलन के मुताबिक बकाया मात्रा की भरपाई माँगी।",
+        "sources": [
+          "ka",
+          "tn",
+          "hindu"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-01T03:03:24.595Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "26f6249f22f1313576dd7e731263cdaba560290ad7c8138e33ce50e1f7faba28"
+  }
+}

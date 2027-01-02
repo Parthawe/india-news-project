@@ -1,0 +1,70 @@
+{
+  "slug": "punjab-women-cash-scheme-stay",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times Chandigarh",
+      "url": "https://www.hindustantimes.com/cities/chandigarh-news/aap-to-move-top-court-on-jan-4-against-hc-stay-on-women-s-cash-scheme-mann-101798830755189.html"
+    },
+    {
+      "id": "tribune",
+      "origin": "tribune",
+      "name": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/punjab/punjab-cabinet-meet-today-to-discuss-mawan-dheeyan-satkar-yojana/"
+    }
+  ],
+  "en": {
+    "topic": "Public services",
+    "title": "Punjab plans January 4 challenge to stay on women’s cash scheme",
+    "dek": "Chief Minister Bhagwant Mann said the state would approach the Supreme Court over the High Court order.",
+    "sections": [
+      {
+        "heading": "The planned challenge",
+        "text": "The Punjab and Haryana High Court stayed implementation of the Mawan Dheeyan Satkar scheme in December. Mann said on January 1 that his government would challenge the stay when the Supreme Court reopens.",
+        "sources": [
+          "ht",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "The pending payment",
+        "text": "The Tribune reported that Punjab had planned to release the third instalment on January 1. The proposed challenge does not establish when beneficiaries will receive the payment.",
+        "sources": [
+          "tribune",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जनसेवाएँ",
+    "title": "महिलाओं की नकद सहायता पर रोक को चार जनवरी को चुनौती देगा पंजाब",
+    "dek": "मुख्यमंत्री भगवंत मान ने कहा कि राज्य उच्च न्यायालय के आदेश के खिलाफ सुप्रीम कोर्ट जाएगा।",
+    "sections": [
+      {
+        "heading": "चुनौती की तैयारी",
+        "text": "पंजाब और हरियाणा उच्च न्यायालय ने दिसंबर में मावां धीयां सत्कार योजना के क्रियान्वयन पर रोक लगाई थी। मान ने एक जनवरी को कहा कि सुप्रीम कोर्ट खुलने पर सरकार रोक को चुनौती देगी।",
+        "sources": [
+          "ht",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "किस्त का इंतजार",
+        "text": "द ट्रिब्यून के मुताबिक पंजाब ने तीसरी किस्त एक जनवरी को जारी करने की योजना बनाई थी। प्रस्तावित चुनौती से यह तय नहीं होता कि लाभार्थियों को भुगतान कब मिलेगा।",
+        "sources": [
+          "tribune",
+          "ht"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.526Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5d6cdf8005ed685db7d3bcf63cadd82d35ac2a08666e28b47ac5cccfda7bb486"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "forest-rights-claims-october-2026",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "ministry",
+      "origin": "ministry",
+      "name": "Ministry of Tribal Affairs forest rights portal",
+      "url": "https://forestrights.tribal.gov.in/statistics"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/ahead-of-parliament-debate-govt-records-reveal-gaps-in-tribal-welfare-recognition-of-forest-rights/3137551/"
+    },
+    {
+      "id": "sentinel",
+      "origin": "sentinel",
+      "name": "The Sentinel reporting on the Lok Sabha debate",
+      "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-arunachal-tribal-land-rights-under-spotlight-as-opposition-questions-centre-in-lok-sabha"
+    }
+  ],
+  "en": {
+    "topic": "Rights",
+    "title": "Lok Sabha debates tribal land rights and displacement",
+    "dek": "The December 28 discussion took place after government figures showed more than 10 lakh forest rights claims pending in October.",
+    "sections": [
+      {
+        "heading": "Issues raised in the House",
+        "text": "Opposition MPs raised concerns about tribal land acquisition, forest clearances and displacement in several states, The Sentinel reported. The debate focused on rights and inclusive development, with members of the government and opposition taking part.",
+        "sources": [
+          "sentinel",
+          "pti"
+        ]
+      },
+      {
+        "heading": "The national claims figures",
+        "text": "PTI’s review of ministry records put pending Forest Rights Act claims at 10.46 lakh as of October 31. The total describes claims awaiting decisions at that date. The ministry’s portal publishes implementation statistics.",
+        "sources": [
+          "pti",
+          "ministry"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अधिकार",
+    "title": "लोकसभा में आदिवासी भूमि अधिकार और विस्थापन पर चर्चा",
+    "dek": "28 दिसंबर की बहस से पहले सरकारी आँकड़ों में अक्टूबर के अंत में 10 लाख से ज्यादा वन अधिकार दावे लंबित बताए गए थे।",
+    "sections": [
+      {
+        "heading": "सदन में उठे मुद्दे",
+        "text": "द सेंटिनल के अनुसार विपक्षी सांसदों ने कई राज्यों में आदिवासी जमीन के अधिग्रहण, वन मंजूरियों और विस्थापन पर चिंता जताई। अधिकार और समावेशी विकास पर हुई चर्चा में सत्ता पक्ष और विपक्ष के सदस्य शामिल हुए।",
+        "sources": [
+          "sentinel",
+          "pti"
+        ]
+      },
+      {
+        "heading": "देश भर के दावों की स्थिति",
+        "text": "मंत्रालय के रिकॉर्ड की पीटीआई की समीक्षा के मुताबिक 31 अक्टूबर तक वन अधिकार अधिनियम के तहत 10.46 लाख दावे लंबित थे। यह उस तारीख तक फैसले का इंतजार कर रहे दावों की संख्या है। मंत्रालय का पोर्टल क्रियान्वयन के आँकड़े प्रकाशित करता है।",
+        "sources": [
+          "pti",
+          "ministry"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-29T03:06:23.298Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "a52e10cde31c1a65a2c108e69f434c6409914458ef36ac8b885f3b89be17f6e4"
+  }
+}

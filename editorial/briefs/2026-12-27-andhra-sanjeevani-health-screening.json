@@ -1,0 +1,70 @@
+{
+  "slug": "andhra-sanjeevani-health-screening",
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/sanjeevani-programme-to-be-rolled-out-across-andhra-from-jan-23-cm-naidu/3137016/"
+    },
+    {
+      "id": "deccan",
+      "origin": "deccan",
+      "name": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/naidu-vows-to-restore-what-ysrc-ruined-2017638"
+    }
+  ],
+  "en": {
+    "topic": "Health",
+    "title": "Andhra sets January 23 start for health screening plan",
+    "dek": "The chief minister said Sanjeevani would roll out statewide with digital health cards and regular screening.",
+    "sections": [
+      {
+        "heading": "Announcement in Kadapa",
+        "text": "Chief Minister N Chandrababu Naidu announced the January 23, 2027 start at a public event in B Kodur. The programme aims to record screening information on digital cards and refer people for care when needed.",
+        "sources": [
+          "pti",
+          "deccan"
+        ]
+      },
+      {
+        "heading": "What the plan promises",
+        "text": "Naidu said the programme would cover 41 types of tests. The announcement sets a statewide timetable. The availability of particular tests and follow-up care will depend on how the programme is put into practice.",
+        "sources": [
+          "pti",
+          "deccan"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "स्वास्थ्य",
+    "title": "आंध्र में 23 जनवरी से स्वास्थ्य जाँच योजना शुरू करने का ऐलान",
+    "dek": "मुख्यमंत्री ने कहा कि संजीवनी योजना पूरे राज्य में लागू होगी। इसमें डिजिटल स्वास्थ्य कार्ड और नियमित जाँच का प्रावधान है।",
+    "sections": [
+      {
+        "heading": "कडपा में घोषणा",
+        "text": "मुख्यमंत्री एन चंद्रबाबू नायडू ने बी कोडूर में एक कार्यक्रम में 23 जनवरी 2027 से योजना शुरू करने की घोषणा की। योजना का उद्देश्य जाँच की जानकारी डिजिटल कार्ड में दर्ज करना और जरूरत पड़ने पर लोगों को इलाज के लिए भेजना है।",
+        "sources": [
+          "pti",
+          "deccan"
+        ]
+      },
+      {
+        "heading": "योजना के तहत जाँच",
+        "text": "नायडू ने कहा कि योजना में 41 तरह की जाँच शामिल होंगी। घोषणा में पूरे राज्य के लिए शुरुआत की तारीख दी गई है। अलग-अलग जाँच और उसके बाद मिलने वाली देखभाल योजना लागू होने पर निर्भर करेगी।",
+        "sources": [
+          "pti",
+          "deccan"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-27T03:07:11.127Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "e7a2f71cf9a36561a6bc7ae57e3fb78fb7cee2c17547d01a9eebdcb418d4fb7b"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "chhattisgarh-tribal-demands-panel-meets",
+  "date": "2026-12-28",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/india/chhattisgarh-government-assembly-storming-tribal-discontent-11022624/"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/raipur/after-assembly-breach-panel-holds-first-meeting-on-tribal-demands-in-chhattitsgarh/articleshow/137067712.cms"
+    },
+    {
+      "id": "pesa",
+      "origin": "pesa",
+      "name": "Panchayati Raj Ministry PESA factsheet",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355440&lang=2&reg=3"
+    }
+  ],
+  "en": {
+    "topic": "State affairs",
+    "title": "Chhattisgarh panel meets tribal representatives",
+    "dek": "The first meeting addressed land protections, village assemblies’ powers and public recruitment.",
+    "sections": [
+      {
+        "heading": "Demands raised at the meeting",
+        "text": "A state committee led by Tribal Development Minister Ram Vichar Netam met representatives of Sarva Adivasi Samaj in Nava Raipur. The delegation pressed for land safeguards and implementation of laws on forest rights and village governance.",
+        "sources": [
+          "express",
+          "toi",
+          "pesa"
+        ]
+      },
+      {
+        "heading": "What the minister said",
+        "text": "Netam said the state would act in line with the Supreme Court’s interim order on 32% reservation for Scheduled Tribes in government recruitment. The statements describe the committee’s response. Implementation will depend on subsequent orders and recruitment notices.",
+        "sources": [
+          "toi",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "राज्य समाचार",
+    "title": "छत्तीसगढ़ की समिति ने आदिवासी प्रतिनिधियों से मुलाकात की",
+    "dek": "पहली बैठक में भूमि अधिकार, ग्राम सभाओं की शक्तियों और सरकारी भर्ती पर चर्चा हुई।",
+    "sections": [
+      {
+        "heading": "बैठक में रखी गई माँगें",
+        "text": "आदिवासी विकास मंत्री रामविचार नेताम की अध्यक्षता वाली राज्य समिति ने नवा रायपुर में सर्व आदिवासी समाज के प्रतिनिधियों से मुलाकात की। प्रतिनिधियों ने भूमि अधिकारों की रक्षा और वन अधिकार तथा ग्राम शासन के कानून लागू करने की माँग की।",
+        "sources": [
+          "express",
+          "toi",
+          "pesa"
+        ]
+      },
+      {
+        "heading": "मंत्री का बयान",
+        "text": "नेताम ने कहा कि सरकारी भर्ती में अनुसूचित जनजातियों के 32 प्रतिशत आरक्षण पर राज्य सुप्रीम कोर्ट के अंतरिम आदेश के अनुरूप कदम उठाएगा। ये बयान समिति की प्रतिक्रिया बताते हैं। क्रियान्वयन आगे के आदेशों और भर्ती सूचनाओं पर निर्भर करेगा।",
+        "sources": [
+          "toi",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-28T02:58:56.498Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "40421282ef7a3ebce03b23f6e989c896cdd1b8e65552f4219c1eb761c5b9e4ab"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "india-foreign-asset-disclosure-deadline-2027",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "id": "gazette",
+      "origin": "gazette",
+      "name": "Income Tax Department Gazette notification",
+      "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-12/Notification%20No.%20169.pdf#page=2"
+    },
+    {
+      "id": "bs",
+      "origin": "bs",
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/finance/personal-finance/fast-ds-2026-foreign-asset-disclosure-deadline-extended-to-january-31-126123100563_1.html"
+    }
+  ],
+  "en": {
+    "topic": "Tax",
+    "title": "India extends foreign asset disclosure deadline to January 31",
+    "dek": "The new date applies to eligible declarations under the one-time scheme for small taxpayers.",
+    "sections": [
+      {
+        "heading": "The new filing date",
+        "text": "The December 30 notification changes the deadline from December 31, 2026 to January 31, 2027. It amends the rules for the Foreign Assets of Small Taxpayers Disclosure Scheme.",
+        "sources": [
+          "gazette",
+          "bs"
+        ]
+      },
+      {
+        "heading": "Scope of the extension",
+        "text": "The scheme covers specified foreign assets or income that eligible taxpayers had not reported correctly. The extension changes the filing date under this scheme. Eligibility still depends on the applicable rules.",
+        "sources": [
+          "bs",
+          "gazette"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कर",
+    "title": "विदेशी संपत्ति के खुलासे की समयसीमा 31 जनवरी तक बढ़ी",
+    "dek": "नई तारीख छोटे करदाताओं के लिए एकमुश्त योजना के तहत पात्र घोषणाओं पर लागू है।",
+    "sections": [
+      {
+        "heading": "घोषणा दाखिल करने की नई तारीख",
+        "text": "30 दिसंबर की अधिसूचना ने समयसीमा 31 दिसंबर 2026 से बढ़ाकर 31 जनवरी 2027 कर दी। इससे छोटे करदाताओं की विदेशी संपत्ति के खुलासे की योजना के नियम में संशोधन हुआ।",
+        "sources": [
+          "gazette",
+          "bs"
+        ]
+      },
+      {
+        "heading": "बढ़ी समयसीमा का दायरा",
+        "text": "योजना उन निर्दिष्ट विदेशी संपत्तियों या आय पर लागू है जिनकी सही जानकारी पात्र करदाताओं ने पहले नहीं दी थी। संशोधन इस योजना के तहत घोषणा की तारीख बदलता है। पात्रता लागू नियमों पर निर्भर है।",
+        "sources": [
+          "bs",
+          "gazette"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-01T03:03:24.591Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "aabfb80fffa332b9629aa56afb20b20f60f9883540ae6b4ddb8d585091dd76fa"
+  }
+}

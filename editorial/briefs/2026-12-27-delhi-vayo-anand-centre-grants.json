@@ -1,0 +1,76 @@
+{
+  "slug": "delhi-vayo-anand-centre-grants",
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "id": "gazette",
+      "origin": "gazette",
+      "name": "Delhi Gazette",
+      "url": "https://delhi.gov.in/node/17655"
+    },
+    {
+      "id": "tribune",
+      "origin": "tribune",
+      "name": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/delhi/senior-citizen-centres-to-get-rs-2-4l-aid-annually-in-delhi/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/delhi-cm-launches-vayo-anand-scheme-for-senior-citizens-clubs/3136981/"
+    }
+  ],
+  "en": {
+    "topic": "Public services",
+    "title": "Delhi launches grants for senior recreation centres",
+    "dek": "Eligible organisations can receive ₹2.4 lakh a year under the Vayo Anand scheme.",
+    "sections": [
+      {
+        "heading": "Who the scheme supports",
+        "text": "Delhi launched Vayo Anand on December 26. The Gazette lists registered senior citizens’ welfare organisations and recreation centres as grant recipients. The Tribune reported a minimum membership requirement of 80, down from 200.",
+        "sources": [
+          "gazette",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "What the grant covers",
+        "text": "The government says centres can use the support for activities such as yoga, music and health camps. PTI reported that centres will be enrolled after scrutiny, with approved payments made monthly.",
+        "sources": [
+          "gazette",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जनसेवाएँ",
+    "title": "दिल्ली में बुजुर्गों के मनोरंजन केंद्रों के लिए अनुदान योजना",
+    "dek": "वयो आनंद योजना के तहत पात्र संस्थाओं को सालाना 2.4 लाख रुपये मिल सकते हैं।",
+    "sections": [
+      {
+        "heading": "किन संस्थाओं को सहायता",
+        "text": "दिल्ली ने 26 दिसंबर को वयो आनंद योजना शुरू की। राजपत्र में पंजीकृत वरिष्ठ नागरिक कल्याण संस्थाओं और मनोरंजन केंद्रों को अनुदान देने का प्रावधान है। द ट्रिब्यून के मुताबिक न्यूनतम सदस्य संख्या 200 से घटाकर 80 की गई है।",
+        "sources": [
+          "gazette",
+          "tribune"
+        ]
+      },
+      {
+        "heading": "अनुदान का इस्तेमाल",
+        "text": "सरकार के मुताबिक केंद्र इस सहायता का इस्तेमाल योग, संगीत और स्वास्थ्य शिविर जैसी गतिविधियों के लिए कर सकते हैं। पीटीआई ने बताया कि जाँच के बाद केंद्रों का नाम जोड़ा जाएगा और मंजूर भुगतान हर महीने होगा।",
+        "sources": [
+          "gazette",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-27T03:07:11.126Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "135fb9578b5b424681494d13bff36189236639439a87ffa1d95eab3e0353ea36"
+  }
+}

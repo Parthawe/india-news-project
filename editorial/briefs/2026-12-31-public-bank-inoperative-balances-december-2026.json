@@ -1,0 +1,76 @@
+{
+  "slug": "public-bank-inoperative-balances-december-2026",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "dc",
+      "origin": "dc",
+      "name": "Deccan Chronicle",
+      "url": "https://www.deccanchronicle.com/business/193l-cr-lies-idle-in-54-cr-inactive-bank-accounts-2018451"
+    },
+    {
+      "id": "today",
+      "origin": "today",
+      "name": "India Today",
+      "url": "https://www.indiatoday.in/business/story/rs-1-93-lakh-crore-unclaimed-money-inoperative-bank-accounts-how-to-check-and-claim-3071399-2026-12-30"
+    },
+    {
+      "id": "rbi",
+      "origin": "rbi",
+      "name": "Reserve Bank of India UDGAM FAQ",
+      "url": "https://rbi.org.in/scripts/FS_FAQs.aspx?Id=166&fn=2"
+    }
+  ],
+  "en": {
+    "topic": "Banking",
+    "title": "Public and rural banks report ₹1.93 lakh crore in inactive accounts",
+    "dek": "The parliamentary figures cover about 54.1 crore inoperative accounts as of December 15.",
+    "sections": [
+      {
+        "heading": "What was counted",
+        "text": "The figures cover nationalised and regional rural banks. They show balances in inoperative accounts and count accounts, which can include more than one account for the same customer.",
+        "sources": [
+          "dc",
+          "today"
+        ]
+      },
+      {
+        "heading": "How account holders can check",
+        "text": "The RBI’s UDGAM portal lets users search for certain unclaimed deposits at participating banks. Claims are handled by the relevant bank. Customers checking an inoperative account can also contact their bank directly.",
+        "sources": [
+          "rbi",
+          "today"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "बैंकिंग",
+    "title": "सरकारी और ग्रामीण बैंकों के निष्क्रिय खातों में 1.93 लाख करोड़ रुपये",
+    "dek": "संसद में दिए गए आँकड़े 15 दिसंबर तक करीब 54.1 करोड़ निष्क्रिय खातों के हैं।",
+    "sections": [
+      {
+        "heading": "आँकड़ों में क्या शामिल है",
+        "text": "इन आँकड़ों में राष्ट्रीयकृत और क्षेत्रीय ग्रामीण बैंक शामिल हैं। रकम निष्क्रिय खातों में पड़ी है। गिनती खातों की है और एक ही ग्राहक के एक से अधिक खाते हो सकते हैं।",
+        "sources": [
+          "dc",
+          "today"
+        ]
+      },
+      {
+        "heading": "खाताधारक कैसे जाँच करें",
+        "text": "आरबीआई के उद्गम पोर्टल पर शामिल बैंकों की कुछ अदावी जमाओं को खोजा जा सकता है। दावे का निपटारा संबंधित बैंक करता है। निष्क्रिय खाते की जानकारी के लिए ग्राहक सीधे बैंक से भी संपर्क कर सकते हैं।",
+        "sources": [
+          "rbi",
+          "today"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.645Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "ec092ed49e48999d7b468e795332c193c1bf8be0eb652b51de9a51be4a1f4382"
+  }
+}

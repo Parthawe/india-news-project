@@ -1,0 +1,70 @@
+{
+  "slug": "maharashtra-census-enumeration-january-2027",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "id": "pib",
+      "origin": "pib",
+      "name": "Directorate of Census Operations via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357155&lang=2&reg=48"
+    },
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "The Indian Express Mumbai",
+      "url": "https://indianexpress.com/article/cities/mumbai/maharashtra-census-2027-self-enumeration-population-11028419/"
+    }
+  ],
+  "en": {
+    "topic": "Public services",
+    "title": "Maharashtra sets January dates for census enumeration",
+    "dek": "Online self-enumeration opens on January 10. Door-to-door visits are scheduled from January 25.",
+    "sections": [
+      {
+        "heading": "The two stages",
+        "text": "Maharashtra’s census office says residents can submit their details online through January 24. Enumerators will then visit households from January 25 to February 28.",
+        "sources": [
+          "pib",
+          "local"
+        ]
+      },
+      {
+        "heading": "Who will be counted",
+        "text": "The census office asked households to account for members at their usual place of residence. The Indian Express reported that a separate count of people without homes is scheduled for the evening of February 28.",
+        "sources": [
+          "local",
+          "pib"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जनसेवाएँ",
+    "title": "महाराष्ट्र में जनगणना के लिए जनवरी की तारीखें तय",
+    "dek": "स्वयं ऑनलाइन जानकारी देने की सुविधा 10 जनवरी से खुलेगी। घर-घर गणना 25 जनवरी से होनी है।",
+    "sections": [
+      {
+        "heading": "गणना के दो चरण",
+        "text": "महाराष्ट्र के जनगणना कार्यालय के अनुसार निवासी 24 जनवरी तक अपनी जानकारी ऑनलाइन दे सकेंगे। इसके बाद गणनाकर्मी 25 जनवरी से 28 फरवरी तक घरों में जाएँगे।",
+        "sources": [
+          "pib",
+          "local"
+        ]
+      },
+      {
+        "heading": "गिनती में कौन शामिल होगा",
+        "text": "जनगणना कार्यालय ने परिवार के सदस्यों की गिनती उनके सामान्य निवास स्थान पर कराने को कहा। इंडियन एक्सप्रेस के अनुसार बेघर लोगों की अलग गिनती 28 फरवरी की शाम को तय है।",
+        "sources": [
+          "local",
+          "pib"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-01T03:03:24.594Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "c36695484846a53c0e21e01861f962564a44c0f6086be62bc152be35785efb28"
+  }
+}

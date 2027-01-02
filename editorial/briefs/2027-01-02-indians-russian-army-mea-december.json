@@ -1,0 +1,70 @@
+{
+  "slug": "indians-russian-army-mea-december",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "express",
+      "origin": "express",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/cities/delhi/families-of-indians-trapped-in-russia-ukraine-war-protest-at-ramlila-maidan-seek-govt-help-11029716/"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/india/2026/Dec/31/families-of-indians-missing-in-russia-to-stage-three-day-protest-at-delhis-ramlila-maidan-from-january-1"
+    }
+  ],
+  "en": {
+    "topic": "International",
+    "title": "Families seek return of Indians missing or stranded in Russia",
+    "dek": "Relatives gathered in Delhi on January 1 and asked authorities for help tracing and repatriating family members.",
+    "sections": [
+      {
+        "heading": "The families’ request",
+        "text": "The Indian Express interviewed relatives at a gathering at Ramlila Maidan. The families asked the government to establish where their relatives were and help bring them home.",
+        "sources": [
+          "express",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "What is still unclear",
+        "text": "The New Indian Express reported that some relatives had lost contact after family members travelled for work. Details of recruitment and current whereabouts vary by case.",
+        "sources": [
+          "tnie",
+          "express"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अंतरराष्ट्रीय",
+    "title": "रूस में लापता या फँसे भारतीयों की वापसी की माँग",
+    "dek": "परिजन एक जनवरी को दिल्ली में जुटे। उन्होंने अधिकारियों से अपनों का पता लगाने और उन्हें वापस लाने में मदद माँगी।",
+    "sections": [
+      {
+        "heading": "परिवारों की माँग",
+        "text": "इंडियन एक्सप्रेस ने रामलीला मैदान में जुटे परिजनों से बात की। परिवारों ने सरकार से अपनों का पता लगाने और उन्हें घर लाने में मदद की माँग की।",
+        "sources": [
+          "express",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "क्या अब भी स्पष्ट नहीं है",
+        "text": "द न्यू इंडियन एक्सप्रेस के मुताबिक कुछ परिवारों का संपर्क तब टूट गया जब उनके परिजन काम के लिए रूस गए थे। भर्ती और मौजूदा ठिकाने की जानकारी हर मामले में अलग है।",
+        "sources": [
+          "tnie",
+          "express"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.524Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "54921fea797472a20693e2be3388f3554f366a2978ca1c2cb5d4a2d5bb13055a"
+  }
+}

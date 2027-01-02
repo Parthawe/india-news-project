@@ -1,0 +1,70 @@
+{
+  "slug": "delimitation-commission-chair-december-2026",
+  "date": "2027-01-02",
+  "sources": [
+    {
+      "id": "eci",
+      "origin": "eci",
+      "name": "Delimitation Commission statement via ECI",
+      "url": "https://www.eci.gov.in/eci/public/api/document?id=17590#page=1"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/india/2027/Jan/01/delimitation-commission-seeks-nominations-of-associate-members-from-lok-sabha-state-assemblies"
+    }
+  ],
+  "en": {
+    "topic": "Elections",
+    "title": "Delimitation Commission seeks nominations from legislatures",
+    "dek": "The chair asked the Lok Sabha speaker and assembly speakers to nominate associate members.",
+    "sections": [
+      {
+        "heading": "How the nominations work",
+        "text": "The commission said on January 1 that five Lok Sabha members and five assembly members would be nominated for the relevant state or union territory. They will be associated with deliberations for that jurisdiction.",
+        "sources": [
+          "eci",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "What the step does",
+        "text": "The letters begin the process of bringing associate members into the commission’s work. No new constituency boundaries were included in the announcement.",
+        "sources": [
+          "tnie",
+          "eci"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "चुनाव",
+    "title": "परिसीमन आयोग ने विधायिकाओं से सदस्य नामित करने को कहा",
+    "dek": "अध्यक्ष ने लोकसभा अध्यक्ष और विधानसभा अध्यक्षों से सहायक सदस्य नामित करने को कहा।",
+    "sections": [
+      {
+        "heading": "नामांकन की प्रक्रिया",
+        "text": "आयोग ने एक जनवरी को कहा कि संबंधित राज्य या केंद्रशासित प्रदेश के लिए लोकसभा के पाँच और विधानसभा के पाँच सदस्य नामित होंगे। वे अपने क्षेत्र से जुड़ी चर्चा में शामिल होंगे।",
+        "sources": [
+          "eci",
+          "tnie"
+        ]
+      },
+      {
+        "heading": "इस कदम का मतलब",
+        "text": "पत्रों से आयोग के काम में सहायक सदस्यों को शामिल करने की प्रक्रिया शुरू हुई। घोषणा में नई निर्वाचन सीमाएँ जारी नहीं हुईं।",
+        "sources": [
+          "tnie",
+          "eci"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-02T03:04:49.527Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "fa2cfccc881af50224cd431cf3a5565eaef5137a03062f938efd4a4a1fbc77bb"
+  }
+}

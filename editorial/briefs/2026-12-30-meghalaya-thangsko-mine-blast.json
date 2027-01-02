@@ -1,0 +1,78 @@
+{
+  "slug": "meghalaya-thangsko-mine-blast",
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/guwahati/3-arrested-as-search-continues-at-meghalaya-mine-blast-site/articleshow/137119724.cms"
+    },
+    {
+      "id": "highland",
+      "origin": "highland",
+      "name": "Highland Post",
+      "url": "https://highlandpost.com/thlangmoui-coal-mine-blast-elaka-sutnga-secretary-arrested-fourth-arrest/"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "PTI via Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/others/meghalaya-cm-directs-officials-to-expedite-search-operations-in-blast-hit-coal-mine-101798540188786-amp.html"
+    }
+  ],
+  "en": {
+    "topic": "Public safety",
+    "title": "Police make arrests after Meghalaya mine blast",
+    "dek": "The investigation continued in East Jaintia Hills as authorities reconciled reports about the workers who died.",
+    "sections": [
+      {
+        "heading": "The investigation",
+        "text": "The Times of India reported three arrests after the December 24 blast. Highland Post also reported arrests, citing a district police release. The arrests are part of an ongoing investigation into the suspected illegal operation.",
+        "sources": [
+          "toi",
+          "highland"
+        ]
+      },
+      {
+        "heading": "The casualty reports",
+        "text": "PTI and Highland Post reported that Meghalaya’s investigators had confirmed eight deaths. Earlier reports put the toll among Assam workers at 10. Authorities were still checking those accounts.",
+        "sources": [
+          "ht",
+          "highland",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "जन सुरक्षा",
+    "title": "मेघालय खदान विस्फोट के बाद पुलिस ने गिरफ्तारियाँ कीं",
+    "dek": "पूर्वी जयंतिया हिल्स में जाँच जारी रही। अधिकारी मृत श्रमिकों की संख्या को लेकर अलग-अलग सूचनाओं की पुष्टि कर रहे थे।",
+    "sections": [
+      {
+        "heading": "पुलिस की जाँच",
+        "text": "टाइम्स ऑफ इंडिया ने 24 दिसंबर के विस्फोट के बाद तीन गिरफ्तारियों की खबर दी। हाईलैंड पोस्ट ने भी जिला पुलिस की विज्ञप्ति के हवाले से गिरफ्तारियों की खबर दी। संदिग्ध अवैध खनन की जाँच जारी है।",
+        "sources": [
+          "toi",
+          "highland"
+        ]
+      },
+      {
+        "heading": "मृतकों की संख्या",
+        "text": "पीटीआई और हाईलैंड पोस्ट के मुताबिक मेघालय के जाँचकर्ताओं ने आठ मौतों की पुष्टि की थी। पहले की रिपोर्टों में असम के 10 श्रमिकों की मौत बताई गई थी। अधिकारी उन सूचनाओं की जाँच कर रहे थे।",
+        "sources": [
+          "ht",
+          "highland",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-30T03:01:56.011Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "5fb65ee9f5717022215663dcb747d143fa3732e3840b1e583d0e28c882d988e7"
+  }
+}

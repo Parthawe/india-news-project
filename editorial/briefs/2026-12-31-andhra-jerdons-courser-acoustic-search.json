@@ -1,0 +1,70 @@
+{
+  "slug": "andhra-jerdons-courser-acoustic-search",
+  "date": "2026-12-31",
+  "sources": [
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/30/acoustic-match-raises-hopes-of-finding-jerdons-courser-in-andhra"
+    },
+    {
+      "id": "hindu",
+      "origin": "hindu",
+      "name": "The Hindu via Allpress",
+      "url": "https://www.allpress.in/article/85dcbf0d93f3.html"
+    }
+  ],
+  "en": {
+    "topic": "Science",
+    "title": "Possible Jerdon’s courser call prompts new search in Andhra",
+    "dek": "Researchers found a close acoustic match. The recording alone leaves the bird’s presence unconfirmed.",
+    "sections": [
+      {
+        "heading": "What the recording shows",
+        "text": "An IISER Tirupati team working with the state forest department identified a recording made in March that closely resembles the call of the critically endangered Jerdon’s courser. Researchers found the match while reviewing recordings in December.",
+        "sources": [
+          "tnie",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "The next step",
+        "text": "The Hindu reported that Deputy Chief Minister Pawan Kalyan asked the forest department to intensify its search. Further evidence, such as a documented sighting, would help confirm the species is present.",
+        "sources": [
+          "hindu",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "विज्ञान",
+    "title": "आंध्र में जर्डन के कोर्सर जैसी आवाज मिलने के बाद तलाश बढ़ी",
+    "dek": "शोधकर्ताओं ने रिकॉर्डिंग में पक्षी की आवाज से करीबी समानता पाई। केवल रिकॉर्डिंग से उसकी मौजूदगी की पुष्टि बाकी है।",
+    "sections": [
+      {
+        "heading": "रिकॉर्डिंग में क्या मिला",
+        "text": "राज्य वन विभाग के साथ काम कर रहे आईआईएसईआर तिरुपति के दल ने मार्च की एक रिकॉर्डिंग की पहचान की। आवाज गंभीर रूप से संकटग्रस्त जर्डन के कोर्सर की आवाज से मिलती है। दिसंबर में रिकॉर्डिंग की समीक्षा के दौरान यह समानता मिली।",
+        "sources": [
+          "tnie",
+          "hindu"
+        ]
+      },
+      {
+        "heading": "अगला कदम",
+        "text": "द हिंदू के अनुसार उपमुख्यमंत्री पवन कल्याण ने वन विभाग से तलाश तेज करने को कहा। पक्षी को देखे जाने का प्रमाण या दूसरे पुष्ट साक्ष्य उसकी मौजूदगी की पुष्टि में मदद करेंगे।",
+        "sources": [
+          "hindu",
+          "tnie"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-31T03:04:55.646Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "7fd54e458ddda4445db48eb1689c0c24095d5433eb12bdca0f1275c532b5869d"
+  }
+}

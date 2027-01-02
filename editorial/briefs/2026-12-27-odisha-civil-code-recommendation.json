@@ -1,0 +1,70 @@
+{
+  "slug": "odisha-civil-code-recommendation",
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "id": "local",
+      "origin": "local",
+      "name": "OrissaPOST",
+      "url": "https://www.orissapost.com/law-commission-bats-for-ucc-in-odisha/"
+    },
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via Hindustan Times",
+      "url": "https://www.hindustantimes.com/cities/others/odisha-law-commission-recommends-implementation-of-ucc-101798187072515.html"
+    }
+  ],
+  "en": {
+    "topic": "Law",
+    "title": "Odisha law panel recommends a common civil code",
+    "dek": "The state law commission sent its recommendation to the government. It proposes an exception for Scheduled Tribes.",
+    "sections": [
+      {
+        "heading": "What the panel proposed",
+        "text": "The Odisha State Law Commission recommended a common framework for matters including marriage, divorce and inheritance. Its chair told PTI that the recommendation went to the state law department. PTI reported that the proposal would exempt members of Scheduled Tribes.",
+        "sources": [
+          "local",
+          "pti"
+        ]
+      },
+      {
+        "heading": "What happens next",
+        "text": "The state government must consider the recommendation before deciding whether to introduce a bill. The commission’s recommendation leaves the current rules in place.",
+        "sources": [
+          "local",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "कानून",
+    "title": "ओडिशा विधि आयोग ने समान नागरिक संहिता की सिफारिश की",
+    "dek": "राज्य विधि आयोग ने सरकार को सिफारिश भेजी है। प्रस्ताव में अनुसूचित जनजातियों को छूट देने की बात है।",
+    "sections": [
+      {
+        "heading": "आयोग का प्रस्ताव",
+        "text": "ओडिशा राज्य विधि आयोग ने विवाह, तलाक और उत्तराधिकार जैसे मामलों के लिए एक साझा कानूनी ढाँचे की सिफारिश की है। आयोग के अध्यक्ष ने पीटीआई को बताया कि सिफारिश राज्य के विधि विभाग को भेजी गई है। पीटीआई के मुताबिक प्रस्ताव में अनुसूचित जनजातियों के सदस्यों को छूट देने की बात है।",
+        "sources": [
+          "local",
+          "pti"
+        ]
+      },
+      {
+        "heading": "आगे क्या होगा",
+        "text": "राज्य सरकार सिफारिश पर विचार करने के बाद तय करेगी कि विधानसभा में विधेयक लाया जाए या नहीं। फिलहाल मौजूदा नियम लागू हैं।",
+        "sources": [
+          "local",
+          "pti"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-27T03:07:11.125Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "53009cc3b14daf457ae3a191a7d7289a13d86882b0a6fe369643d70cb6fa2569"
+  }
+}

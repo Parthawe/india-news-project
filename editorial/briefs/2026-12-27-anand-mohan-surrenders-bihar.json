@@ -1,0 +1,76 @@
+{
+  "slug": "anand-mohan-surrenders-bihar",
+  "date": "2026-12-27",
+  "sources": [
+    {
+      "id": "pti",
+      "origin": "pti",
+      "name": "PTI via ThePrint",
+      "url": "https://theprint.in/india/bihar-former-mp-anand-mohan-returns-to-jail-claims-he-is-victim-of-conspiracy/3137220/"
+    },
+    {
+      "id": "toi",
+      "origin": "toi",
+      "name": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/patna/anand-mohan-surrenders-in-1994-ias-officer-lynching-case/articleshow/137066333.cms"
+    },
+    {
+      "id": "tnie",
+      "origin": "tnie",
+      "name": "The New Indian Express",
+      "url": "https://www.newindianexpress.com/states/bihar/2026/Dec/26/former-mp-anand-mohan-to-surrender-before-court-today-in-g-krishnaiah-murder-case"
+    }
+  ],
+  "en": {
+    "topic": "Courts",
+    "title": "Former MP Anand Mohan returns to custody in Bihar",
+    "dek": "He surrendered in Saharsa after the Supreme Court set aside his premature release in the G Krishnaiah murder case.",
+    "sections": [
+      {
+        "heading": "The surrender",
+        "text": "Former MP Anand Mohan surrendered on December 26. The Times of India quoted the Saharsa superintendent of police confirming the surrender. PTI separately reported his return to custody.",
+        "sources": [
+          "toi",
+          "pti"
+        ]
+      },
+      {
+        "heading": "The court order",
+        "text": "The Supreme Court’s November 26 judgment set aside Bihar’s April 2023 remission order and directed him to surrender within a month. G Krishnaiah, then the district magistrate of Gopalganj, was killed in 1994. His wife challenged the early release.",
+        "sources": [
+          "tnie",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "अदालतें",
+    "title": "बिहार में पूर्व सांसद आनंद मोहन फिर हिरासत में",
+    "dek": "जी कृष्णैया हत्या मामले में समय से पहले रिहाई का आदेश सुप्रीम कोर्ट ने रद्द किया था। इसके बाद उन्होंने सहरसा में आत्मसमर्पण किया।",
+    "sections": [
+      {
+        "heading": "सहरसा में आत्मसमर्पण",
+        "text": "पूर्व सांसद आनंद मोहन ने 26 दिसंबर को आत्मसमर्पण किया। टाइम्स ऑफ इंडिया की खबर में सहरसा के पुलिस अधीक्षक ने इसकी पुष्टि की। पीटीआई ने भी उनके फिर हिरासत में लिए जाने की खबर दी।",
+        "sources": [
+          "toi",
+          "pti"
+        ]
+      },
+      {
+        "heading": "अदालत का आदेश",
+        "text": "सुप्रीम कोर्ट ने 26 नवंबर के फैसले में बिहार का अप्रैल 2023 का सजा माफी आदेश रद्द किया और एक महीने में आत्मसमर्पण करने का निर्देश दिया। गोपालगंज के तत्कालीन जिलाधिकारी जी कृष्णैया की 1994 में हत्या हुई थी। उनकी पत्नी ने समय से पहले रिहाई को चुनौती दी थी।",
+        "sources": [
+          "tnie",
+          "toi"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2026-12-27T03:07:11.129Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "f8e01aef3f1be5d66d3c242c39db0aec0c1a070cf0282ffa4609a339216b23ef"
+  }
+}

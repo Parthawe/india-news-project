@@ -1,0 +1,78 @@
+{
+  "slug": "party-contribution-reports-2025-26",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "id": "print",
+      "origin": "print",
+      "name": "ThePrint",
+      "url": "https://theprint.in/politics/electoral-trusts-mining-firms-real-estate-giants-bjps-top-donors-in-fy-2025-26/3141018/"
+    },
+    {
+      "id": "ht",
+      "origin": "ht",
+      "name": "Hindustan Times data reporting",
+      "url": "https://www.hindustantimes.com/india-news/bjp-draws-18x-of-cong-s-donations-above-20k-101798659310038.html"
+    },
+    {
+      "id": "tnm",
+      "origin": "tnm",
+      "name": "The News Minute",
+      "url": "https://www.thenewsminute.com/news/bjp-gets-rs-2414-cr-in-donations-mining-and-construction-firms-among-top-donors"
+    }
+  ],
+  "en": {
+    "topic": "Politics",
+    "title": "BJP reports nearly ₹2,414 crore in disclosed large donations",
+    "dek": "The Congress reported about ₹131 crore in the same disclosure category for 2025–26.",
+    "sections": [
+      {
+        "heading": "What the reports cover",
+        "text": "The contribution records made public by the Election Commission list donations above ₹20,000. Newsrooms reviewing the records put the BJP figure at about ₹2,414 crore and Congress’s at about ₹131 crore.",
+        "sources": [
+          "ht",
+          "print",
+          "tnm"
+        ]
+      },
+      {
+        "heading": "How to read the comparison",
+        "text": "The figures compare one disclosure category across the two parties. Hindustan Times separately examined historical accounts showing that such contributions can make up different shares of party income in different years.",
+        "sources": [
+          "ht",
+          "tnm"
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "topic": "राजनीति",
+    "title": "भाजपा ने बड़े घोषित चंदों में करीब 2,414 करोड़ रुपये बताए",
+    "dek": "कांग्रेस ने 2025–26 में इसी श्रेणी में करीब 131 करोड़ रुपये की जानकारी दी।",
+    "sections": [
+      {
+        "heading": "रिपोर्टों का दायरा",
+        "text": "निर्वाचन आयोग की ओर से सार्वजनिक योगदान रिपोर्टों में 20,000 रुपये से ऊपर के चंदे दर्ज हैं। इन रिकॉर्ड की समीक्षा करने वाले समाचार संस्थानों के मुताबिक भाजपा को करीब 2,414 करोड़ और कांग्रेस को करीब 131 करोड़ रुपये मिले।",
+        "sources": [
+          "ht",
+          "print",
+          "tnm"
+        ]
+      },
+      {
+        "heading": "तुलना का मतलब",
+        "text": "इन आँकड़ों में दोनों दलों की एक ही खुलासा श्रेणी की तुलना है। हिंदुस्तान टाइम्स की पुराने खातों की अलग समीक्षा के मुताबिक कुल दलगत आय में ऐसी रकम का हिस्सा अलग-अलग वर्षों में बदलता रहा है।",
+        "sources": [
+          "ht",
+          "tnm"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "decision": "publish",
+    "at": "2027-01-01T03:03:24.593Z",
+    "note": "Checked both editions against linked primary records and reporting. Claims about effects and timelines are limited to what the cited records establish.",
+    "revision": "62aea2763e7e10d6ecc5fc4debc84608b1bcd6f6823614e7231433a9ba78c6b6"
+  }
+}
